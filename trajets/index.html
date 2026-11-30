@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trajets LDR</title>
+<style>
+:root{font:17px system-ui;color:#102b31;background:#edf4f3}
+body{margin:0}main{max-width:690px;margin:auto;padding:clamp(24px,6vw,64px) 18px}
+h1{font-size:clamp(2rem,8vw,3.6rem);letter-spacing:-.065em;margin:0;color:#123b3e}p{line-height:1.55}
+form,article{background:white;border:1px solid #c8dad9;border-radius:20px;padding:24px;margin-top:20px}
+label{display:block;font-weight:700}select,button{font:inherit;border-radius:10px;padding:.65rem;margin:.35rem 0 1rem}select{width:100%;border:1px solid #8caeac;background:white;color:inherit}
+button{border:0;background:#165b51;color:white;cursor:pointer;font-weight:700;margin-bottom:0}button.secondary{background:#e6f3ef;color:#165b51;margin-right:.6rem}
+li{margin:.8rem 0;line-height:1.5}a{color:#165b51}a.badge{background:#e2f1ed;padding:.15em .45em;border-radius:6px;font-weight:800;white-space:nowrap}small{color:#32595e}
+</style>
+<main>
+<a href="/#transports">← Transports sur LDR.world</a>
+<h1>Trajets LDR</h1>
+<p>Calcule ton itinéraire en métro et en TBL à Lucullus-les-Deux-Rives.</p>
+<form>
+<label for="from">Départ</label><select id="from" required></select>
+<label for="to">Arrivée</label><select id="to" required></select>
+<button class="secondary" id="reverse" type="button">Inverser</button>
+<button type="submit">Calculer le trajet</button>
+</form>
+<article id="out" aria-live="polite" hidden></article>
+<p><small>Réseau issu des fiches de transport. Classement par nombre de correspondances, puis par nombre d’arrêts.</small></p>
+</main>
+<script>
+const network=[["M1","41b9b1f3b04a81f3ac7dcfc732edee63",["L’Île du Bout du Monde","Air BeHobbit","Tibébé","Amardinho","Gare Val-du-Nord","Les Amarres - Coquelicão","Fabrice Tartare","Opéra","Baboush IV","Vieille Ville","Château du Duc Pateo II","Bab Al-Babouche","Solakaïa","LINÉA - Est"]],["M2","41b9b1f3b04a8138a6afd71816c3c731",["LINEA - Front de Mer","Mer Jaune","Les Sachotines","Zezenith","Joël Boustille","17 Juillet","Avenue de la Principauté Populaire","Palais Princier","Acqueduc","Baboush IV","Hôtel de Ville","Gare Lucetelle","Les Gougouttes","Aéroport Lucullus Riviera","Le Chenil"]],["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc",["Aéroport Lucullus Capitale - Terminal 1","La Plaine","Les Bénédictins","Carlo Ancelotti","Béré","Opéra","Stade Émile Boutrouille","Jean-Michel Patin","Stakhanov","Université Paul Peauchamps","Plantinerie"]],["M4","41b9b1f3b04a81ea9a79de4e68974c5d",["Jean-Cuile Arena – Gare Casablanca","Chong-Chong","Keynal","Valérie Pougnafe","Jean-Michel Patin","Château du Lucullus","Hôtel de Ville","Faubourg Mazzottin","Les Chenèvreux","Marcel d’Orvignac","Aéroport Lucullus Riviera"]],["M5","41b9b1f3b04a81aaa958c91907928128",["Saint-Pierre - Savignattes","Enfants Chauves","Les Pannetons","La Plaine","Joël Boustille","Basilique Saint-Frank","Bab Al-Babouche","Les Chenèvreux","Gare Lucetelle","Les Pistouilles","Les Turluthes","L’Attaque","Constitution"]],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe",["Lafée - Jakopoulos","Santa Maria del Lucullus","Marcel Pagnol - Little Italy","Les Bénédictins","Avenue de la Principauté Populaire","Basilique Saint-Frank","Baboushkaia","Glacière","Gare Glace du Sud","LINÉA - Plaisirs"]],["M7","41b9b1f3b04a81f697c4c68149902d51",["Kerlwenn","Les Caillettes","Enfants Rouges","Malmizer","Palombasse","Stakhanov","Pateograd","Les Turluthes","Aéroport Lucullus Riviera","Midnight City"]],["M8","41b9b1f3b04a81428ef3d708700731d2",["Tibébé","Ryogan","Chong-Chong","Malmizer","Université Paul Peauchamps","Plateau","L’Attaque","Le Chenil","La Chienneté","Bourg-Lucullus"]],["M9","41b9b1f3b04a81bbaa0cffccf7358e15",["Aéroport Lucullus Capitale - Terminal 2","Les Sachotines","Hippodrome","Baboushkaia","Solakaïa","Neo City","Midnight City","Les Bourgnes","Bourg-Lucullus"]],["M10","41b9b1f3b04a81f8b171fb7937db46f8",["Canal Saint-Pierre","Enfants Chauves","Butte Jambon","Gare Val-du-Nord","Stade Émile Boutrouille","Château du Lucullus","Pateograd","Plateau"]],["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c",["LINÉA - Front de Mer","LINÉA - Plaisirs","LINÉA - Milieu de Terrain","LINÉA - Est"]],["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b",["Porto-Boustillano","Saint-Pierre des Savignates","Gare Val-du-Nord","Gare Lucetelle"]],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718",["Kerlwenn","Malmizer-Stade","L’Attaque","Gare Lucetelle"]],["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20",["Ruffiac-le-Château","Bourg-Lucullus","L’Attaque","Gare Lucetelle"]],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9",["Sappling City","L’Attaque","Gare Lucetelle"]],["TBL E","41c9b1f3b04a81798fdccac41d708dab",["Bonafortuna","Saint-Pierre des Savignates","L’Île du Bout du Monde","Kerlwenn"]],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f",["L’Île du Bout du Monde","Gare Casablanca"]],["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5",["Gare Casablanca","L’Attaque","Gare Lucetelle","Gare Glace du Sud","Aéroport Lucullus Capitale – Terminal 1","Gare Val-du-Nord"]]];
+const norm=s=>s.normalize('NFD').replace(/\p{Mark}/gu,'').trim().toLowerCase().replace(/[’']/g,"'");
+const stations=new Map();
+const nodes=[];
+for(const [line,id,names] of network){
+  const offsets=names.map(name=>{
+    const key=norm(name);
+    if(!stations.has(key)) stations.set(key,{name,nodes:[]});
+    const index=nodes.length;
+    stations.get(key).nodes.push(index);
+    nodes.push({key,line,id,neighbors:[]});
+    return index;
+  });
+  for(let i=1;i<offsets.length;i++){
+    nodes[offsets[i-1]].neighbors.push(offsets[i]);
+    nodes[offsets[i]].neighbors.push(offsets[i-1]);
+  }
+}
+function route(start,end){
+  const stride=nodes.length+1;
+  const pending=new Set(nodes.keys());
+  const cost=nodes.map(()=>Infinity);
+  const previous=nodes.map(()=>null);
+  for(const i of stations.get(start).nodes) cost[i]=0;
+  while(pending.size){
+    let best=null,lowest=Infinity;
+    for(const i of pending) if(cost[i]<lowest){best=i;lowest=cost[i]}
+    if(best===null) return [];
+    pending.delete(best);
+    const current=nodes[best];
+    if(current.key===end){
+      const path=[];
+      for(let i=best;i!==null;i=previous[i]) path.unshift(nodes[i]);
+      return path;
+    }
+    for(const [i,weight] of [
+      ...current.neighbors.map(i=>[i,1]),
+      ...stations.get(current.key).nodes.filter(i=>i!==best).map(i=>[i,stride])
+    ]) if(pending.has(i)&&lowest+weight<cost[i]){cost[i]=lowest+weight;previous[i]=best}
+  }
+  return [];
+}
+function legs(path){
+  const result=[];
+  for(let i=1;i<path.length;i++){
+    const a=path[i-1],b=path[i];
+    if(a.line!==b.line)continue;
+    const last=result.at(-1);
+    if(last?.line===b.line){last.end=b.key;last.stops++}
+    else result.push({line:b.line,id:b.id,start:a.key,end:b.key,stops:1});
+  }
+  return result;
+}
+if(typeof document!=='undefined'){
+  const from=document.getElementById('from'),to=document.getElementById('to'),out=document.getElementById('out');
+  function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+  for(const select of [from,to]){
+    select.append(new Option('Choisir une station',''));
+    for(const [key,{name}] of [...stations].sort((a,b)=>a[1].name.localeCompare(b[1].name,'fr')))select.append(new Option(name,key));
+  }
+  from.value=norm('Sappling City');
+  to.value=norm('Gare Lucetelle');
+  const render=()=>{
+    out.hidden=false;
+    out.replaceChildren(el('h2','Itinéraire'));
+    if(!from.value||!to.value){out.append(el('p','Choisis une station de départ et une station d’arrivée.'));return}
+    if(from.value===to.value){out.append(el('p','Tu es déjà à la station d’arrivée.'));return}
+    const path=legs(route(from.value,to.value));
+    if(!path.length){out.append(el('p','Aucun trajet trouvé dans les lignes disponibles.'));return}
+    const changes=path.length-1;
+    out.append(el('p',changes===0?'Trajet direct':changes===1?'1 correspondance':changes+' correspondances'));
+    const list=el('ol','');
+    for(const l of path){
+      const li=el('li',''),a=el('a',l.line);
+      a.className='badge';a.href='https://lucullus-les-deux-rives.github.io/#fiche/'+l.id;
+      li.append(a,' · '+stations.get(l.start).name+' → '+stations.get(l.end).name+' · '+l.stops+(l.stops===1?' arrêt':' arrêts'));
+      list.append(li);
+    }
+    out.append(list);
+  };
+  document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();render()});
+  document.getElementById('reverse').addEventListener('click',()=>{[from.value,to.value]=[to.value,from.value];if(!out.hidden)render()});
+}
+</script>
