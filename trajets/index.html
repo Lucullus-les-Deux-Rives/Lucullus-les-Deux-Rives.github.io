@@ -23,23 +23,56 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 .integrated .brand{display:none}
 .integrated main > p:first-of-type{margin:.35rem 0 .9rem}
 .integrated form{margin-top:0}
+.sncl-map{margin-top:1rem;padding:1rem;border:1px solid #3b5577;border-radius:14px}
+.sncl-map summary{cursor:pointer;font-weight:700}
+.sncl-map fieldset{border:0;padding:0;margin:1rem 0}
+.sncl-map label{display:inline-block;margin-right:1rem}
+.sncl-plan{position:relative;margin:auto;max-width:690px}
+.sncl-plan img{display:block;width:100%;height:auto}
+.sncl-point{position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;width:24px;height:24px;border:0;background:none;display:grid;place-items:center}
+.sncl-point::after{content:"";width:8px;height:8px;border:2px solid #172941;border-radius:50%;background:white}
+.sncl-point[data-choice]::after{background:#9be1ff;box-shadow:0 0 0 2px #173456}
+.sncl-point[data-route]::after{background:#ffd168}
+.sncl-point:hover,.sncl-point:focus-visible{z-index:1}
 </style>
 <main>
 <a href="/#transports">← Transports sur LDR.world</a>
 <h1 class="brand"><img src="data:image/webp;base64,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" alt="" width="52" height="52">En Route&nbsp;!</h1>
-<p>Calcule ton itinéraire en métro, TBL et TGL à Lucullus-les-Deux-Rives et au-delà.</p>
+<p>Calcule ton itinéraire en métro, TBL, TGL et LOOP à Lucullus-les-Deux-Rives et au-delà.</p>
 <form>
 <label for="from">Départ</label><select id="from" required></select>
 <label for="to">Arrivée</label><select id="to" required></select>
 <button class="secondary" id="reverse" type="button">Inverser</button>
 <button type="submit" disabled>Calculer le trajet</button>
 </form>
+<details class="sncl-map" id="sncl-map" hidden>
+<summary>Carte du réseau SNCL</summary>
+<fieldset>
+<legend>Choisir une gare sur la carte pour le</legend>
+<label><input type="radio" name="map-choice" value="from" checked> Départ</label>
+<label><input type="radio" name="map-choice" value="to"> Arrivée</label>
+</fieldset>
+<p id="map-status" role="status"></p>
+<div class="sncl-plan"><img alt="Plan des gares et des lignes SNCL"></div>
+</details>
 <p id="network-status" role="status">Chargement du réseau…</p>
 <article id="out" aria-live="polite" hidden></article>
 <p><small>Les TGL (Trains du Grand Lucullus) desservent l’extérieur de LDR. L’arrêt à Porto-Boustillano est possible sur les TGL vers Saint-David et Astéroïde City. Le calculateur utilise les arrêts connus et classe les trajets par nombre de correspondances, puis par nombre d’arrêts.</small></p>
 </main>
 <script>
-const referenceNetwork=[["M1","41b9b1f3b04a81f3ac7dcfc732edee63",["L’Île du Bout du Monde","Air BeHobbit","Tibébé","Amardinho","Gare Val-du-Nord","Les Amarres - Coquelicão","Fabrice Tartare","Opéra","Baboush IV","Vieille Ville","Château du Duc Pateo II","Bab Al-Babouche","Solakaïa","LINÉA - Est"]],["M2","41b9b1f3b04a8138a6afd71816c3c731",["LINEA - Front de Mer","Mer Jaune","Les Sachotines","Zezenith","Joël Boustille","17 Juillet","Avenue de la Principauté Populaire","Palais Princier","Acqueduc","Baboush IV","Hôtel de Ville","Gare Lucetelle","Les Gougouttes","Aéroport Lucullus Riviera","Le Chenil"]],["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc",["Aéroport Lucullus Capitale - Terminal 1","La Plaine","Les Bénédictins","Carlo Ancelotti","Béré","Opéra","Stade Émile Boutrouille","Jean-Michel Patin","Stakhanov","Université Paul Peauchamps","Plantinerie"]],["M4","41b9b1f3b04a81ea9a79de4e68974c5d",["Jean-Cuile Arena – Gare Casablanca","Chong-Chong","Keynal","Valérie Pougnafe","Jean-Michel Patin","Château du Lucullus","Hôtel de Ville","Faubourg Mazzottin","Les Chenèvreux","Marcel d’Orvignac","Aéroport Lucullus Riviera"]],["M5","41b9b1f3b04a81aaa958c91907928128",["Saint-Pierre - Savignattes","Enfants Chauves","Les Pannetons","La Plaine","Joël Boustille","Basilique Saint-Frank","Bab Al-Babouche","Les Chenèvreux","Gare Lucetelle","Les Pistouilles","Les Turluthes","L’Attaque","Constitution"]],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe",["Lafée - Jakopoulos","Santa Maria del Lucullus","Marcel Pagnol - Little Italy","Les Bénédictins","Avenue de la Principauté Populaire","Basilique Saint-Frank","Baboushkaia","Glacière","Gare Glace du Sud","LINÉA - Plaisirs"]],["M7","41b9b1f3b04a81f697c4c68149902d51",["Kerlwenn","Les Caillettes","Enfants Rouges","Malmizer","Palombasse","Stakhanov","Pateograd","Les Turluthes","Aéroport Lucullus Riviera","Midnight City"]],["M8","41b9b1f3b04a81428ef3d708700731d2",["Tibébé","Ryogan","Chong-Chong","Malmizer","Université Paul Peauchamps","Plateau","L’Attaque","Le Chenil","La Chienneté","Bourg-Lucullus"]],["M9","41b9b1f3b04a81bbaa0cffccf7358e15",["Aéroport Lucullus Capitale - Terminal 2","Les Sachotines","Hippodrome","Baboushkaia","Solakaïa","Neo City","Midnight City","Les Bourgnes","Bourg-Lucullus"]],["M10","41b9b1f3b04a81f8b171fb7937db46f8",["Canal Saint-Pierre","Enfants Chauves","Butte Jambon","Gare Val-du-Nord","Stade Émile Boutrouille","Château du Lucullus","Pateograd","Plateau"]],["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c",["LINÉA - Front de Mer","LINÉA - Plaisirs","LINÉA - Milieu de Terrain","LINÉA - Est"]],["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b",["Porto-Boustillano","Saint-Pierre des Savignates","Gare Val-du-Nord","Gare Lucetelle"]],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718",["Kerlwenn","Malmizer-Stade","L’Attaque","Gare Lucetelle"]],["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20",["Ruffiac-le-Château","Bourg-Lucullus","L’Attaque","Gare Lucetelle"]],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9",["Sappling City","L’Attaque","Gare Lucetelle"]],["TBL E","41c9b1f3b04a81798fdccac41d708dab",["Bonafortuna","Saint-Pierre des Savignates","L’Île du Bout du Monde","Kerlwenn"]],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f",["L’Île du Bout du Monde","Gare Casablanca"]],["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5",["Gare Casablanca","L’Attaque","Gare Lucetelle","Gare Glace du Sud","Aéroport Lucullus Capitale – Terminal 1","Gare Val-du-Nord"]],["TGL Saint-David",null,["Gare Casablanca","Porto-Boustillano","Saint-David"]],["TGL El Camino",null,["Gare Lucetelle","El Camino"]],["TGL Astéroïde City",null,["Gare Casablanca","Saint-Pierre des Savignattes","Porto-Boustillano","Astéroïde City"]],["TGL Yapadnom",null,["Gare Casablanca","Yapadnom"]]];
+const referenceNetwork=[["M1","41b9b1f3b04a81f3ac7dcfc732edee63",["L’Île du Bout du Monde","Air BeHobbit","Tibébé","Amardinho","Gare Val-du-Nord","Les Amarres - Coquelicão","Fabrice Tartare","Opéra","Baboush IV","Vieille Ville","Château du Duc Pateo II","Bab Al-Babouche","Solakaïa","LINÉA - Est"]],["M2","41b9b1f3b04a8138a6afd71816c3c731",["LINEA - Front de Mer","Mer Jaune","Les Sachotines","Zezenith","Joël Boustille","17 Juillet","Avenue de la Principauté Populaire","Palais Princier","Acqueduc","Baboush IV","Hôtel de Ville","Gare Lucetelle","Les Gougouttes","Aéroport Lucullus Riviera","Le Chenil"]],["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc",["Aéroport Lucullus Capitale - Terminal 1","La Plaine","Les Bénédictins","Carlo Ancelotti","Béré","Opéra","Stade Émile Boutrouille","Jean-Michel Patin","Stakhanov","Université Paul Peauchamps","Plantinerie"]],["M4","41b9b1f3b04a81ea9a79de4e68974c5d",["Jean-Cuile Arena – Gare Casablanca","Chong-Chong","Keynal","Valérie Pougnafe","Jean-Michel Patin","Château du Lucullus","Hôtel de Ville","Faubourg Mazzottin","Les Chenèvreux","Marcel d’Orvignac","Aéroport Lucullus Riviera"]],["M5","41b9b1f3b04a81aaa958c91907928128",["Saint-Pierre - Savignattes","Enfants Chauves","Les Pannetons","La Plaine","Joël Boustille","Basilique Saint-Frank","Bab Al-Babouche","Les Chenèvreux","Gare Lucetelle","Les Pistouilles","Les Turluthes","L’Attaque","Constitution"]],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe",["Lafée - Jakopoulos","Santa Maria del Lucullus","Marcel Pagnol - Little Italy","Les Bénédictins","Avenue de la Principauté Populaire","Basilique Saint-Frank","Baboushkaia","Glacière","Gare Glace du Sud","LINÉA - Plaisirs"]],["M7","41b9b1f3b04a81f697c4c68149902d51",["Kerlwenn","Les Caillettes","Enfants Rouges","Malmizer","Palombasse","Stakhanov","Pateograd","Les Turluthes","Aéroport Lucullus Riviera","Midnight City"]],["M8","41b9b1f3b04a81428ef3d708700731d2",["Tibébé","Ryogan","Chong-Chong","Malmizer","Université Paul Peauchamps","Plateau","L’Attaque","Le Chenil","La Chienneté","Bourg-Lucullus"]],["M9","41b9b1f3b04a81bbaa0cffccf7358e15",["Aéroport Lucullus Capitale - Terminal 2","Les Sachotines","Hippodrome","Baboushkaia","Solakaïa","Neo City","Midnight City","Les Bourgnes","Bourg-Lucullus"]],["M10","41b9b1f3b04a81f8b171fb7937db46f8",["Canal Saint-Pierre","Enfants Chauves","Butte Jambon","Gare Val-du-Nord","Stade Émile Boutrouille","Château du Lucullus","Pateograd","Plateau"]],["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c",["LINÉA - Front de Mer","LINÉA - Plaisirs","LINÉA - Milieu de Terrain","LINÉA - Est"]],["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b",["Porto-Boustillano","Saint-Pierre des Savignates","Gare Val-du-Nord","Gare Lucetelle"]],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718",["Kerlwenn","Malmizer-Stade","L’Attaque","Gare Lucetelle"]],["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20",["Ruffiac-le-Château","Bourg-Lucullus","L’Attaque","Gare Lucetelle"]],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9",["Sappling City","L’Attaque","Gare Lucetelle"]],["TBL E","41c9b1f3b04a81798fdccac41d708dab",["Bonafortuna","Saint-Pierre des Savignates","L’Île du Bout du Monde","Kerlwenn"]],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f",["L’Île du Bout du Monde","Gare Casablanca"]],["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5",["Gare Casablanca","L’Attaque","Gare Lucetelle","Gare Glace du Sud","Aéroport Lucullus Capitale – Terminal 1","Gare Val-du-Nord"]],["TGL Saint-David",null,["Gare Casablanca","Gare SNCL - Porto-Boustillano","Saint-David"]],["TGL El Camino",null,["Gare Lucetelle","El Camino"]],["TGL Astéroïde City",null,["Gare Casablanca","Saint-Pierre des Savignattes","Gare SNCL - Porto-Boustillano","Astéroïde City"]],["TGL Yapadnom",null,["Gare Casablanca","Yapadnom"]],["UltraLOOP",null,["Aéroport Lucullus Capitale","L’Attaque"]],["HyperLOOP",null,["L’Îsle-Baboush","Gare Val du Nord"]]];
+const loopSeconds = {UltraLOOP:40, HyperLOOP:120};
+const snclPoints = [
+  ["Astéroïde City",1571,38],["Yapadnom",2334,549],["Kerlwenn",2583,1121],
+  ["Porto-Boustillano",1475,1197],["Gare SNCL - Porto-Boustillano",1575,1248],
+  ["L’Îsle-Baboush",1968,1182],["Saint-David",126,1257],["Bona Fortuna",1395,1389],
+  ["Saint-Pierre des Savignates",1650,1422],["Gare Casablanca",2333,1375],
+  ["Malmizer-Stade",2487,1507],["Gare Val du Nord",2014,1589],
+  ["Aéroport Lucullus Capitale -Terminal 1",1614,1745],
+  ["Aéroport Lucullus Capitale",1604,1870],["Gare Lucetelle",2228,1822],
+  ["L’Attaque",2434,1823],["Sappling City",2671,1999],["Bourg-Lucullus",2491,2050],
+  ["Gare Glace du Sud",1805,2155],["Ruffiac-le-Château",2647,2361],["El Camino",2686,3269]
+];
 const norm=s=>s.normalize('NFD').replace(/\p{Mark}/gu,'').trim().toLowerCase().replace(/[’']/g,"'");
 const stations=new Map();
 const nodes=[];
@@ -51,8 +84,11 @@ function buildNetwork(network){
     const offsets=names.map(name=>{
       const stationName = name === "Jean-Cuile Arena – Gare Casablanca" ? "Gare Casablanca"
         : name.replace(/^Aéroport Lucullus Capitale\s*[-–—]\s*Terminal 1$/i, "Aéroport Lucullus Capitale -Terminal 1");
-      const key=norm(stationName);
-      if(!stations.has(key)) stations.set(key,{name:stationName,nodes:[]});
+      const key=norm(stationName)
+        .replace(/^gare val[ -]du[ -]nord$/, "gare val du nord")
+        .replace(/^bonafortuna$/, "bona fortuna");
+      const label=key==="gare val du nord"?"Gare Val du Nord":key==="bona fortuna"?"Bona Fortuna":stationName;
+      if(!stations.has(key)) stations.set(key,{name:label,nodes:[]});
       const index=nodes.length;
       stations.get(key).nodes.push(index);
       nodes.push({key,line,id,neighbors:[]});
@@ -91,7 +127,10 @@ function notionNetwork(data){
     missing.push(line);
     return [line,id,fallback];
   });
-  return {network,missing};
+  const mapSource=pages.get("4229b1f3b04a81ce88bde0bf9296f68c")?.blocks?.find(block=>
+    block.type==="image" && (typeof block.caption==="string"?block.caption:cellText(block.caption))==="Plan général du réseau SNCL"
+  )?.src;
+  return {network,missing,mapSource};
 }
 
 async function loadNetwork(){
@@ -142,7 +181,7 @@ function legs(path){
 async function initPlanner(){
   const from=document.getElementById('from'),to=document.getElementById('to'),out=document.getElementById('out');
   function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
-  const {network,missing}=await loadNetwork();
+  const {network,missing,mapSource}=await loadNetwork();
   buildNetwork(network);
   const status=document.getElementById("network-status");
   if(missing.length){
@@ -157,13 +196,52 @@ async function initPlanner(){
   }
   from.value=norm('Sappling City');
   to.value=norm('Gare Lucetelle');
+  const map=document.getElementById('sncl-map');
+  const points=new Map();
+  function updatePoints(path=[]){
+    const via=new Set(path.flatMap(leg=>[leg.start,...leg.via]));
+    for(const [key,button] of points){
+      button.toggleAttribute('data-choice',key===from.value||key===to.value);
+      button.toggleAttribute('data-route',via.has(key));
+    }
+  }
+  if(typeof mapSource==="string" && /^\/?assets\/notion\/[\w./-]+$/.test(mapSource)){
+    const plan=map.querySelector('.sncl-plan'),image=plan.querySelector('img');
+    image.addEventListener('load',()=>{map.hidden=false},{once:true});
+    image.src='/'+mapSource.replace(/^\//,'');
+    for(const [name,x,y] of snclPoints){
+      const key=norm(name);
+      if(!stations.has(key))continue;
+      const point=el('button','');
+      point.type='button';
+      point.className='sncl-point';
+      point.title=stations.get(key).name;
+      point.setAttribute('aria-label',point.title);
+      point.style.left=(x/2859*100)+'%';
+      point.style.top=(y/3519*100)+'%';
+      point.addEventListener('click',()=>{
+        const choice=map.querySelector('input:checked').value;
+        (choice==='from'?from:to).value=key;
+        document.getElementById('map-status').textContent=(choice==='from'?'Départ choisi · ':'Arrivée choisie · ')+point.title;
+        render();
+      });
+      plan.append(point);
+      points.set(key,point);
+    }
+  }
+  updatePoints();
+  for(const select of [from,to])select.addEventListener('change',()=>{
+    if(out.hidden)updatePoints();else render();
+  });
   const render=()=>{
+    updatePoints();
     out.hidden=false;
     out.replaceChildren(el('h2','Itinéraire'));
     if(!from.value||!to.value){out.append(el('p','Choisis une station de départ et une station d’arrivée.'));return}
     if(from.value===to.value){out.append(el('p','Tu es déjà à la station d’arrivée.'));return}
     const path=legs(route(from.value,to.value));
     if(!path.length){out.append(el('p','Aucun trajet trouvé dans les lignes disponibles.'));return}
+    updatePoints(path);
     const changes=path.length-1;
     out.append(el('p',changes===0?'Trajet direct':changes===1?'1 correspondance':changes+' correspondances'));
     const list=el('ol','');
@@ -172,6 +250,8 @@ async function initPlanner(){
       a.className='badge';
       if(l.id) a.href='https://lucullus-les-deux-rives.github.io/#fiche/'+l.id;
       li.append(a,' · '+stations.get(l.start).name+' → '+stations.get(l.end).name+' · '+l.stops+(l.stops===1?' arrêt':' arrêts'));
+      const seconds=loopSeconds[l.line];
+      if(seconds)li.append(' · '+(seconds<60?seconds+' s':seconds/60+' min'));
       const intermediate = l.via.slice(0,-1).map(key=>stations.get(key).name);
       if(intermediate.length) li.append(el('div','Via '+intermediate.join(' → ')));
       list.append(li);
@@ -179,7 +259,7 @@ async function initPlanner(){
     out.append(list);
   };
   document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();render()});
-  document.getElementById('reverse').addEventListener('click',()=>{[from.value,to.value]=[to.value,from.value];if(!out.hidden)render()});
+  document.getElementById('reverse').addEventListener('click',()=>{[from.value,to.value]=[to.value,from.value];if(out.hidden)updatePoints();else render()});
 }
 if(typeof document!=="undefined")initPlanner();
 </script>
