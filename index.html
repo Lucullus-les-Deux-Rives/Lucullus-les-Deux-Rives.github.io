@@ -1322,7 +1322,7 @@ header { overflow: visible; }
       <details class="nav-menu">
         <summary>Transports</summary>
         <div class="nav-submenu">
-          <a href="/trajets/">Calculer un trajet</a>
+          <a href="#transports-trajets">Calculer un trajet</a>
           <a href="#transports">🚉 Vue d'ensemble & plans</a>
           <a href="#transports-trm">🚇 TRM : Métro & VAL</a>
           <a href="#transports-sncl">🚆 SNCL : TBL & trains</a>
@@ -3124,6 +3124,7 @@ const SECTION_ANCHORS = {
   "societe-economie": "societe",
   "societe-vie-quotidienne": "societe",
   "societe-projets": "societe",
+  "transports-trajets": "transports",
   "transports-trm": "transports",
   "transports-sncl": "transports",
   "transports-autres": "transports"
@@ -3417,9 +3418,24 @@ function renderSection(id, sectionId) {
   if(sectionId === 'geographie') addZoomableGeoMap(article);
   if (sectionId === "transports") {
     addTransportHub(page, article);
-    const routeLink = el("a", "map-zoom-action", "Calculer un trajet en métro, TBL ou TGL");
-    routeLink.href = "/trajets/";
-    article.prepend(routeLink);
+    const planner = el("section", "grouped-content");
+    planner.id = "transports-trajets";
+    const frame = el("iframe");
+    frame.title = "Calculateur Trajets LDR";
+    frame.style.cssText = "display:block;width:100%;height:460px;border:0";
+    frame.addEventListener("load", () => {
+      const content = frame.contentDocument?.querySelector("main");
+      if (!content) return;
+      const resize = () => {
+        frame.style.height = Math.ceil(content.getBoundingClientRect().height + 4) + "px";
+      };
+      const observer = new ResizeObserver(resize);
+      observer.observe(content);
+      resize();
+    });
+    frame.src = "/trajets/?integre";
+    planner.appendChild(frame);
+    article.prepend(planner);
   }
   if (sectionId === "elections") {
     linkElectionProgrammes(article);
