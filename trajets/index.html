@@ -75,8 +75,8 @@ function legs(path){
     const a=path[i-1],b=path[i];
     if(a.line!==b.line)continue;
     const last=result.at(-1);
-    if(last?.line===b.line){last.end=b.key;last.stops++}
-    else result.push({line:b.line,id:b.id,start:a.key,end:b.key,stops:1});
+    if(last?.line===b.line){last.end=b.key;last.stops++;last.via.push(b.key)}
+    else result.push({line:b.line,id:b.id,start:a.key,end:b.key,stops:1,via:[b.key]});
   }
   return result;
 }
@@ -104,6 +104,8 @@ if(typeof document!=='undefined'){
       a.className='badge';
       if(l.id) a.href='https://lucullus-les-deux-rives.github.io/#fiche/'+l.id;
       li.append(a,' · '+stations.get(l.start).name+' → '+stations.get(l.end).name+' · '+l.stops+(l.stops===1?' arrêt':' arrêts'));
+      const intermediate = l.via.slice(0,-1).map(key=>stations.get(key).name);
+      if(intermediate.length) li.append(el('div','Via '+intermediate.join(' → ')));
       list.append(li);
     }
     out.append(list);
