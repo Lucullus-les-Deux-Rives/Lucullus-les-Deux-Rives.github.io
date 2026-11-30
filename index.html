@@ -2385,7 +2385,10 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
 function addZoomableGeoMap(article){
   const figs=Array.from(article.querySelectorAll('figure.notion-figure'));
   // La première illustration est le logo métropolitain, la deuxième est la carte officielle.
-  let image=figs[1]?.querySelector('img');
+  let image = figs.map(figure => figure.querySelector("img")).find(img =>
+    img && (img.alt === "Carte générale interactive de la métropole" ||
+      img.getAttribute("src")?.endsWith("/2b8c50483add1473b8e0.png"))
+  ) || figs[1]?.querySelector("img");
   if(!image){
     const fallback=el('figure','notion-figure');image=el('img');
     image.src='/images/CARTE_LDR.png';image.alt='Carte générale de LDR et de sa métropole';
@@ -2398,12 +2401,10 @@ function addZoomableGeoMap(article){
   const btn=el('button','map-zoom-action','🔎 Agrandir et zoomer sur la carte');btn.type='button';
   btn.addEventListener('click',()=>window.ldrOpenMap(image.currentSrc||image.src));
   image.closest('figure').insertAdjacentElement('afterend',btn);
-  if (image.getAttribute("src")?.endsWith("/2b8c50483add1473b8e0.png")) {
-    addTerritoryMap(image, {
-      zones: METROPOLIS_ZONES, selectId: "metropolis-zone", selectLabel: "Ville ou territoire",
-      width: 2880, height: 3549
-    });
-  }
+  addTerritoryMap(image, {
+    zones: METROPOLIS_ZONES, selectId: "metropolis-zone", selectLabel: "Ville ou territoire",
+    width: 2880, height: 3549
+  });
 
   const section = sectionContent(article, "geographie-circonscriptions", "Les 24 circonscriptions de Lucullus-les-Deux-Rives");
   const caption = btn.nextElementSibling;
