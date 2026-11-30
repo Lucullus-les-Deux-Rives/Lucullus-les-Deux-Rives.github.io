@@ -1322,6 +1322,7 @@ header { overflow: visible; }
       <details class="nav-menu">
         <summary>Transports</summary>
         <div class="nav-submenu">
+          <a href="/trajets/">Calculer un trajet</a>
           <a href="#transports">🚉 Vue d'ensemble & plans</a>
           <a href="#transports-trm">🚇 TRM : Métro & VAL</a>
           <a href="#transports-sncl">🚆 SNCL : TBL & trains</a>
@@ -3414,7 +3415,12 @@ function renderSection(id, sectionId) {
   beautifyNotionLinks(article);
   addGallery(page, article);
   if(sectionId === 'geographie') addZoomableGeoMap(article);
-  if (sectionId === "transports") addTransportHub(page, article);
+  if (sectionId === "transports") {
+    addTransportHub(page, article);
+    const routeLink = el("a", "map-zoom-action", "Calculer un trajet en métro ou en TBL");
+    routeLink.href = "/trajets/";
+    article.prepend(routeLink);
+  }
   if (sectionId === "elections") {
     linkElectionProgrammes(article);
     addElectionFilter(article);
