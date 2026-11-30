@@ -3417,7 +3417,7 @@ function renderSection(id, sectionId) {
   if(sectionId === 'geographie') addZoomableGeoMap(article);
   if (sectionId === "transports") {
     addTransportHub(page, article);
-    const routeLink = el("a", "map-zoom-action", "Calculer un trajet en métro ou en TBL");
+    const routeLink = el("a", "map-zoom-action", "Calculer un trajet en métro, TBL ou TGL");
     routeLink.href = "/trajets/";
     article.prepend(routeLink);
   }
