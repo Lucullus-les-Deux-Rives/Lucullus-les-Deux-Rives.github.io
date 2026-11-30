@@ -49,7 +49,8 @@ function buildNetwork(network){
   nodes.length=0;
   for(const [line,id,names] of network){
     const offsets=names.map(name=>{
-      const stationName = name === "Jean-Cuile Arena – Gare Casablanca" ? "Gare Casablanca" : name;
+      const stationName = name === "Jean-Cuile Arena – Gare Casablanca" ? "Gare Casablanca"
+        : name.replace(/^Aéroport Lucullus Capitale\s*[-–—]\s*Terminal 1$/i, "Aéroport Lucullus Capitale -Terminal 1");
       const key=norm(stationName);
       if(!stations.has(key)) stations.set(key,{name:stationName,nodes:[]});
       const index=nodes.length;
