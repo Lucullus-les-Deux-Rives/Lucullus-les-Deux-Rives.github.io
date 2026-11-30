@@ -3,14 +3,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trajets LDR</title>
+<script>if(new URLSearchParams(location.search).has('integre'))document.documentElement.classList.add('integrated');</script>
 <style>
-:root{font:17px system-ui;color:#102b31;background:#edf4f3}
-body{margin:0}main{max-width:690px;margin:auto;padding:clamp(24px,6vw,64px) 18px}
-h1{font-size:clamp(2rem,8vw,3.6rem);letter-spacing:-.065em;margin:0;color:#123b3e}p{line-height:1.55}
-form,article{background:white;border:1px solid #c8dad9;border-radius:20px;padding:24px;margin-top:20px}
-label{display:block;font-weight:700}select,button{font:inherit;border-radius:10px;padding:.65rem;margin:.35rem 0 1rem}select{width:100%;border:1px solid #8caeac;background:white;color:inherit}
-button{border:0;background:#165b51;color:white;cursor:pointer;font-weight:700;margin-bottom:0}button.secondary{background:#e6f3ef;color:#165b51;margin-right:.6rem}
-li{margin:.8rem 0;line-height:1.5}a{color:#165b51}.badge{background:#e2f1ed;padding:.15em .45em;border-radius:6px;font-weight:800;white-space:nowrap}small{color:#32595e}
+:root{font:17px Inter,Arial,sans-serif;color:#e9f1fc;background:#101d34;color-scheme:dark}
+body{margin:0}main{max-width:780px;margin:auto;padding:clamp(24px,6vw,64px) 18px;box-sizing:border-box}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin:.7rem 0 0;color:#fff}p{line-height:1.55}
+form,article{background:#142540;border:1px solid #3b5577;border-radius:14px;padding:clamp(14px,4vw,24px);margin-top:16px}
+label{display:block;font-weight:700}select,button{font:inherit;border-radius:8px;padding:.65rem;margin:.35rem 0 1rem}
+select{width:100%;border:1px solid #8ca6c6;background:#e9f1fc;color:#142d4c;box-sizing:border-box;color-scheme:light}
+button{border:1px solid #8fb4e1;background:#e9f1fc;color:#142d4c;cursor:pointer;font-weight:700;margin-bottom:0}
+button.secondary{background:#203c65;color:#e9f1fc;margin-right:.5rem}
+:focus-visible{outline:2px solid #9be1ff;outline-offset:3px}
+li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;color:#e9f1fc;padding:.15em .45em;border-radius:6px;font-weight:800}small{color:#b8cce5}
+.integrated{background:transparent}
+.integrated main{max-width:none;padding:2px 2px 0}
+.integrated main > a{display:none}
+.integrated h1{font-size:clamp(1.3rem,4vw,1.9rem);margin-top:0}
 </style>
 <main>
 <a href="/#transports">← Transports sur LDR.world</a>
