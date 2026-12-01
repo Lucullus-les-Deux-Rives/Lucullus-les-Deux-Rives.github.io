@@ -1736,7 +1736,7 @@ header { overflow: visible; }
     <section class="agenda-upcoming-section" id="agenda-a-venir" aria-labelledby="agenda-upcoming-title">
       <div class="agenda-section-top">
         <div><h2 id="agenda-upcoming-title">Événements à venir</h2><p>Les prochains rendez-vous du calendrier officiel.</p></div>
-        <a class="agenda-notion-link" href="https://app.notion.com/p/4229b1f3b04a8139ad6cd34545381e02" target="_blank" rel="noopener noreferrer">Voir l'agenda Notion ↗</a>
+        <a class="agenda-notion-link" href="#agenda-calendrier">Voir le calendrier</a>
       </div>
       <div class="agenda-upcoming-grid" id="agenda-upcoming-list"></div>
     </section>
@@ -1904,21 +1904,6 @@ function getImageConfig(page) {
   return catalogue[page.id] ||
          catalogue[cleanId(page.id)] ||
          null;
-}
-
-function safeExternalUrl(value) {
-  try {
-    const url = new URL(value);
-
-    if (
-      url.protocol === "http:" ||
-      url.protocol === "https:"
-    ) {
-      return url.href;
-    }
-  } catch (error) {}
-
-  return null;
 }
 
 /* ========================================
@@ -2452,22 +2437,69 @@ function buildIndex(page, parent = null) {
    LIENS INTERNES
 ======================================== */
 
+const DISTRICT_PROGRAMMES = [
+  ["4229b1f3b04a81aaa858cab1cc8cd37a","41b9b1f3b04a8166b15df9e635068387","Élise des Cimes (EL)"],
+  ["4229b1f3b04a81e88bfdca23b0d4e226","41b9b1f3b04a8126a0c1d658f15dad13","Gus Petit (AL)"],
+  ["4229b1f3b04a8122a7d5c912a317707c","41b9b1f3b04a816dba92c367b752780d","Karim Al-Baboush (US)"],
+  ["4229b1f3b04a81ddb8d2d23cceeb72f8","41b9b1f3b04a816dba92c367b752780d","Leïla Ben Youssef (LEC)"],
+  ["4229b1f3b04a8148a336c777bf450f4a","41b9b1f3b04a81bfb8becc8530bd2025","Philippe de Saint-Frank (MR)"],
+  ["4229b1f3b04a8167aff9fd653ea80d03","41b9b1f3b04a81bfb8becc8530bd2025","Victoire de Thermes (UGL)"],
+  ["4229b1f3b04a81f3af6cfea7a0eb389a","41b9b1f3b04a81d78be4c295e6bda588","Fatima Bénédictine (LEC)"],
+  ["4229b1f3b04a8130a4efe9a8f019c5b6","41b9b1f3b04a81d7b5cad56cae1f0220","Marius Cigalon (PTL)"],
+  ["4229b1f3b04a815899d5eb0ddd30d1b2","41b9b1f3b04a81d78be4c295e6bda588","Patéo Miette (TIM)"]
+];
+
+function indexDistrictProgrammes() {
+  for (const [id, districtId, candidate] of DISTRICT_PROGRAMMES) {
+    if (getPage(id)) continue;
+    const district = getPage(districtId);
+    if (!district) continue;
+    const blocks = district.blocks || [];
+    const heading = blocks.findIndex(block => block.type === "heading_2" && block.text === "Programme de " + candidate);
+    if (heading < 0) continue;
+    const next = blocks.findIndex((block, index) => index > heading && /^heading_[12]$/.test(block.type));
+    const programme = blocks.slice(heading + 1, next < 0 ? undefined : next);
+    if (!programme.length) continue;
+    buildIndex({id, title: "Programme 2027 — " + candidate, blocks: programme}, district);
+  }
+}
+
+function internalPageDestination(id) {
+  const key = cleanId(id);
+  if (key === "4229b1f3b04a8139ad6cd34545381e02") return "#agenda-calendrier";
+  const page = getPage(key);
+  if (page) return ficheLink(page);
+  if (LDR_AGENDA.some(entry => cleanId(entry.id) === key)) return "#agenda/fete/" + key;
+  return null;
+}
+
 function internalLink(href) {
-  if (!href) {
+  if (!href) return null;
+  let url;
+  try {
+    url = new URL(href, location.origin);
+  } catch {
     return null;
   }
+  if (!/^https?:$/.test(url.protocol)) return null;
 
-  const match = String(href).match(
-    /([0-9a-f]{8}-?[0-9a-f]{4}-?[0-9a-f]{4}-?[0-9a-f]{4}-?[0-9a-f]{12})/i
-  );
-
-  if (!match) {
-    return null;
+  if (/(^|\.)notion\.(?:so|com|site)$/.test(url.hostname)) {
+    const ids = url.pathname.match(/[0-9a-f]{8}(?:-?[0-9a-f]{4}){3}-?[0-9a-f]{12}/gi) || [];
+    const target = url.searchParams.get("p") || ids.at(-1);
+    return target ? internalPageDestination(target) : null;
   }
-
-  const page = getPage(match[1]);
-
-  return page ? ficheLink(page) : null;
+  if (url.hostname === "canva.link") {
+    if (url.pathname === "/mpwvz8zv9myb9up") return "#transports-trm";
+    if (url.pathname === "/0qwch1eid0hmo8t") return "#transports-sncl";
+  }
+  if (url.hostname === "prod-files-secure.s3.us-west-2.amazonaws.com"
+      && url.pathname.endsWith("/ldr-elections-2027-compteur-et-explications.html")) return "#elections";
+  if (["ldr.world", "www.ldr.world", "lucullus-les-deux-rives.github.io"].includes(url.hostname)
+      || url.origin === location.origin) {
+    return url.pathname === "/" && !url.search && url.hash
+      ? url.hash : url.pathname + url.search + url.hash;
+  }
+  return null;
 }
 
 /* ========================================
@@ -2500,9 +2532,7 @@ function renderRich(target, segments, fallback = "") {
     }
 
     if (segment.href) {
-      const internal = internalLink(segment.href);
-      const destination = internal ||
-        safeExternalUrl(segment.href);
+      const destination = internalLink(segment.href);
 
       if (destination) {
         const a = el("a");
@@ -2513,11 +2543,10 @@ function renderRich(target, segments, fallback = "") {
           a.classList.add("programme-link");
         }
 
-        if (!internal) {
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-        }
-
+        const resolved = destination.startsWith("#fiche/") && getPage(destination.slice(7));
+        const label = String(segment.text || "");
+        if (resolved && /^(Untitled|Sans titre)$/i.test(label.trim())) node.textContent = resolved.title;
+        if (/\bCanva\b/i.test(label)) node.textContent = label.replace(/\s*(?:[—–-]\s*|sur\s+)?Canva\b/i, "").trim();
         a.appendChild(node);
         node = a;
       }
@@ -2718,14 +2747,14 @@ function renderBlocks(blocks, parent, depth = 0) {
       type === "bookmark" ||
       type === "embed"
     ) {
-      const href = safeExternalUrl(block.url);
+      const href = internalLink(block.url);
 
       if (href) {
-        const link = el("a", "", block.url);
-
+        const label = href === "#elections" ? "Élections parlementaires"
+          : href === "#transports-trm" ? "Plan TRM"
+          : href === "#transports-sncl" ? "Carte SNCL" : block.text || href;
+        const link = el("a", "", label);
         link.href = href;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
 
         parent.appendChild(
           el("p")
@@ -2738,13 +2767,13 @@ function renderBlocks(blocks, parent, depth = 0) {
     if (type === "link_to_page") {
       const ref = block.link_to_page || {};
 
-      const page = getPage(
-        ref.page_id || ref.database_id
-      );
+      const id = ref.page_id || ref.database_id;
+      const page = getPage(id);
+      const href = internalPageDestination(id);
 
-      if (page) {
-        const link = el("a", "", page.title);
-        link.href = ficheLink(page);
+      if (href) {
+        const link = el("a", "", page?.title || (href === "#agenda-calendrier" ? "Calendrier de la Principauté" : "Voir la fiche"));
+        link.href = href;
 
         parent.appendChild(
           el("p")
@@ -2994,8 +3023,13 @@ function renderProjectBlocks(page, container) {
 
     const project = getPage(id);
     const link = el("a", "", project?.title || block.title || "Fiche sans titre");
-    link.href = project ? ficheLink(project) : "https://www.notion.so/" + id;
-    grid.appendChild(makeLinkCard(link));
+    const href = internalPageDestination(id);
+    if (href) {
+      link.href = href;
+      grid.appendChild(makeLinkCard(link));
+    } else {
+      grid.appendChild(el("span", "", link.textContent));
+    }
     rendered.add(id);
   }
 
@@ -3898,6 +3932,7 @@ async function startEncyclopedia() {
     }
 
     buildIndex(data.root);
+    indexDistrictProgrammes();
 
     await loadCatalogue();
 
