@@ -29,6 +29,8 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 .sncl-map label{display:inline-block;margin-right:1rem}
 .sncl-plan{position:relative;margin:auto;max-width:690px}
 .sncl-plan img{display:block;width:100%;height:auto}
+.sncl-trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sncl-trace path{fill:none;stroke:#9be1ff;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 1px 2px #142540)}
 .sncl-point{position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;width:24px;height:24px;border:0;background:none;display:grid;place-items:center}
 .sncl-point::after{content:"";width:8px;height:8px;border:2px solid #172941;border-radius:50%;background:white}
 .sncl-point[data-choice]::after{background:#9be1ff;box-shadow:0 0 0 2px #173456}
@@ -45,7 +47,7 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 <button class="secondary" id="reverse" type="button">Inverser</button>
 <button type="submit" disabled>Calculer le trajet</button>
 </form>
-<details class="sncl-map" id="sncl-map" hidden>
+<details class="sncl-map" id="sncl-map" open hidden>
 <summary>Carte du réseau SNCL</summary>
 <fieldset>
 <legend>Choisir une gare sur la carte pour le</legend>
@@ -53,7 +55,13 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 <label><input type="radio" name="map-choice" value="to"> Arrivée</label>
 </fieldset>
 <p id="map-status" role="status"></p>
-<div class="sncl-plan"><img alt="Plan des gares et des lignes SNCL"></div>
+<label for="sncl-line">Afficher une ligne</label>
+<select id="sncl-line"><option value="">Toutes les gares</option></select>
+<p><small>Les traits relient les arrêts dans l’ordre de desserte. Le tracé est schématique.</small></p>
+<div class="sncl-plan">
+  <img alt="Plan des gares du réseau SNCL">
+  <svg class="sncl-trace" viewBox="0 0 2859 3519" preserveAspectRatio="none" aria-hidden="true"></svg>
+</div>
 </details>
 <p id="network-status" role="status">Chargement du réseau…</p>
 <article id="out" aria-live="polite" hidden></article>
@@ -211,6 +219,29 @@ async function initPlanner(){
     const plan=map.querySelector('.sncl-plan'),image=plan.querySelector('img');
     image.addEventListener('load',()=>{map.hidden=false},{once:true});
     image.src='/'+mapSource.replace(/^\//,'');
+    const linePicker=document.getElementById('sncl-line');
+    const trace=plan.querySelector('.sncl-trace');
+    const coordinates=new Map(snclPoints.map(([name,x,y])=>[norm(name),[x,y]]));
+    const snclLines=[...new Set(nodes.map(node=>node.line))]
+      .filter(line=>/^(TBL|TGL) /.test(line)||Object.hasOwn(loopSeconds,line));
+    for(const line of snclLines)linePicker.append(new Option(line,line));
+    linePicker.addEventListener('change',()=>{
+      trace.replaceChildren();
+      if(!linePicker.value)return;
+      const segments=[];
+      for(const [index,node] of nodes.entries()){
+        if(node.line!==linePicker.value)continue;
+        const start=coordinates.get(node.key);
+        if(!start)continue;
+        for(const next of node.neighbors){
+          const end=coordinates.get(nodes[next].key);
+          if(next>index&&end)segments.push('M '+start.join(' ')+' L '+end.join(' '));
+        }
+      }
+      const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+      path.setAttribute('d',segments.join(' '));
+      trace.append(path);
+    });
     for(const [name,x,y] of snclPoints){
       const key=norm(name);
       if(!stations.has(key))continue;
@@ -225,6 +256,7 @@ async function initPlanner(){
         const choice=map.querySelector('input:checked').value;
         (choice==='from'?from:to).value=key;
         document.getElementById('map-status').textContent=(choice==='from'?'Départ choisi · ':'Arrivée choisie · ')+point.title;
+        if(choice==='from')map.querySelector('input[value="to"]').checked=true;
         render();
       });
       plan.append(point);
