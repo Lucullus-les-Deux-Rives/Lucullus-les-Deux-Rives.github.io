@@ -526,6 +526,17 @@ section {
   margin: 24px 0;
 }
 
+.election-poster-zoom {
+  display:block;
+  width:fit-content;
+  max-width:100%;
+  margin-inline:auto;
+  padding:0;
+  border:0;
+  border-radius:12px;
+  background:transparent;
+  cursor:zoom-in;
+}
 .notion-figure img {
   display: block;
   max-width: 100%;
@@ -2191,7 +2202,7 @@ function initMapViewer(){
   let scale=1,ox=0,oy=0,dragging=false,lastX=0,lastY=0;
   const update=()=>{img.style.transform=`translate(${ox}px,${oy}px) scale(${scale})`;};
   const setZoom=(v)=>{scale=Math.max(1,Math.min(8,v));if(scale===1){ox=0;oy=0;}update();};
-  window.ldrOpenMap=(src)=>{img.src=src;scale=1;ox=0;oy=0;update();modal.showModal();};
+  window.ldrOpenMap=(src,alt="Carte générale de Lucullus-les-Deux-Rives et de sa métropole")=>{img.src=src;img.alt=alt;scale=1;ox=0;oy=0;update();modal.showModal();};
   document.getElementById('ldr-map-close').addEventListener('click',()=>modal.close());
   document.getElementById('ldr-map-plus').addEventListener('click',()=>setZoom(scale*1.35));
   document.getElementById('ldr-map-minus').addEventListener('click',()=>setZoom(scale/1.35));
@@ -2720,7 +2731,16 @@ function renderBlocks(blocks, parent, depth = 0) {
         img.loading = "lazy";
         img.onerror = () => figure.remove();
 
-        figure.appendChild(img);
+        if (/^Élections parlementaires de 2027 — candidats des circonscriptions \d+ à \d+$/.test(block.caption || "")) {
+          const zoom = el("button", "election-poster-zoom");
+          zoom.type = "button";
+          zoom.setAttribute("aria-label", "Agrandir l’affiche · " + block.caption);
+          zoom.addEventListener("click", () => window.ldrOpenMap(img.currentSrc || img.src, img.alt));
+          zoom.appendChild(img);
+          figure.appendChild(zoom);
+        } else {
+          figure.appendChild(img);
+        }
       }
 
       if (block.caption) {
