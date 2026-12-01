@@ -2588,6 +2588,24 @@ function renderTable(block, parent) {
     table.appendChild(tr);
   }
 
+  const headers = Array.from(table.rows[0]?.cells || [], cell => cell.textContent.trim());
+  if (headers.join("|") === "Circonscription|Candidat|Projet ou équipement proposé") {
+    const filterLabel = el("label", "", "Rechercher dans les propositions");
+    const filter = el("input");
+    filter.type = "search";
+    filter.placeholder = "Circonscription, candidat ou projet";
+    filterLabel.append(" ", filter);
+    filter.addEventListener("input", () => {
+      const query = normalize(filter.value.trim());
+      for (const row of Array.from(table.rows).slice(1)) {
+        const text = normalize(Array.from(row.cells, cell => cell.textContent).join(" "));
+        row.hidden = !text.includes(query);
+      }
+    });
+    table.setAttribute("aria-label", "Propositions de campagne 2027");
+    parent.appendChild(filterLabel);
+  }
+
   wrapper.appendChild(table);
   parent.appendChild(wrapper);
 }
