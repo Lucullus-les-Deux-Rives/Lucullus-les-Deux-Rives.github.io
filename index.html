@@ -2998,7 +2998,21 @@ function renderProjectBlocks(page, container) {
   let blocks = [];
   let grid = null;
 
-  for (const block of page.blocks || []) {
+  const sourceBlocks = page.blocks || [];
+  const palaceId = "41c9b1f3b04a81a8a8abd47d46194f27";
+  const palaceInTable = sourceBlocks.some(block => block.type === "table" &&
+    block.children?.some(row => row.cells?.[2]?.some(segment =>
+      internalLink(segment.href) === "#fiche/" + palaceId)));
+  for (const [index, block] of sourceBlocks.entries()) {
+    if (palaceInTable) {
+      const isPalace = item => item?.type === "child_page" && cleanId(item.page_id || item.id) === palaceId;
+      if (isPalace(block)) {
+        rendered.add(palaceId);
+        continue;
+      }
+      if (/^heading_[123]$/.test(block.type) && block.text?.trim() === "Proposition de campagne"
+          && isPalace(sourceBlocks[index + 1])) continue;
+    }
     if (/^heading_[123]$/.test(block.type)) {
       status = block.text?.trim().normalize("NFC");
     }
