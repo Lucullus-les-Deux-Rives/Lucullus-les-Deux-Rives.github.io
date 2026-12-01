@@ -3433,24 +3433,30 @@ function renderSection(id, sectionId) {
     logo.height = 56;
     heading.append(logo, "En Route !");
     planner.appendChild(heading);
-    const frame = el("iframe");
-    frame.title = "En Route, calculateur d’itinéraires";
-    frame.style.cssText = "display:block;width:100%;height:460px;border:0";
-    frame.addEventListener("load", () => {
-      const content = frame.contentDocument?.querySelector("main");
-      if (!content) return;
-      const resize = () => {
-        frame.style.height = Math.ceil(content.getBoundingClientRect().height + 4) + "px";
-      };
-      const observer = new ResizeObserver(resize);
-      observer.observe(content);
-      resize();
-    });
-    frame.src = "/trajets/?integre=er";
-    planner.appendChild(frame);
+    function transportFrame(mode, title) {
+      const frame = el("iframe");
+      frame.title = title;
+      frame.style.cssText = "display:block;width:100%;height:460px;border:0";
+      frame.addEventListener("load", () => {
+        const content = frame.contentDocument?.querySelector("main");
+        if (!content) return;
+        const resize = () => {
+          frame.style.height = Math.ceil(content.getBoundingClientRect().height + 4) + "px";
+        };
+        const observer = new ResizeObserver(resize);
+        observer.observe(content);
+        resize();
+      });
+      frame.src = "/trajets/?integre=" + mode;
+      return frame;
+    }
     const snclSection = article.querySelector("#transports-sncl");
-    if (snclSection) snclSection.insertBefore(planner, snclSection.children[1] || null);
-    else article.prepend(planner);
+    planner.appendChild(transportFrame(snclSection ? "calcul" : "er", "En Route, calculateur d’itinéraires"));
+    article.prepend(planner);
+    if (snclSection) {
+      const map = transportFrame("carte", "Carte interactive du réseau SNCL");
+      snclSection.insertBefore(map, snclSection.children[1] || null);
+    }
   }
   if (sectionId === "elections") {
     linkElectionProgrammes(article);
