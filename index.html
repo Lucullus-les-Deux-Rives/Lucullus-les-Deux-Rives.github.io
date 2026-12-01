@@ -1232,11 +1232,10 @@ header { overflow: visible; }
   .transport-planner-title img { flex: none; display: block; }
 
 /* Surfaces de lecture et navigation des pages longues */
+:root { --ink:#172d48; --paper:#fcf8ee; --paper-muted:#f3eee1; --paper-line:#dcd7ca; }
 .reading-surface {
-  --ink: #172d48;
-  --paper-line: #dcd7ca;
   color: var(--ink);
-  background: #fcf8ee;
+  background: var(--paper);
   border-radius: 16px;
   padding: clamp(16px,4vw,48px);
   overflow-wrap: anywhere;
@@ -1295,6 +1294,48 @@ header { overflow: visible; }
   .campaign-proposal-list strong, .campaign-proposal-list small { display:block; }
   .campaign-proposal-list .proposal-candidate { margin-top:.3rem; }
 }
+
+/* Les outils restent lisibles sur leur propre fond. */
+.reading-surface .transport-planner { color:#e9f1fc; }
+.reading-surface .transport-planner .transport-planner-title { color:#fff; }
+.reading-surface :is(.notion-table-wrap,.notion-columns,.directory-filter,.grouped-content) { min-width:0; }
+.reading-surface .notion-content p, .reading-surface .grouped-content > p { text-align:start; }
+.reading-surface .directory-filter :is(input, select), .campaign-proposal-search input {
+  color:var(--ink);
+  background:#fffdf7;
+  border:1px solid #a79881;
+  border-radius:6px;
+  min-height:2.75rem;
+  box-sizing:border-box;
+}
+.reading-surface .ldr-network-grid a { background:#fffdf7; border-color:var(--paper-line); }
+.reading-surface .ldr-network-grid a:hover { background:var(--paper-muted); }
+.reading-surface :is(a,button,input,select,summary):focus-visible {
+  outline:2px solid #285781;
+  outline-offset:3px;
+}
+#accueil .card {
+  color:var(--ink);
+  background:var(--paper);
+  border-color:var(--paper-line);
+  box-shadow:none;
+}
+#accueil .card h3 { color:var(--ink); }
+#accueil .card p { color:#415771; }
+#accueil .card:hover { background:var(--paper-muted); }
+#agenda :is(.agenda-upcoming-section,.agenda-calendar-section,.agenda-event-detail) {
+  background:var(--paper);
+  color:var(--ink);
+  border-color:var(--paper-line);
+  box-shadow:none;
+}
+#agenda :is(.agenda-event-card,.traditions-item,.agenda-month-events a,.palmares-table-scroll,.agenda-day:not([data-event="true"]):not([data-selected="true"])) {
+  border-color:var(--paper-line);
+  background:#fffdf7;
+}
+#agenda :is(.palmares-table th,.agenda-event-date) { background:var(--paper-muted); }
+#agenda .agenda-event-detail p { max-inline-size:70ch; line-height:1.75; }
+#agenda .agenda-upcoming-grid, #agenda .traditions-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 220px),1fr)); }
 </style>
 </head>
 
@@ -3570,7 +3611,7 @@ function renderSection(id, sectionId) {
 
   const article = el(
     "article",
-    "notion-content"
+    "notion-content reading-surface"
   );
 
   let renderedProjects;
@@ -3633,7 +3674,6 @@ function renderSection(id, sectionId) {
     ], true);
   }
   if (sectionId === "elections") {
-    article.classList.add("reading-surface");
     linkElectionProgrammes(article);
     addElectionFilter(article);
     for (const heading of article.querySelectorAll("h2, h3")) {
