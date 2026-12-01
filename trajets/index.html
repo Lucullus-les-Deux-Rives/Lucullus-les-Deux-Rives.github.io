@@ -39,6 +39,8 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 .sncl-plan img{display:block;width:100%;height:auto}
 .sncl-trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .sncl-trace path{fill:none;stroke:#9be1ff;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 1px 2px #142540)}
+.map-station-label{position:absolute;z-index:2;left:var(--station-x);top:var(--station-y);transform:translate(-50%,calc(-100% - 13px));box-sizing:border-box;width:max-content;max-width:min(16rem,48%);padding:.3rem .55rem;border:1px solid #8fb4e1;border-radius:6px;color:#fff;background:#142540;font-size:.8rem;line-height:1.25;text-align:center;pointer-events:none}
+.map-station-label[data-below]{transform:translate(-50%,13px)}
 .sncl-point{position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;width:24px;height:24px;border:0;background:none;display:grid;place-items:center}
 .sncl-point::after{content:"";width:8px;height:8px;border:2px solid #172941;border-radius:50%;background:white}
 .sncl-point[data-choice]::after{background:#9be1ff;box-shadow:0 0 0 2px #173456}
@@ -75,7 +77,8 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 <select id="sncl-line"><option value="">Toutes les gares</option></select>
 <p><small id="map-trace-note">Les traits relient les arrêts dans l’ordre de desserte. Le tracé est schématique.</small></p>
 <div class="sncl-plan">
-  <img alt="Plan des gares du réseau SNCL">
+  <img alt="Fond de carte du réseau SNCL">
+  <span class="map-station-label" hidden></span>
   <svg class="sncl-trace" viewBox="0 0 2859 3519" preserveAspectRatio="none" aria-hidden="true"></svg>
 </div>
 </details>
@@ -242,10 +245,12 @@ function notionNetwork(data){
     return [line,id,fallback];
   });
   const mapPage=displayMode==="trm"?"4229b1f3b04a81af930efbf359d3fe79":"4229b1f3b04a81ce88bde0bf9296f68c";
-  const caption=displayMode==="trm"?"Fond de carte TRM":"Plan général du réseau SNCL";
-  const mapSource=pages.get(mapPage)?.blocks?.find(block=>
-    block.type==="image" && (typeof block.caption==="string"?block.caption:cellText(block.caption))===caption
+  const caption=displayMode==="trm"?"Fond de carte TRM":"Fond de carte SNCL";
+  const mapImages=pages.get(mapPage)?.blocks||[];
+  const imageWithCaption=label=>mapImages.find(block=>
+    block.type==="image" && (typeof block.caption==="string"?block.caption:cellText(block.caption))===label
   )?.src;
+  const mapSource=imageWithCaption(caption)||(displayMode==="trm"?null:imageWithCaption("Plan général du réseau SNCL"));
   return {network,missing,mapSource};
 }
 
@@ -339,6 +344,7 @@ async function initPlanner(){
       image.alt="Fond de carte du réseau de métro TRM";
     }
     image.src='/'+mapSource.replace(/^\//,'');
+    const stationLabel=plan.querySelector('.map-station-label');
     const linePicker=document.getElementById('sncl-line');
     const trace=plan.querySelector('.sncl-trace');
     const mapPoints=metroMap?trmPoints:snclPoints;
@@ -350,6 +356,7 @@ async function initPlanner(){
     for(const line of mapLines)linePicker.append(new Option(circularLines.has(line)?line+" · Ligne circulaire":line,line));
     linePicker.addEventListener('change',()=>{
       trace.replaceChildren();
+      stationLabel.hidden=true;
       if(metroMap){
         const selected=linePicker.value;
         const unmapped=nodes.filter(node=>node.line===selected&&!coordinates.has(node.key))
@@ -396,9 +403,16 @@ async function initPlanner(){
         const fill=bands.length>1?'linear-gradient(90deg, '+bands.join(', ')+')':trmColors[metroLines[0]];
         if(fill)point.style.setProperty('--station-colors',fill);
       }
-      point.style.left=(x/(metroMap?2857:2859)*100)+'%';
-      point.style.top=(y/mapHeight*100)+'%';
+      const xPercent=x/(metroMap?2857:2859)*100;
+      const yPercent=y/mapHeight*100;
+      point.style.left=xPercent+'%';
+      point.style.top=yPercent+'%';
       point.addEventListener('click',()=>{
+        stationLabel.textContent=stationName;
+        stationLabel.style.setProperty('--station-x',Math.min(75,Math.max(25,xPercent))+'%');
+        stationLabel.style.setProperty('--station-y',point.style.top);
+        stationLabel.toggleAttribute('data-below',yPercent<10);
+        stationLabel.hidden=false;
         const choice=map.querySelector('input:checked').value;
         (choice==='from'?from:to).value=key;
         document.getElementById('map-status').textContent=(choice==='from'?'Départ choisi · ':'Arrivée choisie · ')+point.title;
