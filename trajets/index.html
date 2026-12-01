@@ -7,7 +7,7 @@
 <script>
 const displayMode=new URLSearchParams(location.search).get('integre');
 if(displayMode)document.documentElement.classList.add('integrated');
-if(displayMode==='calcul' || displayMode==='carte')document.documentElement.classList.add(displayMode);
+if(displayMode==='calcul' || displayMode==='carte' || displayMode==='trm')document.documentElement.classList.add(displayMode);
 </script>
 <style>
 :root{font:17px Inter,Arial,sans-serif;color:#e9f1fc;background:#101d34;color-scheme:dark}
@@ -27,10 +27,10 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 .integrated .brand{display:none}
 .integrated main > p:first-of-type{margin:.35rem 0 .9rem}
 .integrated form{margin-top:0}
-.calcul .sncl-map,.carte form,.carte main > p,.carte #out{display:none}
-.carte .sncl-map{margin-top:0}
+.calcul .sncl-map,:is(.carte,.trm) form,:is(.carte,.trm) main > p,:is(.carte,.trm) #out{display:none}
+:is(.carte,.trm) .sncl-map{margin-top:0}
 .sncl-planner-link{display:none}
-.carte .sncl-planner-link{display:inline-block;margin-bottom:.75rem}
+:is(.carte,.trm) .sncl-planner-link{display:inline-block;margin-bottom:.75rem}
 .sncl-map{margin-top:1rem;padding:1rem;border:1px solid #3b5577;border-radius:14px}
 .sncl-map summary{cursor:pointer;font-weight:700}
 .sncl-map fieldset{border:0;padding:0;margin:1rem 0}
@@ -43,6 +43,13 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 .sncl-point::after{content:"";width:8px;height:8px;border:2px solid #172941;border-radius:50%;background:white}
 .sncl-point[data-choice]::after{background:#9be1ff;box-shadow:0 0 0 2px #173456}
 .sncl-point[data-route]::after{background:#ffd168}
+.trm .sncl-point{width:17px;height:17px}
+.trm .sncl-point[hidden]{display:none}
+.trm .sncl-point::after{background:var(--station-colors,white)}
+.trm .sncl-point[data-choice]::after{box-shadow:0 0 0 3px #9be1ff}
+.trm .sncl-point[data-route]::after{box-shadow:0 0 0 3px #ffd168}
+.trm .sncl-point[data-terminal]::after{content:attr(data-terminal);width:16px;height:16px;display:grid;place-items:center;color:#fff;background:#142540;border-color:var(--line-color);font-size:10px}
+.trm .sncl-trace path{stroke:var(--line-color)}
 .sncl-point:hover,.sncl-point:focus-visible{z-index:1}
 </style>
 <main>
@@ -66,7 +73,7 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 <a class="sncl-planner-link" href="/#transports-trajets" target="_parent">Voir l’itinéraire dans En Route !</a>
 <label for="sncl-line">Afficher une ligne</label>
 <select id="sncl-line"><option value="">Toutes les gares</option></select>
-<p><small>Les traits relient les arrêts dans l’ordre de desserte. Le tracé est schématique.</small></p>
+<p><small id="map-trace-note">Les traits relient les arrêts dans l’ordre de desserte. Le tracé est schématique.</small></p>
 <div class="sncl-plan">
   <img alt="Plan des gares du réseau SNCL">
   <svg class="sncl-trace" viewBox="0 0 2859 3519" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -80,6 +87,86 @@ li{margin:.8rem 0;line-height:1.5}a{color:#c8e1ff}.badge{background:#203c65;colo
 const referenceNetwork=[["M1","41b9b1f3b04a81f3ac7dcfc732edee63",["L’Île du Bout du Monde","Air BeHobbit","Tibébé","Amardinho","Gare Val-du-Nord","Les Amarres - Coquelicão","Fabrice Tartare","Opéra","Baboush IV","Vieille Ville","Château du Duc Pateo II","Bab Al-Babouche","Solakaïa","LINÉA - Est"]],["M2","41b9b1f3b04a8138a6afd71816c3c731",["LINEA - Front de Mer","Mer Jaune","Les Sachotines","Zezenith","Joël Boustille","17 Juillet","Avenue de la Principauté Populaire","Palais Princier","Acqueduc","Baboush IV","Hôtel de Ville","Gare Lucetelle","Les Gougouttes","Aéroport Lucullus Riviera","Le Chenil"]],["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc",["Aéroport Lucullus Capitale - Terminal 1","La Plaine","Les Bénédictins","Carlo Ancelotti","Béré","Opéra","Stade Émile Boutrouille","Jean-Michel Patin","Stakhanov","Université Paul Peauchamps","Plantinerie"]],["M4","41b9b1f3b04a81ea9a79de4e68974c5d",["Jean-Guille Arena - Gare Casablanca","Chong-Chong","Keynal","Valérie Pougnafe","Jean-Michel Patin","Château du Lucullus","Hôtel de Ville","Faubourg Mazzottin","Les Chenèvreux","Marcel d’Orvignac","Aéroport Lucullus Riviera"]],["M5","41b9b1f3b04a81aaa958c91907928128",["Saint-Pierre des Savignates","Enfants Chauves","Les Pannetons","La Plaine","Joël Boustille","Basilique Saint-Frank","Bab Al-Babouche","Les Chenèvreux","Gare Lucetelle","Les Pistouilles","Les Turluthes","L’Attaque","Constitution"]],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe",["Lafée - Jakopoulos","Santa Maria del Lucullus","Marcel Pagnol - Little Italy","Les Bénédictins","Avenue de la Principauté Populaire","Basilique Saint-Frank","Baboushkaia","Glacière","Gare Glace du Sud","LINÉA - Plaisirs"]],["M7","41b9b1f3b04a81f697c4c68149902d51",["Kerlwenn","Les Caillettes","Enfants Rouges","Malmizer","Palombasse","Stakhanov","Pateograd","Les Turluthes","Aéroport Lucullus Riviera","Midnight City"]],["M8","41b9b1f3b04a81428ef3d708700731d2",["Tibébé","Ryogan","Chong-Chong","Malmizer","Université Paul Peauchamps","Plateau","L’Attaque","Le Chenil","La Chienneté","Bourg-Lucullus"]],["M9","41b9b1f3b04a81bbaa0cffccf7358e15",["Aéroport Lucullus Capitale - Terminal 2","Les Sachotines","Hippodrome","Baboushkaia","Solakaïa","Neo City","Midnight City","Les Bourgnes","Bourg-Lucullus"]],["M10","41b9b1f3b04a81f8b171fb7937db46f8",["Canal Saint-Pierre","Enfants Chauves","Butte Jambon","Gare Val-du-Nord","Stade Émile Boutrouille","Château du Lucullus","Pateograd","Plateau"]],["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c",["LINÉA - Front de Mer","LINÉA - Plaisirs","LINÉA - Milieu de Terrain","LINÉA - Est"]],["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b",["Porto-Boustillano","Saint-Pierre des Savignates","Gare Val-du-Nord","Gare Lucetelle"]],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718",["Kerlwenn","Malmizer-Stade","L’Attaque","Gare Lucetelle"]],["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20",["Ruffiac-le-Château","Bourg-Lucullus","L’Attaque","Gare Lucetelle"]],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9",["Sappling City","L’Attaque","Gare Lucetelle"]],["TBL E","41c9b1f3b04a81798fdccac41d708dab",["Bonafortuna","Saint-Pierre des Savignates","L’Île du Bout du Monde","Kerlwenn"]],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f",["L’Île du Bout du Monde","Gare Casablanca"]],["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5",["Gare Casablanca","L’Attaque","Gare Lucetelle","Gare Glace du Sud","Aéroport Lucullus Capitale – Terminal 1","Gare Val-du-Nord"]],["TGL Saint-David",null,["Gare Casablanca","Gare SNCL - Porto-Boustillano","Saint-David"]],["TGL El Camino",null,["Gare Lucetelle","El Camino"]],["TGL Astéroïde City",null,["Gare Casablanca","Saint-Pierre des Savignates","Gare SNCL - Porto-Boustillano","Astéroïde City"]],["TGL Yapadnom",null,["Gare Casablanca","Yapadnom"]],["UltraLOOP",null,["Aéroport Lucullus Capitale","L’Attaque"]],["HyperLOOP",null,["L’Îsle-Baboush","Gare Val du Nord"]],["À pied",null,["Jean-Guille Arena - Gare Casablanca","Gare Casablanca"]]];
 const circularLines = new Set(["TBL G"]);
 const loopSeconds = {UltraLOOP:40, HyperLOOP:120};
+const trmColors = {M1:"#eb172b",M2:"#3f57b0",M3:"#ffd218",M4:"#70bd39",M5:"#bb3aaf",M6:"#f67919",M7:"#9c613b",M8:"#25b7dc",M9:"#f2a0c9",M10:"#fff",M11:"#a6cf7b"};
+const trmPoints = [
+  ["Kerlwenn",2412,533],
+  ["L’Île du Bout du Monde",1433,697],
+  ["Les Caillettes",2415,829],
+  ["Air BeHobbit",1615,872],
+  ["Enfants Rouges",2280,932],
+  ["Jean-Guille Arena - Gare Casablanca",1926,1043],
+  ["Saint-Pierre des Savignates",860,1054],
+  ["Tibébé",1473,1119],
+  ["Chong-Chong",1865,1122],
+  ["Malmizer",2132,1136],
+  ["Ryogan",1724,1206],
+  ["Lafée - Jakopoulos",1328,1223],
+  ["Amardinho",1470,1223],
+  ["Keynal",1933,1228],
+  ["Canal Saint-Pierre",772,1240],
+  ["Palombasse",2044,1240],
+  ["Butte Jambon",1258,1245],
+  ["Enfants Chauves",987,1248],
+  ["Valérie Pougnafe",1896,1309],
+  ["Université Paul Peauchamps",2112,1331],
+  ["Gare Val du Nord",1472,1337],
+  ["Plantinerie",2384,1383],
+  ["Les Pannetons",991,1422],
+  ["Les Amarres - Coquelicão",1491,1432],
+  ["Stade Émile Boutrouille",1700,1449],
+  ["Stakhanov",1941,1459],
+  ["Marcel Pagnol - Little Italy",1376,1477],
+  ["Jean-Michel Patin",1813,1480],
+  ["Fabrice Tartare",1574,1500],
+  ["Plateau",2108,1507],
+  ["Carlo Ancelotti",1469,1566],
+  ["Pateograd",1952,1581],
+  ["Opéra",1622,1586],
+  ["Château du Lucullus",1780,1601],
+  ["Aéroport Lucullus Capitale -Terminal 1",766,1613],
+  ["La Plaine",957,1619],
+  ["Les Bénédictins",1386,1632],
+  ["Béré",1548,1640],
+  ["Baboush IV",1599,1662],
+  ["Hôtel de Ville",1722,1674],
+  ["Les Turluthes",1980,1680],
+  ["L’Attaque",2187,1681],
+  ["Acqueduc",1541,1690],
+  ["Les Pistouilles",1883,1709],
+  ["Gare Lucetelle",1799,1734],
+  ["Vieille Ville",1593,1739],
+  ["Constitution",2326,1781],
+  ["Avenue de la Principauté Populaire",1402,1787],
+  ["Palais Princier",1501,1812],
+  ["Les Gougouttes",1888,1827],
+  ["Faubourg Mazzottin",1679,1829],
+  ["Joël Boustille",1155,1841],
+  ["Château du Duc Pateo II",1597,1847],
+  ["Zezenith",900,1858],
+  ["17 Juillet",1259,1863],
+  ["Les Chenèvreux",1748,1867],
+  ["Le Chenil",2170,1869],
+  ["Aéroport Lucullus Riviera",1944,1881],
+  ["Basilique Saint-Frank",1396,1891],
+  ["Marcel d’Orvignac",1821,1917],
+  ["Bab Al-Babouche",1606,1975],
+  ["La Chienneté",2227,2016],
+  ["Hippodrome",1196,2038],
+  ["Les Sachotines",931,2058],
+  ["Aéroport Lucullus Capitale - Terminal 2",782,2082],
+  ["Baboushkaia",1370,2100],
+  ["Solakaïa",1570,2119],
+  ["Neo City",1748,2118],
+  ["Midnight City",1952,2119],
+  ["Bourg-Lucullus",2277,2120],
+  ["Mer Jaune",850,2190],
+  ["Glacière",1260,2202],
+  ["Gare Glace du Sud",1123,2291],
+  ["LINÉA - Front de Mer",810,2379],
+  ["LINÉA - Plaisirs",1050,2379],
+  ["LINÉA - Milieu de Terrain",1273,2379],
+  ["LINÉA - Est",1492,2379]
+];
 const snclPoints = [
   ["Astéroïde City",1571,38],["Yapadnom",2334,549],["Kerlwenn",2583,1121],
   ["Porto-Boustillano",1475,1197],["Gare SNCL - Porto-Boustillano",1575,1248],
@@ -152,8 +239,10 @@ function notionNetwork(data){
     missing.push(line);
     return [line,id,fallback];
   });
-  const mapSource=pages.get("4229b1f3b04a81ce88bde0bf9296f68c")?.blocks?.find(block=>
-    block.type==="image" && (typeof block.caption==="string"?block.caption:cellText(block.caption))==="Plan général du réseau SNCL"
+  const mapPage=displayMode==="trm"?"4229b1f3b04a81af930efbf359d3fe79":"4229b1f3b04a81ce88bde0bf9296f68c";
+  const caption=displayMode==="trm"?"Fond de carte TRM":"Plan général du réseau SNCL";
+  const mapSource=pages.get(mapPage)?.blocks?.find(block=>
+    block.type==="image" && (typeof block.caption==="string"?block.caption:cellText(block.caption))===caption
   )?.src;
   return {network,missing,mapSource};
 }
@@ -225,7 +314,9 @@ async function initPlanner(){
   to.value=norm('Gare Lucetelle');
   const map=document.getElementById('sncl-map');
   const points=new Map();
-  const embedded=window.parent!==window && (displayMode==="calcul" || displayMode==="carte");
+  const metroMap=displayMode==="trm";
+  const mapOnly=displayMode==="carte" || metroMap;
+  const embedded=window.parent!==window && (displayMode==="calcul" || mapOnly);
   function updatePoints(path=[]){
     if(embedded && displayMode==="calcul"){
       window.parent.dispatchEvent(new CustomEvent("ldr-sncl-route",{
@@ -241,15 +332,38 @@ async function initPlanner(){
   if(displayMode!=="calcul" && typeof mapSource==="string" && /^\/?assets\/notion\/[\w./-]+$/.test(mapSource)){
     const plan=map.querySelector('.sncl-plan'),image=plan.querySelector('img');
     image.addEventListener('load',()=>{map.hidden=false},{once:true});
+    if(metroMap){
+      map.querySelector('summary').textContent="Carte du métro TRM";
+      image.alt="Fond de carte du réseau de métro TRM";
+    }
     image.src='/'+mapSource.replace(/^\//,'');
     const linePicker=document.getElementById('sncl-line');
     const trace=plan.querySelector('.sncl-trace');
-    const coordinates=new Map(snclPoints.map(([name,x,y])=>[norm(name),[x,y]]));
-    const snclLines=[...new Set(nodes.map(node=>node.line))]
+    const mapPoints=metroMap?trmPoints:snclPoints;
+    const mapLines=metroMap?Object.keys(trmColors):[...new Set(nodes.map(node=>node.line))]
       .filter(line=>/^(TBL|TGL) /.test(line)||Object.hasOwn(loopSeconds,line));
-    for(const line of snclLines)linePicker.append(new Option(circularLines.has(line)?line+" · Ligne circulaire":line,line));
+    const mapHeight=metroMap?3520:3519;
+    trace.setAttribute('viewBox',metroMap?'0 0 2857 3520':'0 0 2859 3519');
+    const coordinates=new Map(mapPoints.map(([name,x,y])=>[norm(name),[x,y]]));
+    for(const line of mapLines)linePicker.append(new Option(circularLines.has(line)?line+" · Ligne circulaire":line,line));
     linePicker.addEventListener('change',()=>{
       trace.replaceChildren();
+      if(metroMap){
+        const selected=linePicker.value;
+        const unmapped=nodes.filter(node=>node.line===selected&&!coordinates.has(node.key))
+          .map(node=>stations.get(node.key).name);
+        document.getElementById('map-trace-note').textContent=unmapped.length
+          ? "Tracé schématique incomplet. Station à placer · "+unmapped.join(", ")
+          : "Les traits relient les arrêts dans l’ordre de desserte. Le tracé est schématique.";
+        plan.style.setProperty('--line-color',trmColors[selected]||'#fff');
+        for(const [key,point] of points){
+          const stationNodes=stations.get(key).nodes.map(i=>nodes[i]);
+          const stop=stationNodes.find(node=>node.line===selected);
+          point.hidden=Boolean(selected&&!stop);
+          if(stop?.neighbors.length===1)point.dataset.terminal=selected.slice(1);
+          else delete point.dataset.terminal;
+        }
+      }
       if(!linePicker.value)return;
       const segments=[];
       for(const [index,node] of nodes.entries()){
@@ -265,22 +379,29 @@ async function initPlanner(){
       path.setAttribute('d',segments.join(' '));
       trace.append(path);
     });
-    for(const [name,x,y] of snclPoints){
+    for(const [name,x,y] of mapPoints){
       const key=norm(name);
       if(!stations.has(key))continue;
       const point=el('button','');
       point.type='button';
       point.className='sncl-point';
-      point.title=stations.get(key).name;
+      const {name:stationName,nodes:stationNodes}=stations.get(key);
+      const metroLines=stationNodes.map(i=>nodes[i].line).filter(line=>Object.hasOwn(trmColors,line));
+      point.title=metroMap?stationName+' · '+metroLines.join(', '):stationName;
       point.setAttribute('aria-label',point.title);
-      point.style.left=(x/2859*100)+'%';
-      point.style.top=(y/3519*100)+'%';
+      if(metroMap){
+        const bands=metroLines.map((line,i)=>trmColors[line]+' '+i*100/metroLines.length+'% '+(i+1)*100/metroLines.length+'%');
+        const fill=bands.length>1?'linear-gradient(90deg, '+bands.join(', ')+')':trmColors[metroLines[0]];
+        if(fill)point.style.setProperty('--station-colors',fill);
+      }
+      point.style.left=(x/(metroMap?2857:2859)*100)+'%';
+      point.style.top=(y/mapHeight*100)+'%';
       point.addEventListener('click',()=>{
         const choice=map.querySelector('input:checked').value;
         (choice==='from'?from:to).value=key;
         document.getElementById('map-status').textContent=(choice==='from'?'Départ choisi · ':'Arrivée choisie · ')+point.title;
         if(choice==='from')map.querySelector('input[value="to"]').checked=true;
-        if(embedded && displayMode==="carte"){
+        if(embedded && mapOnly){
           window.parent.dispatchEvent(new CustomEvent("ldr-sncl-pick",{detail:{choice,key}}));
           return;
         }
@@ -321,7 +442,7 @@ async function initPlanner(){
     }
     out.append(list);
   };
-  if(embedded && displayMode==="carte"){
+  if(embedded && mapOnly){
     window.parent.addEventListener("ldr-sncl-route",event=>{
       from.value=event.detail.from;
       to.value=event.detail.to;

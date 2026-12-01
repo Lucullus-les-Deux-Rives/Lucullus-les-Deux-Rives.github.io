@@ -3450,6 +3450,11 @@ function renderSection(id, sectionId) {
       frame.src = "/trajets/?integre=" + mode;
       return frame;
     }
+    const trmSection = article.querySelector("#transports-trm");
+    if (trmSection) {
+      const map = transportFrame("trm", "Carte interactive du métro TRM");
+      trmSection.insertBefore(map, trmSection.children[1] || null);
+    }
     const snclSection = article.querySelector("#transports-sncl");
     planner.appendChild(transportFrame(snclSection ? "calcul" : "er", "En Route, calculateur d’itinéraires"));
     article.prepend(planner);
