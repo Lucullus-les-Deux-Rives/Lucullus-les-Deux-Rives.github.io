@@ -2184,7 +2184,7 @@ function addTransportHub(page, article) {
     const operator = id === "transports-trm" ? "trm" : "sncl";
     if (lines.length) {
       const plan = (page.blocks || []).find(block => normalize(block.text).startsWith("plan " + operator));
-      if (plan) renderBlocks([plan], section);
+      if (operator === "trm" && plan) renderBlocks([plan], section);
       appendLineLinks(section, "Fiches des lignes", lines);
       if (operator === "trm") {
         section.appendChild(el("p", "", "VAL : Pedroval, Ryoval et Aéroval sont indiqués sur le plan TRM."));
@@ -3448,7 +3448,9 @@ function renderSection(id, sectionId) {
     });
     frame.src = "/trajets/?integre=er";
     planner.appendChild(frame);
-    article.prepend(planner);
+    const snclSection = article.querySelector("#transports-sncl");
+    if (snclSection) snclSection.insertBefore(planner, snclSection.children[1] || null);
+    else article.prepend(planner);
   }
   if (sectionId === "elections") {
     linkElectionProgrammes(article);
