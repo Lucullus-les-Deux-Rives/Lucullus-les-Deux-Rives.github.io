@@ -937,17 +937,13 @@ footer {
    Récits, tableaux et programmes électoraux
 ======================================== */
 
-/* Les chroniques et paragraphes de fond sont justifiés.
-   Les titres, listes, tableaux et légendes restent alignés à gauche. */
+/* Le texte courant conserve un bord gauche stable à toutes les tailles d’écran. */
 .notion-content > p,
 .notion-content .notion-nested p,
 .notion-content .notion-columns p,
 .notion-content > blockquote {
-  text-align: justify;
-  text-justify: inter-word;
-  hyphens: auto;
-  -webkit-hyphens: auto;
-  line-height: 1.9;
+  text-align: start;
+  line-height: 1.75;
   overflow-wrap: break-word;
 }
 
@@ -1234,6 +1230,71 @@ header { overflow: visible; }
   .transport-planner { background: var(--navy2); border: 1px solid var(--line); border-radius: 16px; padding: clamp(14px, 3vw, 24px); margin-bottom: 1.5rem; }
   .transport-planner .transport-planner-title { display: flex; align-items: center; gap: .65rem; margin: 0; }
   .transport-planner-title img { flex: none; display: block; }
+
+/* Surfaces de lecture et navigation des pages longues */
+.reading-surface {
+  --ink: #172d48;
+  --paper-line: #dcd7ca;
+  color: var(--ink);
+  background: #fcf8ee;
+  border-radius: 16px;
+  padding: clamp(16px,4vw,48px);
+  overflow-wrap: anywhere;
+}
+.reading-surface h2, .reading-surface h3, .reading-surface p, .reading-surface li,
+.reading-surface figcaption { color: var(--ink); }
+.reading-surface p, .reading-surface blockquote, .reading-surface > ul,
+.reading-surface > ol, .reading-surface section > ul, .reading-surface section > ol {
+  max-inline-size: 70ch;
+}
+.reading-surface :where(p,li) { font-size: 1rem; }
+.reading-surface a { color: #295781; text-underline-offset: .15em; }
+.reading-surface blockquote, .reading-surface .notion-note, .reading-surface .district-facts,
+.reading-surface .directory-filter, .reading-surface .page-contents {
+  color: var(--ink);
+  background: #f3eee1;
+  border-color: var(--paper-line);
+}
+.reading-surface .district-contents { padding: .8rem 0; background: transparent; border: 0; border-top: 1px solid var(--paper-line); border-radius: 0; }
+.reading-surface .district-contents button { color: #295781; }
+.reading-surface .district-overview > div > p:first-child { font-size: 1.13rem; }
+.reading-surface .notion-table-wrap { background: #fffdf7; border-color: var(--paper-line); }
+.reading-surface .notion-table th { color: var(--ink); background: #f0ebdd; }
+.reading-surface .notion-table td { color: var(--ink); }
+.reading-surface .notion-table tr:nth-child(even) td { background: #f8f3e7; }
+.reading-surface .notion-table tr:hover td { background: #efe9da; }
+.reading-surface .notion-table td a {
+  display:inline;
+  padding: .1em 0;
+  background: transparent;
+  color: #295781 !important;
+  text-decoration: underline !important;
+  border-radius: 0;
+}
+.reading-surface .notion-table td a:hover { background: transparent; transform: none; }
+.reading-surface .page-contents .agenda-jump-nav a {
+  color: #295781;
+  background: transparent;
+  border: 0;
+  padding: .35rem .65rem .35rem 0;
+}
+.reading-surface .encyclopedia-card, .reading-surface .notion-link-card { color: var(--ink); }
+.reading-surface .encyclopedia-card small { color: #415771; }
+.reading-surface [id^="elections-"], #elections-programmes { scroll-margin-top: 8rem; }
+.campaign-proposal-list { display:none; }
+.campaign-proposal-search { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; }
+.campaign-proposal-search input { font:inherit; width:min(100%, 22rem); padding:.45rem .6rem; }
+@media (max-width: 700px) {
+  .reading-surface { border-radius: 12px; }
+  .reading-surface .notion-columns { grid-template-columns: minmax(0,1fr); }
+  .reading-surface .notion-table-wrap { margin-block: 1rem; }
+  .campaign-proposal-table { display:none; }
+  .notion-content .campaign-proposal-list { display:block; list-style:none; padding:0; margin:1rem 0 2rem; }
+  .campaign-proposal-list li { padding:.85rem 0; border-bottom:1px solid currentColor; line-height:1.55; }
+  .campaign-proposal-list li[hidden] { display:none; }
+  .campaign-proposal-list strong, .campaign-proposal-list small { display:block; }
+  .campaign-proposal-list .proposal-candidate { margin-top:.3rem; }
+}
 </style>
 </head>
 
@@ -2192,7 +2253,6 @@ function addTransportHub(page, article) {
       renderGroupedBlocks(network, section);
     }
   }
-  addPageContents(article, sections);
 }
 
 function initMapViewer(){
@@ -2601,20 +2661,34 @@ function renderTable(block, parent) {
 
   const headers = Array.from(table.rows[0]?.cells || [], cell => cell.textContent.trim());
   if (headers.join("|") === "Circonscription|Candidat|Projet ou équipement proposé") {
-    const filterLabel = el("label", "", "Rechercher dans les propositions");
+    const filterLabel = el("label", "campaign-proposal-search", "Rechercher dans les propositions");
+    wrapper.classList.add("campaign-proposal-table");
+    const list = el("ul", "campaign-proposal-list");
+    const entries = Array.from(table.rows).slice(1).map(row => {
+      const [district, candidate, project] = row.cells;
+      const item = el("li");
+      const title = el("strong");
+      const owner = el("div", "proposal-candidate");
+      const territory = el("small", "", district.textContent);
+      title.append(...Array.from(project.childNodes, node => node.cloneNode(true)));
+      owner.append(...Array.from(candidate.childNodes, node => node.cloneNode(true)));
+      item.append(title, owner, territory);
+      list.appendChild(item);
+      const text = normalize(Array.from(row.cells, cell => cell.textContent).join(" "));
+      return {row, item, text};
+    });
+    table.setAttribute("aria-label", "Propositions de campagne 2027");
     const filter = el("input");
     filter.type = "search";
     filter.placeholder = "Circonscription, candidat ou projet";
     filterLabel.append(" ", filter);
     filter.addEventListener("input", () => {
       const query = normalize(filter.value.trim());
-      for (const row of Array.from(table.rows).slice(1)) {
-        const text = normalize(Array.from(row.cells, cell => cell.textContent).join(" "));
-        row.hidden = !text.includes(query);
+      for (const {row, item, text} of entries) {
+        row.hidden = item.hidden = !text.includes(query);
       }
     });
-    table.setAttribute("aria-label", "Propositions de campagne 2027");
-    parent.appendChild(filterLabel);
+    parent.append(filterLabel, list);
   }
 
   wrapper.appendChild(table);
@@ -3214,17 +3288,21 @@ const SECTION_ANCHORS = {
   "societe-economie": "societe",
   "societe-vie-quotidienne": "societe",
   "societe-projets": "societe",
+  "elections-programmes": "elections",
+  "elections-metropole": "elections",
+  "elections-partis": "elections",
+  "elections-affiches": "elections",
   "transports-trajets": "transports",
   "transports-trm": "transports",
   "transports-sncl": "transports",
   "transports-autres": "transports"
 };
 
-function addPageContents(target, sections) {
+function addPageContents(target, sections, openOnMobile = false) {
   const entries = sections.filter(([, id]) => target.querySelector("#" + id));
   if (entries.length < 2) return;
   const disclosure = el("details", "page-contents");
-  disclosure.open = window.matchMedia("(min-width: 701px)").matches;
+  disclosure.open = openOnMobile || window.matchMedia("(min-width: 701px)").matches;
   disclosure.appendChild(el("summary", "", "Dans cette page"));
   const links = el("nav", "agenda-jump-nav");
   links.setAttribute("aria-label", "Dans cette page");
@@ -3338,6 +3416,7 @@ function addElectionFilter(article) {
       return count + (count === 1 ? " circonscription" : " circonscriptions");
     });
   const firstTable = rows[0].row.closest(".notion-table-wrap");
+  filter.id = "elections-programmes";
   firstTable.before(filter);
 }
 
@@ -3444,7 +3523,7 @@ function programmeForCandidate(page, name) {
 }
 
 function linkElectionProgrammes(article) {
-  article.id = "elections-programmes";
+
   for (const link of article.querySelectorAll("td a[href]")) {
     if (!/programme\s+pdf/i.test(link.textContent)) continue;
     const districtId = link.getAttribute("href").match(/#fiche\/([a-f0-9-]+)$/i)?.[1];
@@ -3548,10 +3627,25 @@ function renderSection(id, sectionId) {
       const map = transportFrame("carte", "Carte interactive du réseau SNCL");
       snclSection.insertBefore(map, snclSection.children[1] || null);
     }
+    addPageContents(article, [
+      ["En Route !", "transports-trajets"], ["Carte du métro TRM", "transports-trm"],
+      ["Carte SNCL", "transports-sncl"], ["Autres mobilités", "transports-autres"]
+    ], true);
   }
   if (sectionId === "elections") {
+    article.classList.add("reading-surface");
     linkElectionProgrammes(article);
     addElectionFilter(article);
+    for (const heading of article.querySelectorAll("h2, h3")) {
+      const title = normalize(heading.textContent.trim());
+      if (title === "metropole exterieure") heading.id = "elections-metropole";
+      if (title === "candidatures par parti") heading.id = "elections-partis";
+      if (title.startsWith("affiches de campagne de lucullus")) heading.id = "elections-affiches";
+    }
+    addPageContents(article, [
+      ["Candidats et programmes", "elections-programmes"], ["Métropole extérieure", "elections-metropole"],
+      ["Candidatures par parti", "elections-partis"], ["Affiches de campagne", "elections-affiches"]
+    ], true);
   }
   addCuratedDirectory(page, article);
   if (sectionId !== "transports" && sectionId !== "societe") addSubpages(page, article, renderedProjects);
@@ -3711,6 +3805,7 @@ function renderDetail(page) {
     "notion-content"
   );
 
+  article.classList.add("reading-surface");
   if (number) renderDistrict(page, article, number, city || title.split(" — ").slice(1).join(" — "));
   else renderBlocks(page.blocks, article);
   beautifyNotionLinks(article);
@@ -3746,8 +3841,6 @@ function navigate() {
     active='geographie';
   } else if(Object.hasOwn(SECTION_ANCHORS, hash)) {
     active=SECTION_ANCHORS[hash];
-  } else if(hash==='elections-programmes') {
-    active='elections';
   } else if(anchorSections.includes(hash)) {
     active='agenda';
   } else {
@@ -3759,7 +3852,7 @@ function navigate() {
     if(detail)detail.hidden=true;
   }
   document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===active));
-  if(anchorSections.includes(hash)||geographyAnchors.includes(hash)||Object.hasOwn(SECTION_ANCHORS, hash)||hash==='elections-programmes'){
+  if(anchorSections.includes(hash)||geographyAnchors.includes(hash)||Object.hasOwn(SECTION_ANCHORS, hash)){
     window.requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView({block:'start'}));
   } else if(hash.startsWith('agenda/fete/')){
     window.requestAnimationFrame(()=>document.getElementById('agenda-fete-detail')?.scrollIntoView({block:'start'}));
