@@ -99,7 +99,31 @@ const walkingLinks = [
 ];
 const referenceNetwork=[["M1","41b9b1f3b04a81f3ac7dcfc732edee63",["L’Île du Bout du Monde","Air BeHobbit","Tibébé","Amardinho","Gare Val-du-Nord","Les Amarres - Coquelicão","Fabrice Tartare","Opéra","Baboush IV","Vieille Ville","Château du Duc Pateo II","Bab Al-Babouche","Solakaïa","LINÉA - Est"]],["M2","41b9b1f3b04a8138a6afd71816c3c731",["LINEA - Front de Mer","Mer Jaune","Les Sachotines","Zezenith","Joël Boustille","17 Juillet","Avenue de la Principauté Populaire","Palais Princier","Acqueduc","Baboush IV","Hôtel de Ville","Gare Lucetelle","Les Gougouttes","Aéroport Lucullus Riviera","Le Chenil"]],["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc",["Aéroport Lucullus Capitale - Terminal 1","La Plaine","Les Bénédictins","Carlo Ancelotti","Béré","Opéra","Stade Émile Boutrouille","Jean-Michel Patin","Stakhanov","Université Paul Peauchamps","Plantinerie"]],["M4","41b9b1f3b04a81ea9a79de4e68974c5d",["Jean-Guille Arena - Gare Casablanca","Chong-Chong","Keynal","Valérie Pougnafe","Jean-Michel Patin","Château du Lucullus","Hôtel de Ville","Faubourg Mazzottin","Les Chenèvreux","Marcel d’Orvignac","Aéroport Lucullus Riviera"]],["M5","41b9b1f3b04a81aaa958c91907928128",["Saint-Pierre des Savignates","Enfants Chauves","Les Pannetons","La Plaine","Joël Boustille","Basilique Saint-Frank","Bab Al-Babouche","Les Chenèvreux","Gare Lucetelle","Les Pistouilles","Les Turluthes","L’Attaque","Constitution"]],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe",["Lafée - Jakopoulos","Santa Maria del Lucullus","Marcel Pagnol - Little Italy","Les Bénédictins","Avenue de la Principauté Populaire","Basilique Saint-Frank","Baboushkaia","Glacière","Gare Glace du Sud","LINÉA - Plaisirs"]],["M7","41b9b1f3b04a81f697c4c68149902d51",["Kerlwenn","Les Caillettes","Enfants Rouges","Malmizer","Palombasse","Stakhanov","Pateograd","Les Turluthes","Aéroport Lucullus Riviera","Midnight City"]],["M8","41b9b1f3b04a81428ef3d708700731d2",["Tibébé","Ryogan","Chong-Chong","Malmizer","Université Paul Peauchamps","Plateau","L’Attaque","Le Chenil","La Chienneté","Bourg-Lucullus"]],["M9","41b9b1f3b04a81bbaa0cffccf7358e15",["Aéroport Lucullus Capitale - Terminal 2","Les Sachotines","Hippodrome","Baboushkaia","Solakaïa","Neo City","Midnight City","Les Bourgnes","Bourg-Lucullus"]],["M10","41b9b1f3b04a81f8b171fb7937db46f8",["Canal Saint-Pierre","Enfants Chauves","Butte Jambon","Gare Val-du-Nord","Stade Émile Boutrouille","Château du Lucullus","Pateograd","Plateau"]],["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c",["LINÉA - Front de Mer","LINÉA - Plaisirs","LINÉA - Milieu de Terrain","LINÉA - Est"]],["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b",["Porto-Boustillano","Saint-Pierre des Savignates","Gare Val-du-Nord","Gare Lucetelle"]],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718",["Kerlwenn","Malmizer-Stade","L’Attaque","Gare Lucetelle"]],["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20",["Ruffiac-le-Château","Bourg-Lucullus","L’Attaque","Gare Lucetelle"]],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9",["Sappling City","L’Attaque","Gare Lucetelle"]],["TBL E","41c9b1f3b04a81798fdccac41d708dab",["Bonafortuna","Saint-Pierre des Savignates","L’Île du Bout du Monde","Kerlwenn"]],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f",["L’Île du Bout du Monde","Gare Casablanca"]],["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5",["Gare Casablanca","L’Attaque","Gare Lucetelle","Gare Glace du Sud","Aéroport Lucullus Capitale – Terminal 1","Gare Val-du-Nord"]],["TGL Saint-David",null,["Gare Casablanca","Gare SNCL - Porto-Boustillano","Saint-David"]],["TGL El Camino",null,["Gare Lucetelle","El Camino"]],["TGL Astéroïde City",null,["Gare Casablanca","Saint-Pierre des Savignates","Gare SNCL - Porto-Boustillano","Astéroïde City"]],["TGL Yapadnom",null,["Gare Casablanca","Yapadnom"]],["UltraLOOP",null,["Aéroport Lucullus Capitale","L’Attaque"]],["HyperLOOP",null,["L’Îsle-Baboush","Gare Val du Nord"]],["Funiculaire",null,["Santa Maria del Lucullus","Gare Val du Nord"]],...walkingLinks.map(([start,end])=>["À pied",null,[start,end]])];
 const circularLines = new Set(["TBL G"]);
-const loopSeconds = {UltraLOOP:40, HyperLOOP:120};
+// Durées en secondes. Le retour par le funiculaire reprend le chrono aller à titre indicatif.
+const segmentTimings = [
+  ["UltraLOOP","Aéroport Lucullus Capitale","L’Attaque",35],
+  ["UltraLOOP","L’Attaque","Aéroport Lucullus Capitale",35],
+  ["HyperLOOP","L’Îsle-Baboush","Gare Val du Nord",20],
+  ["HyperLOOP","Gare Val du Nord","L’Îsle-Baboush",20],
+  ["Funiculaire","Santa Maria del Lucullus","Gare Val du Nord",25,true],
+  ["Funiculaire","Gare Val du Nord","Santa Maria del Lucullus",25],
+  ["À pied","Jean-Guille Arena - Gare Casablanca","Gare Casablanca",25],
+  ["À pied","Gare Casablanca","Jean-Guille Arena - Gare Casablanca",25],
+  ["À pied","Butte Jambon","Lafée - Jakopoulos",95],
+  ["À pied","Lafée - Jakopoulos","Butte Jambon",95],
+  ["À pied","Acqueduc","Béré",45],
+  ["À pied","Béré","Acqueduc",45],
+  ["À pied","Baboush IV","Béré",40],
+  ["À pied","Béré","Baboush IV",40],
+  ["À pied","Château du Duc Pateo II","Palais Princier",60],
+  ["À pied","Palais Princier","Château du Duc Pateo II",60],
+  ["À pied","Château du Duc Pateo II","Faubourg Mazzottin",70],
+  ["À pied","Faubourg Mazzottin","Château du Duc Pateo II",70],
+  ["À pied","Château du Duc Pateo II","Les Chenèvreux",85],
+  ["À pied","Les Chenèvreux","Château du Duc Pateo II",85],
+  ["À pied","Acqueduc","Les Bénédictins",35],
+  ["À pied","Les Bénédictins","Acqueduc",35]
+];
 const trmColors = {M1:"#eb172b",M2:"#3f57b0",M3:"#ffd218",M4:"#70bd39",M5:"#bb3aaf",M6:"#f67919",M7:"#9c613b",M8:"#25b7dc",M9:"#f2a0c9",M10:"#fff",M11:"#a6cf7b"};
 const trmPoints = [
   ["Kerlwenn",2412,533],
@@ -194,6 +218,10 @@ const snclPoints = [
   ["Gare Glace du Sud",1805,2155],["Ruffiac-le-Château",2647,2361],["El Camino",2686,3269]
 ];
 const norm=s=>s.normalize('NFD').replace(/\p{Mark}/gu,'').trim().toLowerCase().replace(/[’']/g,"'");
+const timingKey=(line,from,to)=>JSON.stringify([line,from,to]);
+const timings=new Map(segmentTimings.map(([line,from,to,seconds,indicative=false])=>
+  [timingKey(line,norm(from),norm(to)),{seconds,indicative}]
+));
 const stations=new Map();
 const nodes=[];
 
@@ -309,6 +337,30 @@ function legs(path){
   }
   return result;
 }
+function legDuration(leg){
+  let from=leg.start;
+  let seconds=0;
+  let complete=true;
+  let indicative=false;
+  for(const to of leg.via){
+    const timing=timings.get(timingKey(leg.line,from,to));
+    if(timing){
+      seconds+=timing.seconds;
+      indicative||=timing.indicative;
+    }else{
+      complete=false;
+    }
+    from=to;
+  }
+  return {seconds,complete,indicative};
+}
+
+function formatDuration(seconds){
+  if(seconds<60)return seconds+" s";
+  const remaining=seconds%60;
+  return Math.floor(seconds/60)+" min"+(remaining?" "+remaining+" s":"");
+}
+
 async function initPlanner(){
   const plannerLifetime=new AbortController();
   window.addEventListener("pagehide",()=>plannerLifetime.abort(),{once:true});
@@ -359,7 +411,7 @@ async function initPlanner(){
     const trace=plan.querySelector('.sncl-trace');
     const mapPoints=metroMap?trmPoints:snclPoints;
     const mapLines=metroMap?Object.keys(trmColors):[...new Set(nodes.map(node=>node.line))]
-      .filter(line=>/^(TBL|TGL) /.test(line)||Object.hasOwn(loopSeconds,line));
+      .filter(line=>/^(TBL|TGL) /.test(line)||line.endsWith("LOOP"));
     const mapHeight=metroMap?3520:3519;
     trace.setAttribute('viewBox',metroMap?'0 0 2857 3520':'0 0 2859 3519');
     const coordinates=new Map(mapPoints.map(([name,x,y])=>[norm(name),[x,y]]));
@@ -453,8 +505,16 @@ async function initPlanner(){
     const changes=path.filter(leg=>leg.line!=="À pied").length-1;
     const walking=path.some(leg=>leg.line==="À pied");
     out.append(el('p', changes<0?'Trajet à pied':changes===0?(walking?'Trajet avec marche':'Trajet direct'):changes===1?'1 correspondance':changes+' correspondances'));
+    const durations=path.map(legDuration);
+    const total=durations.reduce((seconds,duration)=>seconds+duration.seconds,0);
+    const complete=durations.every(duration=>duration.complete);
+    const indicative=durations.some(duration=>duration.indicative);
+    if(total&&path.length>1){
+      const label=complete?(indicative?"Durée indicative":"Durée de trajet"):"Durée des étapes renseignées";
+      out.append(el('p',label+' · '+formatDuration(total)+(complete?'':' · trajet partiellement chronométré')));
+    }
     const list=el('ol','');
-    for(const l of path){
+    for(const [index,l] of path.entries()){
       const li=el('li',''),a=el(l.id?'a':'span',l.line);
       a.className='badge';
       if(l.id) a.href='https://lucullus-les-deux-rives.github.io/#fiche/'+l.id;
@@ -462,8 +522,16 @@ async function initPlanner(){
         (norm(start)===l.start&&norm(end)===l.end)||(norm(end)===l.start&&norm(start)===l.end));
       const details=l.line==="À pied"?(walkingLink?.[2]||"Liaison piétonne"):l.stops+(l.stops===1?' arrêt':' arrêts');
       li.append(a,' · '+stations.get(l.start).name+' → '+stations.get(l.end).name+' · '+details);
-      const seconds=loopSeconds[l.line];
-      if(seconds)li.append(' · '+(seconds<60?seconds+' s':seconds/60+' min'));
+      const duration=durations[index];
+      if(duration.seconds){
+        const note=duration.indicative?" (indicatif)":duration.complete?"":" (tronçons renseignés)";
+        li.append(' · '+formatDuration(duration.seconds)+note);
+      }
+      if(l.line==="Funiculaire"&&duration.seconds){
+        li.append(el('div',l.start===norm("Gare Val du Nord")
+          ?"Chrono depuis le hub de Gare Val du Nord jusqu’en haut, accès et montée compris."
+          :"Durée indicative fondée sur le trajet mesuré depuis le hub de Gare Val du Nord jusqu’en haut."));
+      }
       const intermediate = l.via.slice(0,-1).map(key=>stations.get(key).name);
       if(intermediate.length) li.append(el('div','Via '+intermediate.join(' → ')));
       list.append(li);
