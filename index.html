@@ -526,6 +526,15 @@ section {
   margin: 24px 0;
 }
 
+.district-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+}
+.district-photo-gallery > :not(.notion-figure) { grid-column: 1 / -1; }
+.district-photo-gallery > .notion-figure { margin: 0; min-width: 0; }
+.district-photo-gallery .notion-figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
 .election-poster-zoom {
   display:block;
   width:fit-content;
@@ -2853,10 +2862,11 @@ function renderBlocks(blocks, parent, depth = 0) {
         img.loading = "lazy";
         img.onerror = () => figure.remove();
 
-        if (/^Élections parlementaires de 2027 — candidats des circonscriptions \d+ à \d+$/.test(block.caption || "")) {
+        const isDistrictPhoto = parent.classList.contains("district-photo-gallery");
+        if (isDistrictPhoto || /^Élections parlementaires de 2027 — candidats des circonscriptions \d+ à \d+$/.test(block.caption || "")) {
           const zoom = el("button", "election-poster-zoom");
           zoom.type = "button";
-          zoom.setAttribute("aria-label", "Agrandir l’affiche · " + block.caption);
+          zoom.setAttribute("aria-label", (isDistrictPhoto ? "Agrandir la photo · " : "Agrandir l’affiche · ") + img.alt);
           zoom.addEventListener("click", () => window.ldrOpenMap(img.currentSrc || img.src, img.alt));
           zoom.appendChild(img);
           figure.appendChild(zoom);
@@ -3794,6 +3804,7 @@ function renderDistrict(page, article, number, city) {
       const id = "district-section-" + contents.children.length;
       const target = sectionContent(article, id, block.text);
       section = target;
+      if (/^Galerie\b/i.test(block.text)) target.classList.add("district-photo-gallery");
       if (/^Candidatures aux élections/i.test(block.text)) electionSection = target;
       target.tabIndex = -1;
       const shortcut = el("button", "", block.text);
