@@ -1296,6 +1296,13 @@ header { overflow: visible; }
 }
 
 /* Les outils restent lisibles sur leur propre fond. */
+.reading-surface :is(.metropolis-controls, .ldr-gallery-photo) {
+  color:var(--ink);
+  background:var(--paper-muted);
+  border-color:var(--paper-line);
+}
+.reading-surface .notion-code { color:#e9f1fc; }
+.reading-surface .notion-code a { color:#b9dfff; }
 .reading-surface .transport-planner { color:#e9f1fc; }
 .reading-surface .transport-planner .transport-planner-title { color:#fff; }
 .reading-surface :is(.notion-table-wrap,.notion-columns,.directory-filter,.grouped-content) { min-width:0; }
