@@ -1313,6 +1313,87 @@ header { overflow: visible; }
 .editorial-banner p { max-width: 66ch; color: #e7edf5; font-size: clamp(1rem, 1rem + .35vw, 1.15rem); }
 .editorial-banner .eyebrow { color: #e6bd78; letter-spacing: .12em; text-transform: uppercase; }
 .editorial-banner .encyclopedia-back { align-self: flex-start; margin: 0 0 1.25rem; color: #f2d29a; }
+.atlas-reading-layout {
+  display: grid;
+  grid-template-columns: minmax(175px, 205px) minmax(0, 1fr) minmax(220px, 255px);
+  gap: clamp(18px, 2.2vw, 30px);
+  align-items: start;
+  margin-bottom: clamp(48px, 8vw, 90px);
+}
+.atlas-reading-layout:not(.has-toc).has-aside { grid-template-columns: minmax(0, 1fr) minmax(220px, 270px); }
+.atlas-reading-layout.has-toc:not(.has-aside) { grid-template-columns: minmax(175px, 205px) minmax(0, 1fr); }
+.atlas-reading-layout:not(.has-toc):not(.has-aside) { grid-template-columns: minmax(0, 1fr); }
+.atlas-article {
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(24px, 4vw, 46px);
+  line-height: 1.78;
+}
+.atlas-article > p:first-of-type {
+  max-width: 62ch;
+  margin-top: 0;
+  color: #293d54;
+  font-size: clamp(1.15rem, 1.06rem + .35vw, 1.3rem);
+  line-height: 1.65;
+}
+.atlas-article h2 { scroll-margin-top: 7rem; font-size: clamp(1.55rem, 1.35rem + .55vw, 2rem); line-height: 1.2; }
+.atlas-article h3 { font-size: clamp(1.2rem, 1.08rem + .3vw, 1.4rem); line-height: 1.3; }
+.atlas-toc, .atlas-aside { min-width: 0; margin-top: clamp(18px, 3vw, 32px); }
+.atlas-toc { position: sticky; top: 7.25rem; max-height: calc(100vh - 8rem); overflow: auto; padding: 14px 0 18px 16px; border-left: 1px solid var(--paper-line); }
+.atlas-toc-title { margin: 0 0 .65rem; color: #415771; font-size: .82rem; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
+.atlas-toc-links { display: grid; gap: 0; }
+.atlas-toc-links a, .atlas-toc .district-contents button {
+  display: block;
+  width: 100%;
+  padding: .62rem .2rem .62rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--paper-line);
+  color: #243b55;
+  background: transparent;
+  font: inherit;
+  font-size: .94rem;
+  line-height: 1.45;
+  text-align: left;
+  text-decoration: none;
+}
+.atlas-toc-links a:hover, .atlas-toc .district-contents button:hover { color: #8d5a19; }
+.atlas-toc-details { margin: 0; }
+.atlas-toc-details > summary { cursor: pointer; color: #415771; font-size: .82rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.atlas-toc .page-contents { margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.atlas-toc .agenda-jump-nav { display: grid; gap: 0; margin: .55rem 0 0; }
+.atlas-toc .agenda-jump-nav a { display: block; padding: .62rem .2rem .62rem 0; border: 0; border-bottom: 1px solid var(--paper-line); border-radius: 0; color: #243b55; background: transparent; font-size: .94rem; line-height: 1.45; text-decoration: none; }
+.atlas-toc .agenda-jump-nav a:hover { color: #8d5a19; background: transparent; }
+.atlas-toc-details .district-contents { display: grid; gap: 0; margin: .55rem 0 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.atlas-aside { display: grid; gap: 14px; }
+.atlas-side-card {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(14px, 2vw, 19px);
+  color: var(--ink);
+  background: #fffdf7;
+  border: 1px solid var(--paper-line);
+  border-radius: 13px;
+  box-shadow: 0 8px 22px rgba(20, 37, 64, .06);
+}
+.atlas-side-card h2 { margin: 0 0 .75rem; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
+.atlas-side-card p { margin: .7rem 0 0; color: #4b5e72; font-size: .94rem; line-height: 1.55; }
+.atlas-related-list { margin: 0; padding: 0; list-style: none; }
+.atlas-related-list li + li { border-top: 1px solid var(--paper-line); }
+.atlas-related-list a, .atlas-all-links { display: block; padding: .62rem 0; color: #244b70; font-weight: 650; line-height: 1.4; text-decoration: none; }
+.atlas-related-list a:hover, .atlas-all-links:hover { color: #8d5a19; text-decoration: underline; text-underline-offset: .15em; }
+.atlas-all-links { margin-top: .35rem; border-top: 1px solid var(--paper-line); }
+.atlas-map-link { display: block; overflow: hidden; border: 1px solid var(--paper-line); border-radius: 9px; background: #f6f2e8; }
+.atlas-map-preview { display: block; width: 100%; max-height: 250px; object-fit: contain; }
+.atlas-side-card .district-facts { margin: 0; color: var(--ink); background: #f3eee1; border-color: var(--paper-line); }
+.atlas-side-card .district-facts :is(h2, h3, p, li) { color: var(--ink); }
+.atlas-side-card .district-facts a { color: #295781; text-underline-offset: .15em; }
+.atlas-article .district-overview { display: block; }
+.atlas-article :is(.notion-figure, .ldr-gallery, .notion-table-wrap, .transport-planner, .grouped-content) { min-width: 0; max-width: 100%; }
+@media (max-width: 1000px) {
+  .atlas-reading-layout.has-toc { grid-template-columns: minmax(155px, 185px) minmax(0, 1fr); }
+  .atlas-reading-layout.has-toc .atlas-aside { grid-column: 2; grid-row: 2; position: static; }
+  .atlas-reading-layout:not(.has-toc).has-aside { grid-template-columns: minmax(0, 1fr) minmax(200px, 245px); }
+}
 .reading-surface h2, .reading-surface h3, .reading-surface p, .reading-surface li,
 .reading-surface figcaption { color: var(--ink); }
 .reading-surface p, .reading-surface blockquote, .reading-surface > ul,
@@ -1360,6 +1441,13 @@ header { overflow: visible; }
   .reading-surface { border-radius: 12px; }
   .reading-surface .notion-columns { grid-template-columns: minmax(0,1fr); }
   .reading-surface .notion-table-wrap { margin-block: 1rem; }
+  .atlas-reading-layout, .atlas-reading-layout.has-toc, .atlas-reading-layout.has-toc.has-aside, .atlas-reading-layout.has-toc:not(.has-aside), .atlas-reading-layout:not(.has-toc).has-aside, .atlas-reading-layout:not(.has-toc):not(.has-aside) { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .atlas-toc, .atlas-aside { position: static; max-height: none; margin-top: 0; }
+  .atlas-reading-layout.has-toc .atlas-aside { grid-column: auto; grid-row: auto; }
+  .atlas-toc { order: 0; padding: 14px 16px; border: 1px solid var(--paper-line); border-radius: 12px; background: #fffdf7; }
+  .atlas-article { order: 1; padding: clamp(18px, 5vw, 26px); }
+  .atlas-aside { order: 2; }
+  .atlas-map-preview { max-height: 230px; }
   .campaign-proposal-table { display:none; }
   .notion-content .campaign-proposal-list { display:block; list-style:none; padding:0; margin:1rem 0 2rem; }
   .campaign-proposal-list li { padding:.85rem 0; border-bottom:1px solid currentColor; line-height:1.55; }
@@ -2167,6 +2255,155 @@ function harmonizePageBanners() {
     heading.before(banner);
     banner.appendChild(heading);
   }
+}
+
+function atlasHeadingId(heading, usedIds) {
+  if (heading.id) return heading.id;
+  const slug = normalize(heading.textContent)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "") || "section";
+  const base = "atlas-" + slug;
+  let id = base;
+  let suffix = 2;
+  while (usedIds.has(id) || document.getElementById(id)) id = base + "-" + suffix++;
+  heading.id = id;
+  usedIds.add(id);
+  return id;
+}
+
+function addAtlasContents(article, toc) {
+  const existing = article.querySelector(":scope > .page-contents");
+  if (existing) {
+    const summary = existing.querySelector("summary");
+    if (summary) summary.textContent = "Dans cette rubrique";
+    existing.open = window.matchMedia("(min-width: 701px)").matches;
+    existing.classList.add("atlas-toc-details");
+    toc.appendChild(existing);
+    return true;
+  }
+
+  const districtContents = article.querySelector(":scope > .district-contents");
+  if (districtContents) {
+    const details = el("details", "atlas-toc-details");
+    details.open = window.matchMedia("(min-width: 701px)").matches;
+    details.appendChild(el("summary", "", "Dans cette fiche"));
+    districtContents.querySelector("h2")?.remove();
+    details.appendChild(districtContents);
+    toc.appendChild(details);
+    return true;
+  }
+
+  const excluded = ".district-facts,.district-contents,.metropolis-panel,.encyclopedia-card,.notion-link-card";
+  const headings = Array.from(article.querySelectorAll("h2"))
+    .filter(heading => !heading.closest(excluded))
+    .slice(0, 12);
+  if (headings.length < 2) return false;
+
+  const disclosure = el("details", "atlas-toc-details");
+  disclosure.open = window.matchMedia("(min-width: 701px)").matches;
+  disclosure.appendChild(el("summary", "", "Dans cette rubrique"));
+  const nav = el("nav", "atlas-toc-links");
+  nav.setAttribute("aria-label", "Dans cette rubrique");
+  const usedIds = new Set();
+  for (const heading of headings) {
+    const link = el("a", "", heading.textContent.trim());
+    link.href = "#" + atlasHeadingId(heading, usedIds);
+    nav.appendChild(link);
+  }
+  disclosure.appendChild(nav);
+  toc.appendChild(disclosure);
+  return true;
+}
+
+function addAtlasRelatedLinks(sidebar, page, article, isDetail) {
+  let candidates = page.subpages || [];
+  if (isDetail) {
+    const parent = getPage(parents.get(cleanId(page.id)));
+    candidates = (parent?.subpages || []).filter(child => cleanId(child.id) !== cleanId(page.id));
+  }
+  const entries = [];
+  const seen = new Set();
+  for (const child of candidates) {
+    const id = cleanId(child.id);
+    if (!id || seen.has(id)) continue;
+    const href = internalPageDestination(id) || ficheLink(child);
+    if (!href) continue;
+    seen.add(id);
+    entries.push({child, href});
+    if (entries.length === 4) break;
+  }
+  if (!entries.length) return;
+
+  const card = el("section", "atlas-side-card atlas-related-card");
+  const heading = el("h2", "", "À explorer");
+  heading.id = "atlas-related-title-" + cleanId(page.id);
+  card.setAttribute("aria-labelledby", heading.id);
+  card.appendChild(heading);
+  const list = el("ul", "atlas-related-list");
+  for (const {child, href} of entries) {
+    const item = el("li");
+    const link = el("a", "", child.title || "Fiche de l’atlas");
+    link.href = href;
+    item.appendChild(link);
+    list.appendChild(item);
+  }
+  card.appendChild(list);
+
+  const directory = article.querySelector(".encyclopedia-grid[id],.notion-link-grid[id]");
+  if (directory) {
+    const all = el("a", "atlas-all-links", "Voir toutes les fiches");
+    all.href = "#" + directory.id;
+    card.appendChild(all);
+  }
+  sidebar.appendChild(card);
+}
+
+function createAtlasReadingLayout(page, article, sectionId = "", isDetail = false) {
+  article.classList.add("atlas-article");
+  const layout = el("div", "atlas-reading-layout");
+  const toc = el("aside", "atlas-toc");
+  toc.setAttribute("aria-label", "Navigation dans le contenu");
+  const hasToc = addAtlasContents(article, toc);
+  if (hasToc) layout.appendChild(toc);
+
+  const sidebar = el("aside", "atlas-aside");
+  sidebar.setAttribute("aria-label", "Repères et contenus associés");
+
+  const facts = article.querySelector(":scope .district-overview > .district-facts");
+  if (facts) {
+    facts.classList.add("atlas-side-card");
+    sidebar.appendChild(facts);
+  }
+
+  if (sectionId === "geographie") {
+    const mapImage = article.querySelector(".metropolis-map > img");
+    if (mapImage) {
+      const card = el("section", "atlas-side-card atlas-map-card");
+      card.appendChild(el("h2", "", "Carte des territoires"));
+      const link = el("a", "atlas-map-link");
+      link.href = "#geographie-circonscriptions";
+      link.setAttribute("aria-label", "Ouvrir les cartes interactives des territoires");
+      const preview = mapImage.cloneNode(true);
+      preview.removeAttribute("id");
+      preview.removeAttribute("role");
+      preview.removeAttribute("tabindex");
+      preview.removeAttribute("aria-label");
+      preview.alt = "";
+      preview.className = "atlas-map-preview";
+      preview.loading = "lazy";
+      link.appendChild(preview);
+      card.append(link, el("p", "", "Carte interactive de la métropole et de ses circonscriptions."));
+      sidebar.appendChild(card);
+    }
+  }
+
+  addAtlasRelatedLinks(sidebar, page, article, isDetail);
+  const hasAside = sidebar.childElementCount > 0;
+  if (hasAside) layout.appendChild(sidebar);
+  layout.classList.toggle("has-toc", hasToc);
+  layout.classList.toggle("has-aside", hasAside);
+  layout.insertBefore(article, sidebar.parentElement === layout ? sidebar : null);
+  return layout;
 }
 
 /* ========================================
@@ -3785,7 +4022,7 @@ function renderSection(id, sectionId) {
   if (sectionId === "geographie") addGeographyGuides(article);
   if (sectionId === "histoire") addHistoryContents(article);
 
-  container.appendChild(article);
+  container.appendChild(createAtlasReadingLayout(page, article, sectionId));
 }
 
 function findSection(id) {
@@ -3994,7 +4231,7 @@ function renderDetail(page) {
   addLineConnections(page,article);
   addSubpages(page, article);
 
-  box.appendChild(article);
+  box.appendChild(createAtlasReadingLayout(page, article, section, true));
 }
 
 /* ========================================
@@ -4007,7 +4244,7 @@ function navigate() {
   if(hash==='agenda/palmares-competitions') hash='palmares-competitions';
   const legacySocietySections = { institutions: "societe-institutions", economie: "societe-economie", urbanisme: "societe-projets" };
   if (Object.hasOwn(legacySocietySections, hash)) hash = legacySocietySections[hash];
-  let active='accueil';
+  let active=document.querySelector(".page.active")?.id || "accueil";
   const anchorSections=['agenda-a-venir','agenda-calendrier','agenda-traditions','palmares-competitions'];
   const geographyAnchors = ['geographie-circonscriptions', 'geographie-territoires', ...GEOGRAPHY_GUIDES.map(([anchor]) => anchor)];
   if(hash.startsWith('agenda/fete/')) {
@@ -4024,7 +4261,8 @@ function navigate() {
     active='agenda';
   } else {
     const target=document.getElementById(hash);
-    if(target?.classList.contains('page'))active=hash;
+    if(target?.classList.contains('page')) active=hash;
+    else if(target?.closest('.page')) active=target.closest('.page').id;
   }
   if(hash==='agenda'){
     const detail=document.getElementById('agenda-fete-detail');
@@ -4035,7 +4273,14 @@ function navigate() {
     window.requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView({block:'start'}));
   } else if(hash.startsWith('agenda/fete/')){
     window.requestAnimationFrame(()=>document.getElementById('agenda-fete-detail')?.scrollIntoView({block:'start'}));
-  } else window.scrollTo(0,0);
+  } else {
+    const target = document.getElementById(hash);
+    if (target && !target.classList.contains("page")) {
+      window.requestAnimationFrame(() => target.scrollIntoView({block: "start"}));
+    } else {
+      window.scrollTo(0,0);
+    }
+  }
 }
 
 window.addEventListener(
