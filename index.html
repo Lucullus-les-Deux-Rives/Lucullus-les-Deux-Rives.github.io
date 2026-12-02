@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 48493)
-Total output lines: 5402
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -1342,7 +1339,2840 @@ header { overflow: visible; }
 .atlas-article h2 { scroll-margin-top: 7rem; font-size: clamp(1.55rem, 1.35rem + .55vw, 2rem); line-height: 1.2; }
 .atlas-article h3 { font-size: clamp(1.2rem, 1.08rem + .3vw, 1.4rem); line-height: 1.3; }
 .atlas-toc, .atlas-aside { min-width: 0; margin-top: clamp(18px, 3vw, 32px); }
-.atlas-toc { position: sticky; top: 7.25rem; max-height: calc(100vh - 8rem); overflow: auto; padding:…28493 tokens truncated…ortcut);
+.atlas-toc { position: sticky; top: 7.25rem; max-height: calc(100vh - 8rem); overflow: auto; padding: 14px; border: 1px solid var(--paper-line); border-radius: 12px; background: #fffdf7; }
+.atlas-toc-title { margin: 0 0 .65rem; color: #415771; font-size: .82rem; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
+.atlas-toc-links { display: grid; gap: 0; }
+.atlas-toc-links a, .atlas-toc .district-contents button {
+  display: block;
+  width: 100%;
+  padding: .62rem .2rem .62rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--paper-line);
+  color: #243b55;
+  background: transparent;
+  font: inherit;
+  font-size: .94rem;
+  line-height: 1.45;
+  text-align: left;
+  text-decoration: none;
+}
+.atlas-toc-links a:hover, .atlas-toc .district-contents button:hover { color: #8d5a19; }
+.atlas-toc-details { margin: 0; }
+.atlas-toc-details > summary { cursor: pointer; color: #415771; font-size: .82rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.atlas-toc .page-contents { margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.atlas-toc .agenda-jump-nav { display: grid; gap: 0; margin: .55rem 0 0; }
+.atlas-toc .agenda-jump-nav a { display: block; padding: .62rem .2rem .62rem 0; border: 0; border-bottom: 1px solid var(--paper-line); border-radius: 0; color: #243b55; background: transparent; font-size: .94rem; line-height: 1.45; text-decoration: none; }
+.atlas-toc .agenda-jump-nav a:hover { color: #8d5a19; background: transparent; }
+.atlas-toc-details .district-contents { display: grid; gap: 0; margin: .55rem 0 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.atlas-aside { display: grid; gap: 14px; }
+.atlas-side-card {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(14px, 2vw, 19px);
+  color: var(--ink);
+  background: #fffdf7;
+  border: 1px solid var(--paper-line);
+  border-radius: 13px;
+  box-shadow: 0 8px 22px rgba(20, 37, 64, .06);
+}
+.atlas-side-card h2 { margin: 0 0 .75rem; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
+.atlas-side-card p { margin: .7rem 0 0; color: #4b5e72; font-size: .94rem; line-height: 1.55; }
+.atlas-related-list { margin: 0; padding: 0; list-style: none; }
+.atlas-related-list li + li { border-top: 1px solid var(--paper-line); }
+.atlas-related-list a, .atlas-all-links { display: block; padding: .62rem 0; color: #244b70; font-weight: 650; line-height: 1.4; text-decoration: none; }
+.atlas-related-list a:hover, .atlas-all-links:hover { color: #8d5a19; text-decoration: underline; text-underline-offset: .15em; }
+.atlas-all-links { margin-top: .35rem; border-top: 1px solid var(--paper-line); }
+.atlas-map-link { display: block; overflow: hidden; border: 1px solid var(--paper-line); border-radius: 9px; background: #f6f2e8; }
+.atlas-map-preview { display: block; width: 100%; max-height: 250px; object-fit: contain; }
+.atlas-side-card .district-facts { margin: 0; color: var(--ink); background: #f3eee1; border-color: var(--paper-line); }
+.atlas-side-card .district-facts :is(h2, h3, p, li) { color: var(--ink); }
+.atlas-side-card .district-facts a { color: #295781; text-underline-offset: .15em; }
+.atlas-article .district-overview { display: block; }
+.atlas-article :is(.notion-figure, .ldr-gallery, .notion-table-wrap, .transport-planner, .grouped-content) { min-width: 0; max-width: 100%; }
+@media (max-width: 1000px) {
+  .atlas-reading-layout.has-toc { grid-template-columns: minmax(155px, 185px) minmax(0, 1fr); }
+  .atlas-reading-layout.has-toc .atlas-aside { grid-column: 2; grid-row: 2; position: static; }
+  .atlas-reading-layout:not(.has-toc).has-aside { grid-template-columns: minmax(0, 1fr) minmax(200px, 245px); }
+}
+.reading-surface h2, .reading-surface h3, .reading-surface p, .reading-surface li,
+.reading-surface figcaption { color: var(--ink); }
+.reading-surface p, .reading-surface blockquote, .reading-surface > ul,
+.reading-surface > ol, .reading-surface section > ul, .reading-surface section > ol {
+  max-inline-size: 70ch;
+}
+.reading-surface :where(p,li) { font-size: clamp(1.0625rem, 1rem + .25vw, 1.125rem); line-height: 1.8; }
+.reading-surface a { color: #295781; text-underline-offset: .15em; }
+.reading-surface blockquote, .reading-surface .notion-note, .reading-surface .district-facts,
+.reading-surface .directory-filter, .reading-surface .page-contents {
+  color: var(--ink);
+  background: #f3eee1;
+  border-color: var(--paper-line);
+}
+.reading-surface .district-contents { padding: .8rem 0; background: transparent; border: 0; border-top: 1px solid var(--paper-line); border-radius: 0; }
+.reading-surface .district-contents button { color: #295781; }
+.reading-surface .district-overview > div > p:first-child { font-size: 1.13rem; }
+.reading-surface .notion-table-wrap { background: #fffdf7; border-color: var(--paper-line); }
+.reading-surface .notion-table th { color: var(--ink); background: #f0ebdd; }
+.reading-surface .notion-table td { color: var(--ink); }
+.reading-surface .notion-table tr:nth-child(even) td { background: #f8f3e7; }
+.reading-surface .notion-table tr:hover td { background: #efe9da; }
+.reading-surface .notion-table td a {
+  display:inline;
+  padding: .1em 0;
+  background: transparent;
+  color: #295781 !important;
+  text-decoration: underline !important;
+  border-radius: 0;
+}
+.reading-surface .notion-table td a:hover { background: transparent; transform: none; }
+.reading-surface .page-contents .agenda-jump-nav a {
+  color: #295781;
+  background: transparent;
+  border: 0;
+  padding: .35rem .65rem .35rem 0;
+}
+.reading-surface .encyclopedia-card, .reading-surface .notion-link-card { color: var(--ink); }
+.reading-surface .encyclopedia-card small { color: #415771; }
+.reading-surface [id^="elections-"], #elections-programmes { scroll-margin-top: 8rem; }
+.campaign-proposal-list { display:none; }
+.campaign-proposal-search { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; }
+.campaign-proposal-search input { font:inherit; width:min(100%, 22rem); padding:.45rem .6rem; }
+@media (max-width: 700px) {
+  .reading-surface { border-radius: 12px; }
+  .reading-surface .notion-columns { grid-template-columns: minmax(0,1fr); }
+  .reading-surface .notion-table-wrap { margin-block: 1rem; }
+  .atlas-reading-layout, .atlas-reading-layout.has-toc, .atlas-reading-layout.has-toc.has-aside, .atlas-reading-layout.has-toc:not(.has-aside), .atlas-reading-layout:not(.has-toc).has-aside, .atlas-reading-layout:not(.has-toc):not(.has-aside) { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .atlas-toc, .atlas-aside { position: static; max-height: none; margin-top: 0; }
+  .atlas-reading-layout.has-toc .atlas-aside { grid-column: auto; grid-row: auto; }
+  .atlas-toc { order: 0; padding: 14px 16px; border: 1px solid var(--paper-line); border-radius: 12px; background: #fffdf7; }
+  .atlas-article { order: 1; padding: clamp(18px, 5vw, 26px); }
+  .atlas-aside { order: 2; }
+  .atlas-map-preview { max-height: 230px; }
+  .campaign-proposal-table { display:none; }
+  .notion-content .campaign-proposal-list { display:block; list-style:none; padding:0; margin:1rem 0 2rem; }
+  .campaign-proposal-list li { padding:.85rem 0; border-bottom:1px solid currentColor; line-height:1.55; }
+  .campaign-proposal-list li[hidden] { display:none; }
+  .campaign-proposal-list strong, .campaign-proposal-list small { display:block; }
+  .campaign-proposal-list .proposal-candidate { margin-top:.3rem; }
+}
+
+/* Les outils restent lisibles sur leur propre fond. */
+.reading-surface :is(.metropolis-controls, .ldr-gallery-photo) {
+  color:var(--ink);
+  background:var(--paper-muted);
+  border-color:var(--paper-line);
+}
+.reading-surface .notion-code { color:#e9f1fc; }
+.reading-surface .notion-code a { color:#b9dfff; }
+.reading-surface .transport-planner { color:#e9f1fc; }
+.reading-surface .transport-planner .transport-planner-title { color:#fff; }
+.reading-surface :is(.notion-table-wrap,.notion-columns,.directory-filter,.grouped-content) { min-width:0; }
+.reading-surface .notion-content p, .reading-surface .grouped-content > p { text-align:start; }
+.reading-surface .directory-filter :is(input, select), .campaign-proposal-search input {
+  color:var(--ink);
+  background:#fffdf7;
+  border:1px solid #a79881;
+  border-radius:6px;
+  min-height:2.75rem;
+  box-sizing:border-box;
+}
+.reading-surface .ldr-network-grid a { background:#fffdf7; border-color:var(--paper-line); }
+.reading-surface .ldr-network-grid a:hover { background:var(--paper-muted); }
+.reading-surface :is(a,button,input,select,summary):focus-visible {
+  outline:2px solid #285781;
+  outline-offset:3px;
+}
+#accueil .card {
+  color:var(--ink);
+  background:var(--paper);
+  border-color:var(--paper-line);
+  box-shadow:none;
+}
+#accueil .card h3 { color:var(--ink); }
+#accueil .card p { color:#415771; }
+#accueil .card:hover { background:var(--paper-muted); }
+#agenda :is(.agenda-upcoming-section,.agenda-calendar-section,.agenda-event-detail) {
+  background:var(--paper);
+  color:var(--ink);
+  border-color:var(--paper-line);
+  box-shadow:none;
+}
+#agenda :is(.agenda-event-card,.traditions-item,.agenda-month-events a,.palmares-table-scroll,.agenda-day:not([data-event="true"]):not([data-selected="true"])) {
+  border-color:var(--paper-line);
+  background:#fffdf7;
+}
+#agenda :is(.palmares-table th,.agenda-event-date) { background:var(--paper-muted); }
+#agenda .agenda-event-detail p { color:var(--ink); max-inline-size:70ch; line-height:1.75; }
+#agenda .agenda-upcoming-grid, #agenda .traditions-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 220px),1fr)); }
+</style>
+</head>
+
+<body class="portail-actif">
+
+<!-- ========================================
+     ÉCRAN D'ENTRÉE
+======================================== -->
+
+<div id="portail-ldr" role="dialog" aria-modal="true"
+     aria-label="Entrée dans Lucullus-les-Deux-Rives">
+
+  <div class="portail-contenu">
+
+    <div class="portail-embleme" id="portail-embleme">
+      <img
+        class="portail-logo"
+        src="/images/logo-lucullus.png"
+        alt="Blason de Lucullus-les-Deux-Rives"
+        onerror="this.style.display='none';this.parentElement.classList.add('sans-logo')"
+      >
+      <span class="portail-logo-secours" aria-hidden="true">🛡️</span>
+    </div>
+
+    <div class="portail-surtitre">
+      Principauté populaire indépendante
+    </div>
+
+    <h1 class="portail-titre">
+      LUCULLUS-LES-DEUX-RIVES
+    </h1>
+
+    <p class="portail-devise">
+      Une principauté, mille histoires, deux rives.
+    </p>
+
+    <button
+      class="portail-bouton"
+      type="button"
+      id="entrer-ldr"
+      autofocus
+    >
+      ENTRER DANS LA PRINCIPAUTÉ
+      <span aria-hidden="true">→</span>
+    </button>
+
+    <div class="portail-bas">
+      LDR.WORLD · PORTAIL OFFICIEL
+    </div>
+
+  </div>
+</div>
+
+<!-- ========================================
+     HEADER DU SITE
+======================================== -->
+
+<header>
+  <div class="container header-inner">
+
+    <a class="brand" href="#accueil">
+      LDR<span>.world</span>
+    </a>
+
+    <nav class="ldr-nav" aria-label="Navigation principale">
+      <a class="nav-home" href="#accueil">Accueil</a>
+
+      <details class="nav-menu">
+        <summary>Découvrir</summary>
+        <div class="nav-submenu">
+          <a href="#fiche/4229b1f3b04a81c5b0d8fc41f7340733">🧭 Vue d'ensemble</a>
+          <a href="#geographie">🗺️ Territoires & géographie</a>
+          <a href="#geographie-lieux">📍 Lieux remarquables</a>
+          <a href="#geographie-paysages">🌳 Nature & paysages</a>
+        </div>
+      </details>
+
+      <details class="nav-menu">
+        <summary>Histoire</summary>
+        <div class="nav-submenu">
+          <a href="#histoire">📜 Histoire générale & locale</a>
+          <a href="#fiche/4229b1f3b04a81eabd9bf07346cbaffc">🏰 Lieux historiques</a>
+          <a href="#histoire-chronologie">⏳ Chronologie</a>
+          <a href="#histoire-personnages">👥 Personnages historiques</a>
+          <a href="#fiche/4229b1f3b04a817cb348ea4a14c6b465">🎭 Culture & traditions</a>
+        </div>
+      </details>
+
+      <details class="nav-menu">
+        <summary>Société</summary>
+        <div class="nav-submenu">
+          <a href="#societe">🏛️ Vue d’ensemble</a>
+          <a href="#societe-institutions">⚖️ Institutions & politique</a>
+          <a href="#societe-economie">💼 Économie & entreprises</a>
+          <a href="#societe-projets">🏗️ Urbanisme & projets</a>
+          <a href="#societe-vie-quotidienne">🏡 Vie quotidienne</a>
+        </div>
+      </details>
+
+      <details class="nav-menu">
+        <summary>Transports</summary>
+        <div class="nav-submenu">
+          <a href="#transports-trajets">En Route ! · Calculer un trajet</a>
+          <a href="#transports">🚉 Vue d'ensemble & plans</a>
+          <a href="#transports-trm">🚇 TRM : Métro & VAL</a>
+          <a href="#transports-sncl">🚆 SNCL : TBL & trains</a>
+          <a href="#transports-autres">🚠 Autres mobilités</a>
+        </div>
+      </details>
+
+      <details class="nav-menu">
+        <summary>Personnages</summary>
+        <div class="nav-submenu">
+          <a href="#personnages">👥 Répertoire des personnages</a>
+          <a href="#histoire-personnages">📜 Figures historiques</a>
+        </div>
+      </details>
+
+      <a class="nav-home" href="#agenda">📅 Agenda, fêtes & palmarès</a>
+
+      <button class="nav-search-button" id="open-site-search" type="button" aria-expanded="false" aria-controls="site-search-panel" aria-label="Rechercher">⌕ <span>Rechercher</span></button>
+      <a class="nav-featured" href="#elections" title="Événement à la une — Élections parlementaires 2027">🗳️ Élections 2027</a>
+    </nav>
+
+  </div>
+
+  <div class="site-search-panel" id="site-search-panel" hidden>
+    <div class="container site-search-inner">
+      <div class="site-search-heading">
+        <label for="site-search-input">Rechercher dans toute l'encyclopédie</label>
+        <button type="button" id="close-site-search" aria-label="Fermer la recherche">✕</button>
+      </div>
+      <input id="site-search-input" type="search" autocomplete="off" placeholder="Ville, quartier, lieu, personnage, histoire…" aria-label="Recherche globale">
+      <div class="site-search-filters" role="group" aria-label="Filtrer les résultats">
+        <button type="button" data-search-section="tout" class="active">Tout</button>
+        <button type="button" data-search-section="geographie">Géographie</button>
+        <button type="button" data-search-section="histoire">Histoire</button>
+        <button type="button" data-search-section="transports">Transports</button>
+        <button type="button" data-search-section="institutions">Société</button>
+        <button type="button" data-search-section="personnages">Personnages</button>
+        <button type="button" data-search-section="elections">Événements</button>
+      </div>
+      <div id="site-search-results" class="site-search-results" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ========================================
+     ACCUEIL
+======================================== -->
+
+<div class="page active" id="accueil">
+  <div class="container">
+
+    <div class="hero" id="hero-accueil">
+
+      <div class="eyebrow">
+        Principauté populaire indépendante
+      </div>
+
+      <h1>
+        Bienvenue à<br>
+        Lucullus-les-Deux-Rives
+      </h1>
+
+      <p>
+        Une principauté, mille histoires, deux rives.
+        Découvrez les territoires, les habitants
+        et les institutions de notre métropole.
+      </p>
+
+      <a class="button" href="#geographie">
+        Découvrir la Principauté →
+      </a>
+
+    </div>
+
+    <nav class="agenda-jump-nav" aria-label="Accès rapides">
+      <a href="#geographie">Carte des territoires</a>
+      <a href="#histoire-personnages">Personnages historiques</a>
+      <a href="#transports">Plans et lignes</a>
+      <a href="#agenda-calendrier">Calendrier</a>
+      <a href="#palmares-competitions">Palmarès 2026</a>
+      <a href="#elections-programmes">Programmes électoraux</a>
+    </nav>
+
+    <!-- ÉLECTIONS -->
+
+    <section>
+      <div class="panel">
+
+        <div class="eyebrow">
+          Parlement communal
+        </div>
+
+        <h2>🗳️ Cap sur les élections 2027</h2>
+
+        <p>
+          34 circonscriptions · 34 Délégués des Rives
+        </p>
+
+        <div class="clock">
+
+          <div class="clock-card">
+            <div class="number" id="days">--</div>
+            <div class="unit">JOURS</div>
+          </div>
+
+          <div class="clock-card">
+            <div class="number" id="hours">--</div>
+            <div class="unit">HEURES</div>
+          </div>
+
+          <div class="clock-card">
+            <div class="number" id="minutes">--</div>
+            <div class="unit">MINUTES</div>
+          </div>
+
+          <div class="clock-card">
+            <div class="number" id="seconds">--</div>
+            <div class="unit">SECONDES</div>
+          </div>
+
+        </div>
+
+        <div class="dates">
+
+          <p>
+            📅 <strong>Premier tour :</strong>
+            7 février 2027
+          </p>
+
+          <p>
+            🗳️ <strong>Second tour :</strong>
+            14 février 2027
+          </p>
+
+          <p id="countdown-status">
+            Temps restant avant le premier tour.
+          </p>
+
+          <p>
+            Les habitants des 34 circonscriptions
+            éliront chacun un Délégué des Rives.
+            La campagne est en cours et aucun résultat
+            n'est encore proclamé.
+          </p>
+
+        </div>
+
+        <a class="button" href="#elections">
+          Découvrir les élections →
+        </a>
+
+      </div>
+    </section>
+
+    <!-- RUBRIQUES -->
+
+    <section>
+
+      <div class="eyebrow">
+        LDR.world · Découvrir
+      </div>
+
+      <h2>🧭 Explorer la Principauté</h2>
+
+      <p>
+        Parcourez les rubriques de notre territoire.
+      </p>
+
+      <div class="grid">
+
+        <a class="card" href="#geographie">
+          <div class="emoji">🗺️</div>
+          <h3>Géographie</h3>
+          <p>Les territoires de la métropole.</p>
+        </a>
+
+        <a class="card" href="#histoire">
+          <div class="emoji">📜</div>
+          <h3>Histoire</h3>
+          <p>Les siècles d'histoire de Lucullus.</p>
+        </a>
+
+        <a class="card" href="#transports">
+          <div class="emoji">🚇</div>
+          <h3>Transports</h3>
+          <p>TRM (métro & VAL), SNCL (TBL & trains).</p>
+        </a>
+
+        <a class="card" href="#societe-institutions">
+          <div class="emoji">🏛️</div>
+          <h3>Institutions</h3>
+          <p>La vie politique et communale.</p>
+        </a>
+
+        <a class="card" href="#personnages">
+          <div class="emoji">👥</div>
+          <h3>Personnages</h3>
+          <p>Souverains, habitants et figures historiques.</p>
+        </a>
+
+        <a class="card" href="#agenda">
+          <div class="emoji">📅</div>
+          <h3>Agenda</h3>
+          <p>Fêtes, commémorations et événements.</p>
+        </a>
+
+        <a class="card" href="#elections">
+          <div class="emoji">🗳️</div>
+          <h3>Élections</h3>
+          <p>Le scrutin parlementaire de 2027.</p>
+        </a>
+
+        <a class="card" href="#societe-economie">
+          <div class="emoji">💼</div>
+          <h3>Économie</h3>
+          <p>Entreprises et activités.</p>
+        </a>
+
+        <a class="card" href="#societe-projets">
+          <div class="emoji">🏗️</div>
+          <h3>Urbanisme</h3>
+          <p>Les grands projets de demain.</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- RECHERCHE -->
+
+    <section id="recherche">
+
+      <h2>🔎 Rechercher dans l'encyclopédie</h2>
+
+      <p>
+        Retrouvez une ville, une station,
+        un personnage ou une chronique.
+      </p>
+
+      <input
+        id="search-input"
+        class="encyclopedia-search"
+        type="search"
+        placeholder="Ex. La Linea, TRM, Baboush…"
+        aria-label="Rechercher une fiche"
+      >
+
+      <div id="search-results"></div>
+
+    </section>
+
+  </div>
+</div>
+
+<!-- ========================================
+     GÉOGRAPHIE
+======================================== -->
+
+<div class="page" id="geographie">
+  <div class="container">
+
+    <div class="page-title">
+      <div class="eyebrow">Le territoire</div>
+      <h1>🗺️ Géographie</h1>
+
+      <p>
+        Découvrez les secteurs, les quartiers,
+        les villages et les différentes régions
+        de Lucullus-les-Deux-Rives.
+      </p>
+    </div>
+
+    <div class="status">
+      Chargement des territoires…
+    </div>
+
+  </div>
+</div>
+
+<!-- ========================================
+     HISTOIRE
+======================================== -->
+
+<div class="page" id="histoire">
+  <div class="container">
+
+    <div class="page-title">
+      <div class="eyebrow">
+        Mémoire de la Principauté
+      </div>
+      <h1>📜 Histoire et culture</h1>
+    </div>
+
+    <div class="status">
+      Chargement des chroniques…
+    </div>
+
+  </div>
+</div>
+
+<!-- ========================================
+     TRANSPORTS
+======================================== -->
+
+<div class="page" id="transports">
+  <div class="container">
+
+    <div class="page-title">
+      <h1>🚇 Transports</h1>
+
+      <p>
+        Métro TRM, TBL, stations, correspondances
+        et réseau ferroviaire SNCL.
+      </p>
+    </div>
+
+    <div class="status">
+      Chargement du réseau…
+    </div>
+
+  </div>
+</div>
+
+<!-- ========================================
+     AUTRES RUBRIQUES
+======================================== -->
+
+<div class="page" id="societe">
+  <div class="container">
+    <div class="page-title">
+      <h1>🏛️ Société</h1>
+      <p>Institutions, économie, vie quotidienne et projets de la Principauté.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="institutions">
+  <div class="container">
+    <div class="page-title">
+      <h1>🏛️ Institutions</h1>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="elections">
+  <div class="container">
+    <div class="page-title">
+      <div class="eyebrow">Parlement communal</div>
+      <h1>🗳️ Élections 2027</h1>
+
+      <p>
+        Premier tour le 7 février,
+        second tour le 14 février 2027.
+      </p>
+
+      <p>
+        Aucun résultat officiel n'est encore proclamé.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="personnages">
+  <div class="container">
+    <div class="page-title">
+      <h1>👥 Personnalités et habitants</h1>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="economie">
+  <div class="container">
+    <div class="page-title">
+      <h1>💼 Économie</h1>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="urbanisme">
+  <div class="container">
+    <div class="page-title">
+      <h1>🏗️ Projets et urbanisme</h1>
+    </div>
+  </div>
+</div>
+
+<!-- ========================================
+     AGENDA & ÉVÉNEMENTS — LDR 2026–2027
+======================================== -->
+
+<div class="page" id="agenda">
+  <div class="container agenda-container">
+    <div class="editorial-banner">
+      <div class="page-title">
+        <div class="eyebrow">La vie de la Principauté</div>
+        <h1>📅 Agenda & événements</h1>
+        <p>Fêtes locales, commémorations, grands rendez-vous et traditions des Deux Rives.</p>
+      </div>
+    </div>
+
+    <nav class="agenda-jump-nav" aria-label="Rubriques de l’agenda">
+      <a href="#agenda-a-venir">Événements à venir</a>
+      <a href="#agenda-calendrier">Calendrier de la Principauté</a>
+      <a href="#agenda-traditions">Fêtes & traditions</a>
+      <a href="#palmares-competitions">Palmarès</a>
+    </nav>
+    <section class="agenda-event-detail" id="agenda-fete-detail" hidden aria-live="polite"></section>
+
+    <section class="agenda-upcoming-section" id="agenda-a-venir" aria-labelledby="agenda-upcoming-title">
+      <div class="agenda-section-top">
+        <div><h2 id="agenda-upcoming-title">Événements à venir</h2><p>Les prochains rendez-vous du calendrier officiel.</p></div>
+        <a class="agenda-notion-link" href="#agenda-calendrier">Voir le calendrier</a>
+      </div>
+      <div class="agenda-upcoming-grid" id="agenda-upcoming-list"></div>
+    </section>
+
+    <section class="agenda-calendar-section" id="agenda-calendrier" aria-labelledby="agenda-calendar-title">
+      <div class="agenda-section-top">
+        <div><h2 id="agenda-calendar-title">Calendrier de la Principauté</h2><p>Parcourez les mois et sélectionnez un jour pour retrouver ses événements.</p></div>
+        <div class="agenda-calendar-controls">
+          <button type="button" id="agenda-prev" aria-label="Mois précédent">‹</button>
+          <strong id="agenda-month-label" aria-live="polite"></strong>
+          <button type="button" id="agenda-next" aria-label="Mois suivant">›</button>
+        </div>
+      </div>
+      <div class="agenda-calendar-grid" id="agenda-calendar-grid" role="grid" aria-label="Calendrier mensuel"></div>
+      <h3 id="agenda-month-events-heading">Événements du mois</h3>
+      <div id="agenda-month-events" class="agenda-month-events"></div>
+    </section>
+
+
+    <section class="agenda-calendar-section" id="agenda-traditions" aria-labelledby="traditions-title">
+      <div class="agenda-section-top"><div><h2 id="traditions-title">🎉 Fêtes & traditions de la Principauté</h2>
+      <p>Répertoire des célébrations officielles : leur date, leur lieu et leur rattachement territorial. Ouvrez une fête pour consulter sa fiche sur LDR.world.</p></div></div>
+      <div class="traditions-directory" id="agenda-traditions-list"></div>
+      <p class="palmares-note">Les notices détaillées sont complétées progressivement à partir de l'encyclopédie Notion. Aucun événement supplémentaire n'est inventé.</p>
+    </section>
+
+    <section class="agenda-calendar-section" aria-labelledby="palmares-title" id="palmares-competitions">
+      <div class="agenda-section-top">
+        <div>
+          <h2 id="palmares-title">🏆 Palmarès des compétitions — Archives 2026</h2>
+          <p>Les six résultats confirmés des compétitions de 2026.</p>
+        </div>
+      </div>
+      <div class="palmares-table-scroll">
+        <table class="palmares-table">
+          <thead><tr><th>Compétition</th><th>Édition 2026</th><th>Vainqueur</th><th>Distinction</th></tr></thead>
+          <tbody>
+            <tr><td><a href="#fiche/4239b1f3b04a812f9418df87190c2a36">Olympiades des Deux Rives</a></td><td>100e, exclusivement sportive</td><td>Centre-Ville</td><td>Grand Écu des Deux Rives</td></tr>
+            <tr><td><a href="#fiche/4239b1f3b04a8106a294df02d8321033">Guerre des Marmites</a></td><td>27 février 2026</td><td>Le chef du Ptit Emile</td><td>Louche d’Or du meilleur plat pour « Le ptit qui trempe »</td></tr>
+            <tr><td><a href="#fiche/4239b1f3b04a81f6a1a0ff4e8e96468c">Course des Chaises</a></td><td>20 juin 2026</td><td>Renaud Taboureh</td><td>Une chaise brevetée Lucuchaise</td></tr>
+            <tr><td><a href="#fiche/4239b1f3b04a817b9761f1f44e259d0b">Guerre du Cochonnet</a></td><td>26 juin 2026</td><td>L’équipe de Marcel Pagnol</td><td>Nanomètre d’Or, conservé par le quartier jusqu’à l’édition suivante</td></tr>
+            <tr><td><a href="#fiche/4239b1f3b04a81989791cf9816b21eda">Grand Défi de la Butte</a></td><td>24 juillet 2026</td><td>Maurice Rognon</td><td>Jambon d’Or</td></tr>
+            <tr><td><a href="#fiche/4239b1f3b04a810ab164dbcc13f270c9">Grand Défilé des Travailleurs — Concours des fanfares</a></td><td>20 novembre 2026</td><td>La fanfare de Stakhanov</td><td>Marteau d’Honneur et droit de conduire le défilé suivant</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="palmares-note">En 2027, les Olympiades introduisent pour la première fois les épreuves intellectuelles.</p>
+    </section>
+
+    <p class="agenda-footer-note">Le calendrier rassemble les 38 fêtes annuelles de 2026 et de 2027, ainsi que les deux tours des élections parlementaires de 2027. Chaque occurrence ouvre une fiche interne sur LDR.world. Les années ultérieures nécessitent une actualisation de cette page.</p>
+  </div>
+</div>
+
+<!-- ========================================
+     FICHE DÉTAILLÉE
+======================================== -->
+
+<div class="page" id="fiche">
+  <div class="container" id="fiche-contenu"></div>
+</div>
+
+</main>
+<dialog id="ldr-map-modal" aria-label="Carte générale de LDR en plein écran">
+  <div class="ldr-map-toolbar">
+    <button type="button" id="ldr-map-minus" aria-label="Dézoomer">−</button>
+    <button type="button" id="ldr-map-plus" aria-label="Zoomer">+</button>
+    <button type="button" id="ldr-map-reset" aria-label="Réinitialiser le zoom">⟲</button>
+    <button type="button" id="ldr-map-close" aria-label="Fermer la carte">✕</button>
+  </div>
+  <div class="ldr-map-viewport" id="ldr-map-viewport"><img id="ldr-map-image" alt="Carte générale de Lucullus-les-Deux-Rives et de sa métropole" draggable="false"></div>
+  <p class="ldr-map-hint">Molette ou boutons pour zoomer · Glisser pour déplacer · Échap pour fermer</p>
+</dialog>
+
+
+<footer>
+  <div class="container">
+    © LDR.world — Lucullus-les-Deux-Rives ·
+    Portail de la Principauté populaire indépendante
+  </div>
+</footer>
+
+<script>
+
+/* ========================================
+   CONFIGURATION NOTION
+======================================== */
+
+const ROOT_ID =
+  "41b9b1f3-b04a-8103-b749-f86b0c758a2a";
+
+const SECTION_IDS = {
+  geographie: "41b9b1f3-b04a-81c1-a142-d7cebf788f93",
+  societe: "4229b1f3-b04a-813e-aba6-f419f6107f32",
+  histoire: "41b9b1f3-b04a-8122-ae28-e2911a35313e",
+  transports: "41b9b1f3-b04a-814f-8ff3-f8027f008eba",
+  institutions: "41b9b1f3-b04a-81ea-b256-db6bb20a15c8",
+  elections: "41b9b1f3-b04a-8148-b43d-d25dbeb7e6b0",
+  personnages: "41b9b1f3-b04a-8124-8471-d4dfd68246d5",
+  economie: "41b9b1f3-b04a-81be-b763-f7c784618382",
+  urbanisme: "41b9b1f3-b04a-8193-9f78-ec1b66abd127"
+};
+
+const pages = new Map();
+const parents = new Map();
+
+let catalogue = {};
+
+/* ========================================
+   OUTILS
+======================================== */
+
+function el(tag, className, text) {
+  const element = document.createElement(tag);
+
+  if (className) {
+    element.className = className;
+  }
+
+  if (text !== undefined) {
+    element.textContent = text;
+  }
+
+  return element;
+}
+
+function cleanId(id) {
+  return String(id || "")
+    .replace(/-/g, "")
+    .toLowerCase();
+}
+
+function getPage(id) {
+  return pages.get(cleanId(id));
+}
+
+function ficheLink(page) {
+  return "#fiche/" + cleanId(page.id);
+}
+
+function safeImagePath(filename) {
+  if (typeof filename !== "string") {
+    return null;
+  }
+
+  const parts = filename.split("/");
+
+  if (parts.some(part =>
+    !part ||
+    part === "." ||
+    part === ".." ||
+    part.includes("\\")
+  )) {
+    return null;
+  }
+
+  return "/images/" +
+    parts.map(encodeURIComponent).join("/");
+}
+
+function getImageConfig(page) {
+  if (!page) {
+    return null;
+  }
+
+  return catalogue[page.id] ||
+         catalogue[cleanId(page.id)] ||
+         null;
+}
+
+/* ========================================
+   CHARGEMENT DU CATALOGUE
+======================================== */
+
+async function loadCatalogue() {
+  try {
+    const response = await fetch(
+      "/images/catalogue.json",
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("Catalogue indisponible");
+    }
+
+    const data = await response.json();
+    catalogue = data.pages || {};
+
+  } catch (error) {
+    console.warn("Catalogue d'images :", error);
+    catalogue = {};
+  }
+}
+
+/* ========================================
+   BANNIÈRES
+======================================== */
+
+function createCover(page) {
+  const config = getImageConfig(page);
+
+  if (!config?.cover) {
+    return null;
+  }
+
+  const url = safeImagePath(config.cover);
+
+  if (!url) {
+    return null;
+  }
+
+  const image = el("img", "ldr-cover");
+  image.src = url;
+  image.alt = "Bannière de " + page.title;
+  image.loading = "lazy";
+
+  image.onerror = () => image.remove();
+
+  return image;
+}
+
+function addCover(page, container) {
+  const image = createCover(page);
+
+  if (image) {
+    container.appendChild(image);
+  }
+}
+
+function harmonizePageBanners() {
+  for (const heading of document.querySelectorAll(".page-title")) {
+    if (heading.parentElement?.classList.contains("editorial-banner")) continue;
+    const banner = el("div", "editorial-banner");
+    heading.before(banner);
+    banner.appendChild(heading);
+  }
+}
+
+function atlasHeadingId(heading, usedIds) {
+  if (heading.id) return heading.id;
+  const slug = normalize(heading.textContent)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "") || "section";
+  const base = "atlas-" + slug;
+  let id = base;
+  let suffix = 2;
+  while (usedIds.has(id) || document.getElementById(id)) id = base + "-" + suffix++;
+  heading.id = id;
+  usedIds.add(id);
+  return id;
+}
+
+function addAtlasContents(article, toc) {
+  const existing = article.querySelector(":scope > .page-contents");
+  if (existing) {
+    const summary = existing.querySelector("summary");
+    if (summary) summary.textContent = "Dans cette rubrique";
+    existing.open = window.matchMedia("(min-width: 701px)").matches;
+    existing.classList.add("atlas-toc-details");
+    toc.appendChild(existing);
+    return true;
+  }
+
+  const districtContents = article.querySelector(":scope > .district-contents");
+  if (districtContents) {
+    const details = el("details", "atlas-toc-details");
+    details.open = window.matchMedia("(min-width: 701px)").matches;
+    details.appendChild(el("summary", "", "Dans cette fiche"));
+    districtContents.querySelector("h2")?.remove();
+    details.appendChild(districtContents);
+    toc.appendChild(details);
+    return true;
+  }
+
+  const excluded = ".district-facts,.district-contents,.metropolis-panel,.encyclopedia-card,.notion-link-card";
+  const headings = Array.from(article.querySelectorAll("h2"))
+    .filter(heading => !heading.closest(excluded))
+    .slice(0, 12);
+  if (headings.length < 2) return false;
+
+  const disclosure = el("details", "atlas-toc-details");
+  disclosure.open = window.matchMedia("(min-width: 701px)").matches;
+  disclosure.appendChild(el("summary", "", "Dans cette rubrique"));
+  const nav = el("nav", "atlas-toc-links");
+  nav.setAttribute("aria-label", "Dans cette rubrique");
+  const usedIds = new Set();
+  for (const heading of headings) {
+    const link = el("a", "", heading.textContent.trim());
+    link.href = "#" + atlasHeadingId(heading, usedIds);
+    nav.appendChild(link);
+  }
+  disclosure.appendChild(nav);
+  toc.appendChild(disclosure);
+  return true;
+}
+
+function addAtlasRelatedLinks(sidebar, page, article, isDetail) {
+  let candidates = page.subpages || [];
+  if (isDetail) {
+    const parent = getPage(parents.get(cleanId(page.id)));
+    candidates = (parent?.subpages || []).filter(child => cleanId(child.id) !== cleanId(page.id));
+  }
+  const entries = [];
+  const seen = new Set();
+  for (const child of candidates) {
+    const id = cleanId(child.id);
+    if (!id || seen.has(id)) continue;
+    const href = internalPageDestination(id) || ficheLink(child);
+    if (!href) continue;
+    seen.add(id);
+    entries.push({child, href});
+    if (entries.length === 4) break;
+  }
+  if (!entries.length) return;
+
+  const card = el("section", "atlas-side-card atlas-related-card");
+  const heading = el("h2", "", "À explorer");
+  heading.id = "atlas-related-title-" + cleanId(page.id);
+  card.setAttribute("aria-labelledby", heading.id);
+  card.appendChild(heading);
+  const list = el("ul", "atlas-related-list");
+  for (const {child, href} of entries) {
+    const item = el("li");
+    const link = el("a", "", child.title || "Fiche de l’atlas");
+    link.href = href;
+    item.appendChild(link);
+    list.appendChild(item);
+  }
+  card.appendChild(list);
+
+  const directory = article.querySelector(".encyclopedia-grid[id],.notion-link-grid[id]");
+  if (directory) {
+    const all = el("a", "atlas-all-links", "Voir toutes les fiches");
+    all.href = "#" + directory.id;
+    card.appendChild(all);
+  }
+  sidebar.appendChild(card);
+}
+
+function createAtlasReadingLayout(page, article, sectionId = "", isDetail = false) {
+  article.classList.add("atlas-article");
+  const layout = el("div", "atlas-reading-layout");
+  const toc = el("aside", "atlas-toc");
+  toc.setAttribute("aria-label", "Navigation dans le contenu");
+  const hasToc = addAtlasContents(article, toc);
+  if (hasToc) layout.appendChild(toc);
+
+  const sidebar = el("aside", "atlas-aside");
+  sidebar.setAttribute("aria-label", "Repères et contenus associés");
+
+  const facts = article.querySelector(":scope .district-overview > .district-facts");
+  if (facts) {
+    facts.classList.add("atlas-side-card");
+    sidebar.appendChild(facts);
+  }
+
+  if (sectionId === "geographie") {
+    const mapImage = article.querySelector(".metropolis-map > img");
+    if (mapImage) {
+      const card = el("section", "atlas-side-card atlas-map-card");
+      card.appendChild(el("h2", "", "Carte des territoires"));
+      const link = el("a", "atlas-map-link");
+      link.href = "#geographie-circonscriptions";
+      link.setAttribute("aria-label", "Ouvrir les cartes interactives des territoires");
+      const preview = mapImage.cloneNode(true);
+      preview.removeAttribute("id");
+      preview.removeAttribute("role");
+      preview.removeAttribute("tabindex");
+      preview.removeAttribute("aria-label");
+      preview.alt = "";
+      preview.className = "atlas-map-preview";
+      preview.loading = "lazy";
+      link.appendChild(preview);
+      card.append(link, el("p", "", "Carte interactive de la métropole et de ses circonscriptions."));
+      sidebar.appendChild(card);
+    }
+  }
+
+  addAtlasRelatedLinks(sidebar, page, article, isDetail);
+  const hasAside = sidebar.childElementCount > 0;
+  if (hasAside) layout.appendChild(sidebar);
+  layout.classList.toggle("has-toc", hasToc);
+  layout.classList.toggle("has-aside", hasAside);
+  layout.insertBefore(article, sidebar.parentElement === layout ? sidebar : null);
+  return layout;
+}
+
+/* ========================================
+   GALERIES
+======================================== */
+
+function addGallery(page, container) {
+  const config = getImageConfig(page);
+
+  if (
+    !Array.isArray(config?.gallery) ||
+    !config.gallery.length
+  ) {
+    return;
+  }
+
+  const section = el("section", "ldr-gallery");
+
+  section.appendChild(
+    el("h2", "", "📷 Galerie photographique")
+  );
+
+  const grid = el("div", "ldr-gallery-grid");
+
+  for (const photo of config.gallery) {
+    if (!photo || typeof photo !== "object") {
+      continue;
+    }
+
+    const url = safeImagePath(photo.file);
+
+    if (!url) {
+      continue;
+    }
+
+    const figure = el("figure", "ldr-gallery-photo");
+    const image = el("img");
+
+    image.src = url;
+    image.alt = photo.caption || page.title;
+    image.loading = "lazy";
+
+    image.onerror = () => figure.remove();
+
+    figure.appendChild(image);
+
+    if (photo.caption) {
+      figure.appendChild(
+        el("figcaption", "", photo.caption)
+      );
+    }
+
+    grid.appendChild(figure);
+  }
+
+  if (grid.childNodes.length) {
+    section.appendChild(grid);
+    container.appendChild(section);
+  }
+}
+
+/* ========================================
+   COMPTE À REBOURS ÉLECTORAL
+======================================== */
+
+const first = new Date(
+  "2027-02-07T00:00:00+01:00"
+).getTime();
+
+const second = new Date(
+  "2027-02-14T00:00:00+01:00"
+).getTime();
+
+function countdown() {
+  const now = Date.now();
+
+  const target = now < first
+    ? first
+    : second;
+
+  const remaining = Math.max(
+    0,
+    Math.floor((target - now) / 1000)
+  );
+
+  const values = [
+    Math.floor(remaining / 86400),
+    Math.floor((remaining % 86400) / 3600),
+    Math.floor((remaining % 3600) / 60),
+    remaining % 60
+  ];
+
+  [
+    "days",
+    "hours",
+    "minutes",
+    "seconds"
+  ].forEach((id, i) => {
+    const node = document.getElementById(id);
+
+    if (node) {
+      node.textContent = String(
+        values[i]
+      ).padStart(i === 0 ? 1 : 2, "0");
+    }
+  });
+
+  const status = document.getElementById(
+    "countdown-status"
+  );
+
+  if (status) {
+    status.textContent =
+      now >= second
+        ? "Les deux dates du scrutin sont passées."
+        : now >= first
+          ? "Temps restant avant le second tour."
+          : "Temps restant avant le premier tour.";
+  }
+}
+
+countdown();
+setInterval(countdown, 1000);
+
+
+/* ========================================
+   CLASSEMENT EDITORIAL — LDR.WORLD
+   Source : pages Notion existantes, sans ajout fictif.
+======================================== */
+const LDR_TRM_LINES = [
+  ["M1","41b9b1f3b04a81f3ac7dcfc732edee63"],["M2","41b9b1f3b04a8138a6afd71816c3c731"],
+  ["M3","41b9b1f3b04a8124bac5cbb7e7c96ffc"],["M4","41b9b1f3b04a81ea9a79de4e68974c5d"],
+  ["M5","41b9b1f3b04a81aaa958c91907928128"],["M6","41b9b1f3b04a817d90c3d3a27ab03ebe"],
+  ["M7","41b9b1f3b04a81f697c4c68149902d51"],["M8","41b9b1f3b04a81428ef3d708700731d2"],
+  ["M9","41b9b1f3b04a81bbaa0cffccf7358e15"],["M10","41b9b1f3b04a81f8b171fb7937db46f8"],
+  ["M11","41b9b1f3b04a81d4a780dd0aa2d61c1c"]
+];
+const LDR_SNCL_LINES = [
+  ["TBL A","41c9b1f3b04a81b2ab2dd0a0dc59465b"],["TBL B","41c9b1f3b04a81f5a351e78c4dc63718"],
+  ["TBL C","41c9b1f3b04a81b893ccf227bb4f5f20"],["TBL D","41c9b1f3b04a81fcb8d0fcafa0ea37e9"],
+  ["TBL E","41c9b1f3b04a81798fdccac41d708dab"],["TBL F","41c9b1f3b04a815b9291cae4dbdcef2f"],
+  ["TBL G","41c9b1f3b04a81a3b76ae8baaff54ca5"]
+];
+const LDR_CURATED = {
+  "4259b1f3b04a803bbfffe652a406003a": {title:"Dans le prolongement de la révolution communale",links:[
+    ["La Révolution des Grenouilles (2015)","4259b1f3b04a81d2920dce5920259027"]]},
+  "4219b1f3b04a81f29290d4f332defc6a": {title:"Personnages et lieux liés à Baboush IV",links:[
+    ["Ismaël Ier","4219b1f3b04a8186b3bddfdacbf2996f"],
+    ["Takemori Kuroda","4219b1f3b04a81d68fabdf2cc4ee4b0b"],
+    ["Aiko Kuroda","4219b1f3b04a818ea58fcbdb4fc78f6d"],
+    ["Bab Al Baboush","41f9b1f3b04a81c59dd1e611ba1c8360"],
+    ["Ryogan et le Pays de Boto","41f9b1f3b04a812a8d1cfd49b062b05a"]]},
+  "4229b1f3b04a817cb406ed854612c0c2": {title:"Explorer les sites remarquables",links:[
+    ["Mairie, château, gare et stade","41b9b1f3b04a8183b2d4ddf5fa2bd732"],
+    ["Aqueduc, Opéra et Vieille Ville","41b9b1f3b04a818896daed1f87ebc3b3"],
+    ["Palais du Prince, Parlement et Thermes","41b9b1f3b04a81bfb8becc8530bd2025"],
+    ["Palais du Sultan","41b9b1f3b04a816dba92c367b752780d"],
+    ["Grand Théâtre et aéroport Riviera","41b9b1f3b04a8126a0c1d658f15dad13"],
+    ["Jean-Guille Arena","4229b1f3b04a8176b3cbc59212a7c246"]]},
+  "4229b1f3b04a81ebb5edf3940f56deed":{title:"Explorer les paysages",links:[
+    ["Mont Lucullus","41b9b1f3b04a8166b15df9e635068387"],
+    ["Forêts de Vert-Bois-Rives","41f9b1f3b04a81c5bf24ccd804874217"],
+    ["Littoral de Kerlwenn","41e9b1f3b04a80759085f233eecb4e7d"],
+    ["Montagnes rouges d’Astéroïde City","4219b1f3b04a81bdaafbd017b63476e9"],
+    ["Mer Jaune et Glacière","41b9b1f3b04a8185becbd2893c42b8a1"]]}
+};
+function addCuratedDirectory(page, target) {
+  const cfg=LDR_CURATED[cleanId(page.id)]; if(!cfg) return;
+  const section=el("section","ldr-curated-links");
+  section.appendChild(el("h2","",cfg.title));
+  const grid=el("div","ldr-network-grid");
+  for(const [name,id] of cfg.links){
+    const linked=getPage(id);if(!linked)continue;
+    const a=el("a","",name);a.href=ficheLink(linked);grid.appendChild(a);
+  }
+  if(grid.childNodes.length){ section.appendChild(grid);target.appendChild(section); }
+}
+function addNetworkLines(page, target) {
+  const id=cleanId(page.id);
+  let lines=null,label="";
+  if(id===cleanId("4229b1f3b04a81af930efbf359d3fe79")){lines=LDR_TRM_LINES;label="🚇 Lignes de métro M1 à M11";}
+  if(id===cleanId("4229b1f3b04a81ce88bde0bf9296f68c")){lines=LDR_SNCL_LINES;label="🚆 Lignes TBL A à G";}
+  if(!lines) return;
+  appendLineLinks(target, label, lines);
+}
+
+function appendLineLinks(target, label, lines) {
+  const h=el("h2","",label); const grid=el("div","ldr-network-grid");
+  for(const [number,lineId] of lines){ const p=getPage(lineId); if(!p) continue;
+    const a=el("a","",p.title||number);a.href=ficheLink(p);grid.appendChild(a);
+  }
+  target.append(h,grid);
+}
+function addTransportHub(page, article) {
+  const sections = [
+    ["TRM · Métro et VAL", "transports-trm", "4229b1f3b04a81af930efbf359d3fe79", LDR_TRM_LINES],
+    ["SNCL · TBL et trains", "transports-sncl", "4229b1f3b04a81ce88bde0bf9296f68c", LDR_SNCL_LINES],
+    ["Autres mobilités", "transports-autres", "4229b1f3b04a8134b9dffd2869be2680", []]
+  ];
+  for (const [label, id, pageId, lines] of sections) {
+    const network = getPage(pageId);
+    if (!network) continue;
+    const section = sectionContent(article, id, label);
+    const operator = id === "transports-trm" ? "trm" : "sncl";
+    if (lines.length) {
+      const plan = (page.blocks || []).find(block => normalize(block.text).startsWith("plan " + operator));
+      if (operator === "trm" && plan) renderBlocks([plan], section);
+      appendLineLinks(section, "Fiches des lignes", lines);
+      if (operator === "trm") {
+        section.appendChild(el("p", "", "VAL : Pedroval, Ryoval et Aéroval sont indiqués sur le plan TRM."));
+      }
+      const detail = el("a", "", "Présentation du réseau");
+      detail.href = ficheLink(network);
+      section.appendChild(detail);
+    } else {
+      renderGroupedBlocks(network, section);
+    }
+  }
+}
+
+function initMapViewer(){
+  const modal=document.getElementById('ldr-map-modal');
+  const viewport=document.getElementById('ldr-map-viewport');
+  const img=document.getElementById('ldr-map-image');
+  let scale=1,ox=0,oy=0,dragging=false,lastX=0,lastY=0;
+  const update=()=>{img.style.transform=`translate(${ox}px,${oy}px) scale(${scale})`;};
+  const setZoom=(v)=>{scale=Math.max(1,Math.min(8,v));if(scale===1){ox=0;oy=0;}update();};
+  window.ldrOpenMap=(src,alt="Carte générale de Lucullus-les-Deux-Rives et de sa métropole")=>{img.src=src;img.alt=alt;scale=1;ox=0;oy=0;update();modal.showModal();};
+  document.getElementById('ldr-map-close').addEventListener('click',()=>modal.close());
+  document.getElementById('ldr-map-plus').addEventListener('click',()=>setZoom(scale*1.35));
+  document.getElementById('ldr-map-minus').addEventListener('click',()=>setZoom(scale/1.35));
+  document.getElementById('ldr-map-reset').addEventListener('click',()=>{scale=1;ox=0;oy=0;update();});
+  viewport.addEventListener('wheel',e=>{e.preventDefault();setZoom(scale*(e.deltaY<0?1.12:1/1.12));},{passive:false});
+  viewport.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;viewport.classList.add('grabbing');viewport.setPointerCapture(e.pointerId);});
+  viewport.addEventListener('pointermove',e=>{if(!dragging)return;ox+=e.clientX-lastX;oy+=e.clientY-lastY;lastX=e.clientX;lastY=e.clientY;update();});
+  const stop=()=>{dragging=false;viewport.classList.remove('grabbing');};
+  viewport.addEventListener('pointerup',stop);viewport.addEventListener('pointercancel',stop);
+  viewport.addEventListener('dblclick',()=>setZoom(scale*1.5));
+  modal.addEventListener('click',e=>{if(e.target===modal)modal.close();});
+}
+
+const METROPOLIS_ZONES = [
+  ["Lucullus-les-Deux-Rives","Capitale","41b9b1f3b04a8183b2d4ddf5fa2bd732","Le Cœur de Lucullus",[2048,1855],null,"41b9b1f3b04a8183b2d4ddf5fa2bd732"],
+  ["Boto","Pays de Boto","41b9b1f3b04a81e08a25c544c69fb7b5","Le Pays de Boto",[995,100],null,"41f9b1f3b04a812a8d1cfd49b062b05a"],
+  ["Astéroïde City","Les Confins de l’Ouest","41b9b1f3b04a8113b028e78ff094b422","Les Confins de l’Ouest",[1660,44],null,"4219b1f3b04a81bdaafbd017b63476e9"],
+  ["Saint-David","Pays de Saint-David","41b9b1f3b04a81059309fe0d5cd30a2c","Le Pays de Saint-David",[90,1255],null,"4229b1f3b04a80e5b304f7f52a80ce5f"],
+  ["Porto-Boustillano","Triade Corse","41b9b1f3b04a8156a4e9e10547eda74b","La Triade Corse",[1483,1182],null,"4249b1f3b04a808fa48ec11aae5102d9"],
+  ["Bona Fortuna","Triade Corse","41b9b1f3b04a8156a4e9e10547eda74b","La Triade Corse",[1423,1368],null],
+  ["Saint-Pierre-des-Savignates","Lieu historique du Pays Corse","4249b1f3b04a808fa48ec11aae5102d9","L’histoire du Pays Corse",[1650,1410],null],
+  ["Strada Longa","Triade Corse","41b9b1f3b04a8156a4e9e10547eda74b","La Triade Corse",[1910,1267],null],
+  ["L’Isle-Baboush","Terres Baboushides","41b9b1f3b04a81a5ab56f5969f7b2e80","Les Terres Baboushides",[1987,1155],null,"4259b1f3b04a812ba9e7d275f8a95dc8"],
+  ["Kerlwenn","Côte de Kerlwenn","41b9b1f3b04a8146bc77cc0cca4d4507","La Côte de Kerlwenn",[2543,1163],null,"41e9b1f3b04a80759085f233eecb4e7d"],
+  ["Sappling City","Pays de Sappling","41b9b1f3b04a81deb3ccd27c7ac565d5","Le Pays de Sappling",[2683,2000],null,"4259b1f3b04a8149895bcf979cbe5ee1"],
+  ["Bourg-Lucullus","Grand Bourg-Lucullus","41b9b1f3b04a8105918bdefff75e858c","Le Grand Bourg-Lucullus",[2506,2092],null,"4259b1f3b04a8128a26feb4b65e95869"],
+  ["Ruffiac-le-Château","Hautes Terres de Ruffiac","41b9b1f3b04a8188bd36de153e50e2f9","Les Hautes Terres de Ruffiac",[2542,2258],null,"4219b1f3b04a809986abf498ee778c14"],
+  ["Vert-Bois-Rives","Territoire autonome hors scrutin","41b9b1f3b04a81e79199d9ec56ea912f","Vert-Bois-Rives",[833,2352],null,"41f9b1f3b04a81c5bf24ccd804874217"],
+  ["El Camino","Marches d’El Camino","41b9b1f3b04a81f88dc7cf910cceac14","Les Marches d’El Camino",[2554,3330],null]
+];
+
+const CAPITAL_ZONES = [
+  ["1 — Le Cœur de Lucullus","Circonscription n° 1","41b9b1f3-b04a-8183-b2d4-ddf5fa2bd732","Le Cœur de Lucullus",[1755,927],"1746,745 1795,750 1807,832 1835,865 1857,909 1870,964 1894,977 1921,1011 1949,1036 2020,1032 2029,1066 2028,1109 1985,1119 1923,1121 1888,1131 1784,1137 1707,1135 1689,1123 1668,1062 1679,1022 1660,1001 1654,987 1659,948 1653,881 1589,871 1576,865 1563,845 1562,821 1563,815 1583,811 1592,793 1599,789 1644,777 1703,775 1734,748"],
+  ["2 — Le Vieux Lucullus","Circonscription n° 2","41b9b1f3-b04a-8188-96da-ed1f87ebc3b3","Le Vieux Lucullus",[1572,973],"1533,853 1553,855 1589,885 1601,906 1633,933 1645,958 1647,994 1638,1055 1649,1141 1643,1180 1636,1184 1642,1236 1626,1248 1608,1245 1586,1220 1562,1212 1555,1140 1549,1119 1524,1107 1478,1068 1463,1048 1454,1024 1452,1000 1462,932 1462,876 1479,860 1517,859"],
+  ["3 — Les Monts du Lucullus","Circonscription n° 3","41b9b1f3-b04a-8166-b15d-f9e635068387","Les Monts du Lucullus",[1588,686],"1542,560 1562,564 1599,600 1607,614 1616,617 1630,634 1640,639 1661,638 1685,630 1746,632 1777,623 1791,614 1799,596 1812,582 1841,569 1862,581 1869,601 1861,623 1845,644 1829,677 1820,724 1809,739 1734,735 1722,740 1693,768 1649,767 1606,775 1585,786 1570,805 1554,809 1554,831 1549,844 1520,845 1516,825 1517,709 1522,679 1522,626 1514,590 1524,571"],
+  ["4 — Les Hauts de Lucetelle","Circonscription n° 4","41b9b1f3-b04a-8126-a0c1-d658f15dad13","Les Hauts de Lucetelle",[1824,1234],"1840,1146 1929,1146 1951,1154 1973,1182 1999,1186 2009,1192 2051,1239 2097,1254 2110,1264 2115,1291 2113,1322 2097,1327 2000,1327 1952,1335 1937,1342 1903,1373 1870,1383 1801,1387 1764,1383 1741,1374 1727,1361 1724,1351 1697,1329 1678,1291 1662,1243 1667,1223 1668,1168 1675,1158 1686,1153"],
+  ["5 — Le Sultanat de Baboush","Circonscription n° 5","41b9b1f3-b04a-816d-ba92-c367b752780d","Le Sultanat de Baboush",[1595,1335],"1595,1246 1614,1260 1651,1265 1669,1322 1702,1362 1704,1378 1700,1388 1672,1411 1650,1413 1594,1402 1557,1400 1539,1392 1532,1381 1531,1329 1523,1297 1522,1269 1530,1262 1575,1263"],
+  ["6 — Le Domaine Princier","Circonscription n° 6","41b9b1f3-b04a-81bf-b8be-cc8530bd2025","Le Domaine Princier",[1410,1186],"1364,1048 1412,1048 1436,1056 1460,1085 1528,1123 1542,1142 1548,1159 1550,1206 1559,1218 1579,1230 1582,1241 1569,1256 1537,1251 1516,1258 1511,1278 1510,1323 1457,1317 1268,1310 1243,1306 1236,1300 1229,1227 1232,1164 1249,1151 1273,1144 1280,1136 1284,1082 1300,1059"],
+  ["7 — Les Bas-Faubourgs","Circonscription n° 7","41b9b1f3-b04a-81d7-8be4-c295e6bda588","Les Bas-Faubourgs",[1366,978],"1418,804 1446,806 1455,812 1453,946 1445,966 1431,982 1423,1021 1412,1032 1358,1034 1336,1046 1295,1054 1288,1047 1288,1033 1255,1021 1258,1008 1287,989 1329,985 1329,964 1334,952 1349,939 1377,946 1397,964 1403,964 1393,949 1358,933 1388,933 1424,925 1431,906 1432,870 1435,901 1421,946 1422,970 1408,972 1402,965 1402,974 1408,978 1424,976 1428,971 1425,954 1439,907 1439,876 1427,853 1406,848 1396,834 1401,814"],
+  ["8 — Les Terrasses des Oliviers","Circonscription n° 8","41b9b1f3-b04a-81d7-b5ca-d56cae1f0220","Les Terrasses des Oliviers",[1307,850],"1353,741 1365,743 1369,777 1390,810 1392,852 1420,860 1425,869 1427,898 1422,919 1384,928 1328,931 1325,924 1309,917 1255,919 1237,913 1218,893 1219,871 1211,853 1220,850 1183,843 1174,827 1175,815 1220,815 1265,791 1315,776 1335,748"],
+  ["9 — Les Rives de Santa Maria","Circonscription n° 9","41b9b1f3-b04a-819d-a18e-c91e818a30b3","Les Rives de Santa Maria",[1430,719],"1475,590 1496,594 1505,602 1516,637 1507,728 1514,760 1513,845 1505,851 1462,853 1458,804 1435,794 1392,797 1379,776 1372,735 1351,733 1334,738 1319,754 1306,753 1299,747 1293,678 1295,672 1308,666 1404,671 1446,664 1453,598 1457,593"],
+  ["10 — Le Bassin de Pateograd","Circonscription n° 10","41b9b1f3-b04a-8163-950d-fe3772816fcc","Le Bassin de Pateograd",[1909,843],"1865,673 1922,678 1952,686 1995,706 2022,710 2030,733 2031,752 2028,760 2015,770 2015,811 2035,827 2040,839 2040,859 2029,890 2029,922 2043,938 2050,961 2051,992 2043,1009 2004,1019 1941,1015 1916,994 1880,949 1865,917 1852,872 1829,839 1813,781 1817,752 1834,704 1843,689"],
+  ["11 — Les Terres Perdues","Circonscription n° 11","41b9b1f3-b04a-81f0-b8dd-edd3b95f0351","Les Terres Perdues",[1040,1350],"1180,1161 1207,1164 1217,1222 1223,1315 1232,1332 1269,1366 1278,1383 1284,1427 1279,1476 1227,1488 1179,1485 1152,1494 1102,1497 1000,1487 897,1494 852,1493 830,1487 824,1468 823,1431 832,1393 818,1342 813,1292 814,1213 819,1204 852,1196 1026,1194 1070,1186 1134,1166"],
+  ["12 — La Côte de la Mer Jaune","Circonscription n° 12","41b9b1f3-b04a-8185-becb-d2893c42b8a1","La Côte de la Mer Jaune",[1033,1591],"1244,1497 1272,1498 1278,1506 1290,1508 1294,1515 1299,1568 1289,1678 840,1678 811,1673 794,1664 778,1646 769,1625 763,1577 767,1554 805,1537 824,1521 847,1513 950,1498 1096,1502 1109,1509 1137,1509"],
+  ["13 — Le Grand Frigo","Circonscription n° 13","41b9b1f3-b04a-819f-9315-d55fc7eeae95","Le Grand Frigo",[1607,1460],"1424,1327 1446,1328 1471,1338 1494,1357 1507,1377 1533,1401 1561,1414 1634,1417 1659,1424 1935,1420 1947,1441 1974,1455 1987,1468 1995,1489 1996,1525 1980,1533 1950,1538 1671,1536 1660,1524 1636,1513 1637,1505 1657,1481 1611,1482 1581,1495 1592,1531 1595,1579 1583,1651 1569,1673 1536,1681 1332,1681 1320,1677 1305,1664 1304,1533 1290,1488 1296,1416 1310,1384 1340,1353 1361,1342 1380,1341"],
+  ["14 — La Linea","Circonscription n° 14","41b9b1f3-b04a-8145-8939-f74e2370825d","La Linea",[1172,1750],"788,1686 1575,1686 1575,1816 788,1816"],
+  ["15 — Le Grand Quartier des Savoirs","Circonscription n° 15","41b9b1f3-b04a-8135-9fe2-d47c02c912fc","Le Grand Quartier des Savoirs",[2203,921],"2396,537 2404,537 2414,545 2421,563 2413,661 2413,757 2439,769 2438,832 2434,841 2421,850 2353,866 2323,867 2316,904 2328,1091 2337,1103 2375,1109 2376,1151 2364,1169 2338,1179 2341,1251 2334,1278 2314,1310 2280,1344 2259,1356 2198,1354 2184,1347 2161,1324 2153,1297 2114,1260 2113,1253 2099,1249 2024,1191 1992,1175 1986,1165 1987,1146 1994,1130 2032,1123 2044,1028 2054,1017 2059,1001 2056,931 2044,912 2049,845 2042,719 2046,712 2106,703 2120,689 2156,669 2186,640 2232,630 2275,614 2319,587 2356,573 2378,547"],
+  ["16 — Les Coteaux de Bourgnes","Circonscription n° 16","41b9b1f3-b04a-8133-872c-ff07db42294c","Les Coteaux de Bourgnes",[2064,1439],"2074,1339 2134,1345 2169,1392 2162,1414 2177,1420 2183,1428 2180,1441 2140,1503 2122,1552 2111,1565 2093,1574 2063,1569 2030,1545 2020,1519 2009,1515 2004,1507 2000,1472 1993,1453 1950,1436 1940,1417 1944,1378 1954,1365 1972,1360 1990,1362 2001,1350 2017,1344"],
+  ["17 — Le Duché de Malmizer","Circonscription n° 17","41b9b1f3-b04a-8174-a0c7-d8783c769f7e","Le Duché de Malmizer",[2122,532],"2294,302 2312,303 2319,311 2331,381 2372,397 2371,422 2362,443 2364,506 2356,527 2342,544 2199,618 2102,682 2070,695 1980,691 1944,674 1923,674 1867,662 1870,627 1884,617 1890,605 1897,524 1893,519 1894,507 1902,499 1916,498 1929,486 1954,486 1960,473 1959,423 1973,387 1981,310 2027,309 2053,314 2071,391 2083,417 2085,411 2105,414 2111,406 2133,400 2220,406 2273,403 2272,331 2279,312"],
+  ["18 — La Côte des Caillettes","Circonscription n° 18","41b9b1f3-b04a-818f-a3c2-f5c76b40b514","La Côte des Caillettes",[2243,199],"2259,53 2293,54 2328,63 2345,118 2374,120 2451,113 2503,138 2551,146 2558,183 2560,238 2592,303 2596,323 2593,349 2433,347 2409,356 2382,381 2369,383 2348,367 2323,302 2309,295 2294,295 2278,303 2266,318 2251,376 2245,384 2130,390 2102,399 2085,394 2077,380 2079,345 2075,335 2062,323 2056,305 2034,299 2031,291 2054,245 2088,206 2102,180 2130,81 2143,66 2157,59 2253,59"],
+  ["19 — Les Trois Orients","Circonscription n° 19","41b9b1f3-b04a-8197-a149-d9d3fadf2a18","Les Trois Orients",[1783,416],"1946,174 1967,176 1980,187 1997,224 2000,254 1993,278 1980,287 1973,301 1970,349 1962,377 1925,428 1928,479 1916,490 1903,491 1890,501 1883,517 1882,538 1872,551 1808,571 1769,611 1745,619 1652,621 1635,611 1578,557 1559,548 1542,549 1525,558 1501,589 1488,585 1449,588 1431,578 1427,552 1396,523 1394,513 1460,414 1472,360 1484,344 1505,340 1538,313 1558,308 1576,317 1623,366 1632,371 1652,372 1692,346 1729,341 1730,337 1760,339 1767,299 1774,293 1801,300 1817,322 1822,322 1815,301 1814,278 1818,263 1833,240 1888,191"],
+  ["20 — Les Hautes Collines","Circonscription n° 20","41b9b1f3-b04a-81ee-ba6f-f3c81094d676","Les Hautes Collines",[1047,633],"1028,453 1049,455 1094,471 1145,477 1168,486 1184,509 1182,552 1206,568 1225,602 1251,602 1265,608 1271,619 1270,630 1236,665 1220,725 1211,739 1185,761 1123,795 1083,806 1031,810 866,805 842,781 835,766 836,756 788,709 749,683 744,652 752,614 795,568 821,530 844,510 954,498 981,486 1013,459"],
+  ["21 — La Vallée de la Chantillonne","Circonscription n° 21","41b9b1f3-b04a-8134-a02b-f653aa7b608d","La Vallée de la Chantillonne",[1289,432],"1398,219 1419,224 1434,239 1448,290 1445,351 1434,415 1386,506 1389,524 1438,607 1435,642 1426,655 1414,659 1296,657 1290,648 1286,609 1267,592 1239,591 1234,586 1224,562 1201,537 1193,498 1173,478 1140,461 1075,442 1049,438 1003,442 1005,396 1015,373 1043,344 1100,303 1135,289 1289,262 1341,235"],
+  ["22 — Les Terres du Bout du Monde","Circonscription n° 22","41b9b1f3-b04a-81b5-a101-ee56488f0b3b","Les Terres du Bout du Monde",[1598,153],"1502,42 1563,43 1611,54 1659,54 1681,62 1694,78 1710,142 1729,167 1752,186 1776,222 1789,251 1794,283 1767,289 1754,309 1730,327 1667,346 1625,345 1591,308 1571,300 1532,305 1495,329 1473,331 1458,302 1452,257 1443,241 1441,214 1413,208 1397,188 1400,106 1411,72 1426,57 1450,48"],
+  ["23 — La Grande Plaine","Circonscription n° 23","41b9b1f3-b04a-81e1-b73a-d8bee4a11f9b","La Grande Plaine",[812,1047],"644,759 654,765 664,785 687,802 718,805 795,791 816,792 836,799 870,827 898,836 1011,830 1062,839 1096,827 1117,829 1134,841 1143,864 1143,977 1131,997 1098,1020 1076,1043 1075,1059 1092,1082 1091,1115 1081,1136 1049,1159 1051,1167 1044,1176 1009,1186 931,1176 862,1177 831,1183 805,1197 798,1277 814,1403 810,1472 817,1511 801,1519 791,1531 761,1539 699,1575 634,1579 578,1590 495,1585 448,1560 401,1509 377,1495 346,1493 307,1503 281,1503 253,1496 257,1426 241,1392 234,1349 227,1340 203,1332 171,1332 114,1343 84,1343 62,1334 59,1316 67,1293 81,1276 135,1249 200,1241 321,1240 374,1276 432,1326 463,1333 515,1354 569,1366 605,1366 642,1357 654,1335 647,1091 634,1070 638,1024 611,973 609,950 620,789 629,768"],
+  ["24 — Les Terres du Passage","Circonscription n° 24","41b9b1f3-b04a-8102-884c-fd296c0a958b","Les Terres du Passage",[2519,912],"2500,568 2523,570 2530,612 2549,659 2549,679 2567,721 2611,803 2656,868 2697,916 2710,944 2710,996 2700,1023 2647,1071 2618,1120 2591,1134 2517,1134 2447,1126 2434,1121 2406,1096 2383,1091 2351,1092 2346,1085 2339,983 2342,913 2352,897 2415,884 2437,873 2447,860 2454,821 2454,786 2447,758 2425,715 2420,687 2422,661 2434,628 2459,593 2479,576"]
+];
+
+function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
+  const figure = image.closest("figure");
+  if (!figure) return;
+  const map = el("div", "metropolis-map");
+  image.before(map);
+  map.appendChild(image);
+
+  const controls = el("div", "metropolis-controls");
+  const label = el("label", "", selectLabel);
+  label.htmlFor = selectId;
+  const select = el("select");
+  select.id = label.htmlFor;
+  const empty = el("option", "", "Choisir sur la carte ou dans la liste");
+  empty.value = "";
+  select.appendChild(empty);
+  const panel = el("div", "metropolis-panel");
+  panel.setAttribute("aria-live", "polite");
+  controls.append(label, select, panel);
+  figure.before(controls);
+
+  const pointMap = zones === METROPOLIS_ZONES;
+  const overlays = [];
+  function choose(index) {
+    select.value = index === null ? "" : String(index);
+    overlays.forEach(([button, marker], i) => {
+      button.setAttribute("aria-pressed", String(i === index));
+      marker?.classList.toggle("is-selected", i === index);
+    });
+    panel.replaceChildren();
+    if (index === null) return;
+    const [name, territory, id, linkLabel, , , imagePage] = zones[index];
+    const detail = el("div");
+    detail.append(el("h3", "", name), el("p", "", territory));
+    if (getPage(id)) {
+      const link = el("a", "", "Voir " + linkLabel);
+      link.href = "#fiche/" + id;
+      detail.appendChild(link);
+    }
+    const history = imagePage && getPage(imagePage);
+    if (zones === METROPOLIS_ZONES && history && /^Histoire/i.test(history.title)) {
+      const historyLink = el("a", "", "Lire l’histoire");
+      historyLink.href = ficheLink(history);
+      detail.appendChild(historyLink);
+    }
+    if (id === "41b9b1f3b04a81e79199d9ec56ea912f") {
+      const tradition = getPage("4239b1f3b04a8114be1ef681de89f8f7");
+      if (tradition) {
+        const link = el("a", "", "Découvrir la Saint-Chapeau");
+        link.href = ficheLink(tradition);
+        detail.appendChild(link);
+      }
+    }
+    if (zones === METROPOLIS_ZONES && index === 0) {
+      const mapLink = el("a", "", "Carte des circonscriptions de LDR");
+      mapLink.href = "#geographie-circonscriptions";
+      detail.appendChild(mapLink);
+      const districts = el("a", "", "Tous les quartiers de la capitale");
+      districts.href = "#geographie-territoires";
+      districts.addEventListener("click", () => {
+        const area = document.getElementById("territoire-filtre");
+        const search = document.getElementById("territoire-recherche");
+        if (!area || !search) return;
+        search.value = "";
+        area.value = "capitale";
+        area.dispatchEvent(new Event("change"));
+      });
+      detail.appendChild(districts);
+    }
+    panel.appendChild(detail);
+    const illustration = getPage(imagePage || id)?.blocks?.find(block =>
+      block.type === "image" && /^\/assets\/notion\/[a-z0-9]+\.(png|jpe?g|webp)$/i.test(block.src || "")
+    );
+    if (illustration) {
+      const thumbnail = el("img");
+      thumbnail.src = illustration.src;
+      thumbnail.alt = illustration.caption || "";
+      thumbnail.loading = "lazy";
+      panel.appendChild(thumbnail);
+    }
+  }
+
+  for (const [index, [name, , , , [x, y], points]] of zones.entries()) {
+    const option = el("option", "", name);
+    option.value = String(index);
+    select.appendChild(option);
+    const button = el("button", pointMap ? "metropolis-dot" : "metropolis-zone");
+    button.type = "button";
+    button.title = name;
+    button.setAttribute("aria-label", name);
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      choose(index);
+      panel.scrollIntoView({block: "nearest"});
+    });
+    map.appendChild(button);
+
+    if (pointMap) {
+      button.style.left = x * 100 / width + "%";
+      button.style.top = y * 100 / height + "%";
+      overlays.push([button]);
+      continue;
+    }
+
+    button.style.clipPath = "polygon(" + points.split(" ").map(pair => {
+      const [px, py] = pair.split(",").map(Number);
+      return (px * 100 / width).toFixed(3) + "% " + (py * 100 / height).toFixed(3) + "%";
+    }).join(", ") + ")";
+    const marker = el("span", "metropolis-marker", String(index + 1));
+    marker.setAttribute("aria-hidden", "true");
+    marker.style.left = x * 100 / width + "%";
+    marker.style.top = y * 100 / height + "%";
+    overlays.push([button, marker]);
+    map.appendChild(marker);
+  }
+  select.addEventListener("change", () => choose(select.value === "" ? null : Number(select.value)));
+}
+
+function addZoomableGeoMap(article){
+  const figs=Array.from(article.querySelectorAll('figure.notion-figure'));
+  // La première illustration est le logo métropolitain, la deuxième est la carte officielle.
+  let image = figs.map(figure => figure.querySelector("img")).find(img =>
+    img && (img.alt === "Carte générale interactive de la métropole" ||
+      img.getAttribute("src")?.endsWith("/2b8c50483add1473b8e0.png"))
+  ) || figs[1]?.querySelector("img");
+  if(!image){
+    const fallback=el('figure','notion-figure');image=el('img');
+    image.src='/images/CARTE_LDR.png';image.alt='Carte générale de LDR et de sa métropole';
+    fallback.appendChild(image);article.prepend(fallback);
+  }
+  image.classList.add('map-clickable');image.tabIndex=0;image.setAttribute('role','button');
+  image.setAttribute('aria-label','Agrandir la carte générale de LDR');
+  image.addEventListener('click',()=>window.ldrOpenMap(image.currentSrc||image.src));
+  image.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();window.ldrOpenMap(image.currentSrc||image.src);}});
+  const btn=el('button','map-zoom-action','🔎 Agrandir et zoomer sur la carte');btn.type='button';
+  btn.addEventListener('click',()=>window.ldrOpenMap(image.currentSrc||image.src));
+  image.closest('figure').insertAdjacentElement('afterend',btn);
+  addTerritoryMap(image, {
+    zones: METROPOLIS_ZONES, selectId: "metropolis-zone", selectLabel: "Ville ou territoire",
+    width: 2880, height: 3549
+  });
+
+  const section = sectionContent(article, "geographie-circonscriptions", "Les 24 circonscriptions de Lucullus-les-Deux-Rives");
+  const caption = btn.nextElementSibling;
+  const mapEnd = caption?.matches("p") && caption.firstElementChild?.matches("em") ? caption : btn;
+  mapEnd.after(section);
+  const capitalMap = el("figure", "notion-figure capital-map");
+  const capitalImage = el("img");
+  capitalImage.src = "/images/carte-circonscriptions-ldr-sans-contours.svg";
+  capitalImage.alt = "Vue aérienne de Lucullus-les-Deux-Rives";
+  capitalImage.width = 2820;
+  capitalImage.height = 1860;
+  capitalImage.loading = "lazy";
+  capitalMap.appendChild(capitalImage);
+  section.append(el("p", "", "Clique sur la carte ou choisis une circonscription dans la liste pour voir ses limites et accéder à sa fiche."), capitalMap);
+  addTerritoryMap(capitalImage, {
+    zones: CAPITAL_ZONES, selectId: "capital-zone", selectLabel: "Circonscription",
+    width: 2820, height: 1860
+  });
+}
+
+/* ========================================
+   INDEX NOTION
+======================================== */
+
+function buildIndex(page, parent = null) {
+  if (!page?.id) {
+    return;
+  }
+
+  pages.set(cleanId(page.id), page);
+
+  if (parent) {
+    parents.set(
+      cleanId(page.id),
+      cleanId(parent.id)
+    );
+  }
+
+  for (const child of page.subpages || []) {
+    buildIndex(child, page);
+  }
+}
+
+/* ========================================
+   LIENS INTERNES
+======================================== */
+
+const DISTRICT_PROGRAMMES = [
+  ["4229b1f3b04a81aaa858cab1cc8cd37a","41b9b1f3b04a8166b15df9e635068387","Élise des Cimes (EL)"],
+  ["4229b1f3b04a81e88bfdca23b0d4e226","41b9b1f3b04a8126a0c1d658f15dad13","Gus Petit (AL)"],
+  ["4229b1f3b04a8122a7d5c912a317707c","41b9b1f3b04a816dba92c367b752780d","Karim Al-Baboush (US)"],
+  ["4229b1f3b04a81ddb8d2d23cceeb72f8","41b9b1f3b04a816dba92c367b752780d","Leïla Ben Youssef (LEC)"],
+  ["4229b1f3b04a8148a336c777bf450f4a","41b9b1f3b04a81bfb8becc8530bd2025","Philippe de Saint-Frank (MR)"],
+  ["4229b1f3b04a8167aff9fd653ea80d03","41b9b1f3b04a81bfb8becc8530bd2025","Victoire de Thermes (UGL)"],
+  ["4229b1f3b04a81f3af6cfea7a0eb389a","41b9b1f3b04a81d78be4c295e6bda588","Fatima Bénédictine (LEC)"],
+  ["4229b1f3b04a8130a4efe9a8f019c5b6","41b9b1f3b04a81d7b5cad56cae1f0220","Marius Cigalon (PTL)"],
+  ["4229b1f3b04a815899d5eb0ddd30d1b2","41b9b1f3b04a81d78be4c295e6bda588","Patéo Miette (TIM)"]
+];
+
+function indexDistrictProgrammes() {
+  for (const [id, districtId, candidate] of DISTRICT_PROGRAMMES) {
+    if (getPage(id)) continue;
+    const district = getPage(districtId);
+    if (!district) continue;
+    const blocks = district.blocks || [];
+    const heading = blocks.findIndex(block => block.type === "heading_2" && block.text === "Programme de " + candidate);
+    if (heading < 0) continue;
+    const next = blocks.findIndex((block, index) => index > heading && /^heading_[12]$/.test(block.type));
+    const programme = blocks.slice(heading + 1, next < 0 ? undefined : next);
+    if (!programme.length) continue;
+    buildIndex({id, title: "Programme 2027 — " + candidate, blocks: programme}, district);
+  }
+}
+
+function internalPageDestination(id) {
+  const key = cleanId(id);
+  if (key === "4229b1f3b04a8139ad6cd34545381e02") return "#agenda-calendrier";
+  const page = getPage(key);
+  if (page) return ficheLink(page);
+  if (LDR_AGENDA.some(entry => cleanId(entry.id) === key)) return "#agenda/fete/" + key;
+  return null;
+}
+
+function internalLink(href) {
+  if (!href) return null;
+  let url;
+  try {
+    url = new URL(href, location.origin);
+  } catch {
+    return null;
+  }
+  if (!/^https?:$/.test(url.protocol)) return null;
+
+  if (/(^|\.)notion\.(?:so|com|site)$/.test(url.hostname)) {
+    const ids = url.pathname.match(/[0-9a-f]{8}(?:-?[0-9a-f]{4}){3}-?[0-9a-f]{12}/gi) || [];
+    const target = url.searchParams.get("p") || ids.at(-1);
+    return target ? internalPageDestination(target) : null;
+  }
+  if (url.hostname === "canva.link") {
+    if (url.pathname === "/mpwvz8zv9myb9up") return "#transports-trm";
+    if (url.pathname === "/0qwch1eid0hmo8t") return "#transports-sncl";
+  }
+  if (url.hostname === "prod-files-secure.s3.us-west-2.amazonaws.com"
+      && url.pathname.endsWith("/ldr-elections-2027-compteur-et-explications.html")) return "#elections";
+  if (["ldr.world", "www.ldr.world", "lucullus-les-deux-rives.github.io"].includes(url.hostname)
+      || url.origin === location.origin) {
+    return url.pathname === "/" && !url.search && url.hash
+      ? url.hash : url.pathname + url.search + url.hash;
+  }
+  return null;
+}
+
+/* ========================================
+   TEXTES RICHES NOTION
+======================================== */
+
+function renderRich(target, segments, fallback = "") {
+  if (!Array.isArray(segments) || !segments.length) {
+    target.textContent = fallback || "";
+    return;
+  }
+
+  for (const segment of segments) {
+    let node = document.createTextNode(
+      segment.text || ""
+    );
+
+    for (const [property, tag] of [
+      ["code", "code"],
+      ["bold", "strong"],
+      ["italic", "em"],
+      ["underline", "u"],
+      ["strikethrough", "s"]
+    ]) {
+      if (segment[property]) {
+        const wrapper = el(tag);
+        wrapper.appendChild(node);
+        node = wrapper;
+      }
+    }
+
+    if (segment.href) {
+      const destination = internalLink(segment.href);
+
+      if (destination) {
+        const a = el("a");
+        a.href = destination;
+
+        // Les programmes liés depuis Notion deviennent des boutons.
+        if (/^(?:📄\s*)?programme$/i.test(String(segment.text || "").trim())) {
+          a.classList.add("programme-link");
+        }
+
+        const resolved = destination.startsWith("#fiche/") && getPage(destination.slice(7));
+        const label = String(segment.text || "");
+        if (resolved && /^(Untitled|Sans titre)$/i.test(label.trim())) node.textContent = resolved.title;
+        if (/\bCanva\b/i.test(label)) node.textContent = label.replace(/\s*(?:[—–-]\s*|sur\s+)?Canva\b/i, "").trim();
+        a.appendChild(node);
+        node = a;
+      }
+    }
+
+    target.appendChild(node);
+  }
+}
+
+/* ========================================
+   TABLEAUX NOTION
+======================================== */
+
+function renderTable(block, parent) {
+  const wrapper = el("div", "notion-table-wrap");
+  const table = el("table", "notion-table");
+
+  for (
+    const [index, row]
+    of (block.children || []).entries()
+  ) {
+    if (row.type !== "table_row") {
+      continue;
+    }
+
+    const tr = el("tr");
+
+    for (const cell of row.cells || []) {
+      const td = el(
+        index === 0 && block.has_column_header
+          ? "th"
+          : "td"
+      );
+
+      renderRich(td, cell);
+      tr.appendChild(td);
+    }
+
+    table.appendChild(tr);
+  }
+
+  const headers = Array.from(table.rows[0]?.cells || [], cell => cell.textContent.trim());
+  if (headers.join("|") === "Circonscription|Candidat|Projet ou équipement proposé") {
+    const filterLabel = el("label", "campaign-proposal-search", "Rechercher dans les propositions");
+    wrapper.classList.add("campaign-proposal-table");
+    const list = el("ul", "campaign-proposal-list");
+    const entries = Array.from(table.rows).slice(1).map(row => {
+      const [district, candidate, project] = row.cells;
+      const item = el("li");
+      const title = el("strong");
+      const owner = el("div", "proposal-candidate");
+      const territory = el("small", "", district.textContent);
+      title.append(...Array.from(project.childNodes, node => node.cloneNode(true)));
+      owner.append(...Array.from(candidate.childNodes, node => node.cloneNode(true)));
+      item.append(title, owner, territory);
+      list.appendChild(item);
+      const text = normalize(Array.from(row.cells, cell => cell.textContent).join(" "));
+      return {row, item, text};
+    });
+    table.setAttribute("aria-label", "Propositions de campagne 2027");
+    const filter = el("input");
+    filter.type = "search";
+    filter.placeholder = "Circonscription, candidat ou projet";
+    filterLabel.append(" ", filter);
+    filter.addEventListener("input", () => {
+      const query = normalize(filter.value.trim());
+      for (const {row, item, text} of entries) {
+        row.hidden = item.hidden = !text.includes(query);
+      }
+    });
+    parent.append(filterLabel, list);
+  }
+
+  wrapper.appendChild(table);
+  parent.appendChild(wrapper);
+}
+
+/* ========================================
+   BLOCS NOTION
+======================================== */
+
+function renderBlocks(blocks, parent, depth = 0) {
+  if (depth > 30) {
+    return;
+  }
+
+  let list = null;
+  let listType = null;
+
+  for (const block of blocks || []) {
+    const type = block.type;
+    const text = block.text || "";
+
+    if (
+      type === "child_page" ||
+      type === "child_database"
+    ) {
+      continue;
+    }
+
+    if (
+      type === "bulleted_list_item" ||
+      type === "numbered_list_item"
+    ) {
+      const wanted =
+        type === "bulleted_list_item"
+          ? "ul"
+          : "ol";
+
+      if (!list || listType !== wanted) {
+        list = el(wanted);
+        listType = wanted;
+        parent.appendChild(list);
+      }
+
+      const li = el("li");
+
+      renderRich(li, block.rich_text, text);
+      list.appendChild(li);
+
+      if (block.children?.length) {
+        renderBlocks(
+          block.children,
+          li,
+          depth + 1
+        );
+      }
+
+      continue;
+    }
+
+    list = null;
+    listType = null;
+
+    if (type === "divider") {
+      parent.appendChild(el("hr"));
+      continue;
+    }
+
+    if (type === "table") {
+      renderTable(block, parent);
+      continue;
+    }
+
+    if (type === "column_list") {
+      const grid = el("div", "notion-columns");
+
+      for (const column of block.children || []) {
+        const div = el("div");
+
+        renderBlocks(
+          column.children,
+          div,
+          depth + 1
+        );
+
+        grid.appendChild(div);
+      }
+
+      parent.appendChild(grid);
+      continue;
+    }
+
+    if (type === "column") {
+      renderBlocks(
+        block.children,
+        parent,
+        depth + 1
+      );
+      continue;
+    }
+
+    if (type === "image") {
+      const figure = el("figure", "notion-figure");
+
+      if (
+        typeof block.src === "string" &&
+        block.src.startsWith("/assets/notion/")
+      ) {
+        const img = el("img");
+
+        img.src = block.src;
+        img.alt = block.caption ||
+          "Illustration LDR.world";
+        img.loading = "lazy";
+        img.onerror = () => figure.remove();
+
+        const isDistrictPhoto = parent.classList.contains("district-photo-gallery");
+        if (isDistrictPhoto || /^Élections parlementaires de 2027 — candidats des circonscriptions \d+ à \d+$/.test(block.caption || "")) {
+          const zoom = el("button", "election-poster-zoom");
+          zoom.type = "button";
+          zoom.setAttribute("aria-label", (isDistrictPhoto ? "Agrandir la photo · " : "Agrandir l’affiche · ") + img.alt);
+          zoom.addEventListener("click", () => window.ldrOpenMap(img.currentSrc || img.src, img.alt));
+          zoom.appendChild(img);
+          figure.appendChild(zoom);
+        } else {
+          figure.appendChild(img);
+        }
+      }
+
+      if (block.caption) {
+        figure.appendChild(
+          el("figcaption", "", block.caption)
+        );
+      }
+
+      if (figure.childNodes.length) {
+        parent.appendChild(figure);
+      }
+
+      continue;
+    }
+
+    if (
+      ["file", "pdf", "video", "audio"].includes(type)
+    ) {
+      if (
+        typeof block.src === "string" &&
+        block.src.startsWith("/assets/notion/")
+      ) {
+        const link = el(
+          "a",
+          "",
+          block.caption || "Ouvrir le média"
+        );
+
+        link.href = block.src;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        parent.appendChild(
+          el("p")
+        ).appendChild(link);
+      }
+
+      continue;
+    }
+
+    if (
+      type === "bookmark" ||
+      type === "embed"
+    ) {
+      const href = internalLink(block.url);
+
+      if (href) {
+        const label = href === "#elections" ? "Élections parlementaires"
+          : href === "#transports-trm" ? "Plan TRM"
+          : href === "#transports-sncl" ? "Carte SNCL" : block.text || href;
+        const link = el("a", "", label);
+        link.href = href;
+
+        parent.appendChild(
+          el("p")
+        ).appendChild(link);
+      }
+
+      continue;
+    }
+
+    if (type === "link_to_page") {
+      const ref = block.link_to_page || {};
+
+      const id = ref.page_id || ref.database_id;
+      const page = getPage(id);
+      const href = internalPageDestination(id);
+
+      if (href) {
+        const link = el("a", "", page?.title || (href === "#agenda-calendrier" ? "Calendrier de la Principauté" : "Voir la fiche"));
+        link.href = href;
+
+        parent.appendChild(
+          el("p")
+        ).appendChild(link);
+      }
+
+      continue;
+    }
+
+    let node = null;
+
+    if (
+      type === "heading_1" ||
+      type === "heading_2"
+    ) {
+      node = el("h2");
+    } else if (type === "heading_3") {
+      node = el("h3");
+    } else if (type === "quote") {
+      node = el("blockquote");
+    } else if (type === "callout") {
+      node = el("div", "notion-note");
+    } else if (type === "code") {
+      node = el("pre", "notion-code");
+    } else if (type === "to_do") {
+      node = el("div", "notion-check");
+
+      node.appendChild(
+        document.createTextNode(
+          block.checked ? "☑ " : "☐ "
+        )
+      );
+    } else if (
+      text.trim() ||
+      block.rich_text?.length
+    ) {
+      node = el("p");
+    }
+
+    if (node) {
+      const holder = el("span");
+
+      renderRich(
+        holder,
+        block.rich_text,
+        text
+      );
+
+      while (holder.firstChild) {
+        node.appendChild(holder.firstChild);
+      }
+
+      parent.appendChild(node);
+    }
+
+    if (block.children?.length) {
+      const nested = el("div", "notion-nested");
+
+      renderBlocks(
+        block.children,
+        nested,
+        depth + 1
+      );
+
+      if (nested.childNodes.length) {
+        parent.appendChild(nested);
+      }
+    }
+  }
+}
+
+/* ========================================
+   TRANSFORMATION DES LIENS EN CARTES
+======================================== */
+
+function getSinglePageLink(element) {
+  if (
+    !element ||
+    !["P", "LI"].includes(element.tagName)
+  ) {
+    return null;
+  }
+
+  const links = element.querySelectorAll("a");
+
+  if (links.length !== 1) {
+    return null;
+  }
+
+  const link = links[0];
+
+  if (
+    !link.getAttribute("href")?.startsWith("#fiche/")
+  ) {
+    return null;
+  }
+
+  if (
+    element.textContent.trim() !==
+    link.textContent.trim()
+  ) {
+    return null;
+  }
+
+  if (
+    element.querySelectorAll("p,li,ul,ol").length
+  ) {
+    return null;
+  }
+
+  return link;
+}
+
+function makeLinkCard(link) {
+  link.classList.add("notion-link-card");
+  return link;
+}
+
+function beautifyNotionLinks(root) {
+  for (
+    const list of Array.from(
+      root.querySelectorAll("ul,ol")
+    )
+  ) {
+    const items = Array.from(list.children);
+
+    if (
+      !items.length ||
+      !items.every(item => getSinglePageLink(item))
+    ) {
+      continue;
+    }
+
+    const grid = el("div", "notion-link-grid");
+
+    for (const item of items) {
+      grid.appendChild(
+        makeLinkCard(
+          getSinglePageLink(item)
+        )
+      );
+    }
+
+    list.replaceWith(grid);
+  }
+
+  function processContainer(container) {
+    if (
+      container.classList?.contains("notion-link-grid")
+    ) {
+      return;
+    }
+
+    const children = Array.from(
+      container.children
+    );
+
+    let grid = null;
+
+    for (const child of children) {
+      if (child.parentElement !== container) {
+        continue;
+      }
+
+      if (child.tagName === "P") {
+        const link = getSinglePageLink(child);
+
+        if (link) {
+          if (!grid) {
+            grid = el(
+              "div",
+              "notion-link-grid"
+            );
+
+            container.insertBefore(
+              grid,
+              child
+            );
+          }
+
+          grid.appendChild(
+            makeLinkCard(link)
+          );
+
+          child.remove();
+          continue;
+        }
+      }
+
+      grid = null;
+
+      if (
+        child.children.length &&
+        !["A", "TABLE", "UL", "OL"].includes(
+          child.tagName
+        ) &&
+        !child.classList.contains(
+          "notion-link-grid"
+        )
+      ) {
+        processContainer(child);
+      }
+    }
+  }
+
+  processContainer(root);
+}
+
+/* ========================================
+   SOUS-PAGES
+======================================== */
+
+function renderProjectBlocks(page, container) {
+  const statuses = new Set([
+    "En cours",
+    "Non débuté",
+    "En pause",
+    "Proposition de campagne"
+  ]);
+  const rendered = new Set();
+  let status = "";
+  let blocks = [];
+  let grid = null;
+
+  const sourceBlocks = page.blocks || [];
+  const palaceId = "41c9b1f3b04a81a8a8abd47d46194f27";
+  const palaceInTable = sourceBlocks.some(block => block.type === "table" &&
+    block.children?.some(row => row.cells?.[2]?.some(segment =>
+      internalLink(segment.href) === "#fiche/" + palaceId)));
+  for (const [index, block] of sourceBlocks.entries()) {
+    if (palaceInTable) {
+      const isPalace = item => item?.type === "child_page" && cleanId(item.page_id || item.id) === palaceId;
+      if (isPalace(block)) {
+        rendered.add(palaceId);
+        continue;
+      }
+      if (/^heading_[123]$/.test(block.type) && block.text?.trim() === "Proposition de campagne"
+          && isPalace(sourceBlocks[index + 1])) continue;
+    }
+    if (/^heading_[123]$/.test(block.type)) {
+      status = block.text?.trim().normalize("NFC");
+    }
+
+    if (block.type !== "child_page" || !statuses.has(status)) {
+      blocks.push(block);
+      grid = null;
+      continue;
+    }
+
+    const id = cleanId(block.page_id || block.id);
+    if (!/^[0-9a-f]{32}$/.test(id) || rendered.has(id)) {
+      continue;
+    }
+
+    if (!grid) {
+      renderBlocks(blocks, container);
+      blocks = [];
+      grid = el("div", "notion-link-grid");
+      container.appendChild(grid);
+    }
+
+    const project = getPage(id);
+    const link = el("a", "", project?.title || block.title || "Fiche sans titre");
+    const href = internalPageDestination(id);
+    if (href) {
+      link.href = href;
+      grid.appendChild(makeLinkCard(link));
+    } else {
+      grid.appendChild(el("span", "", link.textContent));
+    }
+    rendered.add(id);
+  }
+
+  renderBlocks(blocks, container);
+  return rendered;
+}
+
+function addSubpages(page, container, excluded = new Set()) {
+  const seen = new Set(excluded);
+  const subpages = (page.subpages || []).filter(child => {
+    const id = cleanId(child.id);
+    if (cleanId(page.id) === cleanId(SECTION_IDS.geographie) &&
+        normalize(child.title).trim() === "carte generale — vue plein ecran") {
+      return false;
+    }
+    if (cleanId(page.id) === cleanId(SECTION_IDS.transports) &&
+        (LDR_TRM_LINES.some(([,line])=>cleanId(line)===id) || LDR_SNCL_LINES.some(([,line])=>cleanId(line)===id))) return false;
+    if (seen.has(id)) {
+      return false;
+    }
+    seen.add(id);
+    return true;
+  });
+
+  if (!subpages.length) {
+    return;
+  }
+
+  if (cleanId(page.id) !== cleanId(SECTION_IDS.geographie)) {
+    container.appendChild(el("h2", "", "Explorer les fiches"));
+  }
+
+  const grid = el(
+    "div",
+    "encyclopedia-grid"
+  );
+
+  for (const child of subpages) {
+    const a = el(
+      "a",
+      "encyclopedia-card",
+      child.title || "Fiche sans titre"
+    );
+
+    a.href = ficheLink(child);
+
+    if (child.subpages?.length) {
+      a.appendChild(
+        el(
+          "small",
+          "",
+          child.subpages.length + " sous-fiches"
+        )
+      );
+    }
+
+    grid.appendChild(a);
+  }
+
+  container.appendChild(grid);
+}
+
+/* ========================================
+   RUBRIQUES
+======================================== */
+
+function geographyBlocks(blocks = []) {
+  let inElectoralArchive = false;
+  return blocks.filter(block => {
+    const label = normalize(block.text).trim();
+    if (block.type.startsWith("heading_")) {
+      inElectoralArchive = /^reperes documentaires\s*[—–-]\s*circonscriptions 1 a 8$/.test(label);
+    }
+    return !inElectoralArchive &&
+      !(block.type === "callout" && label === "ouvrir la carte en grand") &&
+      !/^(?:les\s+)?premiers programmes publies(?:\s*[—–-].*)?[.!…\s]*$/.test(label);
+  });
+}
+
+const GEOGRAPHY_GUIDES = [
+  ["geographie-lieux", "Lieux remarquables", "4229b1f3b04a817cb406ed854612c0c2"],
+  ["geographie-paysages", "Nature et paysages", "4229b1f3b04a81ebb5edf3940f56deed"]
+];
+
+function addGeographyGuides(article) {
+  const links = el("nav", "agenda-jump-nav");
+  links.setAttribute("aria-label", "Rubriques de Géographie");
+
+  const sections = GEOGRAPHY_GUIDES.flatMap(([anchor, label, id]) => {
+    const page = getPage(id);
+    if (!page) return [];
+    const section = el("section");
+    section.id = anchor;
+    const heading = el("h2", "", label);
+    heading.id = anchor + "-titre";
+    section.setAttribute("aria-labelledby", heading.id);
+    section.appendChild(heading);
+    const blocks = (page.blocks || []).map(block => {
+      if (block.type === "heading_2") return { ...block, type: "heading_3" };
+      return block;
+    });
+    renderBlocks(blocks, section);
+    beautifyNotionLinks(section);
+    const shortcut = el("a", "", label);
+    shortcut.href = "#" + anchor;
+    links.appendChild(shortcut);
+    return [section];
+  });
+
+  const districtShortcut = el("a", "", "Carte des circonscriptions de LDR");
+  districtShortcut.href = "#geographie-circonscriptions";
+  links.prepend(districtShortcut);
+  const directory = article.querySelector(".encyclopedia-grid");
+  if (directory) {
+    directory.id = "geographie-territoires";
+    const shortcut = el("a", "", "Fiches des territoires");
+    shortcut.href = "#geographie-territoires";
+    links.prepend(shortcut);
+  }
+  article.append(...sections);
+  if (directory) addTerritoryFilter(article, directory);
+  addPageContents(article, [...links.children].map(link => [link.textContent, link.hash.slice(1)]));
+}
+
+const SECTION_ANCHORS = {
+  "histoire-chronologie": "histoire",
+  "histoire-recits": "histoire",
+  "histoire-personnages": "histoire",
+  "societe-institutions": "societe",
+  "societe-economie": "societe",
+  "societe-vie-quotidienne": "societe",
+  "societe-projets": "societe",
+  "elections-programmes": "elections",
+  "elections-metropole": "elections",
+  "elections-partis": "elections",
+  "elections-affiches": "elections",
+  "transports-trajets": "transports",
+  "transports-trm": "transports",
+  "transports-sncl": "transports",
+  "transports-autres": "transports"
+};
+
+function addPageContents(target, sections, openOnMobile = false) {
+  const entries = sections.filter(([, id]) => target.querySelector("#" + id));
+  if (entries.length < 2) return;
+  const disclosure = el("details", "page-contents");
+  disclosure.open = openOnMobile || window.matchMedia("(min-width: 701px)").matches;
+  disclosure.appendChild(el("summary", "", "Dans cette page"));
+  const links = el("nav", "agenda-jump-nav");
+  links.setAttribute("aria-label", "Dans cette page");
+  for (const [label, id] of entries) {
+    const link = el("a", "", label);
+    link.href = "#" + id;
+    links.appendChild(link);
+  }
+  disclosure.appendChild(links);
+  target.prepend(disclosure);
+}
+
+function sectionContent(parent, id, title) {
+  const section = el("section", "grouped-content");
+  section.id = id;
+  const heading = el("h2", "", title);
+  heading.id = id + "-title";
+  section.setAttribute("aria-labelledby", heading.id);
+  section.appendChild(heading);
+  parent.appendChild(section);
+  return section;
+}
+
+function renderGroupedBlocks(page, target, skipHeading = "") {
+  const blocks = (page.blocks || [])
+    .filter(block => block.type !== "child_page" && block.text !== skipHeading)
+    .map(block => block.type === "heading_2" ? { ...block, type: "heading_3" } : block);
+  renderBlocks(blocks, target);
+  beautifyNotionLinks(target);
+}
+
+function addTerritoryFilter(article, directory) {
+  const territories = [...directory.querySelectorAll(".encyclopedia-card")].flatMap(card => {
+    const number = card.textContent.match(/^(\d{2})\s*—/)?.[1];
+    if (!number) return [];
+    const n = Number(number);
+    return [{card, text: normalize(card.textContent), area: n < 25 ? "capitale" : n < 35 ? "metropole" : "vert-bois"}];
+  });
+  const filter = directoryFilter("territoire", "Rechercher un territoire", "Zone", [
+    ["capitale", "Capitale"], ["metropole", "Métropole extérieure"], ["vert-bois", "Vert-Bois-Rives"]
+  ], "Toutes les zones", (query, area) => {
+    let count = 0;
+    for (const {card, text, area: key} of territories) {
+      card.hidden = !text.includes(query) || (area !== "" && key !== area);
+      if (!card.hidden) count++;
+    }
+    return count + (count === 1 ? " territoire" : " territoires");
+  });
+  directory.classList.add("filter-target");
+  filter.id = directory.id;
+  directory.removeAttribute("id");
+  directory.before(filter);
+}
+
+function directoryFilter(id, searchLabel, selectLabel, options, allLabel, apply) {
+  const controls = el("div", "directory-filter");
+  const search = el("input");
+  search.type = "search";
+  search.id = id + "-recherche";
+  const select = el("select");
+  select.id = id + "-filtre";
+  for (const [value, label] of [["", allLabel], ...options]) {
+    const option = el("option", "", label);
+    option.value = value;
+    select.appendChild(option);
+  }
+  const status = el("p", "filter-status");
+  status.setAttribute("role", "status");
+  for (const [label, field] of [[searchLabel, search], [selectLabel, select]]) {
+    const wrapper = el("div");
+    const caption = el("label", "", label);
+    caption.htmlFor = field.id;
+    wrapper.append(caption, field);
+    controls.appendChild(wrapper);
+  }
+  controls.appendChild(status);
+  const refresh = () => { status.textContent = apply(normalize(search.value).trim(), select.value); };
+  search.addEventListener("input", refresh);
+  select.addEventListener("change", refresh);
+  refresh();
+  return controls;
+}
+
+function electionCandidates(cellText) {
+  const cleaned = cellText.replace(/(?:📄\s*)?Programme PDF|Programme à venir/gi, "");
+  return [...cleaned.matchAll(/(?:^|[\n;])\s*([^\n;]+?)\s*\(([A-Z]{2,7})\)/g)]
+    .map(([, name, party]) => ({name: normalize(name).trim(), party}));
+}
+
+function addElectionFilter(article) {
+  const rows = [...article.querySelectorAll("table tr")].flatMap(row => {
+    if (row.cells.length !== 4 || !/^\d{1,2}$/.test(row.cells[0].textContent.trim())) return [];
+    const place = normalize([...row.cells].slice(0, 3).map(cell => cell.textContent).join(" "));
+    return [{row, place, candidates: electionCandidates(row.cells[3].textContent)}];
+  });
+  if (!rows.length) return;
+  const parties = [...new Set(rows.flatMap(({candidates}) => candidates.map(({party}) => party)))].sort();
+  article.classList.add("filter-target");
+  const filter = directoryFilter("elections", "Rechercher un candidat ou une circonscription", "Parti",
+    parties.map(party => [party, party]), "Tous les partis", (query, party) => {
+      let count = 0;
+      for (const {row, place, candidates} of rows) {
+        const placeMatches = place.includes(query);
+        const matching = candidates.some(candidate =>
+          (!party || candidate.party === party) &&
+          (placeMatches || candidate.name.includes(query) || normalize(candidate.party) === query)
+        );
+        row.hidden = !matching && !(placeMatches && !party);
+        if (!row.hidden) count++;
+      }
+      return count + (count === 1 ? " circonscription" : " circonscriptions");
+    });
+  const firstTable = rows[0].row.closest(".notion-table-wrap");
+  filter.id = "elections-programmes";
+  firstTable.before(filter);
+}
+
+function addHistoryContents(article) {
+  const chronology = getPage("4229b1f3b04a81f79aa8d47c9b0fa1de");
+  const biographies = getPage("4219b1f3b04a8186843dd8e12032e2a8");
+  const stories = article.querySelector(".encyclopedia-grid");
+  if (stories) stories.id = "histoire-recits";
+  if (chronology) {
+    const section = sectionContent(article, "histoire-chronologie", "Chronologie et événements");
+    renderGroupedBlocks(chronology, section);
+  }
+  if (biographies) {
+    const section = sectionContent(article, "histoire-personnages", "Personnages historiques");
+    renderGroupedBlocks(biographies, section, "Toutes les fiches biographiques");
+  }
+  addPageContents(article, [
+    ["Histoires et récits", "histoire-recits"], ["Chronologie", "histoire-chronologie"],
+    ["Biographies", "histoire-personnages"]
+  ]);
+}
+
+function addSocietyContents(article) {
+  const sections = [
+    ["Institutions et politique", "societe-institutions", SECTION_IDS.institutions],
+    ["Économie et entreprises", "societe-economie", SECTION_IDS.economie],
+    ["Vie quotidienne", "societe-vie-quotidienne", "4229b1f3b04a814992fccff9b5511918"],
+    ["Urbanisme et projets", "societe-projets", SECTION_IDS.urbanisme]
+  ];
+  for (const [label, id, pageId] of sections) {
+    const page = getPage(pageId);
+    if (!page) continue;
+    const section = sectionContent(article, id, label);
+    if (id === "societe-projets") {
+      const shown = renderProjectBlocks(page, section);
+      addSubpages(page, section, shown);
+    } else {
+      renderGroupedBlocks(page, section);
+    }
+  }
+  addPageContents(article, sections);
+}
+
+function correspondenceCodes(value) {
+  const text = normalize(value);
+  const codes = [];
+  for (const [, number] of text.matchAll(/\b(?:m|metro(?:\s+ligne)?)\s*(1[01]|[1-9])\b/g)) codes.push("M" + number);
+  for (const [, letters] of text.matchAll(/\btbl\s*([a-g](?:\s*(?:,|et|\/|&)\s*[a-g]\b)*)\b/g)) {
+    for (const letter of letters.match(/\b[a-g]\b/g) || []) codes.push("TBL " + letter.toUpperCase());
+  }
+  return codes;
+}
+
+function addLineConnections(page, article) {
+  const allLines = [...LDR_TRM_LINES, ...LDR_SNCL_LINES];
+  if (!allLines.some(([, id]) => id === cleanId(page.id))) return;
+  const codes = new Set();
+  const val = new Set();
+  const cellText = cell => (cell || []).map(segment => segment.text || "").join("");
+  for (const table of (page.blocks || []).filter(block => block.type === "table")) {
+    const [header, ...rows] = table.children || [];
+    const column = header?.cells?.findIndex(cell => normalize(cellText(cell)).includes("correspondance")) ?? -1;
+    if (column < 0) continue;
+    for (const row of rows) {
+      const text = cellText(row.cells?.[column]);
+      for (const code of correspondenceCodes(text)) codes.add(code);
+      for (const name of ["Pedroval", "Ryoval", "Aéroval"]) {
+        if (normalize(text).includes(normalize(name))) val.add(name);
+      }
+    }
+  }
+  const connections = allLines.filter(([code, id]) => codes.has(code) && id !== cleanId(page.id) && getPage(id));
+  if (connections.length) appendLineLinks(article, "Lignes en correspondance", connections);
+  if (val.size) {
+    const paragraph = el("p", "", "VAL en correspondance : ");
+    const link = el("a", "", [...val].join(", "));
+    link.href = "#transports-trm";
+    paragraph.appendChild(link);
+    article.appendChild(paragraph);
+  }
+}
+
+function candidateName(text) {
+  return normalize(text)
+    .replace(/\([^)]*\)/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function programmeForCandidate(page, name) {
+  const key = candidateName(name);
+  if (!key) return null;
+
+  let heading = "";
+  const matches = new Set();
+  for (const block of page?.blocks || []) {
+    if (block.type.startsWith("heading_")) heading = block.text || "";
+    if (block.type !== "pdf" || !/^\/assets\/notion\/[a-z0-9]+\.pdf$/i.test(block.src || "")) continue;
+    if ([heading, block.caption].some(label =>
+      (" " + candidateName(label) + " ").includes(" " + key + " ")
+    )) matches.add(block.src);
+  }
+  return matches.size === 1 ? [...matches][0] : null;
+}
+
+function linkElectionProgrammes(article) {
+
+  for (const link of article.querySelectorAll("td a[href]")) {
+    if (!/programme\s+pdf/i.test(link.textContent)) continue;
+    const districtId = link.getAttribute("href").match(/#fiche\/([a-f0-9-]+)$/i)?.[1];
+    const district = districtId ? getPage(districtId) : null;
+    if (!district) continue;
+
+    let preceding = "";
+    for (let node = link.previousSibling; node && node.nodeName !== "A"; node = node.previousSibling) {
+      preceding = node.textContent + preceding;
+    }
+    const name = preceding.split(/\r?\n/).map(line => line.trim()).filter(Boolean).at(-1);
+    const pdf = programmeForCandidate(district, name || "");
+    if (pdf) {
+      link.href = pdf;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.classList.add("programme-link");
+    }
+
+    const row = link.closest("tr");
+    const territory = row?.cells[1];
+    if (territory && !territory.querySelector("a")) {
+      const districtLink = el("a", "", territory.textContent);
+      districtLink.href = ficheLink(district);
+      territory.replaceChildren(districtLink);
+    }
+  }
+}
+
+function renderSection(id, sectionId) {
+  const page = getPage(id);
+  const section = document.getElementById(sectionId);
+
+  if (!page || !section) {
+    return;
+  }
+
+  const container = section.querySelector(".container");
+  const heading = container.querySelector(".page-title");
+
+  const banner = el("div", "editorial-banner");
+  banner.appendChild(heading);
+  addCover(page, banner);
+  container.replaceChildren(banner);
+
+  const article = el(
+    "article",
+    "notion-content reading-surface"
+  );
+
+  let renderedProjects;
+  if (sectionId === "societe") {
+    addSocietyContents(article);
+  } else if (sectionId === "urbanisme") {
+    renderedProjects = renderProjectBlocks(page, article);
+  } else if (sectionId !== "transports") {
+    const blocks = sectionId === "geographie" ? geographyBlocks(page.blocks) : page.blocks;
+    renderBlocks(blocks, article);
+  }
+  beautifyNotionLinks(article);
+  addGallery(page, article);
+  if(sectionId === 'geographie') addZoomableGeoMap(article);
+  if (sectionId === "transports") {
+    addTransportHub(page, article);
+    const planner = el("section", "grouped-content");
+    planner.id = "transports-trajets";
+    planner.classList.add("transport-planner");
+    const heading = el("h2", "transport-planner-title");
+    const logo = el("img");
+    logo.src = "data:image/webp;base64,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";
+    logo.alt = "";
+    logo.width = 56;
+    logo.height = 56;
+    heading.append(logo, "En Route !");
+    planner.appendChild(heading);
+    function transportFrame(mode, title) {
+      const frame = el("iframe");
+      frame.title = title;
+      frame.style.cssText = "display:block;width:100%;height:460px;border:0";
+      frame.addEventListener("load", () => {
+        const content = frame.contentDocument?.querySelector("main");
+        if (!content) return;
+        const resize = () => {
+          frame.style.height = Math.ceil(content.getBoundingClientRect().height + 4) + "px";
+        };
+        const observer = new ResizeObserver(resize);
+        observer.observe(content);
+        resize();
+      });
+      frame.src = "/trajets/?integre=" + mode;
+      return frame;
+    }
+    const trmSection = article.querySelector("#transports-trm");
+    if (trmSection) {
+      const map = transportFrame("trm", "Carte interactive du métro TRM");
+      trmSection.insertBefore(map, trmSection.children[1] || null);
+    }
+    const snclSection = article.querySelector("#transports-sncl");
+    planner.appendChild(transportFrame(snclSection ? "calcul" : "er", "En Route, calculateur d’itinéraires"));
+    article.prepend(planner);
+    if (snclSection) {
+      const map = transportFrame("carte", "Carte interactive du réseau SNCL");
+      snclSection.insertBefore(map, snclSection.children[1] || null);
+    }
+    addPageContents(article, [
+      ["En Route !", "transports-trajets"], ["Carte du métro TRM", "transports-trm"],
+      ["Carte SNCL", "transports-sncl"], ["Autres mobilités", "transports-autres"]
+    ], true);
+  }
+  if (sectionId === "elections") {
+    linkElectionProgrammes(article);
+    addElectionFilter(article);
+    for (const heading of article.querySelectorAll("h2, h3")) {
+      const title = normalize(heading.textContent.trim());
+      if (title === "metropole exterieure") heading.id = "elections-metropole";
+      if (title === "candidatures par parti") heading.id = "elections-partis";
+      if (title.startsWith("affiches de campagne de lucullus")) heading.id = "elections-affiches";
+    }
+    addPageContents(article, [
+      ["Candidats et programmes", "elections-programmes"], ["Métropole extérieure", "elections-metropole"],
+      ["Candidatures par parti", "elections-partis"], ["Affiches de campagne", "elections-affiches"]
+    ], true);
+  }
+  addCuratedDirectory(page, article);
+  if (sectionId !== "transports" && sectionId !== "societe") addSubpages(page, article, renderedProjects);
+  if (sectionId === "geographie") addGeographyGuides(article);
+  if (sectionId === "histoire") addHistoryContents(article);
+
+  container.appendChild(createAtlasReadingLayout(page, article, sectionId));
+}
+
+function findSection(id) {
+  let current = cleanId(id);
+
+  for (let i = 0; i < 30; i++) {
+    for (
+      const [key, value]
+      of Object.entries(SECTION_IDS)
+    ) {
+      if (current === cleanId(value)) {
+        return key;
+      }
+    }
+
+    current = parents.get(current);
+
+    if (!current) {
+      break;
+    }
+  }
+
+  return "accueil";
+}
+
+/* ========================================
+   FICHES DÉTAILLÉES
+======================================== */
+
+function districtBlocksForDisplay(blocks) {
+  const opening = [];
+  const sections = [];
+  let active = null;
+
+  const headingText = block =>
+    String(block.text || (block.rich_text || []).map(part => part.text || "").join("")).trim();
+
+  const isGalleryHeading = block =>
+    ["heading_2", "heading_3"].includes(block.type) &&
+    /^(?:Galerie\b|.*\ben images\b|Quelques lieux de la circonscription\b)/i.test(headingText(block));
+
+  for (const block of blocks || []) {
+    const startsSection = block.type === "heading_2" || isGalleryHeading(block);
+    if (startsSection) {
+      if (active) sections.push(active);
+      const gallery = isGalleryHeading(block);
+      active = {
+        heading: headingText(block),
+        gallery,
+        blocks: [gallery && block.type === "heading_3" ? {...block, type: "heading_2"} : block]
+      };
+    } else if (active) {
+      active.blocks.push(block);
+    } else {
+      opening.push(block);
+    }
+  }
+  if (active) sections.push(active);
+
+  const priority = heading => {
+    if (/^Portrait$/i.test(heading)) return 0;
+    if (/^En bref$/i.test(heading)) return 1;
+    if (/^(?:Quartiers|Localités).*(?:lieux|patrimoine)|^Quartiers et lieux recensés$/i.test(heading)) return 2;
+    if (/^Galerie\b|.*\ben images\b|Quelques lieux de la circonscription/i.test(heading)) return 4;
+    if (/^Vie locale$/i.test(heading)) return 5;
+    if (/^Candidatures aux élections/i.test(heading)) return 6;
+    if (/^Programme de /i.test(heading)) return 7;
+    if (/^Épisodes et lieux liés$/i.test(heading)) return 8;
+    return 3;
+  };
+
+  sections.sort((a, b) => priority(a.heading) - priority(b.heading));
+  return [...opening, ...sections.flatMap(section => section.blocks)];
+}
+
+function renderDistrict(page, article, number, city) {
+  const blocks = districtBlocksForDisplay(page.blocks || []);
+  const portrait = blocks.findIndex(block => block.type === "heading_2" && block.text === "Portrait");
+  const facts = blocks.findIndex(block => block.type === "heading_2" && block.text === "En bref");
+  const custom = portrait >= 0 && facts > portrait;
+  const firstSection = blocks.findIndex((block, index) => index > (custom ? facts : -1) && block.type === "heading_2");
+  const bodyStart = firstSection < 0 ? blocks.length : firstSection;
+
+  const overview = el("div", "district-overview");
+  const intro = el("div");
+  const sidebar = el("aside", "district-facts");
+  if (custom) {
+    renderBlocks(blocks.slice(portrait + 1, facts), intro);
+    renderBlocks(blocks.slice(facts, bodyStart), sidebar);
+  } else {
+    const name = page.title.split(" — ").slice(1).join(" — ");
+    const capital = Number(number) <= 24;
+    intro.appendChild(el("p", "", capital
+      ? name + " fait partie de Lucullus-les-Deux-Rives."
+      : city + " fait partie de la métropole de Lucullus-les-Deux-Rives."));
+    renderBlocks(blocks.slice(0, bodyStart).filter(block =>
+      !block.text?.startsWith("Circonscription " + number + " ·")
+    ), intro);
+    sidebar.appendChild(el("h2", "", "En bref"));
+    const list = el("ul");
+    list.appendChild(el("li", "", "Circonscription — " + number + " · " + name));
+    if (capital) {
+      list.appendChild(el("li", "", "Ville — Lucullus-les-Deux-Rives"));
+      const mayor = getPage("4229b1f3b04a80f38d53f3540093334b");
+      if (mayor) {
+        const detail = el("li", "", "Maire de la ville — ");
+        const link = el("a", "", mayor.title.split(" (")[0]);
+        link.href = ficheLink(mayor);
+        detail.appendChild(link);
+        list.appendChild(detail);
+      }
+    }
+    sidebar.appendChild(list);
+  }
+  overview.append(intro, sidebar);
+  article.appendChild(overview);
+
+  if (bodyStart === blocks.length) return;
+  const contents = el("nav", "district-contents");
+  contents.setAttribute("aria-label", "Sommaire de la fiche");
+  contents.appendChild(el("h2", "", "Sommaire"));
+  article.appendChild(contents);
+
+  let section;
+  let sectionBlocks = [];
+  let electionSection;
+  let inProgramme = false;
+  const programmes = [];
+  for (const block of blocks.slice(bodyStart)) {
+    if (block.type === "heading_2") inProgramme = Boolean(electionSection && /^Programme de /i.test(block.text));
+    if (inProgramme) {
+      programmes.push(block.type === "heading_2" ? {...block, type: "heading_3"} : block);
+      continue;
+    }
+    if (block.type === "heading_2") {
+      if (section) renderBlocks(sectionBlocks, section);
+      sectionBlocks = [];
+      const id = "district-section-" + contents.children.length;
+      const target = sectionContent(article, id, block.text);
+      section = target;
+      if (/^Galerie\b/i.test(block.text)) target.classList.add("district-photo-gallery");
+      if (/^Candidatures aux élections/i.test(block.text)) electionSection = target;
+      target.tabIndex = -1;
+      const shortcut = el("button", "", block.text);
+      shortcut.type = "button";
+      shortcut.addEventListener("click", () => {
+        target.focus({preventScroll: true});
+        target.scrollIntoView({block: "start"});
+      });
+      contents.appendChild(shortcut);
     } else {
       sectionBlocks.push(block.type === "heading_2" ? {...block, type: "heading_3"} : block);
     }
