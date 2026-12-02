@@ -3750,7 +3750,7 @@ function districtBlocksForDisplay(blocks) {
 
   const isGalleryHeading = block =>
     ["heading_2", "heading_3"].includes(block.type) &&
-    /^(?:Galerie\\b|.*\\ben images\\b|Quelques lieux de la circonscription\\b)/i.test(headingText(block));
+    /^(?:Galerie\b|.*\ben images\b|Quelques lieux de la circonscription\b)/i.test(headingText(block));
 
   for (const block of blocks || []) {
     const startsSection = block.type === "heading_2" || isGalleryHeading(block);
@@ -3774,7 +3774,7 @@ function districtBlocksForDisplay(blocks) {
     if (/^Portrait$/i.test(heading)) return 0;
     if (/^En bref$/i.test(heading)) return 1;
     if (/^(?:Quartiers|Localités).*(?:lieux|patrimoine)|^Quartiers et lieux recensés$/i.test(heading)) return 2;
-    if (/^Galerie\\b|.*\\ben images\\b|Quelques lieux de la circonscription/i.test(heading)) return 4;
+    if (/^Galerie\b|.*\ben images\b|Quelques lieux de la circonscription/i.test(heading)) return 4;
     if (/^Vie locale$/i.test(heading)) return 5;
     if (/^Candidatures aux élections/i.test(heading)) return 6;
     if (/^Programme de /i.test(heading)) return 7;
