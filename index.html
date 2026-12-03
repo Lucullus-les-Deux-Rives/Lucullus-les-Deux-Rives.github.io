@@ -610,7 +610,7 @@ section {
 .notion-content .notion-link-grid,
 #search-results .encyclopedia-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   gap: 20px;
   margin: 25px 0 40px;
 }
@@ -639,7 +639,8 @@ section {
 
   text-align: left;
   text-decoration: none !important;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  hyphens: auto;
 
   transition:
     transform .2s ease,
