@@ -4057,133 +4057,86 @@ function isDistrictGalleryTitle(title) {
   return /^(?:Galerie\b|.*\ben images\b|Quelques lieux de la circonscription\b)/i.test(title);
 }
 
-function districtBlocksForDisplay(blocks) {
+// Les 34 circonscriptions partagent le même sommaire et les mêmes rubriques.
+function districtPageParts(blocks) {
   const opening = [];
   const sections = [];
-  let active = null;
-
-  const headingText = block =>
-    String(block.text || (block.rich_text || []).map(part => part.text || "").join("")).trim();
-
-  const isGalleryHeading = block =>
-    ["heading_2", "heading_3"].includes(block.type) &&
-    isDistrictGalleryTitle(headingText(block));
-
+  let active;
   for (const block of blocks || []) {
-    const startsSection = block.type === "heading_2" || isGalleryHeading(block);
-    if (startsSection) {
-      if (active) sections.push(active);
-      const gallery = isGalleryHeading(block);
-      active = {
-        heading: headingText(block),
-        gallery,
-        blocks: [gallery && block.type === "heading_3" ? {...block, type: "heading_2"} : block]
-      };
-    } else if (active) {
-      active.blocks.push(block);
+    const heading = String(block.text || "").trim();
+    const isHeading = block.type === "heading_2" ||
+      (block.type === "heading_3" && (isDistrictGalleryTitle(heading) || /^Programme de /i.test(heading)));
+    if (isHeading) {
+      active = {heading, block, blocks: []};
+      sections.push(active);
     } else {
-      opening.push(block);
+      (active?.blocks || opening).push(block);
     }
   }
-  if (active) sections.push(active);
 
-  const priority = heading => {
-    if (/^Portrait$/i.test(heading)) return 0;
-    if (/^En bref$/i.test(heading)) return 1;
-    if (/^(?:Quartiers|Localités).*(?:lieux|patrimoine)|^Quartiers et lieux recensés$/i.test(heading)) return 2;
-    if (isDistrictGalleryTitle(heading)) return 4;
-    if (/^Vie locale$/i.test(heading)) return 5;
-    if (/^Candidatures aux élections/i.test(heading)) return 6;
-    if (/^Programme de /i.test(heading)) return 7;
-    if (/^Épisodes et lieux liés$/i.test(heading)) return 8;
-    return 3;
-  };
-
-  sections.sort((a, b) => priority(a.heading) - priority(b.heading));
-  return [...opening, ...sections.flatMap(section => section.blocks)];
+  const parts = {opening, portrait: [], facts: [], places: [], heritage: [], photos: [], local: [], election: [], programmes: []};
+  for (const {heading, block, blocks: content} of sections) {
+    if (/^Portrait$/i.test(heading)) parts.portrait.push(...content);
+    else if (/^En bref$/i.test(heading)) parts.facts.push(...content);
+    else if (/^(?:Quartiers|Localités).*(?:lieux|patrimoine)/i.test(heading)) parts.places.push(...content);
+    else if (isDistrictGalleryTitle(heading)) parts.photos.push(...content);
+    else if (/^Vie locale$/i.test(heading)) parts.local.push(...content);
+    else if (/^Candidatures aux élections/i.test(heading)) parts.election.push(...content);
+    else if (/^Programme de /i.test(heading)) parts.programmes.push({...block, type: "heading_3"}, ...content);
+    else parts.heritage.push({...block, type: "heading_3"}, ...content);
+  }
+  return parts;
 }
 
 function renderDistrict(page, article, number, city) {
-  const blocks = districtBlocksForDisplay(page.blocks || []);
-  const portrait = blocks.findIndex(block => block.type === "heading_2" && block.text === "Portrait");
-  const facts = blocks.findIndex(block => block.type === "heading_2" && block.text === "En bref");
-  const custom = portrait >= 0 && facts > portrait;
-  const firstSection = blocks.findIndex((block, index) => index > (custom ? facts : -1) && block.type === "heading_2");
-  const bodyStart = firstSection < 0 ? blocks.length : firstSection;
-
+  const parts = districtPageParts(page.blocks);
+  const title = page.title.replace(/^\d{2} — /, "");
   const overview = el("div", "district-overview");
   const intro = el("div");
   const sidebar = el("aside", "district-facts");
-  if (custom) {
-    renderBlocks(blocks.slice(portrait + 1, facts), intro);
-    renderBlocks(blocks.slice(facts, bodyStart), sidebar);
-  } else {
-    const name = page.title.split(" — ").slice(1).join(" — ");
-    const capital = Number(number) <= 24;
-    intro.appendChild(el("p", "", capital
-      ? name + " fait partie de Lucullus-les-Deux-Rives."
-      : city + " fait partie de la métropole de Lucullus-les-Deux-Rives."));
-    renderBlocks(blocks.slice(0, bodyStart).filter(block =>
-      !block.text?.startsWith("Circonscription " + number + " ·")
-    ), intro);
-    sidebar.appendChild(el("h2", "", "En bref"));
+  const opening = parts.opening.filter(block => !block.text?.startsWith("Circonscription " + number + " ·"));
+  if (parts.portrait.length || opening.length) renderBlocks([...opening, ...parts.portrait], intro);
+  else intro.appendChild(el("p", "", (city || title) + " fait partie de la métropole de Lucullus-les-Deux-Rives."));
+
+  sidebar.appendChild(el("h2", "", "En bref"));
+  if (parts.facts.length) renderBlocks(parts.facts, sidebar);
+  else {
     const list = el("ul");
-    list.appendChild(el("li", "", "Circonscription — " + number + " · " + name));
-    if (capital) {
-      list.appendChild(el("li", "", "Ville — Lucullus-les-Deux-Rives"));
-      const mayor = getPage("4229b1f3b04a80f38d53f3540093334b");
-      if (mayor) {
-        const detail = el("li", "", "Maire de la ville — ");
-        const link = el("a", "", mayor.title.split(" (")[0]);
-        link.href = ficheLink(mayor);
-        detail.appendChild(link);
-        list.appendChild(detail);
-      }
-    }
+    list.appendChild(el("li", "", "Circonscription — " + number + " · " + title));
+    list.appendChild(el("li", "", Number(number) <= 24 ? "Ville — Lucullus-les-Deux-Rives" : "Territoire — Métropole extérieure"));
     sidebar.appendChild(list);
   }
   overview.append(intro, sidebar);
   article.appendChild(overview);
 
-  if (bodyStart === blocks.length) return;
   const contents = el("nav", "district-contents");
   contents.setAttribute("aria-label", "Sommaire de la fiche");
   contents.appendChild(el("h2", "", "Sommaire"));
   article.appendChild(contents);
 
-  let section;
-  let sectionBlocks = [];
-  let electionSection;
-  let inProgramme = false;
-  const programmes = [];
-  for (const block of blocks.slice(bodyStart)) {
-    if (block.type === "heading_2") inProgramme = Boolean(electionSection && /^Programme de /i.test(block.text));
-    if (inProgramme) {
-      programmes.push(block.type === "heading_2" ? {...block, type: "heading_3"} : block);
-      continue;
-    }
-    if (block.type === "heading_2") {
-      if (section) renderBlocks(sectionBlocks, section);
-      sectionBlocks = [];
-      const id = "district-section-" + contents.children.length;
-      const target = sectionContent(article, id, block.text);
-      section = target;
-      if (isDistrictGalleryTitle(block.text)) target.classList.add("district-photo-gallery");
-      if (/^Candidatures aux élections/i.test(block.text)) electionSection = target;
-      target.tabIndex = -1;
-      const shortcut = el("button", "", block.text);
-      shortcut.type = "button";
-      shortcut.addEventListener("click", () => {
-        target.focus({preventScroll: true});
-        target.scrollIntoView({block: "start"});
-      });
-      contents.appendChild(shortcut);
-    } else {
-      sectionBlocks.push(block.type === "heading_2" ? {...block, type: "heading_3"} : block);
-    }
+  function addDistrictSection(label, blocks, empty, photoGrid = false) {
+    const id = "district-section-" + contents.children.length;
+    const target = sectionContent(article, id, label);
+    if (photoGrid) target.classList.add("district-photo-gallery");
+    if (blocks.length) renderBlocks(blocks, target);
+    else if (empty) target.appendChild(el("p", "", empty));
+
+    target.tabIndex = -1;
+    const shortcut = el("button", "", label);
+    shortcut.type = "button";
+    shortcut.addEventListener("click", () => {
+      target.focus({preventScroll: true});
+      target.scrollIntoView({block: "start"});
+    });
+    contents.appendChild(shortcut);
   }
-  if (section) renderBlocks(sectionBlocks, section);
-  if (programmes.length) renderBlocks(programmes, electionSection);
+
+  addDistrictSection("Quartiers et lieux recensés", parts.places, "Aucun lieu recensé pour le moment.");
+  if (parts.heritage.length) addDistrictSection("Patrimoine et histoire", parts.heritage);
+  addDistrictSection("Galerie photo", parts.photos, "Aucune photo publiée pour le moment.", true);
+  addDistrictSection("Vie locale", parts.local, "À renseigner.");
+  addDistrictSection("Candidatures aux élections de 2027",
+    [...parts.election, ...parts.programmes], "Aucune candidature renseignée pour le moment.");
 }
 
 function renderDetail(page) {
@@ -4213,7 +4166,7 @@ function renderDetail(page) {
   const places = METROPOLIS_ZONES.slice(1).filter(zone => cleanId(zone[2]) === id);
   const number = territory || places.length ? page.title?.match(/^(0[1-9]|[12]\d|3[0-4]) — /)?.[1] : null;
   const city = places.length === 1 ? places[0][0] : null;
-  const title = number && city ? city : page.title || "Fiche";
+  const title = page.title || "Fiche";
 
   const banner = el("div", "editorial-banner");
   banner.appendChild(back);
