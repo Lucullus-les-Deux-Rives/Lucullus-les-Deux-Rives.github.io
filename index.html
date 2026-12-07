@@ -4053,6 +4053,10 @@ function findSection(id) {
    FICHES DÉTAILLÉES
 ======================================== */
 
+function isDistrictGalleryTitle(title) {
+  return /^(?:Galerie\b|.*\ben images\b|Quelques lieux de la circonscription\b)/i.test(title);
+}
+
 function districtBlocksForDisplay(blocks) {
   const opening = [];
   const sections = [];
@@ -4063,7 +4067,7 @@ function districtBlocksForDisplay(blocks) {
 
   const isGalleryHeading = block =>
     ["heading_2", "heading_3"].includes(block.type) &&
-    /^(?:Galerie\b|.*\ben images\b|Quelques lieux de la circonscription\b)/i.test(headingText(block));
+    isDistrictGalleryTitle(headingText(block));
 
   for (const block of blocks || []) {
     const startsSection = block.type === "heading_2" || isGalleryHeading(block);
@@ -4087,7 +4091,7 @@ function districtBlocksForDisplay(blocks) {
     if (/^Portrait$/i.test(heading)) return 0;
     if (/^En bref$/i.test(heading)) return 1;
     if (/^(?:Quartiers|Localités).*(?:lieux|patrimoine)|^Quartiers et lieux recensés$/i.test(heading)) return 2;
-    if (/^Galerie\b|.*\ben images\b|Quelques lieux de la circonscription/i.test(heading)) return 4;
+    if (isDistrictGalleryTitle(heading)) return 4;
     if (/^Vie locale$/i.test(heading)) return 5;
     if (/^Candidatures aux élections/i.test(heading)) return 6;
     if (/^Programme de /i.test(heading)) return 7;
@@ -4164,7 +4168,7 @@ function renderDistrict(page, article, number, city) {
       const id = "district-section-" + contents.children.length;
       const target = sectionContent(article, id, block.text);
       section = target;
-      if (/^Galerie\b/i.test(block.text)) target.classList.add("district-photo-gallery");
+      if (isDistrictGalleryTitle(block.text)) target.classList.add("district-photo-gallery");
       if (/^Candidatures aux élections/i.test(block.text)) electionSection = target;
       target.tabIndex = -1;
       const shortcut = el("button", "", block.text);
