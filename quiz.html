@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101d32"><meta name="description" content="Le jeu de culture générale de Lucullus-les-Deux-Rives."><title>Le Grand Quiz de LDR</title>
+<style>
+:root{color-scheme:dark;--night:#101d32;--ink:#172944;--paper:#edf7ff;--sky:#a5ddff;--white:#f5fbff;--sub:#bad0e4;--line:#5e7893;--orange:#ffc778;--green:#a4f3cd;--rose:#ffc1bf}*{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--white);font:1rem/1.5 system-ui,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a{color:inherit;text-underline-offset:.2em}:focus-visible{outline:3px solid #ee9d34;outline-offset:4px}main{max-width:61rem;margin:auto;padding:1.75rem clamp(1rem,5vw,3rem) 2rem}header,footer,.between{display:flex;justify-content:space-between;align-items:center;gap:.8rem}header{border-bottom:1px solid var(--line);padding-bottom:.9rem}.brand,.eyebrow,.tag{font-weight:770;letter-spacing:.085em;text-transform:uppercase;font-size:.875rem}.brand{margin:0}.brand::before{content:'✦';color:var(--sky);margin-right:.6em}.muted{color:var(--sub)}.hero{position:relative;overflow:hidden;padding:clamp(1.7rem,5vw,3.8rem) 0}.hero::after{content:'';position:absolute;inset:0 0 0 49%;opacity:.48;pointer-events:none;background:repeating-radial-gradient(ellipse at 87% 68%,transparent 0 19px,#739ec855 20px 21px,transparent 22px 35px);mask-image:linear-gradient(90deg,transparent,#000)}.hero>*{position:relative;z-index:1}.eyebrow{color:var(--orange);margin:0 0 .4rem}h1,h2,h3,p{margin-top:0}h1{font-family:Georgia,serif;font-size:clamp(3.35rem,10vw,6.7rem);line-height:.89;letter-spacing:-.065em;margin-bottom:1.15rem;font-weight:700}h1 em{color:var(--sky);font-weight:400}h2{font-size:clamp(1.65rem,5vw,2.4rem);line-height:1.12;letter-spacing:-.035em;margin-bottom:1.35rem}.hero p:last-child{max-width:27rem;margin-bottom:0}.panel{background:var(--paper);color:var(--ink);border-radius:1.15rem;padding:clamp(1rem,4vw,2rem)}.selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:.9rem 0 1.15rem}label{display:block;font-weight:720}select,input{display:block;width:100%;margin-top:.38rem;background:white;color:var(--ink);border:1px solid #526e87;border-radius:.6rem;min-height:2.9rem;padding:.45rem .7rem}fieldset{border:0;padding:0;margin:0}legend{font-weight:760;margin-bottom:.6rem}.modes{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.mode,.option{border:1px solid #7591a8;background:white;color:var(--ink);text-align:left;border-radius:.75rem;padding:.75rem .85rem}.mode strong,.mode small{display:block}.mode small{font-size:.875rem;line-height:1.25}.mode[aria-pressed=true]{background:#c9e8ff;border-color:#1d486c;box-shadow:inset 0 0 0 1px #1d486c}.primary,.secondary,.quiet{border-radius:.7rem;min-height:2.85rem;padding:.6rem .9rem;font-weight:760}.primary{background:#173853;color:white;border:1px solid #173853}.primary:hover{background:#254f70}.secondary{background:transparent;color:inherit;border:1px solid currentColor}.quiet{padding:.35rem .2rem;background:transparent;color:inherit;border:0;text-decoration:underline;text-underline-offset:.2em}.game,.result{margin-top:1.6rem}.score{color:var(--sky);font-weight:750}.tag{color:#144969;display:inline-block;margin-bottom:.85rem}.progress{width:100%;height:.5rem;display:block;margin:.65rem 0 1.2rem;accent-color:var(--sky)}.choices{display:grid;gap:.55rem}.option{display:flex;gap:.7rem;align-items:center;min-height:3.1rem;font-weight:650}.option:not(:disabled):hover{background:#d7edff}.option[data-state=correct]{background:#b4f1d2;border-color:#267454}.option[data-state=wrong]{background:#ffe0de;border-color:#9c4a46}.option:disabled{opacity:1}.letter{border-radius:50%;width:1.78rem;height:1.78rem;line-height:1.78rem;text-align:center;background:#e5f1fa;flex-shrink:0}.feedback{margin-top:1rem;padding:.75rem .9rem;border-left:4px solid #476987;background:#dceeff;border-radius:.3rem}.feedback p{margin:0 0 .35rem}.game .panel>.between{margin-top:1rem}.result h2{margin-bottom:.55rem}.bigscore{font:700 clamp(2.5rem,9vw,4.7rem)/1 Georgia,serif;letter-spacing:-.06em;margin:.7rem 0 1rem}.review{margin-top:1.2rem}.review summary{cursor:pointer;font-weight:750}.review li{margin:.65rem 0}.review a{font-size:.9rem}.actions{display:flex;flex-wrap:wrap;gap:.65rem}.chips{margin:.65rem 0 0;color:#38526a;font-size:.875rem}.footnote{font-size:.875rem;margin:0}footer{margin-top:1.65rem;border-top:1px solid var(--line);padding-top:.75rem;color:var(--sub);flex-wrap:wrap}#team-fields{margin-top:.75rem}[hidden]{display:none!important}@media(max-width:420px){main{padding-top:1rem}.selectors{grid-template-columns:1fr;gap:.6rem}.hero{padding-block:1.7rem}.game,.result{margin-top:1rem}.result .actions>*{flex:1 1 auto}}@media(prefers-reduced-motion:no-preference){button{transition:background .12s}}
+
+.ranked-invite{margin-top:1rem;background:#c9e8ff}.ranked-invite p,.board p{margin-bottom:.65rem}.ranked-invite h2,.board h2{margin-bottom:.65rem}.ranked-invite strong{white-space:nowrap}.board{margin-top:1.2rem}.board table{border-collapse:collapse;width:100%;margin-top:.65rem}.board th,.board td{padding:.44rem .26rem;text-align:left;border-bottom:1px solid #aac0d1;overflow-wrap:anywhere}.board td:last-child,.board th:last-child{text-align:right;white-space:nowrap}.board caption{text-align:left;font-weight:650}.rank-input{margin:.65rem 0}.rank-status{margin:.8rem 0 0}.rank-status:empty{display:none}.rank-register{margin:.9rem 0}.rank-recap{margin:1rem 0}.rank-recap li{margin:.65rem 0}.ranked-invite .tag{margin-bottom:.2em}.embed header,.embed footer{display:none}.embed main{padding-top:.4rem}.ranked-error{font-weight:650;color:#862522}
+</style></head>
+<body><main><header><p class="brand">Lucullus-les-Deux-Rives</p><span class="muted footnote">Jeu de culture G</span></header>
+<section id="setup">
+<div class="hero"><p class="eyebrow">Le défi des bâtisseurs</p><h1>Le Grand Quiz<br><em>de LDR</em></h1><p class="muted">Du Mont Lucullus aux boulodromes des Bas-Faubourgs, à toi de prouver que tu connais les Deux Rives.</p></div>
+<form id="settings" class="panel"><fieldset><legend>Comment tu joues ?</legend><div class="modes">
+<button type="button" class="mode" data-mode="solo" aria-pressed="true"><strong>Solo</strong><small>Joue pour ton score.</small></button>
+<button type="button" class="mode" data-mode="duel" aria-pressed="false"><strong>Duel</strong><small>Deux équipes, un écran.</small></button></div></fieldset>
+<div class="selectors" id="team-fields" hidden><label>Équipe 1<input id="team-a" maxlength="24" placeholder="Équipe 1"></label><label>Équipe 2<input id="team-b" maxlength="24" placeholder="Équipe 2"></label></div>
+<div class="selectors"><label>Thème<select id="theme"><option value="all">Toute la Principauté</option><option value="atlas">Villes et circonscriptions</option><option value="history">Dates, histoire et personnages</option><option value="life">Société, traditions et institutions</option><option value="network">Transports et urbanisme</option></select></label>
+<label>Longueur<select id="length"><option value="12">12 questions</option><option value="24">24 questions</option><option value="all">Marathon</option></select></label></div>
+<button class="primary" type="submit">Lancer la partie</button><p class="chips" id="bank-count"></p></form>
+<div class="panel ranked-invite"><p class="tag">Classement public</p><h2>Défi classé</h2><p><strong>12 questions</strong> tirées dans tous les thèmes. À la fin, tu peux publier ton score sous un pseudo.</p><button class="primary" type="button" id="rank-start">Jouer en classé</button><p class="rank-status" role="status" id="rank-start-status"></p></div></section>
+<section class="game" id="game" hidden aria-labelledby="prompt"><div class="between"><strong id="step"></strong><span class="score" id="score"></span></div><progress class="progress" id="progress" aria-label="Progression de la partie"></progress>
+<div class="panel"><span class="tag" id="category"></span><h2 id="prompt" tabindex="-1"></h2><div class="choices" id="choices"></div>
+<div class="feedback" id="feedback" aria-live="polite" hidden><p><strong id="verdict"></strong></p><p id="explanation"></p></div>
+<div class="between"><button class="quiet" type="button" id="leave">Quitter la partie</button><button type="button" class="primary" id="next" hidden>Question suivante</button></div></div></section>
+<section class="panel result" id="result" hidden><p class="tag">Fin de partie</p><h2 id="outcome" tabindex="-1"></h2><p class="bigscore" id="final-score"></p><div class="actions"><button type="button" class="primary" id="replay">Rejouer</button><button type="button" class="secondary" id="back">Changer de partie</button></div><details class="review"><summary>Revoir les réponses</summary><ol id="review"></ol></details></section>
+<section class="game" id="rank-game" hidden><div class="between"><strong id="rank-step"></strong><span class="score">Défi classé</span></div><progress class="progress" id="rank-progress" max="12" aria-label="Progression du défi classé"></progress><div class="panel"><span class="tag" id="rank-topic"></span><h2 id="rank-prompt" tabindex="-1"></h2><div class="choices" id="rank-options"></div><div class="between"><button class="quiet" type="button" id="rank-quit">Quitter le défi</button><button type="button" class="primary" id="rank-next" disabled>Question suivante</button></div><p class="rank-status" role="status" id="rank-game-status"></p></div></section>
+<section class="panel result" id="rank-result" hidden><p class="tag">Résultat du défi classé</p><h2 id="rank-done" tabindex="-1">Ton score</h2><p id="rank-score" class="bigscore"></p>
+<form class="rank-register" id="rank-register"><label for="rank-name">Ton pseudo public</label><input id="rank-name" autocomplete="off" maxlength="24" minlength="2" required class="rank-input" placeholder="Ex. : Bâtisseur92"><button class="primary" type="submit">Publier mon score</button></form><p id="rank-result-status" class="rank-status" role="status"></p>
+<details class="rank-recap"><summary>Revoir les réponses</summary><ol id="rank-review"></ol></details><button class="secondary" type="button" id="rank-back">Retour aux modes de jeu</button></section>
+<section class="panel board" id="scoreboard" aria-labelledby="board-title"><p class="tag">Les meilleurs bâtisseurs</p><h2 id="board-title">Tableau des scores</h2><p>Le top 20 du défi classé. Seul le meilleur score de chaque pseudo est affiché.</p><p id="board-status" role="status">Chargement du classement…</p>
+<table id="board-table" hidden><thead><tr><th scope="col">Rang</th><th scope="col">Pseudo</th><th scope="col">Score</th></tr></thead><tbody id="board-rows"></tbody></table>
+<button type="button" class="quiet" id="board-refresh">Actualiser</button></section>
+<footer><span class="footnote">D’après les fiches Notion de l’univers LDR</span><a class="footnote" href="https://lucullus-les-deux-rives.github.io/" target="_blank" rel="noopener">Ouvrir LDR.world</a></footer>
+</main><script>const BANK = [["Institutions", 1, "Combien de circonscriptions élisent le Parlement de LDR ?", "34", "35", "24", "38", "L’atlas électoral compte 34 circonscriptions. Vert-Bois-Rives figure à part.", "41b9b1f3b04a81c1a142d7cebf788f93"], ["Circonscriptions", 1, "Quel territoire autonome porte le numéro 35 dans la géographie de LDR ?", "Vert-Bois-Rives", "Malmizer", "Azulejos", "Zoloty Bereg", "Vert-Bois-Rives figure dans la géographie de la Principauté sans faire partie des 34 circonscriptions électorales.", "41b9b1f3b04a81e79199d9ec56ea912f"], ["Géographie", 2, "Dans quelle circonscription trouve-t-on Lucullus Arena et l’Hippodrome ?", "Les Terres Perdues", "Les Bas-Faubourgs", "La Côte de la Mer Jaune", "Le Duché de Malmizer", "Les deux lieux sont recensés dans la fiche 11, Les Terres Perdues.", "41b9b1f3b04a81f0b8ddedd3b95f0351"], ["Transports", 1, "Quelle gare a vu le jour dans le prolongement de Casablanca ?", "Gare Glace du Sud", "Gare Centrale Lucetelle", "Gare de Pateograd", "Gare de Boto", "Le succès de Casablanca a rendu possible une quatrième gare : Glace du Sud.", "4259b1f3b04a81d2920dce5920259027"], ["Transports", 2, "Quel métro dessert la gare Glace du Sud ?", "M6", "M7", "M9", "M11", "La M6 dessert Glace du Sud, en correspondance avec le TBL G.", "41b9b1f3b04a817d90c3d3a27ab03ebe"], ["Transports", 3, "Quelle ligne TBL relie déjà la gare Casablanca à Glace du Sud ?", "TBL G", "TBL B", "TBL F", "TBL H", "Les deux gares sont sur la boucle du TBL G. Le TBL H reste un projet.", "41c9b1f3b04a81a3b76ae8baaff54ca5"], ["Dates", 2, "En quelle année se déroule la Révolution des Grenouilles ?", "2015", "1988", "2002", "2024", "La chronologie de LDR situe l’événement en 2015, sous Baboush VII.", "4259b1f3b04a81d2920dce5920259027"], ["Histoire", 3, "Sous quel duc se déroule la Révolution des Grenouilles ?", "Baboush VII", "Baboush VIII", "Baboush IV", "Riwall II Microveneq", "La Révolution des Grenouilles appartient au règne de Baboush VII.", "4219b1f3b04a819eb10bf3765d7c4dd2"], ["Traditions", 1, "Quel jeu oppose les Bénédictins et Marcel Pagnol dans la Guerre du Cochonnet ?", "La pétanque", "Le palet", "Les fléchettes", "Les quilles", "Le derby oppose les deux quartiers sur leurs boulodromes.", "41b9b1f3b04a81d78be4c295e6bda588"], ["Traditions", 3, "Qui a remporté le match à l’origine de la Guerre du Cochonnet en 1962 ?", "Personne ne le sait avec certitude", "Les Bénédictins", "Marcel Pagnol", "Les deux équipes ont été déclarées gagnantes", "Le résultat du match de 1962 reste disputé. Il ne faut pas le confondre avec l’édition de 2026.", "41b9b1f3b04a81d78be4c295e6bda588"], ["Traditions", 2, "Quelle équipe a remporté l’édition 2026 de la Guerre du Cochonnet ?", "Marcel Pagnol", "Les Bénédictins", "Aucune, le match a été annulé", "Le résultat reste inconnu", "Marcel Pagnol a gagné en 2026. C’est le résultat de 1962 qui reste contesté.", "41b9b1f3b04a81d7b5cad56cae1f0220"], ["Traditions", 3, "Où se trouve le boulodrome Fernand Boulegan ?", "Aux Bénédictins", "À Marcel Pagnol", "À la Glacière", "À Pateograd", "Fernand Boulegan est aux Bénédictins ; Marius Boulegan est à Marcel Pagnol.", "41b9b1f3b04a81d78be4c295e6bda588"], ["Traditions", 2, "Comment s’appelle la récompense de la Guerre du Cochonnet ?", "Le Nanomètre d’Or", "La Louche d’Or", "Le Grand Écu des Deux Rives", "Le Marteau d’Honneur", "Le Nanomètre d’Or fait partie de la tradition du derby.", "41b9b1f3b04a81d78be4c295e6bda588"], ["Traditions", 1, "Où se célèbre la Jean-Guile ?", "À Chong-Chong", "À Pateograd", "À Ruffiac", "À la Glacière", "La Jean-Guile est une fête de Chong-Chong.", "agenda/fete/4229b1f3b04a8176b3cbc59212a7c246"], ["Traditions", 3, "Combien de dunks ont inspiré la Jean-Guile ?", "13", "7", "10", "21", "La fête rappelle les treize dunks du match Badgers–Pélicans du 13 mars 1988.", "agenda/fete/4229b1f3b04a8176b3cbc59212a7c246"], ["Institutions", 2, "Quand est prévu le premier tour des parlementaires de 2027 ?", "Le 7 février", "Le 14 février", "Le 13 mars", "Le 26 juin", "Le calendrier électoral prévoit le premier tour le 7 février et le second le 14 février.", "41b9b1f3b04a8148b43dd25dbeb7e6b0"], ["Géographie", 1, "Quel quartier abrite la Banque Centrale dans l’univers de LDR ?", "Zoloty Bereg", "Boto", "Vert-Bois-Rives", "Azulejos", "La Banque Centrale se trouve à Zoloty Bereg, près du lac Baïcool.", "41b9b1f3b04a819f9315d55fc7eeae95"], ["Villes", 1, "Quelle est la deuxième plus grande ville de la Principauté d’après sa fiche historique ?", "Kerlwenn", "Bourg-Lucullus", "Saint-David", "Ruffiac-le-Château", "Kerlwenn est la grande cité maritime de la Principauté, derrière la capitale.", "41e9b1f3b04a80759085f233eecb4e7d"], ["Villes", 1, "Quelle ville s’est développée dans le bayou à l’ouest de la Principauté ?", "Saint-David", "Sappling City", "Astéroïde City", "Ruffiac-le-Château", "Saint-David est une cité bâtie au milieu des marais et des chenaux.", "4229b1f3b04a80e5b304f7f52a80ce5f"], ["Villes", 1, "Dans quelle ville l’ambiance du Far West fait-elle encore partie du quotidien ?", "Astéroïde City", "Kerlwenn", "Boto", "Porto-Boustillano", "La ville des shérifs Cody a gardé ses saloons et ses ranchs.", "4219b1f3b04a81bdaafbd017b63476e9"], ["Villes", 2, "Dans quelle ville trouve-t-on la source du Lucullus ?", "Ruffiac-le-Château", "Saint-David", "Kerlwenn", "El Camino", "Ruffiac s’est développé dans les montagnes enneigées où le fleuve prend sa source.", "4219b1f3b04a809986abf498ee778c14"], ["Villes", 2, "Quelle ville a donné naissance à la chaîne de poulet frit Master Sappling ?", "Sappling City", "Kerlwenn", "Astéroïde City", "Bourg-Lucullus", "Gaston Coquelin a fondé l’enseigne à Sappling City.", "4259b1f3b04a8149895bcf979cbe5ee1"], ["Villes", 3, "Que veut dire « Ryōgan », le nom japonais de Ryogan ?", "Les deux rives", "Le port des lanternes", "La forêt de cerisiers", "La montagne blanche", "Le nom fait écho à celui de Lucullus-les-Deux-Rives.", "41f9b1f3b04a812a8d1cfd49b062b05a"], ["Personnages", 1, "Qui a fondé le Royaume des Deux Rives ?", "Baboush Ier", "Baboush II", "Baboush IV", "Baboush V", "Baboush Ier fonde le royaume et inaugure la dynastie baboushide.", "4219b1f3b04a81e681d9d58fedba5dcc"], ["Personnages", 2, "Quel shogun du Pays de Boto est lié à Baboush IV ?", "Takemori Kuroda", "Masanori Hasegawa", "Pateo II de Lucullus", "Ismaël Ier", "La chronique de Ryogan raconte l’amitié entre Takemori Kuroda et Baboush IV.", "41f9b1f3b04a812a8d1cfd49b062b05a"], ["Personnages", 2, "Qui est surnommé le « Barde du Mont Lucullus » ?", "Paul Peauchamps", "François Polichon", "David Boustille", "Jorge Luculle", "Les paysages du Lucullus parcourent l’œuvre poétique de Paul Peauchamps.", "4249b1f3b04a8072bb5cc6a0043f6710"], ["Personnages", 2, "Qui a conduit la Grande Marche vers le site de la future Saint-David ?", "David Boustille", "William Cody", "François Polichon", "Jorge Luculle", "David Boustille a guidé les réfugiés à travers le bassin du Lucullus en 1572.", "4229b1f3b04a8063bc21cd0120b106d6"], ["Personnages", 3, "À qui la tradition de Kerlwenn attribue-t-elle la fondation du duché indépendant ?", "Maeloc de Kervalq", "Riwall II Microveneq", "Goulven III Microveneq", "Erwan III de Kervalq", "La tradition locale présente Maeloc de Kervalq comme le fondateur du duché.", "4219b1f3b04a8112a0f3d6dc7bc739cd"], ["Personnages", 3, "Quel Verdelin aurait guidé Baboush Ier jusqu’au site de sa future capitale ?", "Brindelin Feuillebrune", "Siméon Poltronom", "William Cody", "Hubert de Malmizer", "C’est le récit transmis à Vert-Bois-Rives, associé à la Promesse des Feuilles.", "4219b1f3b04a81fab3fde0f74835b930"], ["Personnages", 3, "Qui fut le premier shérif d’Astéroïde City ?", "William « Buffalo Jack » Cody", "Gaston Coquelin", "François Polichon", "Théran Climbet", "William Cody devient le premier shérif à la fondation officielle de la ville en 1872.", "4219b1f3b04a8126aee2d2103a6f8a30"], ["Personnages", 2, "Quel maire de Lucullus est le fils de Joëlle Boustille ?", "Émile Boutrouille", "Klems Bougnat", "François Polichon", "Hubert de Malmizer", "Émile Boutrouille est son fils, et aussi descendant de David Boustille.", "4229b1f3b04a80ce909ed259da90cbdc"], ["Dates", 1, "En quelle année naît la Principauté populaire indépendante ?", "1871", "1098", "1572", "1831", "La Révolution communale du 17 juillet 1871 donne naissance à la Principauté populaire.", "4259b1f3b04a803bbfffe652a406003a"], ["Dates", 2, "En quelle année Baboush Ier fonde-t-il le Royaume des Deux Rives ?", "1098", "1136", "1228", "1252", "1098 marque le début de la dynastie baboushide.", "4219b1f3b04a81e681d9d58fedba5dcc"], ["Dates", 2, "En quelle année a lieu la Grande Marche ?", "1572", "1232", "1531", "1598", "La Grande Marche a lieu du 25 au 30 août 1572.", "4229b1f3b04a80e5b123f1c4699080dd"], ["Dates", 3, "En quelle année Baboush IV part-il en voyage vers le Pays de Boto ?", "1228", "1098", "1229", "1232", "Le récit de Ryogan fait commencer le voyage en 1228.", "41f9b1f3b04a812a8d1cfd49b062b05a"], ["Dates", 3, "En quelle année se déroule la bataille navale de la baie de Kerlwenn ?", "1232", "1098", "1228", "1252", "La bataille de la baie de Kerlwenn se déroule en septembre 1232.", "4259b1f3b04a802087e5cd74e23de977"], ["Dates", 3, "Quand Klems Bougnat est-il élu maire de la capitale pour la première fois ?", "2014", "2017", "2020", "2023", "2014 est le début du premier de ses mandats municipaux.", "4229b1f3b04a80f38d53f3540093334b"], ["Société", 1, "Quel est le nom de l’hymne officiel de la Principauté ?", "Le Chant des Deux Rives", "La Marche de Lucetelle", "La Ballade de Kerlwenn", "L’Hymne du Grand Canal", "L’hymne est répertorié dans la section Société & institutions.", "4249b1f3b04a8022a521fc7f8b76fbd7"], ["Société", 1, "Quel club joue au stade Émile Boutrouille ?", "Le Lucin FC", "Les Lucullus Badgers", "Les Pélicans", "Les Bateliers de Stakhanov", "Le stade du Cœur de Lucullus est l’enceinte du Lucin FC.", "4229b1f3b04a817cb406ed854612c0c2"], ["Institutions", 2, "Qui est cité comme fondateur du régime de la Principauté populaire ?", "François Polichon", "Baboush VIII", "Paul Peauchamps", "Klems Bougnat", "François Polichon est la figure centrale de la révolution communale de 1871.", "41b9b1f3b04a81eab256db6bb20a15c8"], ["Institutions", 2, "Quelle est la fonction du prince dans le régime actuel de la Principauté ?", "Une fonction symbolique", "La direction de l’exécutif", "La présidence du Parlement", "La direction de la mairie de Lucullus", "Le prince est chef de l’État à titre symbolique ; le régime repose sur le Parlement et un exécutif collégial.", "41b9b1f3b04a81eab256db6bb20a15c8"], ["Urbanisme", 2, "Quel projet de quartier d’affaires doit compléter L’Attaque ?", "Baïcool Street", "La Linea", "Le Grand Port", "Le Quartier Vulcane", "Baïcool Street est en projet sur les hauteurs du lac Baïcool.", "41c9b1f3b04a8101b13af3c19e1b086c"], ["Urbanisme", 2, "Qui a développé La Linea autour de quatre districts ?", "Siméon Poltronom", "Klems Bougnat", "François Polichon", "Émile Boutrouille", "Siméon Poltronom s’est inspiré de l’autosuffisance de Vert-Bois-Rives.", "41b9b1f3b04a81458939f74e2370825d"], ["Urbanisme", 3, "Dans le projet de prolongement de la M11, quel est le terminus annoncé ?", "Mont Ruffiac", "Baïcool Street", "Baïcool Park", "LINÉA - Est", "Le projet irait jusqu’au Mont Ruffiac, après Baïcool Street et Baïcool Park.", "41c9b1f3b04a818dac78ca7aef1d62ca"], ["Traditions", 2, "Quel rendez-vous de Ruffiac propose des courses de traîneaux ?", "La Fête des Trappeurs et de la Source", "La Jean-Guile", "La Guerre des Marmites", "La Fête du Grand Canal", "La fête associe courses de traîneaux, descentes aux flambeaux et costumes de Falkenwald.", "agenda/fete/4229b1f3b04a8105be67cf7327bf674d"], ["Lieux", 1, "Quel monument et quelle ancienne infrastructure retrouve-t-on dans le Vieux Lucullus ?", "L’Opéra et l’aqueduc", "Le Parlement et les Thermes", "Le palais du Sultan et la mosquée", "Le Grand Théâtre et l’aéroport", "L’Opéra et l’aqueduc figurent dans les lieux remarquables du Vieux Lucullus.", "4229b1f3b04a817cb406ed854612c0c2"], ["Lieux", 2, "Dans quel ensemble trouve-t-on le palais du Prince, le Parlement et les Thermes ?", "Le Domaine Princier", "Le Sultanat de Baboush", "Les Hauts de Lucetelle", "Le Vieux Lucullus", "Ces trois lieux sont recensés dans la fiche 06, Le Domaine Princier.", "4229b1f3b04a817cb406ed854612c0c2"], ["Nature", 2, "Comment appelle-t-on les habitants de Vert-Bois-Rives dans les chroniques locales ?", "Les Verdelins", "Les Lucellois", "Les Kerlwennois", "Les Baboushides", "Le nom des Verdelins apparaît dans les récits du village et de sa forêt.", "41f9b1f3b04a81c5bf24ccd804874217"], ["Économie", 2, "Qui a fondé Master Sappling ?", "Gaston Coquelin", "Siméon Poltronom", "Paul Peauchamps", "Jorge Luculle", "Gaston Coquelin lance l’enseigne de poulet frit à Sappling City.", "4259b1f3b04a8149895bcf979cbe5ee1"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Cœur de Lucullus » ?", "01", "04", "08", "14", "Dans l’atlas, la fiche 01 est intitulée « Le Cœur de Lucullus ».", "41b9b1f3b04a8183b2d4ddf5fa2bd732"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Vieux Lucullus » ?", "02", "05", "09", "15", "Dans l’atlas, la fiche 02 est intitulée « Le Vieux Lucullus ».", "41b9b1f3b04a818896daed1f87ebc3b3"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Monts du Lucullus » ?", "03", "06", "10", "16", "Dans l’atlas, la fiche 03 est intitulée « Les Monts du Lucullus ».", "41b9b1f3b04a8166b15df9e635068387"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Hauts de Lucetelle » ?", "04", "07", "11", "17", "Dans l’atlas, la fiche 04 est intitulée « Les Hauts de Lucetelle ».", "41b9b1f3b04a8126a0c1d658f15dad13"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Sultanat de Baboush » ?", "05", "08", "12", "18", "Dans l’atlas, la fiche 05 est intitulée « Le Sultanat de Baboush ».", "41b9b1f3b04a816dba92c367b752780d"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Domaine Princier » ?", "06", "09", "13", "19", "Dans l’atlas, la fiche 06 est intitulée « Le Domaine Princier ».", "41b9b1f3b04a81bfb8becc8530bd2025"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Bas-Faubourgs » ?", "07", "10", "14", "20", "Dans l’atlas, la fiche 07 est intitulée « Les Bas-Faubourgs ».", "41b9b1f3b04a81d78be4c295e6bda588"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Terrasses des Oliviers » ?", "08", "11", "15", "21", "Dans l’atlas, la fiche 08 est intitulée « Les Terrasses des Oliviers ».", "41b9b1f3b04a81d7b5cad56cae1f0220"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Rives de Santa Maria » ?", "09", "12", "16", "22", "Dans l’atlas, la fiche 09 est intitulée « Les Rives de Santa Maria ».", "41b9b1f3b04a819da18ec91e818a30b3"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Bassin de Pateograd » ?", "10", "13", "17", "23", "Dans l’atlas, la fiche 10 est intitulée « Le Bassin de Pateograd ».", "41b9b1f3b04a8163950dfe3772816fcc"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Terres Perdues » ?", "11", "14", "18", "24", "Dans l’atlas, la fiche 11 est intitulée « Les Terres Perdues ».", "41b9b1f3b04a81f0b8ddedd3b95f0351"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « La Côte de la Mer Jaune » ?", "12", "15", "19", "25", "Dans l’atlas, la fiche 12 est intitulée « La Côte de la Mer Jaune ».", "41b9b1f3b04a8185becbd2893c42b8a1"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Grand Frigo » ?", "13", "16", "20", "26", "Dans l’atlas, la fiche 13 est intitulée « Le Grand Frigo ».", "41b9b1f3b04a819f9315d55fc7eeae95"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « La Linea » ?", "14", "17", "21", "27", "Dans l’atlas, la fiche 14 est intitulée « La Linea ».", "41b9b1f3b04a81458939f74e2370825d"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Grand Quartier des Savoirs » ?", "15", "18", "22", "28", "Dans l’atlas, la fiche 15 est intitulée « Le Grand Quartier des Savoirs ».", "41b9b1f3b04a81359fe2d47c02c912fc"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Les Coteaux de Bourgnes » ?", "16", "19", "23", "29", "Dans l’atlas, la fiche 16 est intitulée « Les Coteaux de Bourgnes ».", "41b9b1f3b04a8133872cff07db42294c"], ["Circonscriptions", 2, "Quel numéro porte la circonscription « Le Duché de Malmizer » ?", "17", "20", "24", "30", "Dans l’atlas, la fiche 17 est intitulée « Le Duché de Malmizer ».", "41b9b1f3b04a8174a0c7d8783c769f7e"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « La Côte des Caillettes » ?", "18", "21", "25", "31", "Dans l’atlas, la fiche 18 est intitulée « La Côte des Caillettes ».", "41b9b1f3b04a818fa3c2f5c76b40b514"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Trois Orients » ?", "19", "22", "26", "32", "Dans l’atlas, la fiche 19 est intitulée « Les Trois Orients ».", "41b9b1f3b04a8197a149d9d3fadf2a18"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Hautes Collines » ?", "20", "23", "27", "33", "Dans l’atlas, la fiche 20 est intitulée « Les Hautes Collines ».", "41b9b1f3b04a81eeba6ff3c81094d676"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « La Vallée de la Chantillonne » ?", "21", "24", "28", "34", "Dans l’atlas, la fiche 21 est intitulée « La Vallée de la Chantillonne ».", "41b9b1f3b04a8134a02bf653aa7b608d"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Terres du Bout du Monde » ?", "22", "25", "29", "01", "Dans l’atlas, la fiche 22 est intitulée « Les Terres du Bout du Monde ».", "41b9b1f3b04a81b5a101ee56488f0b3b"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « La Grande Plaine » ?", "23", "26", "30", "02", "Dans l’atlas, la fiche 23 est intitulée « La Grande Plaine ».", "41b9b1f3b04a81e1b73ad8bee4a11f9b"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Terres du Passage » ?", "24", "27", "31", "03", "Dans l’atlas, la fiche 24 est intitulée « Les Terres du Passage ».", "41b9b1f3b04a8102884cfd296c0a958b"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Hautes Terres de Ruffiac » ?", "25", "28", "32", "04", "Dans l’atlas, la fiche 25 est intitulée « Les Hautes Terres de Ruffiac ».", "41b9b1f3b04a8188bd36de153e50e2f9"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Le Pays de Saint-David » ?", "26", "29", "33", "05", "Dans l’atlas, la fiche 26 est intitulée « Le Pays de Saint-David ».", "41b9b1f3b04a81059309fe0d5cd30a2c"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Confins de l'Ouest » ?", "27", "30", "34", "06", "Dans l’atlas, la fiche 27 est intitulée « Les Confins de l'Ouest ».", "41b9b1f3b04a8113b028e78ff094b422"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Le Grand Bourg-Lucullus » ?", "28", "31", "01", "07", "Dans l’atlas, la fiche 28 est intitulée « Le Grand Bourg-Lucullus ».", "41b9b1f3b04a8105918bdefff75e858c"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « La Côte de Kerlwenn » ?", "29", "32", "02", "08", "Dans l’atlas, la fiche 29 est intitulée « La Côte de Kerlwenn ».", "41b9b1f3b04a8146bc77cc0cca4d4507"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Terres Baboushides » ?", "30", "33", "03", "09", "Dans l’atlas, la fiche 30 est intitulée « Les Terres Baboushides ».", "41b9b1f3b04a81a5ab56f5969f7b2e80"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Le Pays de Sappling » ?", "31", "34", "04", "10", "Dans l’atlas, la fiche 31 est intitulée « Le Pays de Sappling ».", "41b9b1f3b04a81deb3ccd27c7ac565d5"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Le Pays de Boto » ?", "32", "01", "05", "11", "Dans l’atlas, la fiche 32 est intitulée « Le Pays de Boto ».", "41b9b1f3b04a81e08a25c544c69fb7b5"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « La Triade Corse » ?", "33", "02", "06", "12", "Dans l’atlas, la fiche 33 est intitulée « La Triade Corse ».", "41b9b1f3b04a8156a4e9e10547eda74b"], ["Circonscriptions", 3, "Quel numéro porte la circonscription « Les Marches d'El Camino » ?", "34", "03", "07", "13", "Dans l’atlas, la fiche 34 est intitulée « Les Marches d'El Camino ».", "41b9b1f3b04a81f88dc7cf910cceac14"]];
+
+'use strict';
+const byId=id=>document.getElementById(id);
+const themeSets={
+ atlas:['Géographie','Circonscriptions','Villes','Lieux','Nature'],
+ history:['Dates','Histoire','Personnages'],
+ life:['Traditions','Institutions','Société','Économie'],
+ network:['Transports','Urbanisme']
+};
+const labels=['','Découverte','Confirmé','Expert'];
+const state={mode:'solo',teams:[],questions:[],score:[],index:0,log:[],locked:false,recent:[]};
+function shuffle(items,random=Math.random){
+ const out=[...items];for(let i=out.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;
+}
+function pool(theme){return theme==='all'?BANK:BANK.filter(q=>themeSets[theme].includes(q[0]));}
+function maxLength(){const n=pool(byId('theme').value).length;return state.mode==='duel'?n-n%2:n;}
+function refresh(){
+ const n=maxLength(), sel=byId('length');
+ for(const option of sel.options){
+  if(option.value==='all'){option.textContent='Marathon · '+n+' questions';continue}
+  option.disabled=Number(option.value)>=n;
+ }
+ if(sel.selectedOptions[0].disabled)sel.value='all';
+ byId('bank-count').textContent=pool(byId('theme').value).length+' questions dans cette banque. Les questions et les réponses sont mélangées.';
+}
+function draw(available,n,duel,recent=[],random=Math.random){
+ const ranked=shuffle(available,random).sort((a,b)=>Number(recent.includes(a[2]))-Number(recent.includes(b[2])));
+ const used=new Set(), cat=new Map(), out=[];
+ function pick(test){
+  const valid=ranked.filter(q=>!used.has(q)).filter(test);
+  valid.sort((a,b)=>((cat.get(a[0])||0)-(cat.get(b[0])||0))+2*(Number(recent.includes(a[2]))-Number(recent.includes(b[2]))));
+  return valid[0];
+ }
+ function take(q){used.add(q);cat.set(q[0],(cat.get(q[0])||0)+1);out.push(q);}
+ while(out.length<n){
+  const a=pick(()=>true);take(a);
+  if(duel&&out.length<n){const b=pick(q=>q[1]===a[1]&&q[0]!==a[0])||pick(q=>q[1]===a[1])||pick(()=>true);take(b);}
+ }
+ return out;
+}
+function view(id){for(const x of ['setup','game','result'])byId(x).hidden=x!==id;}
+function start(){
+ const available=pool(byId('theme').value), len=byId('length').value;
+ const n=len==='all'?maxLength():Math.min(maxLength(),Number(len));
+ state.teams=state.mode==='duel'?[byId('team-a').value.trim()||'Équipe 1',byId('team-b').value.trim()||'Équipe 2']:['Toi'];
+ const list=draw(available,n,state.mode==='duel',state.recent);
+ state.questions=list;state.recent=list.map(q=>q[2]);state.score=state.teams.map(()=>0);state.index=0;state.log=[];
+ view('game');show();
+}
+function player(){return state.index%state.teams.length;}
+function scoreboard(){
+ byId('score').textContent=state.teams.length===1?'Score : '+state.score[0]:state.score.join(' – ');
+}
+function show(){
+ state.locked=false;
+ const q=state.questions[state.index], choices=byId('choices');
+ byId('step').textContent='Question '+(state.index+1)+' / '+state.questions.length;
+ byId('progress').max=state.questions.length;byId('progress').value=state.index+1;
+ scoreboard();
+ byId('category').textContent=[state.mode==='duel'?state.teams[player()]:null,q[0],labels[q[1]]].filter(Boolean).join(' · ');
+ byId('prompt').textContent=q[2];choices.replaceChildren();byId('feedback').hidden=true;byId('next').hidden=true;
+ for(const [i,label] of shuffle(q.slice(3,7)).entries()){
+  const b=document.createElement('button');b.type='button';b.className='option';b.dataset.answer=label;
+  const letter=document.createElement('span');letter.className='letter';letter.setAttribute('aria-hidden','true');letter.textContent='ABCD'[i];
+  b.append(letter,document.createTextNode(label));b.onclick=()=>answer(label);choices.append(b);
+ }
+ byId('prompt').focus();
+}
+function answer(label){
+ if(state.locked)return;
+ const q=state.questions[state.index], correct=label===q[3];state.locked=true;
+ if(correct)state.score[player()]++;
+ state.log.push({q,label,who:state.teams[player()]});
+ for(const b of byId('choices').children){
+  b.disabled=true;
+  if(b.dataset.answer===q[3]){b.dataset.state='correct';b.append(document.createTextNode(' ✓'));}
+  else if(b.dataset.answer===label){b.dataset.state='wrong';b.append(document.createTextNode(' ✕'));}
+ }
+ scoreboard();byId('feedback').hidden=false;
+ byId('verdict').textContent=correct?'Bonne réponse !':'La bonne réponse : '+q[3];
+ byId('explanation').textContent=q[7];
+ const next=byId('next');next.textContent=state.index+1===state.questions.length?'Voir les résultats':'Question suivante';next.hidden=false;next.focus();
+}
+function finish(){
+ const total=state.questions.length,[a,b]=state.score;
+ byId('outcome').textContent=state.mode==='solo'?'Ton résultat':a===b?'Match nul !':state.teams[a>b?0:1]+' remporte le duel !';
+ byId('final-score').textContent=state.mode==='solo'?a+' / '+total:state.teams[0]+' '+a+' – '+b+' '+state.teams[1];
+ const list=byId('review');list.replaceChildren();list.parentElement.open=false;
+ for(const {q,label,who} of state.log){
+  const li=document.createElement('li'), title=document.createElement('strong');
+  title.textContent=q[2];li.append(title,document.createElement('br'));
+  li.append(document.createTextNode((state.mode==='duel'?who+' : ':'')+(q[3]===label?'✓ '+label:'✕ '+label+' · Réponse : '+q[3])+' — '+q[7]+' '));
+  const link=document.createElement('a');link.textContent='Fiche source';link.target='_blank';link.rel='noopener';link.href='https://app.notion.com/p/'+q[8].split('/').pop();li.append(link);list.append(li);
+ }
+ view('result');byId('outcome').focus();
+}
+byId('settings').onsubmit=e=>{e.preventDefault();start();};
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>{
+ state.mode=b.dataset.mode;for(const c of document.querySelectorAll('[data-mode]'))c.setAttribute('aria-pressed',String(c===b));
+ byId('team-fields').hidden=state.mode!=='duel';refresh();
+};
+byId('theme').onchange=refresh;
+byId('next').onclick=()=>{if(!state.locked)return;if(state.index+1===state.questions.length)finish();else{state.index++;show();}};
+byId('leave').onclick=()=>{if(window.confirm('Quitter cette partie ? Le score ne sera pas conservé.')){view('setup');byId('theme').focus();}};
+byId('replay').onclick=start;
+byId('back').onclick=()=>{view('setup');byId('theme').focus();};
+refresh();
+
+const API_BASE=location.hostname==='lucullus-les-deux-rives.github.io'
+ ?'https://le-grand-quiz-ldr.ceruleanhome6.chatgpt.site' : '';
+const ranked={session:'',questions:[],answers:[],index:0,choice:null,busy:false};
+if(location.search.includes('embed=1'))document.body.classList.add('embed');
+async function api(path,body){
+ const req=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)};
+ let response;try{response=await fetch(API_BASE+'/api/'+path,req);}catch{throw Error('Connexion au classement impossible. Réessaie dans un instant.');}
+ let data;try{data=await response.json();}catch{throw Error('Classement indisponible pour le moment.');}
+ if(!response.ok)throw Error(data.error||'Le classement est indisponible.');
+ return data;
+}
+function rankView(id){
+ for(const x of ['setup','game','result','rank-game','rank-result'])byId(x).hidden=x!==id;
+}
+function note(id,msg,isError=false){
+ const el=byId(id);el.textContent=msg;el.classList.toggle('ranked-error',isError);
+}
+async function loadBoard(){
+ byId('board-refresh').disabled=true;
+ try{
+  const {scores,total}=await api('scores'), body=byId('board-rows');
+  body.replaceChildren();
+  scores.forEach(({name,score},i)=>{
+   const row=document.createElement('tr');
+   for(const value of [i+1,name,score+' / '+total]){
+    const cell=document.createElement('td');cell.textContent=value;row.append(cell);
+   }
+   body.append(row);
+  });
+  byId('board-table').hidden=!scores.length;
+  note('board-status',scores.length?'':'Pas encore de score publié. À toi d’ouvrir le classement !');
+ } catch(e){note('board-status',e.message,true);}
+ finally{byId('board-refresh').disabled=false;}
+}
+async function startRank(){
+ const button=byId('rank-start');button.disabled=true;note('rank-start-status','Préparation des questions…');
+ try{
+  const {session,questions}=await api('start',{});
+  if(questions.length!==12)throw Error('La partie ne s’est pas chargée. Réessaie.');
+  Object.assign(ranked,{session,questions,index:0,answers:[],choice:null,busy:false});
+  note('rank-start-status','');rankView('rank-game');showRank();
+ }catch(e){note('rank-start-status',e.message,true);}
+ finally{button.disabled=false;}
+}
+function showRank(){
+ const q=ranked.questions[ranked.index], controls=byId('rank-options'), next=byId('rank-next');
+ ranked.choice=null;controls.replaceChildren();next.disabled=true;
+ byId('rank-step').textContent='Question '+(ranked.index+1)+' / 12';byId('rank-progress').value=ranked.index+1;
+ byId('rank-topic').textContent=q.topic+' · '+labels[q.level];byId('rank-prompt').textContent=q.prompt;
+ next.textContent=ranked.index===11?'Voir mon score':'Question suivante';note('rank-game-status','');
+ for(const [i,label] of q.options.entries()){
+  const b=document.createElement('button');b.type='button';b.className='option';b.setAttribute('aria-pressed','false');
+  const letter=document.createElement('span');letter.className='letter';letter.setAttribute('aria-hidden','true');letter.textContent='ABCD'[i];
+  b.append(letter,document.createTextNode(label));
+  b.onclick=()=>{
+   if(ranked.busy)return;
+   for(const peer of controls.children){peer.classList.remove('mode');peer.setAttribute('aria-pressed','false');}
+   b.classList.add('mode');b.setAttribute('aria-pressed','true');ranked.choice=i;next.disabled=false;
+  };
+  controls.append(b);
+ }
+ byId('rank-prompt').focus();
+}
+function renderRankResult({score,total,details}){
+ byId('rank-score').textContent=score+' / '+total;byId('rank-register').hidden=false;byId('rank-prompt').focus();
+ byId('rank-name').value='';note('rank-result-status','');
+ const list=byId('rank-review');list.replaceChildren();list.parentElement.open=false;
+ for(const x of details){
+  const li=document.createElement('li'), title=document.createElement('strong');
+  title.textContent=x.prompt;li.append(title,document.createElement('br'));
+  li.append(document.createTextNode((x.correct?'✓ '+x.right:'✕ '+x.chosen+' · Réponse : '+x.right)+' — '+x.note+' '));
+  const link=document.createElement('a');link.textContent='Fiche source';link.target='_blank';link.rel='noopener';
+  link.href='https://app.notion.com/p/'+x.source.split('/').pop();li.append(link);list.append(li);
+ }
+ rankView('rank-result');byId('rank-done').focus();
+}
+byId('rank-start').onclick=startRank;
+byId('rank-next').onclick=async()=>{
+ if(ranked.busy||ranked.choice===null)return;
+ ranked.answers[ranked.index]=ranked.choice;
+ if(ranked.index<11){ranked.index++;showRank();return;}
+ ranked.busy=true;byId('rank-next').disabled=true;note('rank-game-status','Calcul de ton score…');
+ try{renderRankResult(await api('finish',{session:ranked.session,answers:ranked.answers}));}
+ catch(e){note('rank-game-status',e.message,true);}
+ finally{ranked.busy=false;byId('rank-next').disabled=false;}
+};
+byId('rank-register').onsubmit=async e=>{
+ e.preventDefault();const button=e.currentTarget.querySelector('button');button.disabled=true;
+ note('rank-result-status','Publication…');
+ try{
+  const saved=await api('score',{session:ranked.session,name:byId('rank-name').value});
+  byId('rank-register').hidden=true;note('rank-result-status','Score enregistré sous « '+saved.name+' ». Le tableau affiche ton meilleur résultat.');
+  await loadBoard();
+ }catch(e){note('rank-result-status',e.message,true);}
+ finally{button.disabled=false;}
+};
+byId('rank-quit').onclick=()=>{if(!ranked.busy&&window.confirm('Quitter le défi ? Cette partie ne sera pas classée.')){rankView('setup');byId('rank-start').focus();}};
+byId('rank-back').onclick=()=>{rankView('setup');byId('rank-start').focus();};
+byId('board-refresh').onclick=loadBoard;
+loadBoard();
+</script></body></html>
