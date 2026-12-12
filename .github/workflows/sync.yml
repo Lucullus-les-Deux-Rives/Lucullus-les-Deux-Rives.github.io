@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "index.html"
+      - "quiz.html"
       - "trajets/**"
       - "scripts/**"
       - "data/**"
@@ -66,6 +67,7 @@ jobs:
 
           echo "Copie de l'accueil"
           cp index.html _site/index.html
+          cp quiz.html _site/quiz.html
           mkdir -p _site/trajets
           cp trajets/index.html _site/trajets/index.html
 
@@ -92,6 +94,7 @@ jobs:
 
           echo "Verification des fichiers"
           test -f _site/index.html
+          test -f _site/quiz.html
           test -f _site/trajets/index.html
           test -f _site/data/notion.json
           test -f _site/data/agenda.json
