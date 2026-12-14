@@ -1125,6 +1125,12 @@ footer {
 .agenda-month-events { display:grid; gap:9px; }
 .agenda-month-events a { display:flex; flex-wrap:wrap; gap:12px; align-items:baseline; padding:13px 15px; background:white; color:#142D4C; border:1px solid #D9E3EF; border-radius:9px; text-decoration:none; }
 .agenda-month-events a:hover { border-color:#6A91C0; text-decoration:none; }
+.agenda-selected-event { display:grid; gap:.3rem; padding:.9rem 1rem; border:1px solid var(--paper-line,#D9E3EF); border-radius:9px; background:#fffdf7; color:#142D4C; }
+.agenda-selected-event h4 { margin:0; color:inherit; font-size:1.04rem; }
+.agenda-selected-event p { margin:0; color:#415b77; }
+#agenda .agenda-month-events .agenda-learn-more { display:inline-flex; align-items:center; justify-self:start; gap:.4rem; margin-top:.3rem; padding:.55rem .85rem; min-height:44px; border:1px solid #203C65; border-radius:8px; background:#203C65; color:white; font-size:.88rem; font-weight:750; }
+#agenda .agenda-month-events .agenda-learn-more:hover { background:#355985; border-color:#355985; }
+#agenda .agenda-month-events .agenda-learn-more:focus-visible { outline:3px solid #276b9f; outline-offset:3px; }
 .agenda-month-events time { color:#3B628D; font-weight:900; white-space:nowrap; }
 .agenda-month-events span { font-weight:800; }
 .agenda-month-events small { margin-left:auto; color:#62758A; }
@@ -2153,7 +2159,7 @@ header { overflow: visible; }
       </div>
       <div class="agenda-calendar-grid" id="agenda-calendar-grid" role="grid" aria-label="Calendrier mensuel"></div>
       <h3 id="agenda-month-events-heading">Événements du mois</h3>
-      <div id="agenda-month-events" class="agenda-month-events"></div>
+      <div id="agenda-month-events" class="agenda-month-events" aria-live="polite" aria-labelledby="agenda-month-events-heading"></div>
     </section>
 
 
@@ -4625,7 +4631,7 @@ function navigate() {
     if(target?.classList.contains('page')) active=hash;
     else if(target?.closest('.page')) active=target.closest('.page').id;
   }
-  if(hash==='agenda'){
+  if(hash==='agenda' || hash==='agenda-calendrier'){
     const detail=document.getElementById('agenda-fete-detail');
     if(detail)detail.hidden=true;
   }
@@ -5525,19 +5531,35 @@ function renderAgendaTraditions(){
     target.appendChild(a);
   });
 }
+function agendaDossier(entry) {
+  if (entry.title.startsWith("Élections parlementaires")) return [];
+  // Pour l’édition archivée, le récit de Jean-Guile est commun aux deux dates.
+  const sourceId = entry.title === "La Jean-Guile" ? "4229b1f3b04a8176b3cbc59212a7c246" : entry.id;
+  const blocks = getPage(sourceId)?.blocks || [];
+  const firstStory = blocks.findIndex(block => /^heading_[23]$/.test(block.type) &&
+    !/^(?:Histoire et traditions|Archives|Particularité|Statut|Résultat)/i.test(block.text || ""));
+  if (firstStory < 0) return [];
+  const story = blocks.slice(firstStory);
+  return story.some(block => block.type === "paragraph" &&
+    block.text?.length > 80 && !/^Cette occurrence appartient/i.test(block.text)) ? story : [];
+}
+
 function renderAgendaEventDetail(id){
   const target=document.getElementById('agenda-fete-detail');if(!target)return;
   const entry=LDR_AGENDA.find(e=>cleanId(e.id)===cleanId(id));
   target.replaceChildren();if(!entry){target.hidden=true;return;}
   target.hidden=false;
-  const back=el('a','back','← Retour au calendrier');back.href='#agenda';target.appendChild(back);
+  const back=el('a','back','← Retour au calendrier');back.href='#agenda-calendrier';target.appendChild(back);
   target.appendChild(el('h2','',entry.title));
   const date=agendaDisplayDate(entry.date);
   target.appendChild(el('p','',`📅 ${date.getDate()} ${AGENDA_MONTHS[date.getMonth()]} ${date.getFullYear()} · 📍 ${entry.place}`));
   const description=LDR_FESTIVAL_DESCRIPTIONS[entry.title];
+  const dossier=agendaDossier(entry);
   if(entry.title==='Le Marché des Sept Cloches'){
     const notice=["À Bourg-Lucullus, sept cloches ouvrent le marché du 18 décembre. À chaque sonnerie, une rue ou une place s’illumine. Les étals ouvrent à la septième.","Le premier marché, en 1848, commémore le grand hiver de 1847. Selon la légende, sept foyers auraient alors ouvert leur porte à des voyageurs égarés.","Le Cadeau du Voyageur prolonge ce geste : chacun peut déposer un présent anonyme."];
     for(const paragraph of notice)target.appendChild(el('p','',paragraph));
+  }else if(dossier.length){
+    renderBlocks(dossier,target);
   }else{
     target.appendChild(el('p','',description||'Cette fête est répertoriée dans le calendrier officiel. Sa notice historique détaillée sera complétée à partir des archives de la Principauté.'));
   }
@@ -5618,8 +5640,15 @@ function initAgenda() {
       b.dataset.event=String(has);
       b.dataset.selected=String(agendaState.day===day);
       b.setAttribute("aria-label",`${day} ${AGENDA_MONTHS[month]} ${year}${has ? ", événement" : ""}`);
+      b.setAttribute("aria-pressed",b.dataset.selected);
+      b.setAttribute("aria-controls","agenda-month-events");
+      b.dataset.day=String(day);
       if(has) { const dot=document.createElement("span");dot.className="agenda-day-dot";b.appendChild(dot); }
-      b.addEventListener("click",()=>{ agendaState.day = agendaState.day===day ? null : day;renderMonth(); });
+      b.addEventListener("click",()=>{
+        agendaState.day = agendaState.day===day ? null : day;
+        renderMonth();
+        grid.querySelector(`button[data-day="${day}"]`)?.focus({preventScroll:true});
+      });
       grid.appendChild(b);
     }
     const selected = LDR_AGENDA.filter(e=>{
@@ -5631,6 +5660,19 @@ function initAgenda() {
     heading.textContent=agendaState.day===null ? "Événements de " + AGENDA_MONTHS[month] : `Événements du ${agendaState.day} ${AGENDA_MONTHS[month]}`;
     if(!selected.length) {const p=document.createElement("p");p.className="agenda-no-events";p.textContent="Aucun événement enregistré pour cette période.";monthly.appendChild(p);}
     selected.forEach(e=>{
+      if(agendaState.day!==null){
+        const card=el("article","agenda-selected-event");
+        const title=el("h4","",e.title);
+        const info=el("p","",e.place);
+        const link=el("a","agenda-learn-more","En savoir plus");
+        link.href=agendaNotionLink(e);
+        link.setAttribute("aria-label","En savoir plus : "+e.title);
+        link.appendChild(el("span","","→"));
+        link.lastElementChild.setAttribute("aria-hidden","true");
+        card.append(title,info,link);
+        monthly.appendChild(card);
+        return;
+      }
       const a=document.createElement("a");a.href=agendaNotionLink(e);
       const time=document.createElement("time");time.dateTime=e.date;time.textContent=agendaDisplayDate(e.date).getDate()+" "+AGENDA_MONTHS[month];
       const title=document.createElement("span");title.textContent=e.title;
