@@ -1505,6 +1505,54 @@ header { overflow: visible; }
 #agenda :is(.palmares-table th,.agenda-event-date) { background:var(--paper-muted); }
 #agenda .agenda-event-detail p { color:var(--ink); max-inline-size:70ch; line-height:1.75; }
 #agenda .agenda-upcoming-grid, #agenda .traditions-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 220px),1fr)); }
+  /* Carnet d’exploration : carte principale et deux modules éditoriaux */
+  .home-expedition { scroll-margin-top: 6rem; }
+  .home-expedition > h2 { margin: .25rem 0 .45rem; font-size: clamp(1.75rem,4vw,2.7rem); letter-spacing: -.035em; }
+  .home-expedition-intro { max-width: 62ch; margin: 0 0 1.15rem; color: var(--muted); line-height: 1.55; }
+  .home-expedition-grid { display: grid; grid-template-columns: minmax(0,1.42fr) minmax(0,1fr); align-items: start; gap: .9rem; }
+  .home-expedition-side { display: grid; gap: .9rem; min-width: 0; }
+  .home-feature { padding: clamp(.9rem,2.5vw,1.4rem); min-width: 0; color: white; background: #172a46; border: 1px solid #3b5577; border-radius: 1rem; box-shadow: 0 .5rem 1.5rem #09172b55; }
+  .home-feature h3 { margin: 0 0 .65rem; color: inherit; font-size: clamp(1.25rem,2vw,1.6rem); line-height: 1.18; letter-spacing: -.025em; }
+  .home-feature p { margin: .45rem 0; line-height: 1.45; color: #d7e5f7; }
+  .home-feature label { display: block; margin: .7rem 0 .3rem; font-size: .88rem; font-weight: 650; color: #d5e6fa; }
+  .home-feature select { width: 100%; min-height: 2.75rem; background: #142540; border: 1px solid #6884a8; border-radius: .55rem; padding: .5rem .65rem; color: white; font: inherit; }
+  .home-feature-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; margin-bottom: .65rem; }
+  .home-feature-head h3 { margin: 0; }
+  .home-map-modes, .home-station-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+  .home-expedition button { min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid #6483a8; color: #f0f7ff; background: #203c61; border-radius: .6rem; font: inherit; cursor: pointer; }
+  .home-expedition button[aria-pressed="true"], .home-station-actions button { background: #bce2fb; color: #122541; border-color: #bce2fb; font-weight: 700; }
+  .home-expedition :is(a,button,select):focus-visible { outline: 3px solid #ffdc8d; outline-offset: 3px; }
+  .home-map-stage { display: grid; place-items: center; background: radial-gradient(ellipse at center,#264769,#0d1d32); border-radius: .7rem; border: 1px solid #355477; }
+  .home-map-plot { position: relative; width: min(100%, 22rem); }
+  .home-map-plot.is-capital { width: 100%; }
+  .home-map-plot img { display: block; width: 100%; height: auto; }
+  #home-map-pins { position: absolute; inset: 0; pointer-events: none; }
+  .home-expedition .home-map-pin { position: absolute; display: grid; place-items: center; transform: translate(-50%,-50%); width: 2.75rem; height: 2.75rem; min-height: 0; padding: 0; border: 0; border-radius: 50%; pointer-events: auto; background: transparent; color: #10243e; font-weight: 800; font-size: .78rem; z-index: 1; }
+  .home-map-pin span { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; border: 1px solid #193251; border-radius: 50%; background: #ecf7ff; box-shadow: 0 0 0 1px #eff4fc, 0 2px 6px #051120; }
+  .home-expedition .home-map-pin[aria-pressed="true"] { background: #fff0bd39; z-index: 2; }
+  .home-map-pin[aria-pressed="true"] span { background: #ffdc8d; width: 1.55rem; height: 1.55rem; }
+  .home-place { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; min-height: 6.5rem; padding: .75rem 0 .25rem; }
+  .home-place-photo { display: block; width: 7.5rem; aspect-ratio: 4/3; object-fit: cover; border-radius: .5rem; background: #203c65; }
+  .home-place-copy { flex: 1 1 12rem; min-width: 0; }
+  .home-place-copy h4,.home-station-name,.home-event-name { color: white; font-size: 1.12rem; margin: .15rem 0; }
+  .home-feature-link { display: inline-block; padding: .4rem .05rem; color: #bee6ff; text-decoration: underline; text-underline-offset: .2em; font-weight: 650; }
+  .home-feature-kicker { color: #b6d6ef; font-size: .76rem; letter-spacing: .075em; text-transform: uppercase; font-weight: 750; margin: 0 0 .35rem; }
+  .home-feature-event { background: linear-gradient(140deg,#294967,#182a43 80%); }
+  .home-event-date { display: inline-block; margin: .2rem 0 .35rem; padding: .25rem .55rem; border-radius: .4rem; font-weight: 750; color: #122541; background: #f7daa3; }
+  .home-line-list { display: flex; flex-wrap: wrap; gap: .35rem; margin: .4rem 0 .5rem; }
+  .home-line { display: inline-block; padding: .35rem .48rem; border: 1px solid #7998b7; border-radius: .35rem; color: #ecf7ff; font-weight: 700; font-size: .85rem; }
+  .home-line:hover { background: #284468; }
+  .home-station-actions { margin-top: .5rem; gap: .45rem .8rem; }
+  @media(max-width: 760px) {
+    .home-expedition-grid { grid-template-columns: minmax(0, 1fr); }
+    .home-feature-head { align-items: start; }
+  }
+  @media (max-width: 400px) {
+    .home-map-pin span { width: 1rem; height: 1rem; font-size: .64rem; }
+    .home-map-pin[aria-pressed="true"] span { width: 1.2rem; height: 1.2rem; }
+    .home-place-photo { width: 6rem; }
+  }
+
 </style>
 </head>
 
@@ -1679,7 +1727,7 @@ header { overflow: visible; }
         et les institutions de notre métropole.
       </p>
 
-      <a class="button" href="#geographie">
+      <a class="button" href="#explorer-ldr">
         Découvrir la Principauté →
       </a>
 
@@ -1693,6 +1741,52 @@ header { overflow: visible; }
       <a href="#palmares-competitions">Palmarès 2026</a>
       <a href="#elections-programmes">Programmes électoraux</a>
     </nav>
+
+    <!-- EXPLORER DEPUIS L’ACCUEIL -->
+    <section class="home-expedition" id="explorer-ldr" aria-labelledby="home-expedition-title">
+      <div class="eyebrow">Carnet d’exploration</div>
+      <h2 id="home-expedition-title">La Principauté à portée de clic</h2>
+      <p class="home-expedition-intro">Choisis un repère sur la carte, découvre une station ou retrouve le prochain rendez-vous des Deux Rives.</p>
+      <div class="home-expedition-grid">
+        <article class="home-feature home-feature-map" aria-labelledby="home-map-title">
+          <div class="home-feature-head">
+            <h3 id="home-map-title">Carte des Deux Rives</h3>
+            <div class="home-map-modes" role="group" aria-label="Échelle de la carte">
+              <button type="button" id="home-map-outer" aria-pressed="true">Métropole</button>
+              <button type="button" id="home-map-inner" aria-pressed="false">Capitale</button>
+            </div>
+          </div>
+          <div class="home-map-stage">
+            <div class="home-map-plot" id="home-map-plot">
+              <img id="home-map-art" src="/images/ldr-home-map.webp" width="577" height="710" alt="Carte aérienne de la métropole de Lucullus" loading="lazy" decoding="async">
+              <div id="home-map-pins"></div>
+            </div>
+          </div>
+          <label for="home-map-place">Choisir un lieu</label>
+          <select id="home-map-place"></select>
+          <div class="home-place" id="home-place-preview" aria-live="polite"></div>
+          <a class="home-feature-link" href="#geographie-circonscriptions">Voir l’atlas complet <span aria-hidden="true">↗</span></a>
+        </article>
+        <div class="home-expedition-side">
+          <article class="home-feature home-feature-event" aria-labelledby="home-event-title">
+            <div class="home-feature-kicker">Agenda de la Principauté</div>
+            <h3 id="home-event-title">En ce moment à LDR</h3>
+            <div id="home-next-event"></div>
+          </article>
+          <article class="home-feature home-feature-station" aria-labelledby="home-station-title">
+            <div class="home-feature-kicker">Une station différente chaque jour</div>
+            <h3 id="home-station-title">À la sortie du métro</h3>
+            <label for="home-station-select">Choisir une station</label>
+            <select id="home-station-select"></select>
+            <div id="home-station-card" aria-live="polite"></div>
+            <div class="home-station-actions">
+              <button type="button" id="home-station-next">Autre station</button>
+              <a class="home-feature-link" href="#transports-trajets">Préparer un trajet <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <!-- ÉLECTIONS -->
 
@@ -4488,6 +4582,7 @@ async function startEncyclopedia() {
 
     buildIndex(data.root);
     indexDistrictProgrammes();
+    refreshHomeStation();
 
     await loadCatalogue();
 
@@ -5264,10 +5359,203 @@ function initAgenda() {
    LANCEMENT
 ======================================== */
 
+/* Découvrir depuis l’accueil. Les positions reprennent celles de l’atlas public. */
+const LDR_HOME_MAP = {
+  outer: {
+    zones: METROPOLIS_ZONES, size:[2880,3549], image:'/images/ldr-home-map.webp', imageSize:[577,710],
+    label:'Carte aérienne de la métropole de Lucullus',
+    cards:[
+      [0,'Le Cœur de Lucullus','Le Château du Lucullus, la mairie et la gare Lucetelle se retrouvent dans le cœur de la capitale.','9ca9a0ed1b67358c89e2.jpg','La mairie et le Château du Lucullus'],
+      [8,'L’Isle-Baboush','Le berceau insulaire de la dynastie baboushide, entre chroniques familiales et traditions de pêche.','8d4837a76fe4a92cd5a2.png','Illustration de la reconstruction du port insulaire'],
+      [9,'Kerlwenn','Un duché maritime dont les chantiers navals et les pêcheurs ont marqué l’histoire de la baie.'],
+      [11,'Bourg-Lucullus','Une cité fortifiée et le rendez-vous des Sept Cloches, qui commémore le grand hiver de 1847.','1a184d3c7e1088eafd6c.png','Illustration du marché d’hiver sur la place du Vieux Bourg'],
+      [13,'Vert-Bois-Rives','Les Verdelins vivent à l’écart dans un territoire forestier autonome, hors du scrutin parlementaire.','2abee7ce6c98e7269051.png','Illustration de la chronique de Vert-Bois-Rives'],
+      [4,'Porto-Boustillano','La « Venise du Lucullus », à découvrir dans les chroniques de la Triade corse.']
+    ]
+  },
+  inner: {
+    zones: CAPITAL_ZONES, size:[2820,1860], image:'/images/carte-circonscriptions-ldr-sans-contours.svg', imageSize:[2820,1860],
+    label:'Carte aérienne de Lucullus-les-Deux-Rives, la capitale',
+    cards:[
+      [0,'Le Château du Lucullus','Retrouve le château et la mairie dans la fiche du Cœur de Lucullus.','c845bc143663ae7463d5.jpg','Le Château du Lucullus et son panneau lumineux'],
+      [1,'Le Vieux Lucullus','L’aqueduc, l’Opéra et la Vieille Ville appartiennent au même territoire.','116a97c4a4672004490d.jpg','La Vieille Ville'],
+      [4,'Bab Al Baboush','Le palais du Sultan et les ruelles du souk racontent l’histoire du quartier.','4f7e4c70f747f3f52a7e.png','Les ruelles du souk de Bab Al Baboush'],
+      [8,'Les Rives de Santa Maria','À découvrir : Amardinho, les Halles cubaines et le funiculaire de la Gare Val-du-Nord.','89df2165ae62eca1f1c5.png','Le quartier brésilien d’Amardinho'],
+      [11,'La Côte de la Mer Jaune','Le port, la Glacière et la gare Glace du Sud se partagent ce bout de littoral.','e88fd2d4a63ee81aae4d.png','Le port de Mer Jaune'],
+      [13,'La Linea','Quatre districts structurent ce quartier : les habitations, les plaisirs, le travail et l’énergie.']
+    ]
+  }
+};
+const LDR_HOME_DISTRICTS=[
+  ...CAPITAL_ZONES.map(zone=>zone[2]),
+  ...Array(10).fill(null)
+];
+Object.assign(LDR_HOME_DISTRICTS,{
+  24:'41b9b1f3b04a8188bd36de153e50e2f9',
+  27:'41b9b1f3b04a8105918bdefff75e858c',
+  28:'41b9b1f3b04a8146bc77cc0cca4d4507',
+  30:'41b9b1f3b04a81deb3ccd27c7ac565d5',
+  32:'41b9b1f3b04a8156a4e9e10547eda74b'
+});
+const LDR_HOME_STATIONS=[
+  ['Gare Val-du-Nord',9,['Les Halles cubaines','Les Amarres'],'Le funiculaire monte vers Santa Maria del Lucullus. Le Pedroval est aussi accessible depuis la gare.'],
+  ['Gare Glace du Sud',12,['Le port de Mer Jaune','Lucul’Ice']],
+  ['Saint-Pierre des Savignates',33,['Canal Saint-Pierre'],'La gare relie le réseau TBL à la M5.'],
+  ['Béré',2,['La Vieille Ville','L’aqueduc'],'Un escalier relie Béré aux stations Acqueduc et Baboush IV.'],
+  ['Ruffiac-le-Château',25,['La source du Lucullus','Ruffiac 3000'],'Pour la station de ski, regarde aussi l’arrêt C2 du TBL C.'],
+  ['Château du Lucullus',1,['Le Château du Lucullus','La mairie']],
+  ['Pateograd',10,['Le quartier Soviétique','Stakhanov']],
+  ['LINÉA - Plaisirs',14,['Le district des Plaisirs']],
+  ['Les Bénédictins',7,['Le boulodrome Fernand-Boulegan','La piscine Carlo Ancelotti']],
+  ['Kerlwenn',29,['Le port de Kerlwenn','Le Château des Embruns']],
+  ['Bab Al-Babouche',5,['Les souks de Bab Al Baboush','Le Palais du Sultan']],
+  ['Gare Lucetelle',1,['La gare centrale','Le stade Émile Boutrouille'],'Les plans indiquent aussi les VAL Ryoval et Aéroval.'],
+  ['Bourg-Lucullus',28,['Les grandes murailles','La place du Vieux Bourg']],
+  ['Hippodrome',11,['L’Hippodrome','Lucullus Arena']],
+  ['Ryogan',19,['Le quartier de Ryogan'],'La fiche de la M8 indique les VAL Pedroval et Ryoval.'],
+  ['L’Attaque',15,['Le quartier des Affaires','L’université Paul Peauchamps']],
+  ['Malmizer',17,['Le Château du Duc','L’observatoire']],
+  ['Sappling City',31,['Le vieux village aux maisons blanches','Le premier Master Sappling']],
+  ['Amardinho',9,['Le quartier brésilien d’Amardinho','Les Halles cubaines']],
+  ['Les Bourgnes',16,['Le mémorial de la Guerre civile','Le domaine viticole']],
+  ['Porto-Boustillano',33,['Les canaux de la « Venise du Lucullus »']],
+  ['Chong-Chong',19,['La Jean-Guile','L’Arena Jean-Guile']],
+  ['Butte Jambon',20,['La Butte Jambon','Le Grand Défi de la Butte'],'Un raccourci piéton rejoint la M6 à Lafée - Jakopoulos.'],
+  ['Marcel Pagnol - Little Italy',8,['Le boulodrome Marius-Boulegan','Little Italy']]
+];
+const LDR_HOME_TEASERS={
+  'Le Marché des Sept Cloches':'À Bourg-Lucullus, les étals ouvrent à la septième cloche.',
+  'La Jean-Guile':'À Chong-Chong, on célèbre les 13 dunks devenus légendaires.',
+  'La Guerre du Cochonnet':'Les Bénédictins et Marcel Pagnol jouent pour le Nanomètre d’Or.',
+  'La Journée des Inventeurs':'À Malmizer, le Boulon d’Or distingue l’invention la plus remarquable.',
+  'La Festa dos Azulejos':'Les enfants composent le Carreau des Générations.',
+  'La Grande Trempette des Bénédictins':'À la piscine Carlo Ancelotti, place aux plongeons fantaisistes.',
+  'Le Festival des Cent Parapluies':'Les rues de Nouvelle Amsterdam se couvrent de parapluies multicolores.'
+};
+const homeDayZone=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'});
+const homeLongDate=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function homeISODate(now=new Date()){
+  const parts=Object.fromEntries(homeDayZone.formatToParts(now).map(p=>[p.type,p.value]));
+  return parts.year+'-'+parts.month+'-'+parts.day;
+}
+function homeDayIndex(iso,count){
+  const elapsed=Math.round((Date.parse(iso+'T00:00:00Z')-Date.UTC(2026,11,14))/86400000);
+  return ((elapsed%count)+count)%count;
+}
+function homeLink(label,href,kind='home-feature-link'){
+  const a=el('a',kind,label);a.href=href;return a;
+}
+function homeStationKey(name){
+  return normalize(name).replace(/[^a-z0-9]/g,'');
+}
+function homeServices(station){
+  const name=homeStationKey(station);
+  return [...LDR_TRM_LINES,...LDR_SNCL_LINES].filter(([,id])=>{
+    const table=getPage(id)?.blocks?.find(b=>b.type==='table');
+    return table?.children?.some(row=> homeStationKey((row.cells?.[1]||[]).map(part=>part.text||'').join(''))===name);
+  });
+}
+function homeNextEvent(iso, entries=LDR_AGENDA){
+  return entries.filter(e=>e.date>=iso).sort((a,b)=>a.date.localeCompare(b.date))[0];
+}
+function initHomeExpedition(){
+  const ui=id=>document.getElementById(id);
+  const modes=[ui('home-map-outer'),ui('home-map-inner')];
+  const mapPlace=ui('home-map-place'), mapPlot=ui('home-map-plot'), mapArt=ui('home-map-art'), pins=ui('home-map-pins');
+  const select=ui('home-station-select'), next=ui('home-station-next');
+  const mapState={key:'outer',current:0,manual:false};
+  const alphabet=new Intl.Collator('fr');
+  let setDay='', stationIndex=0, manualStation=false;
+  function showMapSelection(index){
+    const map=LDR_HOME_MAP[mapState.key];
+    const card=map.cards[index];if(!card)return;
+    mapState.current=index;mapPlace.value=String(index);
+    [...pins.children].forEach((pin,n)=>pin.setAttribute('aria-pressed',String(n===index)));
+    const [zoneIndex,name,description,image,alt]=card, zone=map.zones[zoneIndex];
+    const target=ui('home-place-preview');target.replaceChildren();
+    if(image){
+      const photo=el('img','home-place-photo');photo.loading='lazy';photo.decoding='async';photo.alt=alt;
+      photo.src='/assets/notion/'+image;photo.addEventListener('error',()=>photo.remove(),{once:true});
+      target.appendChild(photo);
+    }
+    const copy=el('div','home-place-copy');
+    copy.append(el('h4','',name),el('p','',description),homeLink('Ouvrir la fiche du territoire','#fiche/'+cleanId(zone[2])));
+    target.appendChild(copy);
+  }
+  function showMap(key,selected){
+    const map=LDR_HOME_MAP[key];mapState.key=key;
+    modes[0].setAttribute('aria-pressed',String(key==='outer'));
+    modes[1].setAttribute('aria-pressed',String(key==='inner'));
+    mapPlot.classList.toggle('is-capital',key==='inner');
+    if(mapArt.getAttribute('src')!==map.image)mapArt.src=map.image;
+    mapArt.alt=map.label;[mapArt.width,mapArt.height]=map.imageSize;
+    mapPlace.replaceChildren();pins.replaceChildren();
+    map.cards.forEach(([zoneIndex,name],i)=>{
+      const [x,y]=map.zones[zoneIndex][4], [w,h]=map.size;
+      const option=el('option','',(i+1)+' · '+name);option.value=i;mapPlace.appendChild(option);
+      const pin=el('button','home-map-pin');pin.type='button';pin.setAttribute('aria-label',name);
+      pin.title=name;pin.style.left=(x/w*100)+'%';pin.style.top=(y/h*100)+'%';
+      const number=el('span','',String(i+1));number.setAttribute('aria-hidden','true');pin.appendChild(number);
+      pin.onclick=()=>{mapState.manual=true;showMapSelection(i);};pins.appendChild(pin);
+    });
+    showMapSelection(selected);
+  }
+  modes.forEach((mode,i)=>mode.onclick=()=>{
+    const key=i?'inner':'outer';
+    if(key!==mapState.key){mapState.manual=true;showMap(key,homeDayIndex(setDay,LDR_HOME_MAP[key].cards.length));}
+  });
+  mapPlace.onchange=()=>{mapState.manual=true;showMapSelection(Number(mapPlace.value));};
+  function showEvent(iso){
+    const target=ui('home-next-event'), event=homeNextEvent(iso);
+    target.replaceChildren();
+    if(!event){
+      target.append(el('p','','Pas encore de nouveau rendez-vous publié.'),homeLink('Ouvrir le calendrier','#agenda-calendrier'));
+      return;
+    }
+    const time=el('time','home-event-date',(event.date===iso?'Aujourd’hui · ':'')+homeLongDate.format(agendaDisplayDate(event.date)));time.dateTime=event.date;
+    const title=el('h4','home-event-name',event.title);
+    target.append(time,title,el('p','',event.place));
+    const teaser=LDR_HOME_TEASERS[event.title];
+    if(teaser)target.appendChild(el('p','',teaser));
+    target.appendChild(homeLink('Ouvrir la fiche du rendez-vous',agendaNotionLink(event)));
+  }
+  function showStation(index){
+    stationIndex=index;select.value=String(index);
+    const [station,district,spots,extra]=LDR_HOME_STATIONS[index], card=ui('home-station-card');card.replaceChildren();
+    card.appendChild(el('h4','home-station-name',station));
+    const services=homeServices(station);
+    if(services.length){
+      const lines=el('div','home-line-list');lines.setAttribute('aria-label','Lignes et correspondances');
+      for(const [code,id] of services)lines.appendChild(homeLink(code,'#fiche/'+cleanId(id),'home-line'));
+      card.appendChild(lines);
+    }
+    card.appendChild(el('p','','À découvrir : '+spots.join(' · ')));
+    if(extra)card.appendChild(el('p','',extra));
+    const target=LDR_HOME_DISTRICTS[district-1];
+    if(target)card.appendChild(homeLink('Ouvrir la fiche du quartier','#fiche/'+cleanId(target)));
+  }
+  LDR_HOME_STATIONS.map(([name],index)=>[name,index]).sort((a,b)=>alphabet.compare(a[0],b[0])).forEach(([name,index])=>{
+    const option=el('option','',name);option.value=index;select.appendChild(option);
+  });
+  select.onchange=()=>{manualStation=true;showStation(Number(select.value));};
+  next.onclick=()=>{manualStation=true;showStation((stationIndex+1)%LDR_HOME_STATIONS.length);};
+  function refreshDate(){
+    const iso=homeISODate();if(setDay===iso)return;setDay=iso;
+    showEvent(iso);
+    if(!manualStation)showStation(homeDayIndex(iso,LDR_HOME_STATIONS.length));
+    if(!mapState.manual)showMap(mapState.key,homeDayIndex(iso,LDR_HOME_MAP[mapState.key].cards.length));
+  }
+  refreshDate();
+  window.setInterval(refreshDate,60000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDate();});
+  return ()=>showStation(stationIndex);
+}
+
 initPortail();
 initMapViewer();
 initAgenda();
 renderAgendaTraditions();
+const refreshHomeStation=initHomeExpedition();
 navigate();
 startEncyclopedia();
 
