@@ -1376,6 +1376,15 @@ header { overflow: visible; }
   border-radius: 13px;
   box-shadow: 0 8px 22px rgba(20, 37, 64, .06);
 }
+.atlas-map-mode-buttons {display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
+.atlas-map-mode-buttons button {font:inherit;font-weight:750;color:#183150;background:#ecf4fd;border:1px solid #aac2d9;padding:.6rem .95rem;border-radius:.65rem;min-height:44px;cursor:pointer}
+.atlas-map-mode-buttons button[aria-pressed="true"] {background:#234064;color:#fff;border-color:#234064}
+.atlas-map-mode-buttons button:focus-visible {outline:3px solid #3676ac;outline-offset:3px}
+.atlas-map-mode-panel[hidden] {display:none}
+.atlas-map-mode-panel > .metropolis-controls {margin-bottom:.75rem}
+.atlas-map-mode-panel > .metropolis-controls select {max-width:100%}
+.atlas-map-transport-frame {display:block;width:100%;height:430px;border:0;border-radius:12px;background:#142540;color-scheme:dark}
+.atlas-map-transport-links {display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.7rem}
 .atlas-side-card h2 { margin: 0 0 .75rem; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
 .atlas-side-card p { margin: .7rem 0 0; color: #4b5e72; font-size: .94rem; line-height: 1.55; }
 .atlas-related-list { margin: 0; padding: 0; list-style: none; }
@@ -1553,6 +1562,54 @@ header { overflow: visible; }
     .home-place-photo { width: 6rem; }
   }
 
+
+  .home-directory { margin: 3rem 0; }
+  .home-directory h2 { margin: .25rem 0 .85rem; font-size: clamp(1.45rem,3vw,2rem); letter-spacing: -.025em; }
+  .home-directory-grid { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .45rem .8rem; list-style: none; padding: 0; margin: 0; }
+  .home-directory-grid li { min-width: 0; }
+  .home-directory-grid a { min-height: 3.9rem; height: 100%; display: grid; align-items: center; grid-template-columns: 2rem minmax(0,1fr) auto; gap: .6rem; padding: .6rem .65rem; border: 1px solid #446689; border-radius: .65rem; background: #142c49; color: #f0f7ff; text-decoration: none; }
+  .home-directory-grid a:hover { background: #1e3c60; border-color: #9dc9ed; }
+  .home-directory-grid a:focus-visible { outline: 3px solid #ffdc8d; outline-offset: 3px; }
+  .home-directory-grid strong { display:block; font-size: 1rem; line-height: 1.2; }
+  .home-directory-grid small { display:block; margin-top:.15rem; color: #c3d9ee; font-size: .79rem; line-height: 1.3; }
+  .home-directory-icon { font-size: 1.05rem; text-align: center; }
+  .home-directory-arrow { color: #bce2fb; font-size: 1.35rem; padding-inline: .12rem; }
+  @media (max-width: 900px) { .home-directory-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media (max-width: 500px) { .home-directory { margin: 2.2rem 0; } .home-directory-grid { grid-template-columns: minmax(0,1fr); } .home-directory-grid a { min-height: 3.55rem; } }
+.ldr-related-reading {
+  border-top: 1px solid rgba(147,197,253,.28);
+  margin: clamp(1.7rem, 3vw, 2.8rem) 0 .4rem;
+  padding-top: 1.15rem;
+}
+.ldr-related-reading h2,.ldr-related-reading h3 { margin: 0 0 .8rem; }
+.ldr-related-reading .ldr-related-reading-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%, 12rem),1fr));
+  gap: .55rem;
+}
+.ldr-related-reading-list li { margin: 0; min-width: 0; }
+.ldr-related-reading .ldr-related-reading-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .2rem;
+  height: 100%;
+  min-height: 3.2rem;
+  padding: .6rem .76rem;
+  border: 1px solid rgba(96,165,250,.35);
+  border-radius: .66rem;
+  color: #e4f2ff;
+  background: #102847;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.ldr-related-reading .ldr-related-reading-link small { color: #b6d5f7; }
+.ldr-related-reading .ldr-related-reading-link:hover,
+.ldr-related-reading .ldr-related-reading-link:focus-visible { background: #173a62; border-color: #93c5fd; }
+.ldr-related-photo-target { scroll-margin-block-start: 102px; outline: 2px solid #60a5fa; outline-offset: 3px; }
 </style>
 </head>
 
@@ -1733,15 +1790,6 @@ header { overflow: visible; }
 
     </div>
 
-    <nav class="agenda-jump-nav" aria-label="Accès rapides">
-      <a href="#geographie">Carte des territoires</a>
-      <a href="#histoire-personnages">Personnages historiques</a>
-      <a href="#transports">Plans et lignes</a>
-      <a href="#agenda-calendrier">Calendrier</a>
-      <a href="#palmares-competitions">Palmarès 2026</a>
-      <a href="#elections-programmes">Programmes électoraux</a>
-    </nav>
-
     <!-- EXPLORER DEPUIS L’ACCUEIL -->
     <section class="home-expedition" id="explorer-ldr" aria-labelledby="home-expedition-title">
       <div class="eyebrow">Carnet d’exploration</div>
@@ -1860,83 +1908,42 @@ header { overflow: visible; }
     </section>
 
     <!-- RUBRIQUES -->
-
-    <section>
-
-      <div class="eyebrow">
-        LDR.world · Découvrir
-      </div>
-
-      <h2>🧭 Explorer la Principauté</h2>
-
-      <p>
-        Parcourez les rubriques de notre territoire.
-      </p>
-
-      <div class="grid">
-
-        <a class="card" href="#geographie">
-          <div class="emoji">🗺️</div>
-          <h3>Géographie</h3>
-          <p>Les territoires de la métropole.</p>
-        </a>
-
-        <a class="card" href="#histoire">
-          <div class="emoji">📜</div>
-          <h3>Histoire</h3>
-          <p>Les siècles d'histoire de Lucullus.</p>
-        </a>
-
-        <a class="card" href="#transports">
-          <div class="emoji">🚇</div>
-          <h3>Transports</h3>
-          <p>TRM (métro & VAL), SNCL (TBL & trains).</p>
-        </a>
-
-        <a class="card" href="#societe-institutions">
-          <div class="emoji">🏛️</div>
-          <h3>Institutions</h3>
-          <p>La vie politique et communale.</p>
-        </a>
-
-        <a class="card" href="#personnages">
-          <div class="emoji">👥</div>
-          <h3>Personnages</h3>
-          <p>Souverains, habitants et figures historiques.</p>
-        </a>
-
-        <a class="card" href="#agenda">
-          <div class="emoji">📅</div>
-          <h3>Agenda</h3>
-          <p>Fêtes, commémorations et événements.</p>
-        </a>
-
-        <a class="card" href="#quiz">
-          <div class="emoji">🏆</div>
-          <h3>Quiz LDR</h3>
-          <p>Teste ta culture générale et découvre le classement.</p>
-        </a>
-
-        <a class="card" href="#elections">
-          <div class="emoji">🗳️</div>
-          <h3>Élections</h3>
-          <p>Le scrutin parlementaire de 2027.</p>
-        </a>
-
-        <a class="card" href="#societe-economie">
-          <div class="emoji">💼</div>
-          <h3>Économie</h3>
-          <p>Entreprises et activités.</p>
-        </a>
-
-        <a class="card" href="#societe-projets">
-          <div class="emoji">🏗️</div>
-          <h3>Urbanisme</h3>
-          <p>Les grands projets de demain.</p>
-        </a>
-
-      </div>
-    </section>
+    <nav class="home-directory" aria-labelledby="home-directory-title">
+      <div class="eyebrow">Encyclopédie</div>
+      <h2 id="home-directory-title">Les rubriques de LDR</h2>
+      <ul class="home-directory-grid">
+        <li><a href="#geographie">
+          <span class="home-directory-icon" aria-hidden="true">🗺️</span>
+          <span><strong>Territoires</strong><small>Circonscriptions et paysages</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+        <li><a href="#histoire">
+          <span class="home-directory-icon" aria-hidden="true">📜</span>
+          <span><strong>Histoire</strong><small>Chroniques et grands événements</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+        <li><a href="#transports">
+          <span class="home-directory-icon" aria-hidden="true">🚇</span>
+          <span><strong>Transports</strong><small>Plans, lignes et itinéraires</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+        <li><a href="#personnages">
+          <span class="home-directory-icon" aria-hidden="true">👥</span>
+          <span><strong>Personnages</strong><small>Souverains et habitants</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+        <li><a href="#societe">
+          <span class="home-directory-icon" aria-hidden="true">🏛️</span>
+          <span><strong>Société</strong><small>Institutions, économie et projets</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+        <li><a href="#quiz">
+          <span class="home-directory-icon" aria-hidden="true">🏆</span>
+          <span><strong>Quiz LDR</strong><small>20 questions pour te tester</small></span>
+          <span class="home-directory-arrow" aria-hidden="true">›</span>
+        </a></li>
+      </ul>
+    </nav>
 
     <!-- RECHERCHE -->
 
@@ -2508,7 +2515,7 @@ function createAtlasReadingLayout(page, article, sectionId = "", isDetail = fals
     }
   }
 
-  addAtlasRelatedLinks(sidebar, page, article, isDetail);
+  if (!isDetail) addAtlasRelatedLinks(sidebar, page, article, isDetail);
   const hasAside = sidebar.childElementCount > 0;
   if (hasAside) layout.appendChild(sidebar);
   layout.classList.toggle("has-toc", hasToc);
@@ -2918,6 +2925,74 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
   select.addEventListener("change", () => choose(select.value === "" ? null : Number(select.value)));
 }
 
+function addAtlasMapModes(section) {
+  const territoryPanel = el("div", "atlas-map-mode-panel");
+  territoryPanel.id = "atlas-map-territory";
+  Array.from(section.children).slice(1).forEach(child => territoryPanel.append(child));
+  const transportPanel = el("div", "atlas-map-mode-panel");
+  transportPanel.id = "atlas-map-transport";
+  transportPanel.hidden = true;
+
+  const modes = el("div", "atlas-map-mode-buttons");
+  modes.setAttribute("role", "group");
+  modes.setAttribute("aria-label", "Mode d’affichage de l’atlas");
+  const territoryButton = el("button", "", "Territoires");
+  const transportButton = el("button", "", "Transports");
+  territoryButton.setAttribute("aria-controls", territoryPanel.id);
+  transportButton.setAttribute("aria-controls", transportPanel.id);
+  territoryButton.setAttribute("aria-pressed", "true");
+  transportButton.setAttribute("aria-pressed", "false");
+  territoryButton.type = transportButton.type = "button";
+  modes.append(territoryButton, transportButton);
+
+  const networkLabel = el("label", "", "Réseau");
+  const network = el("select");
+  network.id = "atlas-map-network";
+  networkLabel.htmlFor = network.id;
+  network.append(new Option("Métro TRM", "trm"), new Option("Trains SNCL · TBL, TGL et LOOP", "carte"));
+  const text = el("p", "", "Choisis une ligne, puis clique sur une station sur le plan ou sélectionne-la dans la liste.");
+  const frame = el("iframe", "atlas-map-transport-frame");
+  frame.title = "Métro TRM · Plan interactif de l’atlas";
+  frame.addEventListener("load", () => {
+    const content = frame.contentDocument?.querySelector("main");
+    const pageWindow = frame.contentWindow;
+    if (!content || !pageWindow) return;
+    const resize = () => {
+      const height = Math.ceil(content.getBoundingClientRect().height + 4) + "px";
+      if (frame.style.height !== height) frame.style.height = height;
+    };
+    const observer = new ResizeObserver(resize);
+    observer.observe(content);
+    pageWindow.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+    resize();
+  });
+  const networkControls = el("div", "metropolis-controls");
+  networkControls.append(networkLabel, network);
+  const links = el("div", "atlas-map-transport-links");
+  const official = el("a", "", "Ouvrir les plans et lignes");
+  official.href = "#transports";
+  const directions = el("a", "", "Calculer un trajet");
+  directions.href = "#transports-trajets";
+  links.append(official, directions);
+  transportPanel.append(text, networkControls, frame, links);
+  function openNetwork() {
+    frame.title = network.value === "trm" ? "Métro TRM · Plan interactif de l’atlas" : "Trains SNCL · Plan interactif de l’atlas";
+    frame.style.removeProperty("height");
+    frame.src = "/trajets/?integre=" + network.value + "&atlas=1";
+  }
+  network.addEventListener("change", openNetwork);
+  function setMode(transport) {
+    territoryPanel.hidden = transport;
+    transportPanel.hidden = !transport;
+    territoryButton.setAttribute("aria-pressed", String(!transport));
+    transportButton.setAttribute("aria-pressed", String(transport));
+    if (transport && !frame.hasAttribute("src")) openNetwork();
+  }
+  territoryButton.addEventListener("click", () => setMode(false));
+  transportButton.addEventListener("click", () => setMode(true));
+  section.append(modes, territoryPanel, transportPanel);
+}
+
 function addZoomableGeoMap(article){
   const figs=Array.from(article.querySelectorAll('figure.notion-figure'));
   // La première illustration est le logo métropolitain, la deuxième est la carte officielle.
@@ -2942,7 +3017,7 @@ function addZoomableGeoMap(article){
     width: 2880, height: 3549
   });
 
-  const section = sectionContent(article, "geographie-circonscriptions", "Les 24 circonscriptions de Lucullus-les-Deux-Rives");
+  const section = sectionContent(article, "geographie-circonscriptions", "L’atlas des Deux Rives");
   const caption = btn.nextElementSibling;
   const mapEnd = caption?.matches("p") && caption.firstElementChild?.matches("em") ? caption : btn;
   mapEnd.after(section);
@@ -2954,11 +3029,12 @@ function addZoomableGeoMap(article){
   capitalImage.height = 1860;
   capitalImage.loading = "lazy";
   capitalMap.appendChild(capitalImage);
-  section.append(el("p", "", "Clique sur la carte ou choisis une circonscription dans la liste pour voir ses limites et accéder à sa fiche."), capitalMap);
+  section.append(el("p", "", "La carte présente les 24 circonscriptions de la capitale. Clique sur la carte ou choisis une circonscription dans la liste pour voir ses limites et accéder à sa fiche."), capitalMap);
   addTerritoryMap(capitalImage, {
     zones: CAPITAL_ZONES, selectId: "capital-zone", selectLabel: "Circonscription",
     width: 2820, height: 1860
   });
+  addAtlasMapModes(section);
 }
 
 /* ========================================
@@ -3272,6 +3348,9 @@ function renderBlocks(blocks, parent, depth = 0) {
 
     if (type === "image") {
       const figure = el("figure", "notion-figure");
+      if (relatedNotionBlockIds.has(cleanId(block.id))) {
+        figure.dataset.ldrPhoto = "notion-photo-" + cleanId(block.id);
+      }
 
       if (
         typeof block.src === "string" &&
@@ -4249,6 +4328,193 @@ function renderDistrict(page, article, number, city) {
     [...parts.election, ...parts.programmes], "Aucune candidature renseignée pour le moment.");
 }
 
+/* Passerelles de lecture : relations documentées dans les fiches et l'agenda. */
+const LDR_SANTA_MARIA = "41b9b1f3b04a819da18ec91e818a30b3";
+const LDR_VAL_DU_NORD = [
+  ["Les Halles cubaines", "42a9b1f3b04a81099204e107dd65ad14"],
+  ["Le funiculaire de Santa Maria", "42a9b1f3b04a8158b9b8d2b7f64d0125"],
+];
+const relatedNotionBlockIds = new Set(LDR_VAL_DU_NORD.map(([, id]) => id));
+const relatedSpecificGroups = [
+  // Pont Théran Climbet, dont les deux rives sont décrites dans les fiches 03 et 09.
+  ["41b9b1f3b04a8166b15df9e635068387", LDR_SANTA_MARIA],
+  ["41b9b1f3b04a8166b15df9e635068387", "4249b1f3b04a809c9704c3657bd22d04", "41b9b1f3b04a8174a0c7d8783c769f7e"],
+  ["41b9b1f3b04a8146bc77cc0cca4d4507", "41e9b1f3b04a80759085f233eecb4e7d", "4259b1f3b04a802087e5cd74e23de977"],
+  ["41b9b1f3b04a81458939f74e2370825d", "41f9b1f3b04a81c5bf24ccd804874217", "41b9b1f3b04a81e79199d9ec56ea912f"],
+  ["41b9b1f3b04a8197a149d9d3fadf2a18", "41f9b1f3b04a812a8d1cfd49b062b05a", "41b9b1f3b04a81e08a25c544c69fb7b5"],
+  ["41b9b1f3b04a816dba92c367b752780d", "41f9b1f3b04a81c59dd1e611ba1c8360", "4219b1f3b04a81f29290d4f332defc6a"],
+  ["41b9b1f3b04a8188bd36de153e50e2f9", "4219b1f3b04a809986abf498ee778c14", "41c9b1f3b04a81339a86d6bb3dd30bb7"],
+  ["41b9b1f3b04a81059309fe0d5cd30a2c", "4229b1f3b04a80e5b304f7f52a80ce5f", "4259b1f3b04a81d2920dce5920259027"],
+  ["41b9b1f3b04a8113b028e78ff094b422", "4219b1f3b04a81bdaafbd017b63476e9"],
+  ["41b9b1f3b04a8105918bdefff75e858c", "4259b1f3b04a8128a26feb4b65e95869"],
+  ["41b9b1f3b04a81a5ab56f5969f7b2e80", "4259b1f3b04a812ba9e7d275f8a95dc8"],
+  ["41b9b1f3b04a81deb3ccd27c7ac565d5", "4259b1f3b04a8149895bcf979cbe5ee1", "41c9b1f3b04a815bac07dfc4b473362e"],
+  ["41b9b1f3b04a8156a4e9e10547eda74b", "4249b1f3b04a808fa48ec11aae5102d9", "4259b1f3b04a80ce8386df49d0d48ded"],
+  ["41b9b1f3b04a81f88dc7cf910cceac14", "4259b1f3b04a80928b97c81305ed033a"],
+  ["41b9b1f3b04a81359fe2d47c02c912fc", "4249b1f3b04a8072bb5cc6a0043f6710"],
+  ["41b9b1f3b04a8133872cff07db42294c", "4259b1f3b04a81d2920dce5920259027"],
+  ["41b9b1f3b04a8174a0c7d8783c769f7e", "4259b1f3b04a81d2920dce5920259027"],
+  ["41b9b1f3b04a818fa3c2f5c76b40b514", "41c9b1f3b04a81808089c51d25d94b6a"],
+  ["41b9b1f3b04a8102884cfd296c0a958b", "41c9b1f3b04a813dbae9c4d0edd4d081", "41c9b1f3b04a81abbd98ca6152651219"],
+  ["41b9b1f3b04a81d78be4c295e6bda588", "41b9b1f3b04a81d7b5cad56cae1f0220"],
+];
+const relatedExtraEventDistricts = new Map([
+  ["La Guerre du Cochonnet", ["41b9b1f3b04a81d78be4c295e6bda588", "41b9b1f3b04a81d7b5cad56cae1f0220"]],
+  ["La Grande Trempette des Bénédictins", ["41b9b1f3b04a81d78be4c295e6bda588"]],
+  ["La Sardinade des Caillettes", ["41b9b1f3b04a818fa3c2f5c76b40b514"]],
+  ["La Journée des Inventeurs", ["41b9b1f3b04a8174a0c7d8783c769f7e"]],
+]);
+const relatedGraph = new Map();
+
+function relatedPhotoLink(label, blockId) {
+  const page = getPage(LDR_SANTA_MARIA);
+  if (!page?.blocks?.some(block => block.type === "image" && cleanId(block.id) === blockId && block.caption)) return null;
+  return {label, href: ficheLink(page) + "/photo/" + blockId, kind: "Dans la galerie des Rives de Santa Maria"};
+}
+
+function indexRelatedKnowledge() {
+  relatedGraph.clear();
+  const broad = new Set([ROOT_ID, ...Object.values(SECTION_IDS)].map(cleanId));
+  const canonicalEvents = new Map();
+  for (const event of [...LDR_AGENDA].sort((a,b) => b.date.localeCompare(a.date))) {
+    if (!canonicalEvents.has(event.title)) canonicalEvents.set(event.title, event);
+    broad.add(cleanId(event.id));
+  }
+  const eligible = target => target && !broad.has(cleanId(target.id)) && target.blocks?.length &&
+    !/^(?:programme |[ée]lections|affiche |carte générale|agenda —|archives des |.* — renvoi biographique)/i.test(target.title || "");
+  function storeLink(source, link, rank) {
+    if (!source || !link || !link.label || !link.href) return;
+    if (!relatedGraph.has(source)) relatedGraph.set(source, new Map());
+    const links = relatedGraph.get(source);
+    if ((links.get(link.href)?.rank ?? 0) < rank) links.set(link.href, {...link, rank});
+  }
+  function connect(sourceId, targetId, kind, rank) {
+    if (sourceId === targetId) return;
+    const source = getPage(sourceId), target = getPage(targetId);
+    if (!eligible(source) || !eligible(target)) return;
+    storeLink(sourceId, {label: target.title.trim(), href: ficheLink(target), kind}, rank);
+  }
+
+  for (const ids of relatedSpecificGroups) {
+    for (const first of ids) for (const second of ids) {
+      connect(first, second, "", 90);
+    }
+  }
+  for (const [label, blockId] of LDR_VAL_DU_NORD) {
+    storeLink(LDR_SANTA_MARIA, relatedPhotoLink(label, blockId), 100);
+  }
+
+  for (const event of canonicalEvents.values()) {
+    if (event.title.startsWith("Élections parlementaires")) continue;
+    const eventId = cleanId(event.id), territory = agendaTerritoryPage(event);
+    const locations = new Set([cleanId(territory?.id), ...(relatedExtraEventDistricts.get(event.title) || [])]);
+    for (const territoryId of locations) {
+      const area = getPage(territoryId);
+      if (!area) continue;
+      storeLink(territoryId, {label: event.title, href: "#agenda/fete/" + eventId, kind: "À l’agenda"}, 75);
+      // Older editions open the same relevant district.
+      for (const occurrence of LDR_AGENDA.filter(entry => entry.title === event.title)) {
+        storeLink(cleanId(occurrence.id), {label: area.title, href: ficheLink(area), kind: "Territoire de la fête"}, 85);
+      }
+    }
+  }
+
+  const stationsByName = new Map();
+  for (const [code, lineId] of [...LDR_TRM_LINES, ...LDR_SNCL_LINES]) {
+    const table = getPage(lineId)?.blocks?.find(block => block.type === "table");
+    for (const row of table?.children?.slice(1) || []) {
+      const name = homeStationKey((row.cells?.[1] || []).map(segment => segment.text || "").join(""));
+      if (name.length < 5) continue;
+      if (!stationsByName.has(name)) stationsByName.set(name, []);
+      const lines = stationsByName.get(name);
+      if (!lines.some(([key]) => key === lineId)) lines.push([lineId, code]);
+    }
+  }
+  function connectStation(districtId, name) {
+    for (const [lineId] of stationsByName.get(homeStationKey(name)) || []) {
+      connect(districtId, lineId, name + " · Transports", 65);
+      connect(lineId, districtId, "Depuis " + name, 65);
+    }
+  }
+  for (const [name, number] of LDR_HOME_STATIONS) connectStation(LDR_HOME_DISTRICTS[number - 1], name);
+  const geography = getPage(SECTION_IDS.geographie);
+  for (const district of geography?.subpages || []) {
+    if (!/^\d{2} — /.test(district.title)) continue;
+    for (const item of districtPageParts(district.blocks).places) {
+      const name = item.type === "bulleted_list_item" && item.text?.trim();
+      // Exact station matches only, not incidental substrings in long heritage notes.
+      if (name && name.length <= 60 && !/^(?:[ée]glise|(?:couvent|stade|gare|port|mairie)(?: du | de )?$)/i.test(name)) {
+        connectStation(cleanId(district.id), name);
+      }
+    }
+  }
+
+  function refs(blocks, targets) {
+    for (const block of blocks || []) {
+      const ptr = block.link_to_page?.page_id;
+      if (ptr) targets.add(cleanId(ptr));
+      for (const href of [block.url, ...(block.rich_text || []).map(part => part.href)]) {
+        const match = href && internalLink(href)?.match(/^#fiche\/([a-f0-9]{32})$/);
+        if (match) targets.add(match[1]);
+      }
+      refs(block.children, targets);
+    }
+  }
+  const isAncestor = (ancestor, id) => {
+    const seen = new Set();
+    while (id && !seen.has(id)) {
+      if (ancestor === id) return true;
+      seen.add(id);
+      id = parents.get(id);
+    }
+    return false;
+  };
+  for (const source of pages.values()) {
+    if (!eligible(source)) continue;
+    const sourceId = cleanId(source.id);
+    const targets = new Set();
+    refs(source.blocks, targets);
+    for (const target of targets) {
+      // Parent/sous-rubriques have their own navigation; recommend cross-references instead.
+      if (isAncestor(target, sourceId) || isAncestor(sourceId, target)) continue;
+      connect(sourceId, target, "Mentionné dans cette fiche", 80);
+      connect(target, sourceId, "Cette fiche en parle", 60);
+    }
+  }
+}
+
+function addRelatedKnowledge(target, id) {
+  const candidates = [...(relatedGraph.get(cleanId(id))?.values() || [])]
+    .sort((a,b) => b.rank - a.rank);
+  // One representative link per source theme avoids three near-identical lines to the same stop.
+  const themes = new Set();
+  const items = [];
+  for (const item of candidates) {
+    const theme = / · Transports$/.test(item.kind) ? item.kind : "";
+    if (theme && themes.has(theme)) continue;
+    if (theme) themes.add(theme);
+    items.push(item);
+    if (items.length === 3) break;
+  }
+  if (!items.length) return;
+  const section = el("section", "ldr-related-reading");
+  const heading = el("h" + (target.id === "agenda-fete-detail" ? 3 : 2), "", "À découvrir aussi");
+  heading.id = "ldr-related-heading-" + cleanId(id) + (target.id === "agenda-fete-detail" ? "-agenda" : "");
+  section.setAttribute("aria-labelledby", heading.id);
+  const list = el("ul", "ldr-related-reading-list");
+  for (const item of items) {
+    const li = el("li");
+    const link = el("a", "ldr-related-reading-link");
+    link.href = item.href;
+    link.appendChild(el("strong", "", item.label));
+    if (item.kind) link.appendChild(el("small", "", item.kind));
+    li.appendChild(link);
+    list.appendChild(li);
+  }
+  section.append(heading, list);
+  target.appendChild(section);
+}
+
 function renderDetail(page) {
   const box = document.getElementById(
     "fiche-contenu"
@@ -4299,7 +4565,9 @@ function renderDetail(page) {
   addLineConnections(page,article);
   addSubpages(page, article);
 
-  box.appendChild(createAtlasReadingLayout(page, article, section, true));
+  const layout = createAtlasReadingLayout(page, article, section, true);
+  addRelatedKnowledge(article, id);
+  box.appendChild(layout);
 }
 
 /* ========================================
@@ -4326,13 +4594,18 @@ function navigate() {
   if (Object.hasOwn(legacySocietySections, hash)) hash = legacySocietySections[hash];
   let active=document.querySelector(".page.active")?.id || "accueil";
   const anchorSections=['agenda-a-venir','agenda-calendrier','agenda-traditions','palmares-competitions'];
+  let photoTarget = '';
   const geographyAnchors = ['geographie-circonscriptions', 'geographie-territoires', ...GEOGRAPHY_GUIDES.map(([anchor]) => anchor)];
   if(hash.startsWith('agenda/fete/')) {
     active='agenda';
     renderAgendaEventDetail(hash.slice('agenda/fete/'.length));
   } else if(hash.startsWith('fiche/')) {
-    const page=getPage(hash.slice(6));
-    if(page){renderDetail(page);active='fiche';}
+    const [, id, photoMarker, photo] = hash.split('/');
+    const page=getPage(id);
+    if(page){
+      renderDetail(page);active='fiche';
+      if (photoMarker === 'photo' && relatedNotionBlockIds.has(photo)) photoTarget = 'notion-photo-' + photo;
+    }
   } else if(geographyAnchors.includes(hash)) {
     active='geographie';
   } else if(Object.hasOwn(SECTION_ANCHORS, hash)) {
@@ -4351,6 +4624,15 @@ function navigate() {
   document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===active));
   if(anchorSections.includes(hash)||geographyAnchors.includes(hash)||Object.hasOwn(SECTION_ANCHORS, hash)){
     window.requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView({block:'start'}));
+  } else if (photoTarget) {
+    window.requestAnimationFrame(() => {
+      const figure = document.querySelector('#fiche-contenu [data-ldr-photo="' + photoTarget + '"]');
+      if (!figure) { window.scrollTo(0,0); return; }
+      figure.classList.add('ldr-related-photo-target');
+      figure.tabIndex = -1;
+      figure.focus({preventScroll:true});
+      figure.scrollIntoView({block:'start'});
+    });
   } else if(hash.startsWith('agenda/fete/')){
     window.requestAnimationFrame(()=>document.getElementById('agenda-fete-detail')?.scrollIntoView({block:'start'}));
   } else {
@@ -4582,6 +4864,7 @@ async function startEncyclopedia() {
 
     buildIndex(data.root);
     indexDistrictProgrammes();
+    indexRelatedKnowledge();
     refreshHomeStation();
 
     await loadCatalogue();
@@ -5252,6 +5535,7 @@ function renderAgendaEventDetail(id){
   }
   const territory=agendaTerritoryPage(entry);
   if(territory){const a=el('a','agenda-notion-link','Explorer le territoire →');a.href=ficheLink(territory);target.appendChild(a);}
+  addRelatedKnowledge(target, entry.id);
   window.requestAnimationFrame(()=>target.scrollIntoView({behavior:'smooth',block:'start'}));
 }
 
@@ -5531,6 +5815,15 @@ function initHomeExpedition(){
     }
     card.appendChild(el('p','','À découvrir : '+spots.join(' · ')));
     if(extra)card.appendChild(el('p','',extra));
+    if (station === 'Gare Val-du-Nord') {
+      const places = el('div', 'home-line-list');
+      places.setAttribute('aria-label', 'À voir en photo dans la galerie');
+      for (const [label, photo] of LDR_VAL_DU_NORD) {
+        const link = relatedPhotoLink(label, photo);
+        if (link) places.appendChild(homeLink(link.label, link.href, 'home-line'));
+      }
+      if (places.childElementCount) card.appendChild(places);
+    }
     const target=LDR_HOME_DISTRICTS[district-1];
     if(target)card.appendChild(homeLink('Ouvrir la fiche du quartier','#fiche/'+cleanId(target)));
   }
