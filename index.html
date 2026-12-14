@@ -4357,6 +4357,8 @@ const relatedSpecificGroups = [
   ["41b9b1f3b04a818fa3c2f5c76b40b514", "41c9b1f3b04a81808089c51d25d94b6a"],
   ["41b9b1f3b04a8102884cfd296c0a958b", "41c9b1f3b04a813dbae9c4d0edd4d081", "41c9b1f3b04a81abbd98ca6152651219"],
   ["41b9b1f3b04a81d78be4c295e6bda588", "41b9b1f3b04a81d7b5cad56cae1f0220"],
+  // Le raccourci de la M6 à Lafée–Jakopoulos rejoint Butte Jambon.
+  ["41b9b1f3b04a8134a02bf653aa7b608d", "41b9b1f3b04a81eeba6ff3c81094d676"],
 ];
 const relatedExtraEventDistricts = new Map([
   ["La Guerre du Cochonnet", ["41b9b1f3b04a81d78be4c295e6bda588", "41b9b1f3b04a81d7b5cad56cae1f0220"]],
@@ -4389,7 +4391,8 @@ function indexRelatedKnowledge() {
     if ((links.get(link.href)?.rank ?? 0) < rank) links.set(link.href, {...link, rank});
   }
   function connect(sourceId, targetId, kind, rank) {
-    if (sourceId === targetId) return;
+    sourceId = cleanId(sourceId); targetId = cleanId(targetId);
+    if (!sourceId || !targetId || sourceId === targetId) return;
     const source = getPage(sourceId), target = getPage(targetId);
     if (!eligible(source) || !eligible(target)) return;
     storeLink(sourceId, {label: target.title.trim(), href: ficheLink(target), kind}, rank);
@@ -4437,6 +4440,9 @@ function indexRelatedKnowledge() {
     }
   }
   for (const [name, number] of LDR_HOME_STATIONS) connectStation(LDR_HOME_DISTRICTS[number - 1], name);
+  connectStation("41b9b1f3b04a8134a02bf653aa7b608d", "Lafée - Jakopoulos");
+  connectStation("41b9b1f3b04a81e1b73ad8bee4a11f9b", "Aéroport Lucullus Capitale - Terminal 1");
+  connectStation("41b9b1f3b04a81e1b73ad8bee4a11f9b", "Aéroport Lucullus Capitale - Terminal 2");
   const geography = getPage(SECTION_IDS.geographie);
   for (const district of geography?.subpages || []) {
     if (!/^\d{2} — /.test(district.title)) continue;
@@ -4451,6 +4457,8 @@ function indexRelatedKnowledge() {
 
   function refs(blocks, targets) {
     for (const block of blocks || []) {
+      // The repeated city-hall fact isn't an editorial recommendation for every district.
+      if (/^Maire de la ville\s*[—–-]/i.test(block.text || "")) continue;
       const ptr = block.link_to_page?.page_id;
       if (ptr) targets.add(cleanId(ptr));
       for (const href of [block.url, ...(block.rich_text || []).map(part => part.href)]) {
