@@ -5149,7 +5149,12 @@ function renderAgendaEventDetail(id){
   const date=agendaDisplayDate(entry.date);
   target.appendChild(el('p','',`📅 ${date.getDate()} ${AGENDA_MONTHS[date.getMonth()]} ${date.getFullYear()} · 📍 ${entry.place}`));
   const description=LDR_FESTIVAL_DESCRIPTIONS[entry.title];
-  target.appendChild(el('p','',description||'Cette fête est répertoriée dans le calendrier officiel. Sa notice historique détaillée sera complétée à partir des archives de la Principauté.'));
+  if(entry.title==='Le Marché des Sept Cloches'){
+    const notice=["À Bourg-Lucullus, sept cloches ouvrent le marché du 18 décembre. À chaque sonnerie, une rue ou une place s’illumine. Les étals ouvrent à la septième.","Le premier marché, en 1848, commémore le grand hiver de 1847. Selon la légende, sept foyers auraient alors ouvert leur porte à des voyageurs égarés.","Le Cadeau du Voyageur prolonge ce geste : chacun peut déposer un présent anonyme."];
+    for(const paragraph of notice)target.appendChild(el('p','',paragraph));
+  }else{
+    target.appendChild(el('p','',description||'Cette fête est répertoriée dans le calendrier officiel. Sa notice historique détaillée sera complétée à partir des archives de la Principauté.'));
+  }
   const territory=agendaTerritoryPage(entry);
   if(territory){const a=el('a','agenda-notion-link','Explorer le territoire →');a.href=ficheLink(territory);target.appendChild(a);}
   window.requestAnimationFrame(()=>target.scrollIntoView({behavior:'smooth',block:'start'}));
