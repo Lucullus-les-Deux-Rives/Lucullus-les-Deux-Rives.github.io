@@ -1,0 +1,784 @@
+window.LDR_CHARACTER_DATA = {
+  "people": [
+    {
+      "name": "Balthazar Mezziotti",
+      "slug": "balthazar-mezziotti",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Voyageur et libraire à Bella Riva.",
+      "paragraphs": [
+        "Balthazar découvre Lucullus-les-Deux-Rives avec un carnet à la main. Depuis le Grand Clément, où il loge, il parcourt des quartiers aussi différents que Bab Al-Baboush ou Ryogan. Il s’intéresse autant aux histoires que lui racontent les habitants qu’aux lieux qu’il visite.",
+        "À son retour, il s’installe à Bella Riva et y ouvre un club de lecture dont Raffin Perqueto réalise les étagères en bois clair. Gus Petit, rencontré dès son premier séjour, lui sert de guide dans la ville et le rapproche de la résistance pendant le régime des Enfants Chauves."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Les Terrasses des Oliviers",
+          "href": "#fiche/41b9b1f3b04a81d7b5cad56cae1f0220"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Gus Petit",
+      "slug": "gus-petit",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Ancien marin et aubergiste du Grand Clément.",
+      "paragraphs": [
+        "Au Grand Clément, Gus accueille les voyageurs et raconte volontiers les histoires du quartier et du fleuve. Balthazar fait sa connaissance dès son premier petit-déjeuner à Lucullus. L’aubergiste devient pour lui un guide et un ami.",
+        "Lors de la montée des Enfants Chauves, Gus aide à réunir autour de Klems Bougnat d’anciens marins, des dockers et d’autres habitants qui connaissent les quais."
+      ],
+      "aliases": [
+        "Gus"
+      ],
+      "links": [
+        {
+          "label": "Les Hauts de Lucetelle",
+          "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Klems Bougnat",
+      "slug": "klems-bougnat",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Maire de Lucullus et figure de la résistance.",
+      "paragraphs": [],
+      "aliases": [
+        "Klems"
+      ],
+      "pageId": "4229b1f3b04a80f38d53f3540093334b",
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Baboush VIII",
+      "slug": "baboush-viii",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Prince de Lucullus depuis 2018.",
+      "paragraphs": [],
+      "aliases": [],
+      "pageId": "4219b1f3b04a813ba4d4f3c0ff2f2688",
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Gidéon",
+      "slug": "gideon",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Explorateur verdelin de Vert-Bois-Rives.",
+      "paragraphs": [
+        "Gidéon aime les cartes, les chemins oubliés et les histoires racontées par les anciens de Vert-Bois-Rives. Il quitte le village avec son sac de voyage et son chapeau à plume.",
+        "Cousin de Siméon Poltronom, il connaît bien les environs et accompagne Balthazar sur les chemins des Deux Rives."
+      ],
+      "aliases": [
+        "Gideon"
+      ],
+      "links": [
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "La Linea",
+          "href": "#fiche/41b9b1f3b04a81458939f74e2370825d"
+        }
+      ]
+    },
+    {
+      "name": "Siméon Poltronom",
+      "slug": "simeon-poltronom",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Entrepreneur verdelin à l’origine de La Linea.",
+      "paragraphs": [
+        "Originaire de Vert-Bois-Rives, Siméon Poltronom développe La Linea autour de quatre districts consacrés aux habitations, aux plaisirs, au travail et à l’énergie. Il est le cousin de l’explorateur Gidéon."
+      ],
+      "aliases": [
+        "Simeon Poltronom",
+        "Siméon"
+      ],
+      "links": [
+        {
+          "label": "La Linea",
+          "href": "#fiche/41b9b1f3b04a81458939f74e2370825d"
+        },
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        }
+      ]
+    },
+    {
+      "name": "Clarisse",
+      "slug": "clarisse",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Une habituée du comptoir du Grand Clément.",
+      "paragraphs": [
+        "Au Grand Clément, Clarisse accueille les habitués comme les voyageurs. Avec Gus, elle anime ce café-auberge du Faubourg Mazzottin. Elle vit au-dessus de l’établissement, où l’on vient aussi bien pour un café que pour une longue conversation."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Les Hauts de Lucetelle",
+          "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ]
+    },
+    {
+      "name": "Pam",
+      "slug": "pam",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Habitante de Lucullus et amie de Balthazar.",
+      "paragraphs": [
+        "Pam fait découvrir à Balthazar la vie quotidienne de la ville à travers ses sorties et les repas entre amis. Avec Moe, elle l’accueille dans leur appartement face au Lucid. Leur mariage est célébré à Santa Maria del Lucullus."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ]
+    },
+    {
+      "name": "Moe",
+      "slug": "moe",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Amateur de cinéma et ami de Balthazar.",
+      "paragraphs": [
+        "Moe rencontre Balthazar au Pachapapa avec Pam. De cette rencontre naissent des repas entre amis et des sorties en ville. Amateur de cinéma, il commente notamment un film tourné à la base d’El Camino. Il épouse Pam à Santa Maria del Lucullus."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        },
+        {
+          "label": "Les Marches d’El Camino",
+          "href": "#fiche/41b9b1f3b04a81f88dc7cf910cceac14"
+        }
+      ]
+    },
+    {
+      "name": "Marisa",
+      "slug": "marisa",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Chanteuse et restauratrice au Saudade.",
+      "paragraphs": [
+        "Marisa tient le Saudade, un restaurant du quartier cubain-brésilien. Elle chante et compose avec Tino. L’un de leurs morceaux, mêlant chants et percussions brésiliennes, évoque ce qui rapproche Amardinho et Coquelicão."
+      ],
+      "aliases": [
+        "Marissa"
+      ],
+      "links": [
+        {
+          "label": "Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ]
+    },
+    {
+      "name": "Tino",
+      "slug": "tino",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Musicien et guitariste.",
+      "paragraphs": [
+        "Tino accompagne Marisa à la guitare portugaise. Ils composent ensemble et se produisent notamment lors des célébrations du quartier et au mariage de Pam et Moe."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ]
+    },
+    {
+      "name": "Pedro",
+      "slug": "pedro",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Photographe installé à Malmizer.",
+      "paragraphs": [
+        "Photographe indépendant, Pedro travaille à l’atelier « Vous Aussi Appentis – Photographie & Lumière ». Il réalise notamment les photos du mariage de Pam et Moe et documente les événements qui traversent la ville.",
+        "Il encadre également des volontaires à Vert-Bois-Rives pendant la crise des Enfants Chauves."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Duché de Malmizer",
+          "href": "#fiche/41b9b1f3b04a8174a0c7d8783c769f7e"
+        },
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Raffin Perqueto",
+      "slug": "raffin-perqueto",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Artisan du bois à Bella Riva.",
+      "paragraphs": [
+        "Dans son Atelier de Bois & Curiosités, Raffin travaille le bois et réalise des aménagements sur mesure. Il fabrique notamment les étagères claires qui habillent le club de lecture de Balthazar à Bella Riva."
+      ],
+      "aliases": [
+        "Raffin"
+      ],
+      "links": []
+    },
+    {
+      "name": "Rishi",
+      "slug": "rishi",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Graphiste du club de lecture de Bella Riva.",
+      "paragraphs": [
+        "Rishi travaille sur les affiches et la présentation du club de lecture. Il propose une identité graphique à Balthazar et prête une attention particulière aux signes, aux dessins et à leur mise en page."
+      ],
+      "aliases": [],
+      "links": []
+    },
+    {
+      "name": "Reez",
+      "slug": "reez",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Patron d’un bar à Bella Riva.",
+      "paragraphs": [
+        "Le bar de Reez réunit des commerçants et des habitants de Bella Riva, non loin du club de lecture. Reez connaît bien Raffin et Balthazar et accueille ses clients avec un goût marqué pour la plaisanterie."
+      ],
+      "aliases": [],
+      "links": []
+    },
+    {
+      "name": "Loïs",
+      "slug": "lois",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Facteur et relais de la résistance.",
+      "paragraphs": [
+        "Facteur à Lucullus, Loïs connaît la ville à travers ses tournées et les habitants qu’il rencontre. Pendant le régime des Enfants Chauves, il contribue à maintenir les échanges entre les membres de la résistance."
+      ],
+      "aliases": [
+        "Lois"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Francis Mario",
+      "slug": "francis-mario",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Technicien de diffusion à la Tour Radio.",
+      "paragraphs": [
+        "Francis Mario assure la diffusion nocturne à la Tour Radio. Il connaît Klems Bougnat depuis le collège, où il s’occupait déjà de la sonorisation de ses discours. Son concours rend possible l’allocution radiophonique du maire destitué."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Orel",
+      "slug": "orel",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Ingénieur aéronautique et cartographe au sein de la résistance.",
+      "paragraphs": [
+        "Orel apporte son expertise technique aux côtés de Lorenzo. Il transforme ses observations de terrain en cartes qui servent de repères au groupe de Labavure."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Lorenzo",
+      "slug": "lorenzo",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Ingénieur aéronautique engagé dans la résistance.",
+      "paragraphs": [
+        "Lorenzo travaille avec Orel. Tous deux mettent leur connaissance des questions techniques au service de la résistance, notamment lorsque le groupe cherche à s’orienter et à mieux comprendre les moyens dont il dispose."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Jean Dokaz",
+      "slug": "jean-dokaz",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Architecte associé à Solakaïa.",
+      "paragraphs": [
+        "Jean Dokaz signe à Solakaïa un ensemble intitulé « Critique du Royaume ». Les formes géométriques des Tobleronnes, des Brochettes et des Kapla se détachent du paysage industriel de ce secteur."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Le Grand Frigo",
+          "href": "#fiche/41b9b1f3b04a819f9315d55fc7eeae95"
+        }
+      ]
+    },
+    {
+      "name": "Vassili Kronsky",
+      "slug": "vassili-kronsky",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Ancien ingénieur de Pateograd.",
+      "paragraphs": [
+        "Vassili Kronsky a supervisé des canalisations industrielles à Pateograd. Il conserve des cartes anciennes de la ville et connaît l’histoire des réseaux souterrains de ce territoire."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Le Bassin de Pateograd",
+          "href": "#fiche/41b9b1f3b04a8163950dfe3772816fcc"
+        }
+      ]
+    },
+    {
+      "name": "Père Silvinio",
+      "slug": "pere-silvinio",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Officiant à Santa Maria del Lucullus.",
+      "paragraphs": [
+        "Le père Silvinio officie à Santa Maria del Lucullus. Il célèbre le mariage de Pam et Moe, auquel participent les amis et les musiciens du quartier."
+      ],
+      "aliases": [
+        "Silvinio"
+      ],
+      "links": [
+        {
+          "label": "Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ]
+    },
+    {
+      "name": "Nathaniel Labavure",
+      "slug": "nathaniel-labavure",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Policier lucellois et organisateur de la résistance.",
+      "paragraphs": [
+        "Nathaniel Labavure enquête dans les quartiers de Lucullus et intervient dans l’affaire du Ruban Noir. Pendant la crise des Enfants Chauves, il contribue avec Klems Bougnat et Pateo Spagnolo à structurer la première résistance organisée."
+      ],
+      "aliases": [
+        "Labavure",
+        "Inspecteur Labavure",
+        "Commissaire Labavure"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Pateo Spagnolo",
+      "slug": "pateo-spagnolo",
+      "tags": [
+        "historique"
+      ],
+      "summary": "L’un des premiers organisateurs de la résistance.",
+      "paragraphs": [
+        "Pateo Spagnolo contribue avec Klems Bougnat et Nathaniel Labavure à former le noyau de la résistance pendant le régime des Enfants Chauves. Il se distingue par la patience avec laquelle il rassemble et recoupe les informations."
+      ],
+      "aliases": [
+        "Pateo"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Pierrick Lecrezerus",
+      "slug": "pierrick-lecrezerus",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Dirigeant du régime des Enfants Chauves.",
+      "paragraphs": [
+        "Pierrick Lecrezerus prend la tête de la ville après la destitution de Klems Bougnat. Il présente le Programme d’Ordre Civique comme une réponse à la crise et incarne publiquement le régime des Enfants Chauves, qui lui donne le titre de Chef Suprême."
+      ],
+      "aliases": [
+        "Lecrezerus",
+        "Chef Suprême"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Mathis Venturier",
+      "slug": "mathis-venturier",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Agent de la DCRL sous les Enfants Chauves.",
+      "paragraphs": [
+        "En poste à la DCRL pendant la crise, Mathis Venturier connaît son organisation et le fonctionnement de ses archives. Il prend part aux échanges entre ses services et le réseau de résistance."
+      ],
+      "aliases": [
+        "Mathis"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Madame Minasovic",
+      "slug": "madame-minasovic",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Directrice de la DCRL sous les Enfants Chauves.",
+      "paragraphs": [
+        "Madame Minasovic représente la DCRL lors des cérémonies du régime. Auprès du Conseil, elle présente les conclusions des recherches d’archives et supervise le travail de ses analystes."
+      ],
+      "aliases": [
+        "Minasovic"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Frère Pallar",
+      "slug": "frere-pallar",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Membre du Conseil Trichrome.",
+      "paragraphs": [
+        "Le frère Pallar participe aux entretiens du Conseil Trichrome et porte sa doctrine. Il intervient notamment sur la place de l’urbanisme dans le projet du régime."
+      ],
+      "aliases": [
+        "Pallar"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Sœur Myssia",
+      "slug": "soeur-myssia",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Porte-parole du Conseil Trichrome.",
+      "paragraphs": [
+        "Sœur Myssia prend régulièrement la parole au nom du Conseil Trichrome lors des cérémonies et entretiens. Elle suit notamment le dossier du club de lecture de Bella Riva."
+      ],
+      "aliases": [
+        "Myssia"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Frère Sinal",
+      "slug": "frere-sinal",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Membre du Conseil Trichrome.",
+      "paragraphs": [
+        "Le frère Sinal conduit des entretiens dans le cadre du contrôle exercé par le régime. Discret et méthodique, il prend des notes et recoupe ses informations avant d’intervenir."
+      ],
+      "aliases": [
+        "Sinal"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Commandant Kahl",
+      "slug": "commandant-kahl",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Commandant des Gardiens Lisses.",
+      "paragraphs": [
+        "Kahl représente les Gardiens Lisses auprès de la direction des Enfants Chauves. Il encadre des convocations au Conseil et s’exprime avec franchise, y compris devant Pierrick Lecrezerus."
+      ],
+      "aliases": [
+        "Kahl"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Zeropolis",
+      "slug": "zeropolis",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Figure des Gardiens Lisses.",
+      "paragraphs": [
+        "Zeropolis apparaît lors des contrôles et des convocations imposés aux habitants sous les Enfants Chauves. Il assiste aux réunions de l’entourage de Pierrick Lecrezerus."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Général Hugue Meninge",
+      "slug": "hugue-meninge",
+      "tags": [
+        "historique"
+      ],
+      "summary": "Officier du haut commandement d’El Camino.",
+      "paragraphs": [
+        "Le général Hugue Meninge représente la base El Camino lors d’une grande cérémonie du régime au théâtre. Il y conduit une délégation d’officiers."
+      ],
+      "aliases": [
+        "Hugue Meninge"
+      ],
+      "links": [
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Les Marches d’El Camino",
+          "href": "#fiche/41b9b1f3b04a81f88dc7cf910cceac14"
+        }
+      ]
+    },
+    {
+      "name": "Santino Mezziotti",
+      "slug": "santino-mezziotti",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Interlocuteur de la Famiglia à Bella Riva.",
+      "paragraphs": [
+        "Santino connaît bien les rues et les usages de Bella Riva. Il rencontre Balthazar lors de son installation et sert d’intermédiaire avec les figures influentes du quartier."
+      ],
+      "aliases": [
+        "Santino"
+      ],
+      "links": []
+    },
+    {
+      "name": "Odette",
+      "slug": "odette",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Habitante verdeline de Vert-Bois-Rives.",
+      "paragraphs": [
+        "Odette accueille les visiteurs à la grande table du village et leur fait goûter ses tartes, de celle de bienvenue jusqu’à celle de précaution."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        }
+      ]
+    },
+    {
+      "name": "Brin d’Aulne",
+      "slug": "brin-daulne",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Volontaire verdelin à Vert-Bois-Rives.",
+      "paragraphs": [
+        "Brin d’Aulne se porte volontaire parmi les habitants de Vert-Bois-Rives. Enthousiaste, il est reconnaissable à son casque-casserole."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Violette-de-Suie",
+      "slug": "violette-de-suie",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Volontaire de Vert-Bois-Rives.",
+      "paragraphs": [
+        "Violette-de-Suie s’entraîne avec Pedro et les volontaires de Vert-Bois-Rives. Elle se distingue par son caractère silencieux et son sang-froid."
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ]
+    },
+    {
+      "name": "Madame Picquette",
+      "slug": "madame-picquette",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Vendeuse de tissu à Lucullus.",
+      "paragraphs": [
+        "Madame Picquette tient un comptoir où les clients viennent notamment chercher du tissu."
+      ],
+      "aliases": [
+        "Picquette"
+      ],
+      "links": []
+    },
+    {
+      "name": "Madame Pompincourt",
+      "slug": "madame-pompincourt",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Figure des histoires que l’on raconte au Grand Clément.",
+      "paragraphs": [
+        "Son nom revient lors d’une veillée au Grand Clément, parmi les anecdotes et les légendes que se transmettent les habitués."
+      ],
+      "aliases": [
+        "Pompincourt"
+      ],
+      "links": [
+        {
+          "label": "Les Hauts de Lucetelle",
+          "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ]
+    }
+  ]
+};
