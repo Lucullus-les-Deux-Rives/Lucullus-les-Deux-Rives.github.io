@@ -1415,6 +1415,12 @@ header { overflow: visible; }
 .ldr-character-list .ldr-character-no-fiche { font-size:.8rem; }
 .ldr-character-tags { display:inline-flex; gap:.24rem; flex-wrap:wrap; margin-inline-start:.35rem; vertical-align:middle; }
 .ldr-character-tags small { color:#234464; background:#e2edf9; border-radius:5px; padding:.09rem .35rem; font-size:.69rem; font-weight:700; }
+.ldr-character-backlog-group { margin:1rem 0; padding:clamp(.65rem,2vw,1.1rem); border:1px solid #cddbeb; border-radius:12px; background:#fff; }
+.ldr-character-backlog-group + .ldr-character-backlog-group { background:#edf4fc; }
+.ldr-character-backlog-title { display:flex; flex-wrap:wrap; gap:.3rem .6rem; align-items:center; margin:0; color:#183353; }
+.ldr-character-backlog-count { display:inline-block; min-width:1.75rem; background:#183353; color:#fff; border-radius:20px; font-size:.8rem; text-align:center; padding:.17rem .42rem; }
+.ldr-character-results .ldr-character-criteria, .ldr-character-backlog-empty { color:#415b74; font-size:.84rem; }
+.ldr-character-backlog-source { display:inline-block; margin-top:.28rem; color:#235083; font-size:.82rem; }
 .ldr-character-foot { border-top:1px solid #d5e0ec; padding-top:.9rem; font-size:.9rem; }
 @media(max-width:620px){
   .ldr-character-results .ldr-character-list { grid-template-columns:1fr; }
@@ -4346,6 +4352,63 @@ function addCharacterDetailLinks(article,page) {
   article.append(note);
 }
 
+function characterFicheReview(person) {
+  if (!person.page) return {state:"missing"};
+  const words = text => (String(text || "").match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu) || []).length;
+  function paragraphs(blocks) {
+    return (blocks || []).flatMap(block => [
+      ...(block.type === "paragraph" ? [words(block.text)] : []),
+      ...paragraphs(block.children)
+    ]);
+  }
+  const sizes = paragraphs(person.page.blocks);
+  const total = sizes.reduce((n,size)=>n+size,0);
+  const substantive = sizes.filter(size=>size>=18).length;
+  if (total < 100 || (substantive < 3 && total < 160)) {
+    return {state:"short", reason:"Notice courte", total, substantive};
+  }
+  return {state:"ready"};
+}
+
+function renderCharacterBacklog(body,matches) {
+  const criteria = el("p","ldr-character-criteria","Une notice est signalée si elle compte moins de 100 mots, ou moins de trois paragraphes d’au moins 18 mots et moins de 160 mots au total. Ce repère sert à prioriser les fiches.");
+  body.append(criteria);
+  for (const [state,title,description] of [
+    ["missing","Sans fiche","Personnages déjà répertoriés, sans notice biographique propre."],
+    ["short","Fiches à compléter","Ces personnages ont une fiche. Clique sur leur nom pour l’ouvrir."]
+  ]) {
+    const rows = matches.filter(({review}) => review.state === state);
+    const group = el("section","ldr-character-backlog-group");
+    group.id = "ldr-character-backlog-" + state;
+    group.setAttribute("aria-labelledby",group.id+"-title");
+    const heading = el("h3","ldr-character-backlog-title",title);
+    heading.id = group.id+"-title";
+    const count = el("span","ldr-character-backlog-count",String(rows.length));
+    count.setAttribute("aria-label",rows.length === 1 ? "1 personnage" : rows.length+" personnages");
+    heading.append(" ",count);
+    group.append(heading,el("p","",description));
+    const list = el("ul","ldr-character-list");
+    for (const {person,review} of rows) {
+      const row = el("li");
+      if (state === "missing") {
+        row.append(el("strong","ldr-character-name",person.name));
+      } else {
+        const link = el("a","ldr-character-name",person.name);
+        link.href = ficheLink(person.page);
+        row.append(link,el("p","",review.reason));
+        if (person.page.id === "personnage-jean-guile") {
+          const source = el("a","ldr-character-backlog-source","Voir la fête La Jean-Guile");
+          const reference = person.page.blocks.find(block=>block.type==="bookmark");
+          if (reference) {source.href = reference.url; row.append(source);}
+        }
+      }
+      list.append(row);
+    }
+    group.append(rows.length ? list : el("p","ldr-character-backlog-empty","Aucun personnage dans cette liste pour cette recherche."));
+    body.append(group);
+  }
+}
+
 function renderCharacterDirectory(article) {
   article.classList.add("ldr-character-directory");
   const lead = el("p","ldr-character-lead","Des figures qui ont marqué les Deux Rives, pour ou contre la ville, aux personnages qui y vivent aujourd’hui. Certains figurent dans les deux sections, mais n’ont qu’une seule fiche.");
@@ -4374,8 +4437,10 @@ function renderCharacterDirectory(article) {
     ["az","Glossaire A–Z","Toutes les personnes, une seule entrée par nom."],
     ["historique","Personnages historiques","Figures de toutes les époques ayant marqué l’histoire de la ville, alliés et adversaires compris."],
     ["ville","Personnages de la ville","Habitants, responsables et autres personnes du Lucullus contemporain."],
+    ["backlog","Fiches à faire","Retrouve les personnages sans fiche ou dont la notice peut être complétée."],
   ];
-  let view = "az";
+  let view = new URLSearchParams(location.search).get("fiches") === "a-faire" ? "backlog" : "az";
+  const reviews = new Map(characterDirectory.map(person => [person,characterFicheReview(person)]));
   const buttons = new Map();
   for (const [key,label] of views) {
     const button = el("button","",label);
@@ -4391,10 +4456,17 @@ function renderCharacterDirectory(article) {
     const [,title,description] = views.find(([id]) => id === active);
     for (const [key,button] of buttons) button.setAttribute("aria-pressed",String(key === active));
     const matches = characterDirectory.filter(person =>
-      (active === "az" || person.tags.has(active)) &&
+      (active === "az" || active === "backlog" || person.tags.has(active)) &&
       terms.every(term => characterKey([person.name,...person.aliases].join(" ")).includes(term))
     );
     body.replaceChildren(el("h2","",title),el("p","",description));
+    if (active === "backlog") {
+      const backlog = matches.map(person=>({person,review:reviews.get(person)})).filter(({review})=>review.state!=="ready");
+      const missing = backlog.filter(({review})=>review.state==="missing").length;
+      status.textContent = missing + " sans fiche · " + (backlog.length-missing) + " à compléter";
+      renderCharacterBacklog(body,backlog);
+      return;
+    }
     status.textContent = matches.length > 1 ? matches.length + " personnages" : matches.length === 1 ? "1 personnage" : "Aucun personnage trouvé.";
     if (!matches.length) return;
     let list, initial;
