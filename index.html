@@ -1398,6 +1398,30 @@ header { overflow: visible; }
 .atlas-map-mode-panel > .metropolis-controls select {max-width:100%}
 .atlas-map-transport-frame {display:block;width:100%;height:430px;border:0;border-radius:12px;background:#142540;color-scheme:dark}
 .atlas-map-transport-links {display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.7rem}
+.ldr-character-directory { --character-ice:#edf4fc; --character-ink:#172b44; }
+.ldr-character-search { margin:1.2rem 0 1rem; padding:clamp(.85rem,3vw,1.3rem); color:#f3f8ff; background:#183353; border-radius:14px; }
+.ldr-character-search label { display:block; font-weight:750; margin-bottom:.45rem; color:inherit; }
+.ldr-character-search input { width:100%; min-height:46px; padding:.55rem .8rem; color:var(--character-ink); background:#fff; border:1px solid #b5cbe4; border-radius:8px; font:inherit; }
+.ldr-character-search .ldr-character-status { margin:.5rem 0 0; color:#e1ecfa; font-size:.84rem; }
+.ldr-character-tabs { display:flex; flex-wrap:wrap; gap:.5rem; border-bottom:1px solid #d5e0ec; padding:0 0 .85rem; margin-bottom:1rem; }
+.ldr-character-tabs button { min-height:44px; padding:.48rem .7rem; border:1px solid #b8cce1; border-radius:8px; font:inherit; font-weight:750; color:var(--character-ink); background:var(--character-ice); cursor:pointer; }
+.ldr-character-tabs button[aria-pressed=true] { border-color:#183353; color:#fff; background:#183353; }
+.ldr-character-tabs button:focus-visible, .ldr-character-search input:focus-visible, .ldr-character-name:focus-visible { outline:3px solid #2872a9; outline-offset:3px; }
+.ldr-character-results .ldr-character-letter { border:0; color:#304c68; font-size:.82rem; letter-spacing:.12em; margin:1rem 0 .32rem; padding:0; }
+.ldr-character-results .ldr-character-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.38rem; list-style:none; padding:0; margin:.25rem 0 .85rem; }
+.ldr-character-list li { margin:0; padding:.6rem .75rem; background:#f7f9fc; border:1px solid #e0e8f1; border-radius:9px; overflow-wrap:anywhere; }
+.ldr-character-list .ldr-character-name { display:inline; color:#1e426e; font-weight:750; text-decoration-thickness:1px; text-underline-offset:.16em; }
+.ldr-character-list p { margin:.28rem 0 0; color:#415b74; font-size:.9rem; line-height:1.38; }
+.ldr-character-list .ldr-character-no-fiche { font-size:.8rem; }
+.ldr-character-tags { display:inline-flex; gap:.24rem; flex-wrap:wrap; margin-inline-start:.35rem; vertical-align:middle; }
+.ldr-character-tags small { color:#234464; background:#e2edf9; border-radius:5px; padding:.09rem .35rem; font-size:.69rem; font-weight:700; }
+.ldr-character-foot { border-top:1px solid #d5e0ec; padding-top:.9rem; font-size:.9rem; }
+@media(max-width:620px){
+  .ldr-character-results .ldr-character-list { grid-template-columns:1fr; }
+  .ldr-character-tabs button { flex:1 1 100%; text-align:left; }
+  .ldr-character-list li { padding:.49rem .6rem; }
+}
+
 .atlas-side-card h2 { margin: 0 0 .75rem; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
 .atlas-side-card p { margin: .7rem 0 0; color: #4b5e72; font-size: .94rem; line-height: 1.55; }
 .atlas-related-list { margin: 0; padding: 0; list-style: none; }
@@ -1803,9 +1827,9 @@ header { overflow: visible; }
       </details>
 
       <details class="nav-menu">
-        <summary>Personnages</summary>
+        <summary>Glossaire</summary>
         <div class="nav-submenu">
-          <a href="#personnages">👥 Répertoire des personnages</a>
+          <a href="#personnages">👥 Glossaire des personnages</a>
           <a href="#histoire-personnages">📜 Figures historiques</a>
         </div>
       </details>
@@ -2018,7 +2042,7 @@ header { overflow: visible; }
         </a></li>
         <li><a href="#personnages">
           <span class="home-directory-icon" aria-hidden="true">👥</span>
-          <span><strong>Personnages</strong><small>Souverains et habitants</small></span>
+          <span><strong>Glossaire</strong><small>Figures historiques et habitants</small></span>
           <span class="home-directory-arrow" aria-hidden="true">›</span>
         </a></li>
         <li><a href="#societe">
@@ -2171,7 +2195,7 @@ header { overflow: visible; }
 <div class="page" id="personnages">
   <div class="container">
     <div class="page-title">
-      <h1>👥 Personnalités et habitants</h1>
+      <h1>Glossaire des personnages</h1>
     </div>
   </div>
 </div>
@@ -2309,6 +2333,7 @@ header { overflow: visible; }
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
+<script src="/data/personnages.js"></script>
 <script>
 
 /* ========================================
@@ -2364,7 +2389,7 @@ function getPage(id) {
 }
 
 function ficheLink(page) {
-  return "#fiche/" + (page.id === "coup-etat-enfants-chauves" ? page.id : cleanId(page.id));
+  return "#fiche/" + (/^(?:coup-etat-enfants-chauves$|personnage-)/.test(page.id) ? page.id : cleanId(page.id));
 }
 
 function safeImagePath(filename) {
@@ -4213,6 +4238,192 @@ function linkElectionProgrammes(article) {
   }
 }
 
+const CHARACTER_BIOGRAPHIES_ID = "4219b1f3b04a8186843dd8e12032e2a8";
+let characterDirectory = [];
+
+function characterKey(value) {
+  return normalize(value).replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function characterName(title) {
+  return title.split(" — ")[0].replace(/\s*\((?:\d|né|née|XV|XI|IX|VI)[^)]*\)$/i, "").trim();
+}
+
+function isCharacterLink(url) {
+  return /^#[a-z][a-z0-9/-]*$/i.test(url || "");
+}
+
+function indexCharacterDirectory() {
+  const parent = getPage(SECTION_IDS.personnages);
+  if (!parent) return;
+  const byName = new Map(), byId = new Map();
+  const people = getPage(CHARACTER_BIOGRAPHIES_ID)?.subpages || [];
+  const find = (name, id) => byId.get(cleanId(id)) || byName.get(characterKey(name));
+  const add = (name, tags, page, aliases = [], existing = null) => {
+    const row = existing || find(name, page?.id) || {name, tags:new Set(), page:null, aliases:[], summary:"", links:[]};
+    row.name = name;
+    tags.forEach(tag => row.tags.add(tag));
+    row.aliases.push(...aliases);
+    if (page) { row.page = page; byId.set(cleanId(page.id),row); }
+    byName.set(characterKey(name),row);
+    aliases.forEach(alias => byName.set(characterKey(alias),row));
+    return row;
+  };
+  people.forEach(page => {
+    const coupleAliases = cleanId(page.id) === "4239b1f3b04a810096d8f14f80971aa3" ? ["Tito Brehmme", "Elisabetta Pizzuti"] : [];
+    const row = add(characterName(page.title), ["historique"], page, coupleAliases);
+    const opening = page.blocks?.find(block => block.type === "paragraph" && block.text?.trim())?.text;
+    if (opening) {
+      const excerpt = opening.replace(/\s+/g," ").trim().replace(/ · Plus[^.]*$/,"");
+      row.summary = excerpt.length <= 118 ? excerpt : excerpt.slice(0,116).replace(/\s+\S*$/,"") + "…";
+    }
+  });
+  if ((parent.blocks || []).some(block => block.text?.includes("Jean-Guile est une figure du basket lucellois"))) {
+    const jean = {
+      id:"personnage-jean-guile", title:"Jean-Guile",
+      blocks:[
+        {type:"paragraph",text:"Ancien joueur des Lucullus Badgers et figure du basket lucellois."},
+        {type:"paragraph",text:"La saison 1987–1988 reste associée à ses performances face aux Pélicans de Bourg-Lucullus. L’Arena Jean-Guile porte son nom ; le quartier de Chong-Chong lui rend hommage chaque 13 mars."},
+        {type:"bookmark",text:"La Jean-Guile · Culture et traditions",url:"#agenda/fete/4229b1f3b04a8176b3cbc59212a7c246"}
+      ]
+    };
+    buildIndex(jean,parent);
+    add("Jean-Guile", ["historique"], jean, ["Jean Guile","Jean-Guille"]).summary = jean.blocks[0].text;
+  }
+  let inCandidates = false;
+  for (const block of parent.blocks || []) {
+    if (block.type === "heading_2") inCandidates = /élections parlementaires de 2027/i.test(block.text || "");
+    if (!inCandidates || block.type !== "bulleted_list_item") continue;
+    const match = /^(.+?) — [A-ZÉ0-9]{2,6}\s*·\s*\d{2} — /.exec(block.text || "");
+    if (!match) continue;
+    const old = find(match[1]);
+    add(old?.name || match[1], ["ville"], old?.page, [match[1]]);
+  }
+  ["Baboush VIII"].forEach(name => find(name)?.tags.add("ville"));
+
+  const quality = window.LDR_CHARACTER_DATA?.people;
+  for (const item of Array.isArray(quality) ? quality : []) {
+    if (typeof item?.name !== "string" || !item.name.trim()) continue;
+    const tags = Array.isArray(item.tags) ? item.tags.filter(tag => ["historique","ville"].includes(tag)) : [];
+    if (!tags.length) continue;
+    const aliases = Array.isArray(item.aliases) ? item.aliases.filter(x => typeof x === "string" && x.trim()) : [];
+    const existing = find(item.name,item.pageId) || aliases.map(alias => find(alias)).find(Boolean);
+    let canonical = getPage(item.pageId) || existing?.page;
+    const summary = typeof item.summary === "string" ? item.summary.trim() : "";
+    const paragraphs = (Array.isArray(item.paragraphs) ? item.paragraphs : []).filter(p => typeof p === "string" && p.trim());
+    const links = (Array.isArray(item.links) ? item.links : []).filter(link => typeof link?.label === "string" && isCharacterLink(link.href));
+    if (!canonical && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug || "") && (summary || paragraphs.length)) {
+      const id = "personnage-" + item.slug;
+      if (getPage(id)) continue;
+      const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
+      if (links.length) {
+        blocks.push({type:"heading_2",text:"À lire aussi"});
+        for (const link of links) blocks.push({type:"bookmark",text:link.label,url:link.href});
+      }
+      canonical = {id, title:item.name, blocks};
+      buildIndex(canonical,parent);
+    }
+    const row = add(item.name,tags,canonical,[...aliases,...(existing && existing.name !== item.name ? [existing.name] : [])],existing);
+    if (summary) row.summary = summary;
+    row.links = links;
+  }
+  const collator = new Intl.Collator("fr",{sensitivity:"base",numeric:true});
+  characterDirectory = [...new Set(byName.values())].sort((a,b) => collator.compare(a.name,b.name));
+}
+
+function addCharacterDetailLinks(article,page) {
+  const links = characterDirectory.find(person => person.page === page)?.links || [];
+  const existing = new Set([...article.querySelectorAll("a[href]")].map(link => link.getAttribute("href")));
+  const extra = links.filter(link => !existing.has(link.href));
+  if (!extra.length) return;
+  const note = el("p","notion-note","À lire aussi : ");
+  extra.forEach((item,index)=>{
+    const link = el("a","",item.label);
+    link.href = item.href;
+    if (index) note.append(" · ");
+    note.append(link);
+  });
+  article.append(note);
+}
+
+function renderCharacterDirectory(article) {
+  article.classList.add("ldr-character-directory");
+  const lead = el("p","ldr-character-lead","Des figures qui ont marqué les Deux Rives, pour ou contre la ville, aux personnages qui y vivent aujourd’hui. Certains figurent dans les deux sections, mais n’ont qu’une seule fiche.");
+  const filter = el("div","ldr-character-search");
+  const label = el("label","","Rechercher un personnage");
+  label.htmlFor = "ldr-character-search";
+  const input = el("input");
+  input.type = "search";
+  input.id = label.htmlFor;
+  input.placeholder = "Nom ou surnom";
+  const status = el("p","ldr-character-status");
+  status.setAttribute("role","status");
+  filter.append(label,input,status);
+  const tabs = el("div","ldr-character-tabs");
+  tabs.setAttribute("role","group");
+  tabs.setAttribute("aria-label","Choisir une section du répertoire");
+  const body = el("section","ldr-character-results");
+  body.id = "ldr-character-results";
+  const footer = el("p","ldr-character-foot");
+  const electoral = el("a","","Voir les candidatures officielles et les programmes");
+  electoral.href = "#elections-programmes";
+  footer.append("Scrutin de 2027 : ",electoral,".");
+  article.append(lead,filter,tabs,body,footer);
+
+  const views = [
+    ["az","Glossaire A–Z","Toutes les personnes, une seule entrée par nom."],
+    ["historique","Personnages historiques","Figures de toutes les époques ayant marqué l’histoire de la ville, alliés et adversaires compris."],
+    ["ville","Personnages de la ville","Habitants, responsables et autres personnes du Lucullus contemporain."],
+  ];
+  let view = "az";
+  const buttons = new Map();
+  for (const [key,label] of views) {
+    const button = el("button","",label);
+    button.type = "button";
+    button.setAttribute("aria-controls",body.id);
+    button.addEventListener("click",()=>{ view = key; update(); });
+    tabs.append(button);
+    buttons.set(key,button);
+  }
+  function update() {
+    const terms = characterKey(input.value).split(" ").filter(Boolean);
+    const active = view;
+    const [,title,description] = views.find(([id]) => id === active);
+    for (const [key,button] of buttons) button.setAttribute("aria-pressed",String(key === active));
+    const matches = characterDirectory.filter(person =>
+      (active === "az" || person.tags.has(active)) &&
+      terms.every(term => characterKey([person.name,...person.aliases].join(" ")).includes(term))
+    );
+    body.replaceChildren(el("h2","",title),el("p","",description));
+    status.textContent = matches.length > 1 ? matches.length + " personnages" : matches.length === 1 ? "1 personnage" : "Aucun personnage trouvé.";
+    if (!matches.length) return;
+    let list, initial;
+    for (const person of matches) {
+      const letter = person.name.normalize("NFD").replace(/\p{M}/gu,"").charAt(0).toUpperCase();
+      if (initial !== letter) {
+        initial = letter;
+        list = el("ul","ldr-character-list");
+        body.append(el("h3","ldr-character-letter",letter),list);
+      }
+      const card = el("li");
+      const content = el("div");
+      const titleEl = el(person.page ? "a" : "strong","ldr-character-name",person.name);
+      if (person.page) titleEl.href = ficheLink(person.page);
+      const tags = el("span","ldr-character-tags");
+      for (const [key,label] of [["historique","Historique"],["ville","Ville"]]) {
+        if (person.tags.has(key)) tags.append(el("small","",label));
+      }
+      content.append(titleEl,tags);
+      if (person.summary) content.append(el("p","",person.summary));
+      if (!person.page) content.append(el("p","ldr-character-no-fiche","Pas encore de fiche individuelle."));
+      card.append(content);
+      list.append(card);
+    }
+  }
+  input.addEventListener("input",update);
+  update();
+}
+
 function renderSection(id, sectionId) {
   const page = getPage(id);
   const section = document.getElementById(sectionId);
@@ -4234,6 +4445,11 @@ function renderSection(id, sectionId) {
     "notion-content reading-surface"
   );
 
+  if (sectionId === "personnages") {
+    renderCharacterDirectory(article);
+    container.append(article);
+    return;
+  }
   let renderedProjects;
   if (sectionId === "societe") {
     addSocietyContents(article);
@@ -4639,7 +4855,7 @@ function renderDetail(page) {
       (
         section === "accueil"
           ? "l'accueil"
-          : section
+          : section === "personnages" ? "Glossaire" : section
       )
   );
 
@@ -4681,8 +4897,9 @@ function renderDetail(page) {
     readMore.append("À lire aussi : ", link);
     article.appendChild(readMore);
   }
+  addCharacterDetailLinks(article,page);
   const layout = createAtlasReadingLayout(page, article, section, true);
-  if (id !== "coup-etat-enfants-chauves") addRelatedKnowledge(article, id);
+  if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
   box.appendChild(layout);
 }
 
@@ -5036,6 +5253,7 @@ async function startEncyclopedia() {
       buildIndex(LDR_COUP_FICHE, history);
     }
     indexDistrictProgrammes();
+    indexCharacterDirectory();
     indexRelatedKnowledge();
     refreshHomeStation();
 
