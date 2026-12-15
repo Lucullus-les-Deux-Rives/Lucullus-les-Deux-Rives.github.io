@@ -3194,6 +3194,32 @@ const DISTRICT_PROGRAMMES = [
   ["4229b1f3b04a815899d5eb0ddd30d1b2","41b9b1f3b04a81d78be4c295e6bda588","Patéo Miette (TIM)"]
 ];
 
+
+function applyPateoCampaignUpdate() {
+  const district = getPage("41b9b1f3b04a81d78be4c295e6bda588");
+  if (!district?.blocks) return;
+  const href = "#fiche/personnage-pateo-miette";
+  const updated = [];
+  for (const original of district.blocks) {
+    let block = original;
+    if (cleanId(block.id) === "41b9b1f3b04a81d89ad4f94a09fea077") {
+      const text = "Patéo Miette (TIM)";
+      block = {...block, text, rich_text: [{text, href}]};
+    }
+    if (block.src === "/assets/notion/cc48ff0b722c7dd5ba52.png") {
+      block = {...block, src:"/images/personnages/pateo/affiche-2027.webp"};
+    }
+    if (block.src === "/assets/notion/cf90a5d6e4b5f79a6dae.pdf") {
+      block = {...block, src:"/images/personnages/pateo/programme-2027.pdf",caption:"Ouvrir le programme de Patéo Miette (PDF)"};
+    }
+    updated.push(block);
+    if (cleanId(block.id) === "4229b1f3b04a81f49e3af61150cf7b81") {
+      updated.push({type:"bookmark",text:"Découvrir la fiche de Patéo Miette",url:href});
+    }
+  }
+  district.blocks = updated;
+}
+
 function indexDistrictProgrammes() {
   for (const [id, districtId, candidate] of DISTRICT_PROGRAMMES) {
     if (getPage(id)) continue;
@@ -3474,7 +3500,8 @@ function renderBlocks(blocks, parent, depth = 0) {
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
           /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src) ||
-          /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src))
+          /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/pateo\/(?:0[1-3]-[a-z-]+|affiche-2027)\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -3518,7 +3545,7 @@ function renderBlocks(blocks, parent, depth = 0) {
     ) {
       if (
         typeof block.src === "string" &&
-        block.src.startsWith("/assets/notion/")
+        (block.src.startsWith("/assets/notion/") || block.src === "/images/personnages/pateo/programme-2027.pdf")
       ) {
         const link = el(
           "a",
@@ -4320,7 +4347,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (id === "personnage-balthazar-mezziotti" && Array.isArray(item.biography)) {
+      if (["personnage-balthazar-mezziotti","personnage-pateo-miette"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4328,7 +4355,7 @@ function indexCharacterDirectory() {
         for (const link of links) blocks.push({type:"bookmark",text:link.label,url:link.href});
       }
       canonical = {id, title:item.name, blocks};
-      if (id === "personnage-balthazar-mezziotti" &&
+      if (["personnage-balthazar-mezziotti","personnage-pateo-miette"].includes(id) &&
           typeof item.spoiler?.title === "string" && typeof item.spoiler?.text === "string") {
         canonical.characterSpoiler = item.spoiler;
       }
@@ -4982,6 +5009,10 @@ function navigate() {
   let hash='accueil';
   try { hash=decodeURIComponent(location.hash.slice(1))||'accueil'; } catch(e) { hash='accueil'; }
   if(hash==='agenda/palmares-competitions') hash='palmares-competitions';
+  if (/^fiche\/personnage-?pateo-?spagnolo$/i.test(hash)) {
+    hash = "fiche/personnage-pateo-miette";
+    window.history.replaceState(window.history.state, "", "#" + hash);
+  }
   const legacySocietySections = { institutions: "societe-institutions", economie: "societe-economie", urbanisme: "societe-projets" };
   if (Object.hasOwn(legacySocietySections, hash)) hash = legacySocietySections[hash];
   let active=document.querySelector(".page.active")?.id || "accueil";
@@ -5311,6 +5342,7 @@ async function startEncyclopedia() {
       history.subpages = [...(history.subpages || []), LDR_COUP_FICHE];
       buildIndex(LDR_COUP_FICHE, history);
     }
+    applyPateoCampaignUpdate();
     indexDistrictProgrammes();
     indexCharacterDirectory();
     indexRelatedKnowledge();
