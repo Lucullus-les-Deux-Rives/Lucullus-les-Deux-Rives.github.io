@@ -3502,7 +3502,7 @@ function renderBlocks(blocks, parent, depth = 0) {
           /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/pateo\/(?:0[1-3]-[a-z-]+|affiche-2027)\.webp$/.test(block.src) ||
-          /^\/images\/personnages\/labavure\/0[1-6]-[a-z-]+\.webp$/.test(block.src))
+          /^\/images\/personnages\/labavure\/0[1-8]-[a-z-]+\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -4356,7 +4356,7 @@ function indexCharacterDirectory() {
         for (const link of links) blocks.push({type:"bookmark",text:link.label,url:link.href});
       }
       canonical = {id, title:item.name, blocks};
-      if (["personnage-balthazar-mezziotti","personnage-pateo-miette"].includes(id) &&
+      if (["personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure"].includes(id) &&
           typeof item.spoiler?.title === "string" && typeof item.spoiler?.text === "string") {
         canonical.characterSpoiler = item.spoiler;
       }
@@ -4985,6 +4985,10 @@ function renderDetail(page) {
   if (page.characterSpoiler) {
     const spoiler = el("details", "notion-note");
     spoiler.append(el("summary", "", page.characterSpoiler.title), el("p", "", page.characterSpoiler.text));
+    if (id === cleanId("personnage-nathaniel-labavure") &&
+        page.characterSpoiler.image?.src === "/images/personnages/labavure/08-le-batracien.webp") {
+      renderBlocks([page.characterSpoiler.image], spoiler);
+    }
     article.append(spoiler);
   }
   box.appendChild(layout);
