@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101D34">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/ldr-app-180.png">
 
 <title>LDR.world — Lucullus-les-Deux-Rives</title>
 
@@ -59,6 +61,11 @@ input {
 
 body.portail-actif {
   overflow: hidden;
+}
+/* Pas de flash du portail au démarrage depuis une web app installée. */
+@media (display-mode: standalone) {
+  body.portail-actif { overflow: auto; }
+  #portail-ldr { display: none; }
 }
 
 #portail-ldr {
@@ -4950,6 +4957,12 @@ function initPortail() {
   );
 
   if (!portail || !bouton) {
+    return;
+  }
+
+  if (navigator.standalone === true || window.matchMedia("(display-mode: standalone)").matches) {
+    document.body.classList.remove("portail-actif");
+    portail.remove();
     return;
   }
 
