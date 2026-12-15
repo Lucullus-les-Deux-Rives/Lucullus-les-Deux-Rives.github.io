@@ -4270,13 +4270,26 @@ function indexCharacterDirectory() {
     return row;
   };
   people.forEach(page => {
-    const row = add(characterName(page.title), ["historique"], page);
+    const coupleAliases = cleanId(page.id) === "4239b1f3b04a810096d8f14f80971aa3" ? ["Tito Brehmme", "Elisabetta Pizzuti"] : [];
+    const row = add(characterName(page.title), ["historique"], page, coupleAliases);
     const opening = page.blocks?.find(block => block.type === "paragraph" && block.text?.trim())?.text;
     if (opening) {
       const excerpt = opening.replace(/\s+/g," ").trim().replace(/ · Plus[^.]*$/,"");
       row.summary = excerpt.length <= 118 ? excerpt : excerpt.slice(0,116).replace(/\s+\S*$/,"") + "…";
     }
   });
+  if ((parent.blocks || []).some(block => block.text?.includes("Jean-Guile est une figure du basket lucellois"))) {
+    const jean = {
+      id:"personnage-jean-guile", title:"Jean-Guile",
+      blocks:[
+        {type:"paragraph",text:"Ancien joueur des Lucullus Badgers et figure du basket lucellois."},
+        {type:"paragraph",text:"La saison 1987–1988 reste associée à ses performances face aux Pélicans de Bourg-Lucullus. L’Arena Jean-Guile porte son nom ; le quartier de Chong-Chong lui rend hommage chaque 13 mars."},
+        {type:"bookmark",text:"La Jean-Guile · Culture et traditions",url:"#agenda/fete/4229b1f3b04a8176b3cbc59212a7c246"}
+      ]
+    };
+    buildIndex(jean,parent);
+    add("Jean-Guile", ["historique"], jean, ["Jean Guile","Jean-Guille"]).summary = jean.blocks[0].text;
+  }
   let inCandidates = false;
   for (const block of parent.blocks || []) {
     if (block.type === "heading_2") inCandidates = /élections parlementaires de 2027/i.test(block.text || "");
@@ -4358,9 +4371,9 @@ function renderCharacterDirectory(article) {
   article.append(lead,filter,tabs,body,footer);
 
   const views = [
+    ["az","Glossaire A–Z","Toutes les personnes, une seule entrée par nom."],
     ["historique","Personnages historiques","Figures de toutes les époques ayant marqué l’histoire de la ville, alliés et adversaires compris."],
     ["ville","Personnages de la ville","Habitants, responsables et autres personnes du Lucullus contemporain."],
-    ["az","Glossaire A–Z","Toutes les personnes, une seule entrée par nom."],
   ];
   let view = "az";
   const buttons = new Map();
@@ -4368,13 +4381,13 @@ function renderCharacterDirectory(article) {
     const button = el("button","",label);
     button.type = "button";
     button.setAttribute("aria-controls",body.id);
-    button.addEventListener("click",()=>{ view = key; if (input.value.trim()) input.value = ""; update(); });
+    button.addEventListener("click",()=>{ view = key; update(); });
     tabs.append(button);
     buttons.set(key,button);
   }
   function update() {
     const terms = characterKey(input.value).split(" ").filter(Boolean);
-    const active = terms.length ? "az" : view;
+    const active = view;
     const [,title,description] = views.find(([id]) => id === active);
     for (const [key,button] of buttons) button.setAttribute("aria-pressed",String(key === active));
     const matches = characterDirectory.filter(person =>
@@ -4886,7 +4899,7 @@ function renderDetail(page) {
   }
   addCharacterDetailLinks(article,page);
   const layout = createAtlasReadingLayout(page, article, section, true);
-  if (id !== "coup-etat-enfants-chauves") addRelatedKnowledge(article, id);
+  if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
   box.appendChild(layout);
 }
 
