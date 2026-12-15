@@ -109,6 +109,15 @@ const LDR_COUP_FICHE = {
       "text": "Les permis se durcissent et les quartiers sont de plus en plus isolés. La fermeture de la ligne 8, dont la résistance dit n’avoir reçu aucune explication, complique encore les déplacements. Même s’installer à Lucullus suppose de rendre des comptes : lors de son entretien, Balthazar doit donner les noms et les professions de ses proches. Plus tard, les haut-parleurs annoncent le couvre-feu et rappellent que les déplacements doivent être justifiés et les réunions autorisées."
     },
     {
+      "type": "image",
+      "text": "",
+      "src": "/images/coup/05-couvre-feu.webp",
+      "caption": "Une rue du Vieux Lucullus sous le couvre-feu.",
+      "alt": "Une rue de nuit éclairée par des lanternes, avec des gardiens et des habitants aux fenêtres.",
+      "width": 980,
+      "height": 552
+    },
+    {
       "type": "heading_3",
       "text": "La « Ville Pure » : la propagande jusque dans les livres"
     },
@@ -117,8 +126,26 @@ const LDR_COUP_FICHE = {
       "text": "Lecrezerus présente la discipline comme un retour à la sécurité. Les portraits du dirigeant et les affiches occupent les places ; au théâtre, le régime met en scène l’unanimité du public. Le Conseil Trichrome donne un langage à ce projet : le silence devient une vertu et le contrôle est présenté comme une protection."
     },
     {
+      "type": "image",
+      "text": "",
+      "src": "/images/coup/07-conseil-regime.webp",
+      "caption": "Pierrick et le commandant Kahl au siège du pouvoir.",
+      "alt": "Pierrick, chauve et vêtu de blanc, aux côtés du commandant Kahl en uniforme, dans une salle du régime.",
+      "width": 980,
+      "height": 552
+    },
+    {
       "type": "paragraph",
       "text": "À Bella Riva, Balthazar ne peut ouvrir son club de lecture qu’après l’agrément des autorités. Le lieu doit afficher cet agrément et ses premières lectures reprennent les textes du régime. Lors d’un durcissement ultérieur, des Gardiens Lisses vident aussi des rayons de la bibliothèque de la Vieille Ville : cartes, archives du port et recueils de légendes sont emportés. Le contrôle touche alors autant ce que les habitants peuvent lire que ce qu’ils peuvent dire."
+    },
+    {
+      "type": "image",
+      "text": "",
+      "src": "/images/coup/06-saisie-livres.webp",
+      "caption": "Des Gardiens Lisses emportent des livres de la bibliothèque de la Vieille Ville.",
+      "alt": "Des gardiens en uniforme emportent des piles de livres entre les rayonnages d’une bibliothèque.",
+      "width": 980,
+      "height": 552
     },
     {
       "type": "heading_3",
