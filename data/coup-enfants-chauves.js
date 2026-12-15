@@ -90,15 +90,47 @@ const LDR_COUP_FICHE = {
     },
     {
       "type": "heading_2",
-      "text": "II. L’Ordre civique et la vie sous surveillance"
+      "text": "II. Le régime de terreur des Enfants Chauves"
     },
     {
       "type": "paragraph",
-      "text": "Le nouveau pouvoir impose un couvre-feu, étend la vidéosurveillance et ferme des journaux. Les arrestations et les disparitions d’opposants se multiplient. Les Gardiens Lisses incarnent l’autorité du régime dans les rues ; la DCRL, réorganisée, surveille les communications. Le Conseil Trichrome donne au régime une doctrine qui présente le contrôle comme une forme de protection."
+      "text": "La destitution de Klems Bougnat ne suffit pas à installer le nouveau pouvoir. Une fois à la tête de la ville, Pierrick Lecrezerus fait de l’Ordre civique un régime de surveillance et de répression. Un couvre-feu est instauré, des journaux sont fermés et les arrestations dites préventives se multiplient. Les Gardiens Lisses contrôlent les rues et les commerces ; la DCRL, réorganisée, surveille les courriers, les messages et les conversations."
+    },
+    {
+      "type": "heading_3",
+      "text": "Se déplacer, travailler et habiter sous contrôle"
     },
     {
       "type": "paragraph",
-      "text": "Le resserrement se lit aussi dans des gestes ordinaires : les habitants parlent moins librement, la presse est filtrée et le métro ne fonctionne plus partout comme avant. La fermeture de la ligne 8 est notamment signalée par la résistance. La grande cérémonie du régime au théâtre montre combien le pouvoir soigne sa mise en scène publique."
+      "text": "Aux carrefours, les habitants peuvent être interrogés devant les passants. Dans le Vieux Lucullus, Balthazar assiste au contrôle d’un vieil homme sans que personne n’ose intervenir. À l’atelier de Raffin, une inspection annoncée comme ordinaire suffit à faire comprendre aux artisans que leur activité est surveillée."
+    },
+    {
+      "type": "paragraph",
+      "text": "Les permis se durcissent et les quartiers sont de plus en plus isolés. La fermeture de la ligne 8, dont la résistance dit n’avoir reçu aucune explication, complique encore les déplacements. Même s’installer à Lucullus suppose de rendre des comptes : lors de son entretien, Balthazar doit donner les noms et les professions de ses proches. Plus tard, les haut-parleurs annoncent le couvre-feu et rappellent que les déplacements doivent être justifiés et les réunions autorisées."
+    },
+    {
+      "type": "heading_3",
+      "text": "La « Ville Pure » : la propagande jusque dans les livres"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lecrezerus présente la discipline comme un retour à la sécurité. Les portraits du dirigeant et les affiches occupent les places ; au théâtre, le régime met en scène l’unanimité du public. Le Conseil Trichrome donne un langage à ce projet : le silence devient une vertu et le contrôle est présenté comme une protection."
+    },
+    {
+      "type": "paragraph",
+      "text": "À Bella Riva, Balthazar ne peut ouvrir son club de lecture qu’après l’agrément des autorités. Le lieu doit afficher cet agrément et ses premières lectures reprennent les textes du régime. Lors d’un durcissement ultérieur, des Gardiens Lisses vident aussi des rayons de la bibliothèque de la Vieille Ville : cartes, archives du port et recueils de légendes sont emportés. Le contrôle touche alors autant ce que les habitants peuvent lire que ce qu’ils peuvent dire."
+    },
+    {
+      "type": "heading_3",
+      "text": "Le Tartare et le prix du silence"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les arrestations et les disparitions donnent son poids à la menace. Le Tartare sert de lieu de détention et de torture sous le régime. Dans le faubourg Mazzottin, une blanchisseuse évoque son fils qui y est enfermé : derrière les mesures officielles, ce sont des familles qui vivent sans nouvelles ou sans recours."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans la ville, les enseignes s’éteignent et les terrasses se vident. Après la chute du régime, des commerçants témoignent au procès des vitrines brisées, des marchés fermés et des familles ruinées. Des anciens détenus et des résistants y racontent à leur tour les violences subies. Ces témoignages permettent de mesurer ce que le régime a coûté au quotidien, au-delà de la seule destitution du maire."
     },
     {
       "type": "heading_2",
