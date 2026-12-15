@@ -113,7 +113,7 @@ const LDR_COUP_FICHE = {
       "text": "",
       "src": "/images/coup/05-couvre-feu.webp",
       "caption": "Une rue du Vieux Lucullus sous le couvre-feu.",
-      "alt": "Une rue de nuit éclairée par des lanternes, avec des gardiens et des habitants aux fenêtres.",
+      "alt": "Une rue déserte de nuit, éclairée par des lanternes, avec les chaises remontées sur les tables en terrasse.",
       "width": 980,
       "height": 552
     },
@@ -130,7 +130,7 @@ const LDR_COUP_FICHE = {
       "text": "",
       "src": "/images/coup/07-conseil-regime.webp",
       "caption": "Pierrick et le commandant Kahl au siège du pouvoir.",
-      "alt": "Pierrick, chauve et vêtu de blanc, aux côtés du commandant Kahl en uniforme, dans une salle du régime.",
+      "alt": "Pierrick, en costume clair, est assis à un bureau ; le commandant Kahl se tient debout à ses côtés, en uniforme sombre.",
       "width": 980,
       "height": 552
     },
