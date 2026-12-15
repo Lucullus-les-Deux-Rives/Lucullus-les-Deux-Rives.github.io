@@ -594,6 +594,14 @@ window.LDR_CHARACTER_DATA = {
           "text": "D’Astéroïde City à Lucullus"
         },
         {
+          "type": "image",
+          "src": "/images/personnages/labavure/07-asteroide-city.webp",
+          "caption": "Nathaniel, enfant, joue au shérif à Astéroïde City.",
+          "alt": "Avec un grand chapeau et une étoile de carton, Nathaniel prend des notes pendant que les autres enfants lui montrent un cheval en peluche.",
+          "width": 1440,
+          "height": 810
+        },
+        {
           "type": "paragraph",
           "text": "Nathaniel Labavure commence sa carrière à Astéroïde City. Bruno Juiffe, directeur général de la police de Lucullus-les-Deux-Rives, entend parler de ce jeune officier qui prend au sérieux les témoins que ses collègues écoutent à peine. Il lui propose de rejoindre la police lucelloise. Labavure accepte et prend son premier poste au Commissariat général, dans la 15e circonscription."
         },
@@ -705,7 +713,19 @@ window.LDR_CHARACTER_DATA = {
           "type": "paragraph",
           "text": "Depuis un an, Nathaniel Labavure dirige le nouveau grand commissariat de Glace du Sud. C’est là qu’il est désormais en poste, après ses années au Commissariat général de la 15e. Il conserve son titre d’inspecteur en chef de la Brigade spéciale."
         }
-      ]
+      ],
+      "spoiler": {
+        "title": "Révélation du tome 2 : le Batracien",
+        "text": "Sous le régime des Enfants Chauves, Nathaniel Labavure prend le nom de Batracien pour diriger les Croapoteurs sans dévoiler son identité. Il porte un long manteau sombre et un demi-masque stylisé de grenouille aux yeux noirs.",
+        "image": {
+          "type": "image",
+          "src": "/images/personnages/labavure/08-le-batracien.webp",
+          "caption": "Le Batracien au repaire des Croapoteurs.",
+          "alt": "Dans un ancien atelier naval, le Batracien porte un long manteau sombre et un demi-masque de grenouille aux yeux noirs.",
+          "width": 1440,
+          "height": 810
+        }
+      }
     },
     {
       "name": "Patéo Miette",
