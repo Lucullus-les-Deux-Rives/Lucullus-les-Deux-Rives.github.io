@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "index.html"
+      - "manifest.webmanifest"
       - "quiz.html"
       - "trajets/**"
       - "scripts/**"
@@ -67,6 +68,7 @@ jobs:
 
           echo "Copie de l'accueil"
           cp index.html _site/index.html
+          cp manifest.webmanifest _site/manifest.webmanifest
           cp quiz.html _site/quiz.html
           mkdir -p _site/trajets
           cp trajets/index.html _site/trajets/index.html
@@ -94,6 +96,7 @@ jobs:
 
           echo "Verification des fichiers"
           test -f _site/index.html
+          python -m json.tool _site/manifest.webmanifest > /dev/null
           test -f _site/quiz.html
           test -f _site/trajets/index.html
           test -f _site/data/notion.json
