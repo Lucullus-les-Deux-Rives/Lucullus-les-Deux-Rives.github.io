@@ -573,24 +573,105 @@ window.LDR_CHARACTER_DATA = {
       ]
     },
     {
-      "name": "Pateo Spagnolo",
-      "slug": "pateo-spagnolo",
+      "name": "Patéo Miette",
+      "slug": "pateo-miette",
       "tags": [
-        "historique"
+        "historique",
+        "ville"
       ],
-      "summary": "L’un des premiers organisateurs de la résistance.",
-      "paragraphs": [
-        "Pateo Spagnolo contribue avec Klems Bougnat et Nathaniel Labavure à former le noyau de la résistance pendant le régime des Enfants Chauves. Il se distingue par la patience avec laquelle il rassemble et recoupe les informations."
-      ],
+      "summary": "Ancien organisateur des Croapoteurs, candidat des Bas-Faubourgs.",
       "aliases": [
-        "Pateo"
+        "Patéo Spagnolo",
+        "Patéo"
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Patéo Miette est le vrai nom de l’homme que les Croapoteurs ont connu sous celui de Patéo Spagnolo. De quatre ans l’aîné de Klems Bougnat, il compte parmi ses amis les plus proches. Aujourd’hui, c’est sous le nom de Miette qu’il se présente aux élections, dans le quartier où il a grandi."
+        },
+        {
+          "type": "heading_2",
+          "text": "Celui qui observait"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Klems Bougnat et Nathaniel Labavure commencent à réunir les Croapoteurs, Patéo arrive au repaire un soir de pluie, sa sacoche serrée contre lui. Il en sort des cartes et des renseignements qu’il a réunis patiemment. Il ne fait pas de discours : il explique simplement qu’il observe. C’est aussi par lui que Loïs, Pedro et Rishi rejoignent le réseau. Là où Klems sait rallier des gens, Patéo remarque ce que les autres laissent passer."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pateo/01-les-croapoteurs.webp",
+          "caption": "Un soir de pluie au repaire des Croapoteurs.",
+          "alt": "Patéo présente les cartes et renseignements qu’il a recueillis.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Sous l’uniforme des Enfants Chauves"
+        },
+        {
+          "type": "paragraph",
+          "text": "À la Tour des Premières Lueurs, Balthazar croit d’abord que l’homme qui le raccompagne à la sortie travaille pour le régime. C’est Patéo, le crâne rasé et l’uniforme impeccable. À l’abri des regards, il lui glisse quelques mots sur le chant d’une grenouille. Le message suffit : les Croapoteurs ont un allié au sein des Enfants Chauves. Démasqué puis détenu au Tartare, Patéo finit par revenir auprès des siens, profondément marqué par sa captivité."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pateo/02-les-premieres-lueurs.webp",
+          "caption": "À la Tour des Premières Lueurs.",
+          "alt": "Patéo, le crâne rasé et en uniforme, parle discrètement à Balthazar.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Après la chute du quartier général"
+        },
+        {
+          "type": "paragraph",
+          "text": "Patéo se réfugie avec les survivants à Vert-Bois-Rives. Blessé à la jambe, il marche avec une canne. Autour de la table, c’est encore vers lui que les autres se tournent : il écoute et prend le temps de réfléchir avant de parler. Quand il faut préparer le retour à Lucullus, il ne compte pas seulement sur les Croapoteurs. Il veut que les habitants eux-mêmes prennent part à la reconquête de leur ville."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le retour aux Bas-Faubourgs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après la fin du régime, Patéo revient vivre au calme dans son quartier natal. Il se laisse pousser les cheveux. C’est ainsi qu’on le retrouve sur son affiche de campagne, bien loin du crâne rasé et de l’uniforme sous lesquels Balthazar l’avait rencontré. Pour les élections parlementaires de 2027, il se présente dans la 7e circonscription, les Bas-Faubourgs, sous les couleurs de TIM."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pateo/03-les-bas-faubourgs.webp",
+          "caption": "Le retour aux Bas-Faubourgs.",
+          "alt": "Patéo, désormais les cheveux longs, a retrouvé son quartier natal.",
+          "width": 1440,
+          "height": 810
+        }
       ],
       "links": [
+        {
+          "label": "07 — Les Bas-Faubourgs",
+          "href": "#fiche/41b9b1f3b04a81d78be4c295e6bda588"
+        },
+        {
+          "label": "Programme de Patéo Miette (TIM)",
+          "href": "#fiche/4229b1f3b04a815899d5eb0ddd30d1b2"
+        },
+        {
+          "label": "Klems Bougnat",
+          "href": "#fiche/personnage-klems-bougnat"
+        },
+        {
+          "label": "Nathaniel Labavure",
+          "href": "#fiche/personnage-nathaniel-labavure"
+        },
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
         }
-      ]
+      ],
+      "spoiler": {
+        "title": "Révélation du tome 2",
+        "text": "Après sa détention au Tartare, le régime se sert de Patéo contre les siens. C’est en entendant Klems à la radio qu’il comprend ce qu’on lui a fait et qu’il a livré malgré lui l’un de ses seuls vrais amis. Quand les Enfants Chauves arrivent au quartier général, il reprend le combat aux côtés des Croapoteurs."
+      }
     },
     {
       "name": "Pierrick Lecrezerus",
