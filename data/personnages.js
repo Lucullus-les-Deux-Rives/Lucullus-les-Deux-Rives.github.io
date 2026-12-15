@@ -556,10 +556,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Policier lucellois et organisateur de la résistance.",
-      "paragraphs": [
-        "Nathaniel Labavure enquête dans les quartiers de Lucullus et intervient dans l’affaire du Ruban Noir. Pendant la crise des Enfants Chauves, il contribue avec Klems Bougnat et Pateo Spagnolo à structurer la première résistance organisée."
-      ],
+      "summary": "Inspecteur en chef de la Brigade spéciale de LDR, à la tête du commissariat de Glace du Sud.",
       "aliases": [
         "Labavure",
         "Inspecteur Labavure",
@@ -569,6 +566,144 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
+        {
+          "label": "Vassili Kronsky",
+          "href": "#fiche/personnage-vassili-kronsky"
+        },
+        {
+          "label": "Patéo Miette",
+          "href": "#fiche/personnage-pateo-miette"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/06-glace-du-sud.webp",
+          "caption": "Nathaniel Labavure au grand commissariat de Glace du Sud.",
+          "alt": "Labavure, en costume, dans le hall du grand commissariat de Glace du Sud.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "D’Astéroïde City à Lucullus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nathaniel Labavure commence sa carrière à Astéroïde City. Bruno Juiffe, directeur général de la police de Lucullus-les-Deux-Rives, entend parler de ce jeune officier qui prend au sérieux les témoins que ses collègues écoutent à peine. Il lui propose de rejoindre la police lucelloise. Labavure accepte et prend son premier poste au Commissariat général, dans la 15e circonscription."
+        },
+        {
+          "type": "heading_2",
+          "text": "Les cinq affaires qui l’ont fait connaître"
+        },
+        {
+          "type": "heading_3",
+          "text": "Les caisses fantômes des Amarres"
+        },
+        {
+          "type": "paragraph",
+          "text": "Des cargaisons déclarées perdues en mer continuent d’apparaître dans les comptes du port. Là où l’administration voit des erreurs de registre, Labavure découvre une série de fausses déclarations derrière lesquelles des marchandises bien réelles changent de mains."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/01-les-amarres.webp",
+          "caption": "Les caisses fantômes des Amarres.",
+          "alt": "Labavure, jeune officier en uniforme de service, examine un registre avec un employé du port des Amarres.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "Les faux titres de Nouvelle Amsterdam"
+        },
+        {
+          "type": "paragraph",
+          "text": "Plusieurs familles reçoivent des avis leur réclamant le loyer de logements qu’elles possèdent depuis des générations. En remontant les actes de propriété, Labavure met au jour une escroquerie foncière que personne n’avait repérée : chaque plainte avait jusque-là été traitée comme un litige isolé."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/02-nouvelle-amsterdam.webp",
+          "caption": "Les faux titres de Nouvelle Amsterdam.",
+          "alt": "Labavure écoute une famille lui présenter ses titres de propriété au bord du canal de Nouvelle Amsterdam.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "La disparition du dernier train de Casablanca"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un train qui devait rentrer au dépôt manque à l’appel, avec son personnel à bord. Labavure retrouve l’équipe saine et sauve et établit que l’incident qu’on disait technique devait surtout faire disparaître les preuves d’un détournement de matériel ferroviaire."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/03-casablanca.webp",
+          "caption": "La disparition du dernier train de Casablanca.",
+          "alt": "En veste de terrain, Labavure retrouve l’équipage du train sur un quai de Casablanca.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "Le tableau aux deux signatures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deux œuvres identiques, toutes deux présentées comme l’original, refont surface autour de la galerie des Bénédictins. Un détail dans une vieille photographie d’exposition l’amène à reprendre l’enquête depuis le début : la toile volée n’est pas celle que tout le monde cherche."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/04-deux-signatures.webp",
+          "caption": "Le tableau aux deux signatures.",
+          "alt": "En tenue civile, Labavure compare deux tableaux à une photographie d’archives.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "Les disparus du lac Baïcool"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trois personnes sont signalées disparues à plusieurs semaines d’intervalle. Labavure découvre qu’elles travaillaient toutes sur le même chantier et retrouve les trois témoins, qui avaient fui séparément après avoir dénoncé des malfaçons. L’affaire révèle surtout pourquoi aucun des premiers signalements n’avait été rapproché des autres."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/labavure/05-lac-baicool.webp",
+          "caption": "Les disparus du lac Baïcool.",
+          "alt": "Labavure, en manteau, écoute les témoins retrouvés sur les rives du lac Baïcool.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "À l’issue de ces enquêtes, Bruno Juiffe le nomme inspecteur en chef de la Brigade spéciale de LDR. Celui qui l’avait fait venir pour son potentiel devient, au fil des années, un ami proche. Labavure compte sur lui pour lui parler franchement, y compris quand ils ne sont pas d’accord."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le Ruban Noir et les Croapoteurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans l’affaire du Ruban Noir, Labavure dirige l’enquête policière. Lorsque Balthazar Mezziotti et Gus Petit se tournent vers Vassili Kronsky, il prend au sérieux la connaissance que ce dernier a des anciens souterrains de Lucullus. Cette collaboration donne à l’enquête une nouvelle piste sans effacer le travail de la police."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, il contribue avec Klems Bougnat et Patéo Miette, alors connu sous le nom de Spagnolo, à organiser les Croapoteurs. Son expérience d’enquêteur aide le groupe à recouper les informations que lui transmettent les habitants."
+        },
+        {
+          "type": "heading_2",
+          "text": "À la tête du commissariat de Glace du Sud"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depuis un an, Nathaniel Labavure dirige le nouveau grand commissariat de Glace du Sud. C’est là qu’il est désormais en poste, après ses années au Commissariat général de la 15e. Il conserve son titre d’inspecteur en chef de la Brigade spéciale."
         }
       ]
     },
@@ -977,7 +1112,10 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "aliases": ["Don Giuseppe", "Giuseppe Mezziotti"]
+      "aliases": [
+        "Don Giuseppe",
+        "Giuseppe Mezziotti"
+      ]
     }
   ]
 };
