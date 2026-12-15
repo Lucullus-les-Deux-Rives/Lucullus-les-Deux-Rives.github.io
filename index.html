@@ -2308,6 +2308,7 @@ header { overflow: visible; }
   </div>
 </footer>
 
+<script src="/data/coup-enfants-chauves.js"></script>
 <script>
 
 /* ========================================
@@ -2363,7 +2364,7 @@ function getPage(id) {
 }
 
 function ficheLink(page) {
-  return "#fiche/" + cleanId(page.id);
+  return "#fiche/" + (page.id === "coup-etat-enfants-chauves" ? page.id : cleanId(page.id));
 }
 
 function safeImagePath(filename) {
@@ -3443,13 +3444,17 @@ function renderBlocks(blocks, parent, depth = 0) {
 
       if (
         typeof block.src === "string" &&
-        block.src.startsWith("/assets/notion/")
+        (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/coup\/0[1-4]-[a-z-]+\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
         img.src = block.src;
-        img.alt = block.caption ||
-          "Illustration LDR.world";
+        img.alt = block.alt || block.caption || "Illustration LDR.world";
+        if (block.width && block.height) {
+          img.width = block.width;
+          img.height = block.height;
+        }
         img.loading = "lazy";
         img.onerror = () => figure.remove();
 
@@ -4076,6 +4081,12 @@ function addHistoryContents(article) {
   if (stories) stories.id = "histoire-recits";
   if (chronology) {
     const section = sectionContent(article, "histoire-chronologie", "Chronologie et événements");
+    const coup = getPage("coup-etat-enfants-chauves");
+    if (coup) {
+      const shortcut = el("a", "notion-link-card", coup.title);
+      shortcut.href = ficheLink(coup);
+      section.appendChild(shortcut);
+    }
     renderGroupedBlocks(chronology, section);
   }
   if (biographies) {
@@ -4662,8 +4673,16 @@ function renderDetail(page) {
   addLineConnections(page,article);
   addSubpages(page, article);
 
+  const coup = getPage("coup-etat-enfants-chauves");
+  if (coup && ["41b9b1f3b04a81e49f7be276684e132e", "4229b1f3b04a80f38d53f3540093334b"].includes(id)) {
+    const readMore = el("p", "notion-note");
+    const link = el("a", "", coup.title);
+    link.href = ficheLink(coup);
+    readMore.append("À lire aussi : ", link);
+    article.appendChild(readMore);
+  }
   const layout = createAtlasReadingLayout(page, article, section, true);
-  addRelatedKnowledge(article, id);
+  if (id !== "coup-etat-enfants-chauves") addRelatedKnowledge(article, id);
   box.appendChild(layout);
 }
 
@@ -5011,6 +5030,11 @@ async function startEncyclopedia() {
     }
 
     buildIndex(data.root);
+    const history = getPage(SECTION_IDS.histoire);
+    if (history && typeof LDR_COUP_FICHE !== "undefined") {
+      history.subpages = [...(history.subpages || []), LDR_COUP_FICHE];
+      buildIndex(LDR_COUP_FICHE, history);
+    }
     indexDistrictProgrammes();
     indexRelatedKnowledge();
     refreshHomeStation();
