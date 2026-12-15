@@ -970,6 +970,14 @@ window.LDR_CHARACTER_DATA = {
           "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
         }
       ]
+    },
+    {
+      "name": "Don Giuseppe Mezziotti",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "aliases": ["Don Giuseppe", "Giuseppe Mezziotti"]
     }
   ]
 };
