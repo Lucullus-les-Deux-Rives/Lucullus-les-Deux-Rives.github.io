@@ -3473,7 +3473,8 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
-          /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src))
+          /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -4319,11 +4320,18 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
+      if (id === "personnage-balthazar-mezziotti" && Array.isArray(item.biography)) {
+        blocks.push(...item.biography);
+      }
       if (links.length) {
         blocks.push({type:"heading_2",text:"À lire aussi"});
         for (const link of links) blocks.push({type:"bookmark",text:link.label,url:link.href});
       }
       canonical = {id, title:item.name, blocks};
+      if (id === "personnage-balthazar-mezziotti" &&
+          typeof item.spoiler?.title === "string" && typeof item.spoiler?.text === "string") {
+        canonical.characterSpoiler = item.spoiler;
+      }
       buildIndex(canonical,parent);
     }
     const row = add(item.name,tags,canonical,[...aliases,...(existing && existing.name !== item.name ? [existing.name] : [])],existing);
@@ -4946,6 +4954,11 @@ function renderDetail(page) {
   addCharacterDetailLinks(article,page);
   const layout = createAtlasReadingLayout(page, article, section, true);
   if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
+  if (page.characterSpoiler) {
+    const spoiler = el("details", "notion-note");
+    spoiler.append(el("summary", "", page.characterSpoiler.title), el("p", "", page.characterSpoiler.text));
+    article.append(spoiler);
+  }
   box.appendChild(layout);
 }
 

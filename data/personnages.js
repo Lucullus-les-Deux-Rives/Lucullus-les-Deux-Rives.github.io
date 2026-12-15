@@ -7,13 +7,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Voyageur et libraire à Bella Riva, Balthazar arrive à Lucullus-les-Deux-Rives sur les traces de son père.",
-      "paragraphs": [
-        "Balthazar Mezziotti est né le 8 juillet 1997. Son lieu de naissance reste inconnu. Il prend la route très jeune pour retrouver son père. Les indices qu’il rassemble au fil de ses voyages finissent par le mener à Lucullus-les-Deux-Rives.",
-        "Pour son premier séjour, il rejoint Lucetelle par l’Aéroval et loge au-dessus du Grand Clément, dans le Faubourg Mazzottin. C’est là qu’il rencontre l’aubergiste Gus Petit, qui lui raconte les histoires du quartier et lui conseille ses premières visites. De Bab Al-Baboush à Ryogan, Balthazar note dans son carnet les lieux qu’il découvre et les récits qu’il entend.",
-        "Quand il revient à Lucullus, il s’installe à Bella Riva. Il ouvre un club de lecture au rez-de-chaussée de sa maison, où son ami Raffin Perqueto installe des étagères en bois clair. Sous le régime des Enfants Chauves, le club doit obtenir un agrément pour ouvrir et ses premières lectures reprennent les textes officiels.",
-        "Gus, devenu son ami, le met en contact avec la résistance. Son parcours à Lucullus se lit ainsi à travers deux lieux : le Grand Clément, où il découvre la ville, et le club de Bella Riva, où il y prend racine."
-      ],
+      "summary": "Voyageur et libraire à Bella Riva.",
       "aliases": [],
       "links": [
         {
@@ -31,8 +25,114 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Gidéon",
+          "href": "#fiche/personnage-gideon"
+        },
+        {
+          "label": "Nathaniel Labavure",
+          "href": "#fiche/personnage-nathaniel-labavure"
         }
-      ]
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Sur les traces de son père"
+        },
+        {
+          "type": "paragraph",
+          "text": "Né le 8 juillet 1997 en un lieu inconnu, Balthazar prend la route très jeune à la recherche de son père. Les indices qu’il recueille au fil de ses voyages le mènent à Lucullus-les-Deux-Rives. Il pose ses valises au Grand Clément, dans le Faubourg Mazzottin. Gus Petit, l’aubergiste, lui raconte la ville au petit-déjeuner et lui conseille ses premières visites. Balthazar parcourt les quartiers, de Bab Al-Baboush à Ryogan, et consigne dans son carnet aussi bien les lieux qu’il découvre que les histoires qu’on lui confie."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Ruffiac, près de la source du Lucullus, Balthazar surprend un petit homme au chapeau cabossé en train de parler à une statue. C’est Gidéon, un explorateur de Vert-Bois-Rives. Avant de partir, il lui lance une coquille d’escargot et lui donne rendez-vous sous forme d’énigme : à Balthazar de trouver les murs roses de l’Île de la Fée."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/balthazar/01-ruffiac.webp",
+          "caption": "La rencontre avec Gidéon à Ruffiac.",
+          "alt": "Gidéon tend une coquille à Balthazar près de la source du Lucullus.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’enquête du Ruban Noir"
+        },
+        {
+          "type": "paragraph",
+          "text": "Son premier séjour prend une autre tournure quand il se retrouve mêlé à l’enquête du Ruban Noir. Il suit une piste jusque dans les anciens souterrains de Lucullus. Avec Gus, il contribue à faire entrer Vassili Kronsky dans l’enquête de l’inspecteur Nathaniel Labavure : sa connaissance des galeries donne une nouvelle piste à la police. Balthazar participe aux recherches et à la poursuite finale qui permet de clore l’affaire. C’est là que se noue sa confiance avec Gus : l’aubergiste qui lui racontait la ville devient celui sur qui il peut compter quand elle lui est la moins familière."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/balthazar/02-ruban-noir.webp",
+          "caption": "L’enquête du Ruban Noir.",
+          "alt": "Balthazar, Gus, Vassili et l’inspecteur Nathaniel Labavure examinent le plan des souterrains.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le retour au Grand Clément et la vie à Bella Riva"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après avoir repris la route, Balthazar revient à Lucullus pour le mariage de Pam et Moe. À son arrivée au Grand Clément, Gus l’enlace et lui souhaite la bienvenue chez lui. Ce retour dit beaucoup de sa décision de rester : il était venu chercher son père, et il a trouvé en Gus quelqu’un qui l’accueille comme un fils."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/balthazar/03-grand-clement.webp",
+          "caption": "Le retour au Grand Clément.",
+          "alt": "Gus accueille Balthazar devant l’auberge du Grand Clément.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Il s’installe à Bella Riva, où il ouvre un club de lecture au rez-de-chaussée de sa maison. Raffin Perqueto en fabrique les étagères en bois clair. Sous le régime des Enfants Chauves, il faut un agrément pour ouvrir et les premières lectures reprennent les textes officiels. Tandis que Balthazar tente de faire vivre le lieu, Gus le met en contact avec la résistance."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/balthazar/05-club-de-lecture.webp",
+          "caption": "Le club de lecture de Bella Riva.",
+          "alt": "Balthazar accueille deux visiteurs devant la façade bleue de son club de lecture.",
+          "width": 1440,
+          "height": 811
+        },
+        {
+          "type": "heading_2",
+          "text": "Le nom Mezziotti"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Bella Riva, Gus encourage Balthazar à rencontrer Don Giuseppe Mezziotti, chef de la Famiglia. Gus et Giuseppe ont navigué ensemble dans leur jeunesse et se considéraient comme des frères. Giuseppe est aussi le parrain de la fille de Gus et Clarisse. Gus sait donc à qui il confie Balthazar, même si les deux hommes se sont éloignés."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lors d’un déjeuner à La Punta Blu, Giuseppe évoque son ancêtre Alviro. Il reconnaît chez Balthazar la même façon d’observer les gens et lui permet de comprendre que le nom Mezziotti le rattache bien à cette famille, sans mettre fin à sa quête. Giuseppe lui offre sa protection à Bella Riva. Avec le temps, Balthazar s’attache aussi à lui : Gus est celui auprès de qui il se sent chez lui, et Giuseppe lui ouvre une porte sur ses origines."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/balthazar/04-punta-blu.webp",
+          "caption": "Balthazar et Don Giuseppe à La Punta Blu.",
+          "alt": "Balthazar et Don Giuseppe discutent autour d’une table.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Avec les Verdelins"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Vert-Bois-Rives, Balthazar retrouve Gidéon et découvre, auprès des Verdelins, une histoire de Lucullus qu’il ne connaissait pas. Les récits du village et les traces du passé l’aident à comprendre pourquoi les Enfants Chauves cherchent à s’approprier la mémoire de la ville. Sa curiosité de voyageur prend alors un autre sens : les histoires qu’il écoute et recueille font aussi partie de ce qu’il cherche à préserver."
+        }
+      ],
+      "spoiler": {
+        "title": "Révélation du tome 3",
+        "text": "Un autre Balthazar, issu d’une autre boucle, poursuit ses voyages. Il cherche à savoir s’il reste ailleurs des problèmes à régler."
+      }
     },
     {
       "name": "Gus Petit",
