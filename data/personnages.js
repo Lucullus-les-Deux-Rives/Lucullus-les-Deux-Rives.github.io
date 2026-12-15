@@ -7,13 +7,23 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Voyageur et libraire à Bella Riva.",
+      "summary": "Voyageur et libraire à Bella Riva, Balthazar arrive à Lucullus-les-Deux-Rives sur les traces de son père.",
       "paragraphs": [
-        "Balthazar découvre Lucullus-les-Deux-Rives avec un carnet à la main. Depuis le Grand Clément, où il loge, il parcourt des quartiers aussi différents que Bab Al-Baboush ou Ryogan. Il s’intéresse autant aux histoires que lui racontent les habitants qu’aux lieux qu’il visite.",
-        "À son retour, il s’installe à Bella Riva et y ouvre un club de lecture dont Raffin Perqueto réalise les étagères en bois clair. Gus Petit, rencontré dès son premier séjour, lui sert de guide dans la ville et le rapproche de la résistance pendant le régime des Enfants Chauves."
+        "Balthazar Mezziotti est né le 8 juillet 1997. Son lieu de naissance reste inconnu. Il prend la route très jeune pour retrouver son père. Les indices qu’il rassemble au fil de ses voyages finissent par le mener à Lucullus-les-Deux-Rives.",
+        "Pour son premier séjour, il rejoint Lucetelle par l’Aéroval et loge au-dessus du Grand Clément, dans le Faubourg Mazzottin. C’est là qu’il rencontre l’aubergiste Gus Petit, qui lui raconte les histoires du quartier et lui conseille ses premières visites. De Bab Al-Baboush à Ryogan, Balthazar note dans son carnet les lieux qu’il découvre et les récits qu’il entend.",
+        "Quand il revient à Lucullus, il s’installe à Bella Riva. Il ouvre un club de lecture au rez-de-chaussée de sa maison, où son ami Raffin Perqueto installe des étagères en bois clair. Sous le régime des Enfants Chauves, le club doit obtenir un agrément pour ouvrir et ses premières lectures reprennent les textes officiels.",
+        "Gus, devenu son ami, le met en contact avec la résistance. Son parcours à Lucullus se lit ainsi à travers deux lieux : le Grand Clément, où il découvre la ville, et le club de Bella Riva, où il y prend racine."
       ],
       "aliases": [],
       "links": [
+        {
+          "label": "Gus Petit",
+          "href": "#fiche/personnage-gus-petit"
+        },
+        {
+          "label": "Raffin Perqueto",
+          "href": "#fiche/personnage-raffin-perqueto"
+        },
         {
           "label": "Les Terrasses des Oliviers",
           "href": "#fiche/41b9b1f3b04a81d7b5cad56cae1f0220"
