@@ -1409,7 +1409,9 @@ header { overflow: visible; }
 .ldr-character-tabs button:focus-visible, .ldr-character-search input:focus-visible, .ldr-character-name:focus-visible { outline:3px solid #2872a9; outline-offset:3px; }
 .ldr-character-results .ldr-character-letter { border:0; color:#304c68; font-size:.82rem; letter-spacing:.12em; margin:1rem 0 .32rem; padding:0; }
 .ldr-character-results .ldr-character-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.38rem; list-style:none; padding:0; margin:.25rem 0 .85rem; }
-.ldr-character-list li { margin:0; padding:.6rem .75rem; background:#f7f9fc; border:1px solid #e0e8f1; border-radius:9px; overflow-wrap:anywhere; }
+.ldr-character-list li { display:flex; align-items:flex-start; gap:.68rem; margin:0; padding:.6rem .75rem; background:#f7f9fc; border:1px solid #e0e8f1; border-radius:9px; overflow-wrap:anywhere; }
+.ldr-character-list li > div { min-width:0; flex:1; }
+.ldr-character-list .ldr-character-portrait { display:block; flex:none; width:48px; height:48px; aspect-ratio:1; object-fit:cover; object-position:50% 30%; border-radius:8px; border:1px solid #c9d9e8; background:#e2edf9; }
 .ldr-character-list .ldr-character-name { display:inline; color:#1e426e; font-weight:750; text-decoration-thickness:1px; text-underline-offset:.16em; }
 .ldr-character-list p { margin:.28rem 0 0; color:#415b74; font-size:.9rem; line-height:1.38; }
 .ldr-character-list .ldr-character-no-fiche { font-size:.8rem; }
@@ -1420,6 +1422,7 @@ header { overflow: visible; }
   .ldr-character-results .ldr-character-list { grid-template-columns:1fr; }
   .ldr-character-tabs button { flex:1 1 100%; text-align:left; }
   .ldr-character-list li { padding:.49rem .6rem; }
+  .ldr-character-list .ldr-character-portrait { width:42px; height:42px; border-radius:7px; }
 }
 
 .atlas-side-card h2 { margin: 0 0 .75rem; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
@@ -4346,6 +4349,31 @@ function addCharacterDetailLinks(article,page) {
   article.append(note);
 }
 
+let characterPortraits = null;
+let characterPortraitRequest = null;
+function loadCharacterPortraits() {
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json")
+    .then(response => response.ok ? response.json() : null)
+    .then(value => (characterPortraits = value))
+    .catch(() => null);
+  return characterPortraitRequest;
+}
+
+function characterDirectoryPortrait(person) {
+  const record = characterPortraits?.byId?.[cleanId(person.page?.id)] ?? characterPortraits?.byName?.[characterKey(person.name)];
+  const thumbnail = record?.[1];
+  if (typeof thumbnail !== "string" || !/^[a-z0-9+/]+={0,2}$/i.test(thumbnail)) return null;
+  const image = el("img","ldr-character-portrait");
+  image.alt = "";
+  image.width = 48;
+  image.height = 48;
+  image.loading = "lazy";
+  image.decoding = "async";
+  image.addEventListener("error",()=>image.remove(),{once:true});
+  image.src = "data:image/webp;base64," + thumbnail;
+  return image;
+}
+
 function renderCharacterDirectory(article) {
   article.classList.add("ldr-character-directory");
   const lead = el("p","ldr-character-lead","Des figures qui ont marqué les Deux Rives, pour ou contre la ville, aux personnages qui y vivent aujourd’hui. Certains figurent dans les deux sections, mais n’ont qu’une seule fiche.");
@@ -4416,12 +4444,30 @@ function renderCharacterDirectory(article) {
       content.append(titleEl,tags);
       if (person.summary) content.append(el("p","",person.summary));
       if (!person.page) content.append(el("p","ldr-character-no-fiche","Pas encore de fiche individuelle."));
+      const portrait = characterDirectoryPortrait(person);
+      if (portrait) card.append(portrait);
       card.append(content);
       list.append(card);
     }
   }
   input.addEventListener("input",update);
   update();
+  const hydratePortraits = () => loadCharacterPortraits().then(value => {
+    if (!value) return;
+    for (const card of body.querySelectorAll(".ldr-character-list li")) {
+      const row = characterDirectory.find(person => person.name === card.querySelector(".ldr-character-name")?.textContent);
+      const portrait = row && characterDirectoryPortrait(row);
+      if (portrait) card.prepend(portrait);
+    }
+  });
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      hydratePortraits();
+    });
+    observer.observe(article);
+  } else hydratePortraits();
 }
 
 function renderSection(id, sectionId) {
