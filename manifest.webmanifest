@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "LDR.world",
+  "short_name": "LDR.world",
+  "description": "L’atlas, les transports, les fêtes et le quiz de Lucullus-les-Deux-Rives.",
+  "lang": "fr",
+  "start_url": "/#accueil",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#101D34",
+  "background_color": "#101D34",
+  "icons": [
+    { "src": "/images/ldr-app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/ldr-app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
