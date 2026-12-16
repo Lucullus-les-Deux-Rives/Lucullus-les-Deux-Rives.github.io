@@ -141,15 +141,23 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Ancien marin et aubergiste du Grand Clément.",
-      "paragraphs": [
-        "Au Grand Clément, Gus accueille les voyageurs et raconte volontiers les histoires du quartier et du fleuve. Balthazar fait sa connaissance dès son premier petit-déjeuner à Lucullus. L’aubergiste devient pour lui un guide et un ami.",
-        "Lors de la montée des Enfants Chauves, Gus aide à réunir autour de Klems Bougnat d’anciens marins, des dockers et d’autres habitants qui connaissent les quais."
-      ],
+      "summary": "Ancien marin-pêcheur des Caillettes et cofondateur du Grand Clément.",
       "aliases": [
         "Gus"
       ],
       "links": [
+        {
+          "label": "Clarisse",
+          "href": "#fiche/personnage-clarisse"
+        },
+        {
+          "label": "Don Giuseppe Mezziotti",
+          "href": "#fiche/personnage-don-giuseppe-mezziotti"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
         {
           "label": "Les Hauts de Lucetelle",
           "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
@@ -157,6 +165,100 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Des Caillettes à la mer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gus Petit, 71 ans en 2026, est né aux Caillettes, à Lucullus, dans une famille de pêcheurs. Son père lui a appris à lire le courant et à reconnaître le moment où le fleuve commence à sentir la mer. Gus a navigué pendant des années, au fil des saisons. Il aime raconter la fois où, dans un brouillard si épais qu’on ne voyait plus les quais de Marcel Pagnol, il a ramené deux équipages à bon port en se guidant au son des cloches. Les anciens du quai disent qu’il n’y en avait qu’un. Gus, lui, en compte toujours deux."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/01-freres-de-coeur.webp",
+          "caption": "Gus et Giuseppe, frères de cœur.",
+          "alt": "Gus et Giuseppe jeunes parlent sur le pont d’un bateau de pêche.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est sur ces quais qu’il a rencontré Clarisse, l’amour de sa vie. Ils se sont mariés quand Gus avait dix-neuf ans. Chez les marins de son entourage, on se mariait tôt. Quand Clarisse lui a annoncé qu’elle attendait un enfant, Gus est parti pêcher plusieurs jours de suite, trop heureux, disait-il, pour tenir en place. Il est rentré avec la plus grosse prise de sa vie. Quelques mois plus tard est née leur fille, Élise. Gus et Clarisse l’emmenaient au vieux cinéma du centre-ville, où elle riait déjà avant le début du film et réclamait du popcorn."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/03-plus-grosse-prise.webp",
+          "caption": "La plus grosse prise de Gus.",
+          "alt": "Gus regagne le port avec une caisse pleine de poissons.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le Grand Clément ouvre en 1995"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gus et Clarisse ont ouvert ensemble le Grand Clément, au Faubourg Mazzottin, en 1995. Clarisse tenait l’auberge pendant les sorties en mer de Gus, qui continuait de pêcher. Depuis plus de trente ans, le Grand Clément accueille aussi bien les habitués que les voyageurs arrivés la veille."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/02-grand-clement.webp",
+          "caption": "Gus et Clarisse ouvrent le Grand Clément en 1995.",
+          "alt": "Gus apporte une caisse de tasses pendant que Clarisse accroche une pancarte devant l’auberge.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Élise et les deux frères de cœur"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gus a grandi avec Giuseppe Mezziotti, bien avant que celui-ci devienne le Don de la Famiglia. Ils ont passé une partie de leur jeunesse à naviguer ensemble et à refaire le monde sur le pont après la tombée de la nuit. Ils se considéraient comme des frères. Quand Élise est née, Gus et Clarisse ont choisi Giuseppe pour parrain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Des années plus tard, Élise est sortie retrouver des amis et n’est pas rentrée. Giuseppe devait passer la chercher, mais une affaire de la Famiglia l’a retenu. On l’a retrouvée morte une semaine plus tard. Elle comptait parmi les victimes de l’Embaumeur, qui n’a jamais été arrêté pour ces meurtres. Gus en a longtemps voulu à Giuseppe de n’avoir pas été là. Les deux hommes ont cessé de se parler pendant des années."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/04-elise-au-cinema.webp",
+          "caption": "Élise au cinéma avec ses parents.",
+          "alt": "Élise rit entre Gus et Clarisse en tenant son popcorn dans le hall du cinéma.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Un foyer pour Balthazar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après la mort d’Élise, Gus a quitté la pêche professionnelle pour se consacrer à l’auberge aux côtés de Clarisse. Il a gardé la Belle-Clarisse, sa petite embarcation à coque blanche, et a continué de prendre la mer à titre personnel."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est au Grand Clément que Balthazar a posé ses valises. Gus lui a d’abord indiqué les endroits à visiter, puis l’a emmené pêcher à l’embouchure du Lucullus. Au large, il lui a parlé d’Élise et lui a confié qu’il retrouvait chez lui sa curiosité. Avec le temps, Gus et Clarisse ont vu en Balthazar le fils qu’ils n’avaient pas eu. Et Balthazar, qui avait pris la route pour retrouver son père, a trouvé chez Gus quelqu’un auprès de qui il avait envie de rester."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/05-belle-clarisse.webp",
+          "caption": "La première pêche de Balthazar sur la Belle-Clarisse.",
+          "alt": "À bord de la Belle-Clarisse, Gus montre à Balthazar le poisson qu’il vient de prendre.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Quand les quais entrent en résistance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Gus a renoué avec ses anciens camarades des quais. Marins, dockers et voisins ont répondu à son appel et se sont rassemblés autour de Klems Bougnat. Gus connaissait leurs familles et leurs histoires depuis assez longtemps pour savoir à qui il pouvait demander de l’aide. L’aubergiste qui accueillait les nouveaux venus est devenu l’un de ceux sur lesquels la résistance pouvait compter."
         }
       ]
     },
@@ -255,15 +357,102 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Une habituée du comptoir du Grand Clément.",
-      "paragraphs": [
-        "Au Grand Clément, Clarisse accueille les habitués comme les voyageurs. Avec Gus, elle anime ce café-auberge du Faubourg Mazzottin. Elle vit au-dessus de l’établissement, où l’on vient aussi bien pour un café que pour une longue conversation."
-      ],
+      "summary": "Cofondatrice du Grand Clément, au Faubourg Mazzottin.",
       "aliases": [],
       "links": [
         {
+          "label": "Gus Petit",
+          "href": "#fiche/personnage-gus-petit"
+        },
+        {
+          "label": "Marissa",
+          "href": "#fiche/personnage-marisa"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
+        {
+          "label": "Gidéon",
+          "href": "#fiche/personnage-gideon"
+        },
+        {
           "label": "Les Hauts de Lucetelle",
           "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/clarisse/01-comptoir.webp",
+          "caption": "Clarisse au comptoir du Grand Clément.",
+          "alt": "Clarisse sourit derrière le comptoir de son auberge en tendant une tasse de café.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’auberge qu’elle a bâtie avec Gus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Née à Marcel Pagnol, Clarisse a 70 ans en 2026. Elle a rencontré Gus Petit sur les quais des halles Pagnol, alors qu’il venait livrer du poisson. Jusqu’alors, Gus vendait surtout sa pêche au port des Caillettes. Après cette rencontre, il s’est mis à trouver de plus en plus souvent une raison de vendre au marché de Marcel Pagnol."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/04-elise-au-cinema.webp",
+          "caption": "Élise au cinéma avec ses parents.",
+          "alt": "Élise rit entre Gus et Clarisse en tenant son popcorn dans le hall du cinéma.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Ils se sont mariés quand Clarisse avait 18 ans et Gus 19. Ils allaient au vieux cinéma du centre-ville alors qu’ils n’avaient pas grand-chose. Plus tard, ils y ont emmené leur fille, Élise, qui riait déjà avant le début du film et réclamait du popcorn."
+        },
+        {
+          "type": "paragraph",
+          "text": "En 1995, Clarisse et Gus ont ouvert le Grand Clément ensemble. L’auberge occupe l’angle d’une vieille place du Faubourg Mazzottin, et ils habitent à l’étage. Pendant que Gus sortait en mer, c’était Clarisse qui tenait la salle. On pouvait y entrer pour un café et repartir trois heures plus tard après lui avoir raconté ses soucis. Sa petite sœur Marissa est partie vivre aux Amardinho, où elle tient un bar avec son mari. Elle est venue prêter main-forte en cuisine lors des grandes soirées du Grand Clément."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gus/02-grand-clement.webp",
+          "caption": "Gus et Clarisse ouvrent le Grand Clément en 1995.",
+          "alt": "Gus apporte une caisse de tasses pendant que Clarisse accroche une pancarte devant l’auberge.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Celle qui voit quand quelque chose ne va pas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Clarisse connaissait l’enthousiasme de sa fille et la douleur de ne plus l’entendre rentrer. Après la mort d’Élise, elle parlait peu du drame. Avec Gus, qui avait quitté la pêche professionnelle, elle a continué de faire vivre le Grand Clément."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle a fait la connaissance de Balthazar un matin où Gus était en mer. Très vite, le voyageur a pris l’habitude de lui raconter ses journées. Clarisse lui a donné l’adresse de Marissa et, quand Gus lui a proposé sa première sortie de pêche, elle a préparé de quoi déjeuner sur l’eau. Mais elle savait aussi lui dire quand il prenait des risques inconsidérés. Pendant l’enquête du Ruban Noir, c’est elle qui a coupé court quand Gus et Balthazar se sont emballés à l’idée de partir en pleine nuit. Elle a attendu leur retour avec un repas chaud."
+        },
+        {
+          "type": "heading_2",
+          "text": "Une lumière derrière les rideaux"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, il est arrivé que le Grand Clément ferme sa porte tout en gardant une lampe allumée. Quand Balthazar et Gidéon reviennent un soir, Clarisse les fait entrer, leur sert du café et s’assure que Balthazar mange. Elle le connaît assez bien pour voir qu’il se croit responsable de tout ce qui arrive à Lucullus. Elle lui rappelle que ni elle ni Gus ne lui ont jamais demandé de porter la ville tout seul."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/clarisse/02-lumiere.webp",
+          "caption": "Une lumière derrière les rideaux du Grand Clément.",
+          "alt": "Clarisse pose une assiette entre Balthazar et Gidéon dans l’auberge fermée.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Clarisse, le voyageur avait sa place à leur table bien avant de savoir s’il resterait à Lucullus. C’est peut-être ce que le Grand Clément lui a offert de plus précieux : un endroit où revenir sans devoir expliquer pourquoi."
         }
       ]
     },
@@ -308,22 +497,90 @@ window.LDR_CHARACTER_DATA = {
       ]
     },
     {
-      "name": "Marisa",
+      "name": "Marissa",
       "slug": "marisa",
       "tags": [
         "ville"
       ],
-      "summary": "Chanteuse et restauratrice au Saudade.",
-      "paragraphs": [
-        "Marisa tient le Saudade, un restaurant du quartier cubain-brésilien. Elle chante et compose avec Tino. L’un de leurs morceaux, mêlant chants et percussions brésiliennes, évoque ce qui rapproche Amardinho et Coquelicão."
-      ],
+      "summary": "Chanteuse et co-gérante du Saudade, aux Amardinho.",
       "aliases": [
-        "Marissa"
+        "Marissa",
+        "Marisa"
       ],
       "links": [
         {
+          "label": "Clarisse",
+          "href": "#fiche/personnage-clarisse"
+        },
+        {
+          "label": "Tino",
+          "href": "#fiche/personnage-tino"
+        },
+        {
           "label": "Les Rives de Santa Maria",
           "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Un bar qui ressemble au quartier"
+        },
+        {
+          "type": "paragraph",
+          "text": "Petite sœur de Clarisse, Marissa est partie vivre aux Amardinho. Elle y tient avec son mari Tino le Saudade, un bar où l’on vient aussi manger. Entre l’odeur des grillades et les percussions qui couvrent parfois les conversations, elle passe de table en table et salue les clients comme de vieilles connaissances. Quand Clarisse indique l’adresse à Balthazar, il prévoit d’y déjeuner. Il y passe finalement plusieurs heures à écouter Marissa et les habitués, autour d’un café qui n’en finit plus."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marissa/01-saudade.webp",
+          "caption": "Marissa au Saudade, aux Amardinho.",
+          "alt": "Marissa sert un café à un client du Saudade, avec les Amardinho derrière elle.",
+          "width": 1438,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Une chanson pour deux quartiers"
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est Marissa qui explique à Balthazar ce qui sépare les Amardinho de Coquelicão. Les premiers profitent de commerces prospères et de rues rénovées ; du côté de Coquelicão, les fins de mois sont plus difficiles. La rivalité entre les deux quartiers est ancienne. Le dimanche, pourtant, on se retrouve à la cathédrale Santa Maria del Lucullus. Pendant les chants, les querelles restent un moment dehors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Marissa et Tino ont composé un morceau sur la vie des deux côtés du quartier. Elle le fait écouter à Balthazar au Saudade : des percussions brésiliennes, des voix et des paroles qui parlent de ce que les deux quartiers ont encore en commun. Elle lui demande de le partager pour que ses lecteurs puissent entendre le quartier, plutôt que d’en lire seulement la description."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marissa/02-chanson.webp",
+          "caption": "Marissa et Tino composent aux Amardinho.",
+          "alt": "Marissa chante à la terrasse du Saudade tandis que Tino joue de la guitare portugaise.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Des Amardinho au Grand Clément"
+        },
+        {
+          "type": "paragraph",
+          "text": "Marissa chante, Tino joue notamment de la guitare portugaise. Au mariage de Pam et Moe, à Santa Maria del Lucullus, c’est sa voix qui accompagne l’entrée de Pam. La fête se poursuit devant le Grand Clément, où les plats brésiliens se mêlent aux spécialités du Vieux Lucullus et où les voisins finissent par danser dans la rue."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marissa/03-santa-maria.webp",
+          "caption": "Marissa et Tino au mariage de Pam et Moe.",
+          "alt": "Marissa chante dans la cathédrale Santa Maria del Lucullus, accompagnée par Tino.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Marissa a choisi les Amardinho, mais elle n’a pas rompu avec Clarisse ni avec le Faubourg Mazzottin. Quand sa sœur dresse les tables pour le départ de Balthazar, elle vient aux fourneaux, puis rejoint Tino pour faire danser la salle. Les deux sœurs ont chacune leur comptoir. Et quand l’une a du monde à recevoir, l’autre sait où trouver le chemin des cuisines."
         }
       ]
     },
@@ -1425,6 +1682,120 @@ window.LDR_CHARACTER_DATA = {
       "aliases": [
         "Don Giuseppe",
         "Giuseppe Mezziotti"
+      ],
+      "slug": "don-giuseppe-mezziotti",
+      "summary": "Chef de la Famiglia Mezziotti et patron de La Punta Blu, à Bella Riva.",
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Le garçon qui voulait prendre le large"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giuseppe Mezziotti est né dans le quartier italien de Bella Riva. En 2026, il a 71 ans, comme son ami Gus Petit. Enfant, il voyait les conversations s’interrompre quand il entrait dans une pièce. Il comprenait assez bien ce que son nom représentait dans le quartier pour savoir qu’il ne voulait pas en faire son métier. Quand les siens ont commencé à lui parler des affaires de la famille, il est allé chercher du travail sur les quais."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/giuseppe/01-enfance.webp",
+          "caption": "Giuseppe enfant à Bella Riva.",
+          "alt": "Giuseppe descend les marches d’une ruelle vers les quais de Bella Riva.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est là qu’il a lié amitié avec Gus, un jeune pêcheur des Caillettes. Ils réparaient les filets, sortaient en mer et restaient parfois sur le pont longtemps après la dernière prise. Pour Gus, un Mezziotti qui ratait un nœud était un matelot qui ratait un nœud. Giuseppe aimait ça chez lui. Au fil des années, les deux hommes sont devenus frères de cœur."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le retour dans la Famiglia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giuseppe a longtemps cru qu’il pourrait vivre à Bella Riva en restant à l’écart. Puis une querelle entre deux hommes de la Famiglia a menacé le travail de plusieurs familles du quai, dont celles de marins avec qui il avait navigué. Il est revenu pour prendre leur défense. Une fois la querelle réglée, il est resté. Il s’était découvert un goût pour les décisions qu’il avait passé sa jeunesse à fuir."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/giuseppe/02-famiglia.webp",
+          "caption": "Le retour de Giuseppe dans la Famiglia.",
+          "alt": "Giuseppe se tient debout à une table, face à des hommes de la Famiglia.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Devenu le Don, Giuseppe reçoit à La Punta Blu, son restaurant sur le quai. Il connaît les habitués par leur prénom et sait quelle table ils préfèrent. Dans le quartier, on connaît aussi le prix de sa protection : des commerçants ont dû payer pour une aide qu’ils n’avaient jamais demandée, et le Don prenait sa part sur les jeux clandestins. Quand l’entrepôt d’un rival a brûlé, le bruit a couru que Giuseppe en avait donné l’ordre. Le soupçon n’a jamais été prouvé."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/giuseppe/03-punta-blu.webp",
+          "caption": "Don Giuseppe à La Punta Blu.",
+          "alt": "Don Giuseppe, en costume sombre, pose à table devant la baie de Bella Riva.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le parrain d’Élise"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gus et Clarisse avaient choisi Giuseppe comme parrain de leur fille, Élise. Le soir où elle a disparu, il devait passer la chercher. Une affaire de la Famiglia l’a retenu et elle est partie seule rejoindre ses amis. On l’a retrouvée morte une semaine plus tard, victime de l’Embaumeur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gus en a longtemps voulu à Giuseppe de n’avoir pas été là. Les deux hommes ont cessé de se parler pendant des années. Giuseppe a gardé une vieille photo prise devant le Grand Clément. Gus y sourit, le bras passé autour de ses épaules, comme s’il n’avait jamais eu de raison de douter de lui."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/giuseppe/04-photo-grand-clement.webp",
+          "caption": "Une vieille photo de Gus et Giuseppe devant le Grand Clément.",
+          "alt": "Gus et Giuseppe posent devant l’auberge, le bras de Gus sur les épaules de son ami.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Ce qu’il reconnaît chez Balthazar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Santino Mezziotti lui parle d’un voyageur qui veut ouvrir une librairie à Bella Riva, Giuseppe l’invite à déjeuner à La Punta Blu. Autour d’une assiette de pasta allo scoglio, il lui raconte l’histoire d’Alviro Mezziotti, son ancêtre. Gus avait déjà parlé à Balthazar de cet homme qui avait bâti Bella Riva en aidant les gens sans distinction de fortune ni de clan. Giuseppe se souvient surtout d’une autre qualité : Alviro savait lire les gens comme on lit une carte marine."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/giuseppe/05-heritage-alviro.webp",
+          "caption": "Giuseppe raconte l’histoire d’Alviro à Balthazar.",
+          "alt": "Giuseppe et Balthazar déjeunent face à face dans une salle de La Punta Blu.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Le Don retrouve chez Balthazar cette même lucidité, mêlée d’inquiétude. Pour un voyageur venu à Lucullus sur les traces de son père, la comparaison a de quoi résonner. Elle dit ce que Giuseppe reconnaît en lui, sans rien révéler sur sa filiation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, Giuseppe refuse d’engager la Famiglia aux côtés de la résistance. Il promet pourtant de protéger Balthazar lui-même. Il sait la place que le jeune homme a prise auprès de Gus et de Clarisse. Protéger Balthazar est une façon de tenir parole à Gus, des années après le soir où il lui a fait défaut."
+        }
+      ],
+      "links": [
+        {
+          "label": "Gus Petit",
+          "href": "#fiche/personnage-gus-petit"
+        },
+        {
+          "label": "Clarisse",
+          "href": "#fiche/personnage-clarisse"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
+        {
+          "label": "Santino Mezziotti",
+          "href": "#fiche/personnage-santino-mezziotti"
+        }
       ]
     }
   ]
