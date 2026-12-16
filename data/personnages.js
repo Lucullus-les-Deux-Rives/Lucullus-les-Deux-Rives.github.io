@@ -289,14 +289,111 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Prince de Lucullus depuis 2018.",
-      "paragraphs": [],
+      "summary": "Né en 1997, prince de Lucullus depuis 2018.",
       "aliases": [],
       "pageId": "4219b1f3b04a813ba4d4f3c0ff2f2688",
       "links": [
         {
+          "label": "Baboush VII, son père",
+          "href": "#fiche/4219b1f3b04a819eb10bf3765d7c4dd2"
+        },
+        {
+          "label": "Baboush VI, son grand-père",
+          "href": "#fiche/4219b1f3b04a813b972ce50e50566836"
+        },
+        {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Raffin Perqueto",
+          "href": "#fiche/personnage-raffin-perqueto"
+        },
+        {
+          "label": "L’Isle-Baboush",
+          "href": "#fiche/4259b1f3b04a812ba9e7d275f8a95dc8"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Né en 1997, Baboush VIII a 29 ans. Il succède à son père, Baboush VII, en 2018, à l’âge de 21 ans. Il a grandi avec le souvenir de la Révolution des Grenouilles, qui a secoué la ville à la fin du règne de son père. Aujourd’hui, il veut redonner à la couronne une place légitime dans la vie de Lucullus, sans sortir du cadre des lois de 1871. Il ne veut pas répéter l’erreur de Baboush VI, qui a cherché à s’arroger un pouvoir que personne ne souhaitait lui confier."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-viii/01-les-lois-de.webp",
+          "caption": "Baboush VIII accède au titre princier en 2018.",
+          "alt": "Baboush VIII accède au titre princier en 2018.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Un prince qu’on croise en ville"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il lui arrive de sortir sans escorte pour rendre visite aux artisans. C’est ainsi qu’on le retrouve dans l’atelier de Raffin Perqueto, à examiner des échantillons de bois pour les bâtiments du centre-ville. Lors d’une visite, un apprenti lui a fait remarquer que ses plans prévoyaient des bancs en plein soleil. Le prince lui a demandé de lui montrer où les gens s’asseyaient vraiment. Le lendemain, ils sont retournés ensemble sur la place à l’heure du déjeuner."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-viii/02-chez-les-artisans.webp",
+          "caption": "Baboush VIII écoute un apprenti menuisier lors d’une visite en ville.",
+          "alt": "Baboush VIII écoute un apprenti menuisier lors d’une visite en ville.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Retisser les anciennes alliances"
+        },
+        {
+          "type": "paragraph",
+          "text": "Baboush VIII souhaite renouer avec le royaume de Boto et les héritiers du Sultan, dans le sillage de Baboush IV. Parmi les projets qu’il défend figure un échange d’apprentis : des artisans de Lucullus iraient travailler quelques semaines dans les ateliers de Boto, tandis que des ateliers de LDR accueilleraient à leur tour de jeunes artisans. Il veut que ces liens se traduisent par des rencontres qui continuent après les visites officielles."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-viii/03-les-alliances.webp",
+          "caption": "Baboush VIII échange avec des représentants de Boto et des héritiers du Sultan.",
+          "alt": "Baboush VIII échange avec des représentants de Boto et des héritiers du Sultan.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’Isle-Baboush, le temps de l’exil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsque les Enfants Chauves prennent le pouvoir, ses proches mettent Baboush VIII à l’abri à L’Isle-Baboush, qui avait déjà servi de refuge à sa famille des siècles plus tôt. Il veut d’abord rentrer à Lucullus. Il y renonce par crainte que le régime s’en prenne à ceux qui l’accueilleraient ou qui parleraient en son nom. Depuis l’île, il reçoit des nouvelles de la ville, sans lancer d’appel public ni prétendre gouverner à distance."
+        },
+        {
+          "type": "paragraph",
+          "text": "À la chute du régime, il revient à Lucullus et retrouve le Triumvirat et Klems Bougnat, qu’il tient en grande estime. Après cette discussion, Klems décide de reprendre les rênes de la mairie. Il retrouve son poste le 15 décembre 2025."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-viii/04-isle-baboush.webp",
+          "caption": "Depuis L’Isle-Baboush, le prince regarde Lucullus à travers la pluie.",
+          "alt": "Depuis L’Isle-Baboush, le prince regarde Lucullus à travers la pluie.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Du Chenil à l’Arena Jean-Guile"
+        },
+        {
+          "type": "paragraph",
+          "text": "On le voit régulièrement au Chenil pour encourager les Chiens Rouges, ou à l’Arena Jean-Guile pour les Lucullus Badgers. Il a aussi un faible pour les matchs de jeunes : un dimanche, venu assister à une finale de quartier, il aurait fini à la table de marque parce qu’il manquait un bénévole. La première personne à reconnaître le prince aurait été l’arbitre, en lui demandant de corriger le score."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-viii/05-les-tribunes-du-chenil.webp",
+          "caption": "Le prince encourage les Chiens Rouges dans les tribunes du Chenil.",
+          "alt": "Le prince encourage les Chiens Rouges dans les tribunes du Chenil.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },
@@ -2708,6 +2805,360 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Santino Mezziotti",
           "href": "#fiche/personnage-santino-mezziotti"
+        }
+      ]
+    },
+    {
+      "name": "Bruno Juiffe",
+      "slug": "bruno-juiffe",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "aliases": [],
+      "summary": "Directeur général de la police de Lucullus-les-Deux-Rives.",
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "De la première circonscription à la direction de la police"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bruno Juiffe est né à la clinique Margau Pemzec et a grandi dans la 1re circonscription de Lucullus-les-Deux-Rives. Aujourd’hui, il approche des 70 ans. Il a dirigé la police de LDR, mais l’affaire qui lui revient le plus souvent n’est pas l’une de celles qu’il a résolues."
+        },
+        {
+          "type": "heading_2",
+          "text": "Les affaires de l’inspecteur Juiffe"
+        },
+        {
+          "type": "paragraph",
+          "text": "Avant de diriger la police de LDR, Bruno Juiffe s’est fait un nom comme inspecteur. Il se méfie des dossiers qui semblent réglés avant même qu’on ait entendu les gens concernés. Plusieurs de ses affaires ont commencé par une plainte qu’on avait prise pour une erreur de guichet."
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Les quittances des Caillettes. Des vendeurs de poisson paient deux fois leur droit de place. Chacun croit à une erreur isolée. Juiffe réunit leurs plaintes et découvre qu’un régisseur a inventé une seconde taxe."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. L’affaire du manteau de Ruffiac. Un saisonnier est déclaré disparu parce qu’on retrouve son manteau sur une piste fermée. Juiffe apprend qu’il l’avait prêté à un collègue. Il retrouve le saisonnier sain et sauf et refuse de refermer le dossier tant que le sort de celui qui portait le manteau reste inconnu."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Les logements promis de Nouvelle Amsterdam. Plusieurs familles se présentent le même jour avec les clés du même appartement. Juiffe remonte jusqu’au bailleur qui a encaissé leurs dépôts. Une fois l’affaire résolue, il rappelle que rendre les clés ne rend pas les économies."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. La cloche de Santa Maria. Une cloche ancienne disparaît pendant la restauration d’un bâtiment. On accuse les ouvriers. Juiffe la retrouve exposée sous un autre nom dans la collection d’un notable qui avait financé les travaux. L’affaire rend aux ouvriers leur réputation autant qu’au quartier sa cloche."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Les relogements du Faubourg Mazzottin. Des habitants évacués après une inondation apprennent qu’on les a déclarés « relogés » alors qu’ils dorment encore chez des voisins. Juiffe montre que les logements existaient sur le papier et que l’argent qui leur était destiné a été détourné."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bruno-juiffe/01-les-caillettes.webp",
+          "caption": "Bruno Juiffe enquête auprès des vendeurs des Caillettes.",
+          "alt": "Bruno Juiffe enquête auprès des vendeurs des Caillettes.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’Embaumeur, le dossier qu’il ne referme pas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bruno était l’inspecteur chargé de l’affaire de l’Embaumeur. Parmi les victimes figure Élise, la fille de Gus et Clarisse. Malgré les années, il n’a toujours pas retrouvé la trace de l’Embaumeur. C’est ce qui le ronge : il se souvient des familles à qui il avait demandé de patienter, sans savoir qu’un jour il n’aurait plus rien de nouveau à leur dire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il lui arrive encore de reprendre le dossier. Il connaît certaines dépositions presque par cœur, mais les relit comme si une phrase pouvait avoir gardé quelque chose qu’il n’avait pas entendu la première fois."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bruno-juiffe/02-le-dossier-de-lembaumeur.webp",
+          "caption": "Bruno Juiffe reprend le dossier de l’Embaumeur.",
+          "alt": "Bruno Juiffe reprend le dossier de l’Embaumeur.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Faire confiance aux bonnes personnes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alors qu’il est encore inspecteur, Juiffe prend au sérieux Mathis Venturier, étudiant à l’École des Mines qui aide la police dès l’âge de 18 ans. Plus tard, il fait venir Nathaniel Labavure, jeune officier prometteur d’Astéroïde City. Devenu directeur général, il le nomme inspecteur en chef de la brigade spéciale. Les deux hommes finissent par devenir amis. Juiffe n’a pas besoin que Labavure soit toujours d’accord avec lui ; il l’a justement recruté parce qu’il sait tenir tête à quelqu’un."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bruno-juiffe/03-mathis-venturier.webp",
+          "caption": "Bruno Juiffe examine un dossier avec le jeune Mathis Venturier.",
+          "alt": "Bruno Juiffe examine un dossier avec le jeune Mathis Venturier.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Destitué et emprisonné au Tartare"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Bruno Juiffe est destitué puis emprisonné au Tartare. Avant son arrestation, il avait demandé à Nathaniel Labavure, son adjoint, de tenir sa place. Labavure prend la relève comme inspecteur en chef, mais il ne se contente pas d’attendre la fin du régime. Il s’engage auprès des Croapoteurs et finit à son tour au Tartare."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bruno-juiffe/04-interim-de-labavure.webp",
+          "caption": "Avant son arrestation, Bruno confie l’intérim à Nathaniel Labavure.",
+          "alt": "Avant son arrestation, Bruno confie l’intérim à Nathaniel Labavure.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le retour de Bruno Juiffe"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand l’ordre est rétabli, Labavure rend de lui-même le poste à Bruno. Il aurait pu chercher à le garder, mais il n’a jamais vu cet intérim comme une promotion. Bruno lui a donné sa chance à Lucullus et lui a appris le métier. Pour Labavure, la place revient à celui à qui elle a été prise."
+        }
+      ],
+      "links": [
+        {
+          "label": "Nathaniel Labavure",
+          "href": "#fiche/personnage-nathaniel-labavure"
+        },
+        {
+          "label": "Mathis Venturier",
+          "href": "#fiche/personnage-mathis-venturier"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Gus Petit",
+          "href": "#fiche/personnage-gus-petit"
+        }
+      ]
+    },
+    {
+      "name": "Baboush VI",
+      "slug": "baboush-vi",
+      "tags": [
+        "historique"
+      ],
+      "aliases": [],
+      "pageId": "4219b1f3b04a813b972ce50e50566836",
+      "summary": "À la tête de la dynastie de 1906 à 1951, il fait construire le Tartare.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "À la mort de Baboush V, en 1906, Baboush VI hérite du titre de prince. Les lois de 1871 lui donnent le droit de représenter Lucullus, pas de la gouverner. Il n’accepte jamais cette limite. Quand le Parlement lui demande un avis, il renvoie le document annoté comme s’il rendait une décision. Quand les élus lui rappellent que sa signature ne suffit pas, il réclame leurs noms. Au fil des années, il traite de plus en plus ouvertement comme des ennemis ceux qui lui rappellent les lois de sa propre ville."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vi/01-pour-decision.webp",
+          "caption": "Baboush VI reçoit un courrier du Parlement.",
+          "alt": "Baboush VI reçoit un courrier du Parlement.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "À quoi devait servir le Tartare ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Officiellement, Baboush VI fait construire le Tartare pour y enfermer les condamnés les plus dangereux. Il le veut surtout pour faire taire ceux qui s’opposent à ses prétentions. Des familles se présentent avec des jugements ordonnant la libération d’un proche ; elles repartent sans lui et sans explication. La « prison des mille et un supplices » devient le lieu où le prince se comporte comme s’il pouvait décider seul du sort d’un Lucellois."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vi/02-chantier-du-tartare.webp",
+          "caption": "Baboush VI visite le chantier du Tartare.",
+          "alt": "Baboush VI visite le chantier du Tartare.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vi/03-devant-le-tartare.webp",
+          "caption": "Des familles attendent une réponse devant le Tartare.",
+          "alt": "Des familles attendent une réponse devant le Tartare.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le jour où son fils refuse de le défendre"
+        },
+        {
+          "type": "paragraph",
+          "text": "Baboush VI n’obtient jamais le pouvoir qu’il revendique. Les lois ne lui accordent pas et les Lucellois ne lui donnent pas le mandat qu’il réclame. Lorsque vient son arrestation, son propre fils la soutient publiquement. En 1951, celui-ci lui succède sous le nom de Baboush VII et reconnaît la primauté du Parlement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baboush VI est enfermé au Tartare. Il avait fait bâtir cette prison pour que d’autres disparaissent derrière ses murs ; c’est là que s’achève son règne. Des décennies plus tard, les Enfants Chauves se servent à leur tour du lieu."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vi/04-le-prince-enferme.webp",
+          "caption": "Baboush VI dans sa cellule du Tartare.",
+          "alt": "Baboush VI dans sa cellule du Tartare.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "La légende du prisonnier sans signature"
+        },
+        {
+          "type": "paragraph",
+          "text": "On raconte qu’au Tartare, après la dernière ronde, un homme frappe trois coups derrière une porte qu’aucun gardien n’a ouverte depuis des années. Il demande qu’on lui apporte un ordre de libération, puis exige de le signer lui-même. Au matin, disent les anciens gardiens, le feuillet est toujours là, intact. À Lucullus, on prête cette voix à Baboush VI : même mort, il attendrait encore qu’une signature lui donne le pouvoir de franchir la porte."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vi/05-le-fantome-du-tartare.webp",
+          "caption": "Une lettre attend, sans signature, dans un couloir du Tartare.",
+          "alt": "Une lettre attend, sans signature, dans un couloir du Tartare.",
+          "width": 1439,
+          "height": 810
+        }
+      ],
+      "links": [
+        {
+          "label": "Baboush VII, son fils",
+          "href": "#fiche/4219b1f3b04a819eb10bf3765d7c4dd2"
+        },
+        {
+          "label": "Baboush VIII, son petit-fils",
+          "href": "#fiche/4219b1f3b04a813ba4d4f3c0ff2f2688"
+        },
+        {
+          "label": "Le Tartare · 1re circonscription",
+          "href": "#fiche/41b9b1f3b04a8183b2d4ddf5fa2bd732"
+        },
+        {
+          "label": "Histoire générale de Lucullus",
+          "href": "#fiche/41b9b1f3b04a81e49f7be276684e132e"
+        }
+      ]
+    },
+    {
+      "name": "Baboush VII",
+      "slug": "baboush-vii",
+      "tags": [
+        "historique"
+      ],
+      "aliases": [],
+      "pageId": "4219b1f3b04a819eb10bf3765d7c4dd2",
+      "summary": "Prince de Lucullus de 1951 à 2018, surnommé le prince des regrets.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "En 1951, Baboush VII succède à son père, Baboush VI, dont il a publiquement soutenu l’arrestation. Il reconnaît la primauté du Parlement et accepte le rôle de représentation et de diplomatie que les lois de 1871 réservent au prince. Après les années du Tartare, la famille baboushide doit regagner la confiance des Lucellois. Il y consacrera une grande partie de son règne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Après l’arrestation de son père, Baboush VII remet au Parlement les documents que le palais détenait sur les emprisonnements. Les familles peuvent enfin demander des comptes à une institution qui n’est plus sous l’autorité du prince."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vii/01-les-registres-du-tartare.webp",
+          "caption": "Baboush VII remet les registres du Tartare à la Commune.",
+          "alt": "Baboush VII remet les registres du Tartare à la Commune.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Aux côtés de Joëlle Boustille"
+        },
+        {
+          "type": "paragraph",
+          "text": "De 1962 à 1971, il accompagne la maire dans la transformation du centre-ville et des quais. Il aime voir les chantiers avant les inaugurations : on raconte que Boustille lui a fait reprendre toute une visite en partant du trajet quotidien des ouvriers, plutôt que de l’itinéraire prévu pour le cortège."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alors que la maire prépare le déplacement du port industriel vers Stakhanov, il met les anciens plans des berges à la disposition de son équipe. Il soutient la conservation de quelques anneaux d’amarrage sur la promenade : quand le port s’en va, il veut qu’on puisse encore montrer aux enfants où les bateaux accostaient."
+        },
+        {
+          "type": "paragraph",
+          "text": "En 1965, l’attentat qui frappe le Palais du 17-Juillet endeuille la ville et son Parlement. Les cités corses se rassemblent ensuite au sein de l’Union Corse pour refuser la violence politique. Au moment où l’Union Corse se rassemble contre la violence politique, il reçoit ses représentants et les accompagne lors d’un hommage aux victimes. Il tient à ce que les représentants corses soient présents aux côtés des élus lucellois."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vii/02-les-quais.webp",
+          "caption": "Baboush VII visite les quais avec la maire Joëlle Boustille.",
+          "alt": "Baboush VII visite les quais avec la maire Joëlle Boustille.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vii/03-hommage.webp",
+          "caption": "Hommage aux victimes de 1965 avec les représentants corses.",
+          "alt": "Hommage aux victimes de 1965 avec les représentants corses.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "2015, la faute de son règne"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Révolution des Grenouilles part d’un désaccord sur la création d’une troisième grande gare, Casablanca. Lorsque les insurgés de Basile Mazzarini lui demandent de reprendre les pleins pouvoirs, Baboush VII accepte. Il rétablit brièvement la monarchie absolue, rompant avec le principe qu’il avait défendu à son accession. C’est sa décision, même si d’autres l’y ont poussé."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le prince le plus aimé depuis Baboush IV"
+        },
+        {
+          "type": "paragraph",
+          "text": "La paix du 12 juin 2015 rétablit la Commune. Baboush VII renonce aux pleins pouvoirs et se consacre à la réconciliation. Sa décision de 2015 reste une faute aux yeux de nombreux Lucellois. Elle n’efface pourtant pas des décennies passées à restaurer la confiance entre la Commune et la famille princière. Baboush VII demeure, dans la mémoire populaire, le prince le plus aimé depuis Baboush IV."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vii/04-paix-de-juin.webp",
+          "caption": "Baboush VII signe l’accord de paix du 12 juin 2015.",
+          "alt": "Baboush VII signe l’accord de paix du 12 juin 2015.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "La décision de partir"
+        },
+        {
+          "type": "paragraph",
+          "text": "En 2018, Baboush VII se sent trop vieux pour continuer à exercer sa charge. Il choisit de quitter le pouvoir et de transmettre le titre à son fils. Pour Baboush VIII, qui n’a alors que 21 ans, la succession est lourde : les Lucellois le comparent à un prince qu’ils ont connu pendant soixante-sept ans. Lui doit encore trouver sa manière d’exercer la fonction, sous le regard d’une ville qui n’a pas vraiment envie de dire au revoir à son père."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/baboush-vii/05-passage-de-relais.webp",
+          "caption": "Baboush VII et son fils lors du passage de relais en 2018.",
+          "alt": "Baboush VII et son fils lors du passage de relais en 2018.",
+          "width": 1439,
+          "height": 810
+        }
+      ],
+      "links": [
+        {
+          "label": "Baboush VI, son père",
+          "href": "#fiche/4219b1f3b04a813b972ce50e50566836"
+        },
+        {
+          "label": "Baboush VIII, son fils",
+          "href": "#fiche/4219b1f3b04a813ba4d4f3c0ff2f2688"
+        },
+        {
+          "label": "La Révolution des Grenouilles",
+          "href": "#fiche/4259b1f3b04a81d2920dce5920259027"
+        },
+        {
+          "label": "Histoire générale de Lucullus",
+          "href": "#fiche/41b9b1f3b04a81e49f7be276684e132e"
         }
       ]
     }
