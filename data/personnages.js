@@ -1117,10 +1117,7 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "historique"
       ],
-      "summary": "Membre du Conseil Trichrome.",
-      "paragraphs": [
-        "Le frère Pallar participe aux entretiens du Conseil Trichrome et porte sa doctrine. Il intervient notamment sur la place de l’urbanisme dans le projet du régime."
-      ],
+      "summary": "Membre du Conseil Trichrome, défenseur de l’urbanisme du régime.",
       "aliases": [
         "Pallar"
       ],
@@ -1128,6 +1125,32 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Sœur Myssia",
+          "href": "#fiche/personnage-soeur-myssia"
+        },
+        {
+          "label": "Frère Sinal",
+          "href": "#fiche/personnage-frere-sinal"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/trichrome/frere-pallar.webp",
+          "caption": "Frère Pallar devant une maquette d’urbanisme.",
+          "alt": "Frère Pallar, sec et chauve, porte des lunettes rondes et une toge jaune pâle à côté d’une maquette de la ville.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Grand et sec, lunettes rondes et toge jaune pâle qui semble taillée dans du papier, Pallar a l’air d’un ingénieur convaincu que toute chose doit avoir sa place. Dans ses discours, il applique cette idée à la ville : aménager les rues et les quartiers doit, selon lui, faire entrer Lucullus dans l’ordre voulu par les Enfants Chauves."
+        },
+        {
+          "type": "paragraph",
+          "text": "À la Tour des Premières Lueurs, il ne se contente pas de demander à Balthazar pourquoi il est revenu. Il lui demande si le mariage était vraiment la raison de son retour, comme si la moindre hésitation pouvait révéler une intention cachée. Au sein du Conseil, il traduit la doctrine en dossiers et en projets."
         }
       ]
     },
@@ -1138,9 +1161,6 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Porte-parole du Conseil Trichrome.",
-      "paragraphs": [
-        "Sœur Myssia prend régulièrement la parole au nom du Conseil Trichrome lors des cérémonies et entretiens. Elle suit notamment le dossier du club de lecture de Bella Riva."
-      ],
       "aliases": [
         "Myssia"
       ],
@@ -1148,6 +1168,32 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Frère Pallar",
+          "href": "#fiche/personnage-frere-pallar"
+        },
+        {
+          "label": "Frère Sinal",
+          "href": "#fiche/personnage-frere-sinal"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/trichrome/soeur-myssia.webp",
+          "caption": "Sœur Myssia à la Tour des Premières Lueurs.",
+          "alt": "Sœur Myssia, en toge blanche et les doigts joints, fixe le regard devant les fenêtres de la Tour.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Drapée de blanc, les doigts joints comme pour une prière, Myssia reste presque immobile pendant l’entretien de Balthazar. Elle parle doucement et le regarde sans ciller. C’est elle qui lui explique ce que le Conseil attend de lui : qu’il se conforme à la « Lumière » et à l’idée que le régime se fait de Lucullus."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est aussi Myssia qui annonce à Balthazar que son club de lecture est accepté. Elle lui indique où il s’installera, à Bella Riva plutôt que près de ses relations du Grand Clément, et lui présente Rishi, qui travaille déjà sur l’identité visuelle du club. La scène dit beaucoup de son rôle : même quand elle accorde quelque chose, elle fixe la place de chacun."
         }
       ]
     },
@@ -1157,10 +1203,7 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "historique"
       ],
-      "summary": "Membre du Conseil Trichrome.",
-      "paragraphs": [
-        "Le frère Sinal conduit des entretiens dans le cadre du contrôle exercé par le régime. Discret et méthodique, il prend des notes et recoupe ses informations avant d’intervenir."
-      ],
+      "summary": "Membre du Conseil Trichrome, chargé notamment des entretiens.",
       "aliases": [
         "Sinal"
       ],
@@ -1168,6 +1211,32 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Frère Pallar",
+          "href": "#fiche/personnage-frere-pallar"
+        },
+        {
+          "label": "Sœur Myssia",
+          "href": "#fiche/personnage-soeur-myssia"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/trichrome/frere-sinal.webp",
+          "caption": "Frère Sinal, son carnet à la main.",
+          "alt": "Frère Sinal, en toge rouge, lève les yeux de son carnet avec un sourire de façade.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "La toge rouge et le sourire de Sinal le distinguent d’emblée des deux autres. Son accueil paraît presque aimable. Puis, pendant l’entretien, c’est lui qui demande à Balthazar s’il a des liens avec les Fils du Dragon. À la sortie, il lui glisse encore, tout doucement, que le Conseil a de grands projets pour lui."
+        },
+        {
+          "type": "paragraph",
+          "text": "En réunion, Sinal préfère écouter, noter et rapprocher ce que les autres ont dit avant de prendre la parole. Ses discours vantent la vertu du silence, et lui-même sait faire durer un silence jusqu’à ce que sa prochaine question prenne tout le poids de la conversation."
         }
       ]
     },
