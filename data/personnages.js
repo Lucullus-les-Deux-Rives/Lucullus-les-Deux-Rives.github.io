@@ -994,10 +994,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Agent de la DCRL sous les Enfants Chauves.",
-      "paragraphs": [
-        "En poste à la DCRL pendant la crise, Mathis Venturier connaît son organisation et le fonctionnement de ses archives. Il prend part aux échanges entre ses services et le réseau de résistance."
-      ],
+      "summary": "Spécialiste de la cybercriminalité, agent de la DCRL et membre de la résistance.",
       "aliases": [
         "Mathis"
       ],
@@ -1005,6 +1002,92 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/mathis-venturier/03-archives-dcrl.webp",
+          "caption": "Mathis dans les archives de la DCRL.",
+          "alt": "Mathis, le crâne rasé et des lunettes rondes, hésite devant un dossier à la lumière d’une lampe.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Sur la rive de Malmizer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mathis grandit à Malmizer, au pied des hauteurs, face au quartier des Savoirs. Enfant, il récupère des réveils et de vieux postes de radio que les voisins s’apprêtent à jeter. Sur chaque appareil, il colle un bout de papier avec le symptôme, la panne qu’il soupçonne et ce qu’il a réellement trouvé. Il tient à distinguer les trois, même quand son diagnostic est complètement à côté."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/mathis-venturier/01-enfance-malmizer.webp",
+          "caption": "Mathis enfant à Malmizer.",
+          "alt": "Mathis, les cheveux en bataille, répare un vieux réveil devant une fenêtre ouverte sur le fleuve.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Un hiver, plusieurs habitants se plaignent que le panneau de la navette annonce un départ qui n’a jamais lieu. Mathis passe deux mercredis à noter les heures avec une voisine qui prend la navette tous les jours. Leurs relevés montrent que le panneau affiche encore les horaires d’été. Il traverse plus tard le fleuve pour étudier à l’École des Mines, où il se forme à la cybercriminalité. À dix-huit ans à peine, il commence à épauler la police et l’inspecteur Bruno Juiffe."
+        },
+        {
+          "type": "heading_2",
+          "text": "Trois affaires, loin des projecteurs"
+        },
+        {
+          "type": "heading_3",
+          "text": "Les bourses effacées"
+        },
+        {
+          "type": "paragraph",
+          "text": "À l’École des Mines, des étudiants découvrent que leur bourse est indiquée comme versée alors qu’ils n’ont rien reçu. Mathis rapproche leurs dossiers et remarque que plusieurs réclamations ont été classées avec le même commentaire, jusque dans la faute d’orthographe. Juiffe peut enfin traiter ces plaintes comme une seule affaire. Les étudiants récupèrent les sommes qui leur étaient dues."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/mathis-venturier/02-bourses-effacees.webp",
+          "caption": "L’affaire des bourses effacées.",
+          "alt": "À dix-huit ans, Mathis présente deux dossiers de bourse à l’inspecteur Bruno Juiffe.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "Les places fantômes du Zézénith"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un soir de concert, des dizaines de spectateurs se présentent avec des billets que la salle ne reconnaît pas. Les plaintes arrivent séparément et certains pensent avoir simplement acheté au mauvais endroit. En comparant leurs récits et leurs reçus, Mathis montre qu’ils ont tous payé pour des places qui n’avaient jamais été mises en vente. Il aide les enquêteurs à retrouver d’autres victimes qui n’avaient pas porté plainte."
+        },
+        {
+          "type": "heading_3",
+          "text": "La nuit de Lucetelle"
+        },
+        {
+          "type": "paragraph",
+          "text": "Une gardienne est accusée d’avoir abandonné son poste le soir d’un vol. Le relevé officiel semble lui donner tort, mais Mathis remarque qu’un incident de maintenance survenu cette nuit-là n’apparaît pas dans le dossier. En reprenant la chronologie avec les agents de service, il établit que le relevé ne prouve pas l’absence de la gardienne. La police reprend l’enquête et la met hors de cause."
+        },
+        {
+          "type": "heading_2",
+          "text": "La DCRL, puis le choix de la résistance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces affaires le conduisent à la DCRL. Mathis y travaille loin des projecteurs : il connaît les archives, sait rapprocher des dossiers que personne n’a lus ensemble et préfère rendre un rapport solide plutôt que signer un coup d’éclat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec l’arrivée des Enfants Chauves, il est contraint de continuer à travailler pour le service. On lui demande de préparer des dossiers sur des habitants qui n’ont commis aucun délit. Il exécute des ordres qu’il n’aurait jamais cru accepter. Quand il rejoint la résistance, sa connaissance des archives devient utile autrement : il aide à comprendre comment les décisions du régime ont été prises et ce que les dossiers permettent réellement de prouver. Il retrouve la raison pour laquelle il avait rejoint la DCRL : rendre justice aux gens qu’un dossier peut condamner à tort."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/mathis-venturier/04-croapoteurs.webp",
+          "caption": "Mathis rejoint les Croapoteurs.",
+          "alt": "Dans le repaire, Mathis pose une liasse de dossiers sur la table.",
+          "width": 1440,
+          "height": 810
         }
       ]
     },

@@ -3503,7 +3503,8 @@ function renderBlocks(blocks, parent, depth = 0) {
           /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/pateo\/(?:0[1-3]-[a-z-]+|affiche-2027)\.webp$/.test(block.src) ||
           /^\/images\/personnages\/labavure\/0[1-8]-[a-z-]+\.webp$/.test(block.src) ||
-          /^\/images\/personnages\/martinov\/(?:orel|lorenzo)-0[1-4]-[a-z-]+\.webp$/.test(block.src))
+          /^\/images\/personnages\/martinov\/(?:orel|lorenzo)-0[1-4]-[a-z-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/mathis-venturier\/0[1-4]-[a-z-]+\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -4349,7 +4350,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
