@@ -470,10 +470,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Entrepreneur verdelin à l’origine de La Linea.",
-      "paragraphs": [
-        "Originaire de Vert-Bois-Rives, Siméon Poltronom développe La Linea autour de quatre districts consacrés aux habitations, aux plaisirs, au travail et à l’énergie. Il est le cousin de l’explorateur Gidéon."
-      ],
+      "summary": "Entrepreneur verdelin et fondateur de La Linea.",
       "aliases": [
         "Simeon Poltronom",
         "Siméon"
@@ -486,6 +483,104 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Vert-Bois-Rives",
           "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Gidéon",
+          "href": "#fiche/personnage-gideon"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Le gamin en costume"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Vert-Bois-Rives, on s’habille volontiers avec ce qu’on trouve : une vieille veste reprise aux coudes, un manteau retaillé, un chapeau qui a déjà appartenu à quelqu’un. Enfant, Siméon récupérait du tissu lui aussi, mais le faisait couper comme un costume. Son premier gilet avait un bouton dépareillé qu’il prenait soin de placer sous le revers. Son cousin Gidéon le taquinait : à les voir partir ensemble, on aurait cru que l’un allait explorer le monde et que l’autre avait rendez-vous pour l’acheter."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/simeon-poltronom/01-premier-costume.webp",
+          "caption": "Siméon essaie son premier costume sous les yeux de Gidéon.",
+          "alt": "Siméon essaie son premier costume sous les yeux de Gidéon.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’histoire des cailloux qui brillaient trop"
+        },
+        {
+          "type": "paragraph",
+          "text": "Au village, certains jurent que Siméon était déjà riche avant sa première affaire. D’après eux, il aurait pris des pierres que les Verdelins trouvaient trop brillantes pour les garder, et les aurait revendues en ville. Ce seraient des diamants. Selon qui raconte l’histoire, il les a volés ou a simplement emporté des cailloux dont personne ne voulait. Personne n’a produit de reçu, et Siméon n’a jamais confirmé l’une ou l’autre version."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/simeon-poltronom/02-pierres.webp",
+          "caption": "Siméon enfant observe les pierres brillantes dont parle la rumeur.",
+          "alt": "Siméon enfant observe les pierres brillantes dont parle la rumeur.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Cinq affaires qui ont fait sa fortune"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Les ardoises de Ruffiac. Il achète à bas prix des lots écartés parce que les tuiles n’ont pas toutes la même taille. Une fois triées, les grandes servent à refaire des toits et les petites à réparer les bordures. Son premier bénéfice vient d’un stock que personne n’avait pris la peine de trier."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Les ateliers des Amarres. Il reprend un ancien entrepôt trop grand pour un seul artisan et le découpe en ateliers. Les menuisiers et réparateurs y louent la place dont ils ont besoin, avec une cour commune pour les livraisons."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/simeon-poltronom/03-amarres.webp",
+          "caption": "Siméon visite les ateliers aménagés dans un ancien entrepôt aux Amarres.",
+          "alt": "Siméon visite les ateliers aménagés dans un ancien entrepôt aux Amarres.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Les chambres froides de la Mer Jaune. Au lieu de vendre un entrepôt aux poissonniers, il leur loue des casiers pour la matinée. Les fleuristes réservent les mêmes espaces l’après-midi. Siméon avait compris qu’ils avaient besoin du même froid, mais pas aux mêmes heures."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Les locaux de Nouvelle Amsterdam. Il rachète de petites boutiques vides, les remet en état et propose des baux courts aux commerçants qui veulent essayer un quartier avant de s’y installer. Il avait tenté la même chose avec un dépôt en bord de fleuve : deux crues lui ont appris à mieux lire la carte."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Les Jardins du Midi. Il investit dans des serres et réunit plusieurs cantines autour de commandes régulières. Les maraîchers savent à l’avance ce qu’ils auront à livrer ; Siméon apprend qu’on peut faire grandir une affaire sans racheter ceux qui la font tourner."
+        },
+        {
+          "type": "heading_2",
+          "text": "La Linea, à sa mesure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Siméon consacre ensuite une partie de sa fortune à bâtir La Linea, au sud de Lucullus. Il y réunit quatre districts, Habitations, Plaisirs, Travail et Énergie, reliés par le Linea Go, la ligne 11. Le prolongement vers Ruffiac fait partie de ses projets. Quand il présente la maquette, il montre d’abord où descendent les voyageurs et ce qu’ils trouvent en sortant. Les belles perspectives peuvent attendre."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/simeon-poltronom/04-maquette-linea.webp",
+          "caption": "Siméon devant la maquette des quatre districts de La Linea.",
+          "alt": "Siméon devant la maquette des quatre districts de La Linea.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Il se présente aux parlementaires de février 2027 dans la 14e circonscription, sous l’étiquette MAL. Il défend une autonomie plus large pour La Linea, notamment en matière de fiscalité, d’urbanisme et d’énergie, sans quitter la Principauté. Le gamin qui voulait qu’on prenne son premier costume au sérieux a désormais une ville à défendre."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/simeon-poltronom/05-linea-go.webp",
+          "caption": "Siméon inspecte un quai du Linea Go avec une ingénieure.",
+          "alt": "Siméon inspecte un quai du Linea Go avec une ingénieure.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },
@@ -1377,15 +1472,78 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Technicien de diffusion à la Tour Radio.",
-      "paragraphs": [
-        "Francis Mario assure la diffusion nocturne à la Tour Radio. Il connaît Klems Bougnat depuis le collège, où il s’occupait déjà de la sonorisation de ses discours. Son concours rend possible l’allocution radiophonique du maire destitué."
-      ],
+      "summary": "Ancien professeur à Casablanca, devenu technicien de nuit à la Tour Radio.",
       "aliases": [],
       "links": [
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Klems Bougnat",
+          "href": "#fiche/personnage-klems-bougnat"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "De l’autre côté du bureau"
+        },
+        {
+          "type": "paragraph",
+          "text": "Francis a grandi à Casablanca, comme Klems Bougnat. Ils se sont liés d’amitié au collège. Quand Klems s’est présenté comme délégué, Francis s’est occupé de faire passer ses discours dans les haut-parleurs. Il lui rappelait qu’avec un micro, il n’avait pas besoin de crier. Klems criait quand même. Francis baissait le son."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/francis-mario/01-micros-college.webp",
+          "caption": "Au collège, Francis règle le son pendant le discours de Klems.",
+          "alt": "Au collège, Francis règle le son pendant le discours de Klems.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Après le collège, leurs chemins se séparent. Klems s’oriente vers l’urbanisme, puis la politique. Francis, lui, revient dans leur ancien établissement, cette fois comme professeur. Il y retrouve la salle où Klems faisait ses discours. Le vieux micro est toujours là : il l’utilise pour les spectacles du collège, mais tient à ce que les élèves les plus timides puissent aussi se faire entendre."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/francis-mario/02-professeur.webp",
+          "caption": "Francis enseigne dans son ancien collège à Casablanca.",
+          "alt": "Francis enseigne dans son ancien collège à Casablanca.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "De la salle de classe à la régie"
+        },
+        {
+          "type": "paragraph",
+          "text": "Francis finit par se reconvertir et rejoint la Tour Radio de LDR comme technicien. Il prend en charge la diffusion de nuit. On le reconnaît à sa blouse froissée, à ses cheveux en bataille et à la tasse de café qu’il garde près de lui, même quand elle est froide. Un hiver, pendant une panne d’électricité dans plusieurs quartiers, il aide à maintenir l’émission pour que les habitants puissent encore entendre les informations. Une auditrice appelle le lendemain pour remercier l’animateur. Francis lui transmet le message sans lui dire que, cette nuit-là, l’animateur a surtout tenu la lampe."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/francis-mario/03-regie-nuit.webp",
+          "caption": "Francis Mario règle la diffusion nocturne à la Tour Radio.",
+          "alt": "Francis Mario règle la diffusion nocturne à la Tour Radio.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Un vieux copain à la porte"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, Klems revient voir Francis à la Tour Radio. Ils ne se sont pas vus depuis des années et, en ouvrant, Francis croit d’abord à une visite ordinaire. Quand il comprend que Klems veut s’adresser à la ville, il a peur. Il lance pourtant l’émission. Les habitants entendent la voix du maire destitué ; presque personne ne sait qui lui a ouvert le micro."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/francis-mario/04-discours.webp",
+          "caption": "Francis en régie pendant que Klems s’adresse à Lucullus.",
+          "alt": "Francis en régie pendant que Klems s’adresse à Lucullus.",
+          "width": 1438,
+          "height": 810
         }
       ]
     },
@@ -2258,15 +2416,34 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Habitante verdeline de Vert-Bois-Rives.",
-      "paragraphs": [
-        "Odette accueille les visiteurs à la grande table du village et leur fait goûter ses tartes, de celle de bienvenue jusqu’à celle de précaution."
-      ],
+      "summary": "Vieille Verdeline de Vert-Bois-Rives, connue pour ses tartes et ses conseils non demandés.",
       "aliases": [],
       "links": [
         {
           "label": "Vert-Bois-Rives",
           "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Pedro",
+          "href": "#fiche/personnage-pedro"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "À Vert-Bois-Rives, Odette accueille les visiteurs à la grande table du village. Il y a la tarte d’accueil, celle de bienvenue, celle des retrouvailles et, au cas où tout cela ne suffirait pas, la tarte de précaution. Sa petite maison couverte de mousse se reconnaît aux bouquets d’herbes qui sèchent sous le toit. Sur la porte, elle annonce des tartes, des infusions et des conseils non demandés. Elle estime que ce sont les meilleurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand le village accueille les Croapoteurs, Odette rassemble les volontaires et demande à Pedro de les préparer à aider les habitants si le danger approche. Elle connaît bien les gens du village, et ils l’écoutent. Pas seulement parce qu’elle ressert de la tarte."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odette/01-tarte.webp",
+          "caption": "Odette offre une tarte à Pedro à Vert-Bois-Rives.",
+          "alt": "Odette offre une tarte à Pedro à Vert-Bois-Rives.",
+          "width": 1438,
+          "height": 810
         }
       ]
     },
@@ -2319,10 +2496,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Volontaire de Vert-Bois-Rives.",
-      "paragraphs": [
-        "Violette-de-Suie s’entraîne avec Pedro et les volontaires de Vert-Bois-Rives. Elle se distingue par son caractère silencieux et son sang-froid."
-      ],
+      "summary": "Verdeline de Vert-Bois-Rives et volontaire auprès des Croapoteurs.",
       "aliases": [],
       "links": [
         {
@@ -2332,6 +2506,48 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Odette",
+          "href": "#fiche/personnage-odette"
+        },
+        {
+          "label": "Brin d’Aulne",
+          "href": "#fiche/personnage-brin-daulne"
+        },
+        {
+          "label": "Pedro",
+          "href": "#fiche/personnage-pedro"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Les lanternes du village"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Vert-Bois-Rives, quand une lanterne vacille alors qu’il n’y a pas de vent, on la porte chez Violette-de-Suie. Elle remet les vitres en place, redresse les montures et rend les lanternes souvent plus propres qu’on ne les lui a confiées. Il lui reste presque toujours une trace de suie sur le nez. Elle ne s’en aperçoit que si quelqu’un le lui dit, et les gens du village ont depuis longtemps arrêté de le lui dire."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/violette-de-suie/01-lanternes.webp",
+          "caption": "Violette-de-Suie nettoie une lanterne dans son atelier.",
+          "alt": "Violette-de-Suie nettoie une lanterne dans son atelier.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Une volontaire qui parle peu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Odette rassemble les volontaires du village, Violette se présente à son tour. Elle est amoureuse de Brin d’Aulne et le connaît assez pour savoir qu’il serait capable de partir seul au combat, persuadé que sa casserole suffira. Elle suit donc avec lui la formation de Pedro. On la remarque à sa discrétion et à son arbalète, presque aussi grande qu’elle. Brin parle davantage quand il a peur. Violette, elle, lui fait remarquer que ça ne le rassure pas autant qu’il le croit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle accompagne les Croapoteurs au Tartare pour aider à ramener les prisonniers. On l’entend peu pendant cette sortie. Avec Brin, elle ferme la marche pendant une partie de la sortie et veille sur ceux qui avancent le plus lentement."
         }
       ]
     },
