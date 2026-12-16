@@ -590,15 +590,90 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Musicien et guitariste.",
-      "paragraphs": [
-        "Tino accompagne Marisa à la guitare portugaise. Ils composent ensemble et se produisent notamment lors des célébrations du quartier et au mariage de Pam et Moe."
-      ],
+      "summary": "Guitariste et compositeur. Il tient le Saudade, aux Amardinho, avec son épouse Marissa.",
       "aliases": [],
       "links": [
         {
+          "label": "Marissa",
+          "href": "#fiche/personnage-marisa"
+        },
+        {
           "label": "Les Rives de Santa Maria",
           "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        },
+        {
+          "label": "Clarisse",
+          "href": "#fiche/personnage-clarisse"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Les vendredis de La Cale Bleue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bien avant de jouer avec Marissa, Tino était le guitariste des Écluses, un trio formé avec une contrebassiste et un percussionniste. Ils jouaient presque tous les vendredis à La Cale Bleue, un café-concert des Amarres, derrière les Halles cubaines. La scène était si petite que le percussionniste attendait que la contrebasse soit en place avant de monter."
+        },
+        {
+          "type": "paragraph",
+          "text": "La guitare portugaise de Tino ouvrait souvent le premier morceau, seule, avant que les deux autres le rejoignent. Le trio mêlait des mélodies inspirées du fado à des percussions brésiliennes. Tino aimait changer la fin d’un morceau selon la salle : la rallonger si les gens dansaient encore, ou laisser la guitare finir seule s’ils s’étaient tus pour écouter."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tino/01-cale-bleue.webp",
+          "caption": "Tino et les Écluses à La Cale Bleue.",
+          "alt": "Tino joue de la guitare portugaise avec une contrebassiste et un percussionniste.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "De la scène au Saudade"
+        },
+        {
+          "type": "paragraph",
+          "text": "Marissa est venue chanter un soir à La Cale Bleue. Les Écluses avaient l’habitude de jouer sans chanteur ; Tino a dû lui faire de la place dans des morceaux qu’ils connaissaient pourtant par cœur. Ils ont remis ça la semaine suivante, puis se sont mis à écrire ensemble."
+        },
+        {
+          "type": "paragraph",
+          "text": "Au Saudade, le bar qu’ils tiennent aux Amardinho, le duo a composé une chanson sur les rivalités entre les Amardinho et Coquelicão. Elle mêle des voix et des percussions brésiliennes et rappelle ce que les deux quartiers partagent encore, notamment les chants du dimanche à Santa Maria del Lucullus."
+        },
+        {
+          "type": "heading_2",
+          "text": "Une musique qu’il emporte partout"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tino ne joue pas qu’au Saudade. Lors d’une soirée au Grand Clément, il apporte des instruments venus de Ryogan. Les rythmes des Amardinho gagnent la salle, Gus et Moe mêlent leurs voix aux percussions, et Clarisse et Pam se mettent à danser entre les tables."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tino/02-instruments-de-ryogan.webp",
+          "caption": "Les instruments de Ryogan au Grand Clément.",
+          "alt": "Tino déballe un instrument à percussion au Grand Clément.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le mariage de Pam et Moe, Tino accorde sa guitare sur le parvis de Santa Maria pendant que Marissa s’échauffe la voix. Elle chante quand les portes s’ouvrent pour Pam. Plus tard, devant le Grand Clément, le duo retrouve une habitude des vendredis de La Cale Bleue : tant que les gens dansent, il reste un morceau à jouer."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tino/03-parvis-de-santa-maria.webp",
+          "caption": "Tino accorde sa guitare sur le parvis de Santa Maria.",
+          "alt": "Tino accorde sa guitare portugaise devant Santa Maria del Lucullus pendant que Marissa s’échauffe.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tino/04-bal-sous-les-lampions.webp",
+          "caption": "Tino et Marissa au bal du mariage de Pam et Moe.",
+          "alt": "Tino joue de la guitare et Marissa chante alors que les invités dansent sous les lampions.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },
@@ -609,24 +684,102 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Photographe installé à Malmizer.",
-      "paragraphs": [
-        "Photographe indépendant, Pedro travaille à l’atelier « Vous Aussi Appentis – Photographie & Lumière ». Il réalise notamment les photos du mariage de Pam et Moe et documente les événements qui traversent la ville.",
-        "Il encadre également des volontaires à Vert-Bois-Rives pendant la crise des Enfants Chauves."
-      ],
+      "summary": "Photographe indépendant installé à Malmizer.",
       "aliases": [],
       "links": [
         {
-          "label": "Duché de Malmizer",
+          "label": "Histoire de Ruffiac-le-Château",
+          "href": "#fiche/4219b1f3b04a809986abf498ee778c14"
+        },
+        {
+          "label": "Le Duché de Malmizer",
           "href": "#fiche/41b9b1f3b04a8174a0c7d8783c769f7e"
+        },
+        {
+          "label": "Baboush VIII",
+          "href": "#fiche/4219b1f3b04a813ba4d4f3c0ff2f2688"
         },
         {
           "label": "Vert-Bois-Rives",
           "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "De Ruffiac à Malmizer"
         },
         {
-          "label": "Coup d’État des Enfants Chauves",
-          "href": "#fiche/coup-etat-enfants-chauves"
+          "type": "paragraph",
+          "text": "Pedro est né à Ruffiac-le-Château. Enfant, il skiait dès qu’il le pouvait à Ruffiac 3000. Il a aussi de la famille à Bona Furtuna, où il retourne souvent. Il a installé sa boutique, Vous Aussi Appentis – Photographie & Lumière, à Malmizer, près de la rédaction de L’Hebdo. Mais il préfère traverser Lucullus avec son appareil en bandoulière plutôt que d’attendre derrière son comptoir."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pedro/01-ruffiac-ski.webp",
+          "caption": "Pedro enfant à Ruffiac 3000.",
+          "alt": "Pedro skie sur une piste bordée de sapins à Ruffiac 3000.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Au Grand Clément, Gus et Clarisse le voient passer si souvent à l’heure du repas que l’auberge est devenue sa cantine. Quand il est de retour à Malmizer, un match au François-Poutrain est une bonne raison de ressortir. Pedro aime le rugby, et pas seulement quand il peut faire de belles images au bord du terrain."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pedro/02-boutique-malmizer.webp",
+          "caption": "Pedro dans sa boutique à Malmizer.",
+          "alt": "Pedro examine des tirages derrière le comptoir de son atelier de photographie.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Du bord de la touche au portrait du prince"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedro a réalisé le catalogue de saison du Racing Malmizer et signé le portrait officiel de Baboush VIII. Ce sont deux commandes très différentes : sur le terrain, il faut saisir un geste qu’on ne pourra pas faire rejouer ; pour un portrait officiel, tout est en place, mais il faut attendre que la personne devant l’objectif cesse de penser à sa pose."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pedro/03-portrait-baboush.webp",
+          "caption": "Pedro photographie Baboush VIII.",
+          "alt": "Pedro cadre le prince Baboush VIII avec un appareil sur trépied.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pedro/04-racing-malmizer.webp",
+          "caption": "Pedro réalise les photos du Racing Malmizer.",
+          "alt": "Pedro photographie les joueurs de rugby depuis le bord du terrain.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Au mariage de Pam et Moe, son flash rate au premier essai. Pedro en rit, reprend la photo et réussit son portrait. Il met ensuite un tirage à part pour l’offrir. Il peut aussi photographier une ville inquiète, comme pendant l’affaire du Ruban Noir, mais il n’a pas besoin d’un grand événement pour trouver une image qui compte."
+        },
+        {
+          "type": "heading_2",
+          "text": "Les Croapoteurs et les Verdelins"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, Patéo l’amène chez les Croapoteurs, avec Loïs et Rishi. Pedro arrive aux réunions chargé d’appareils rafistolés. Quand le groupe a besoin de quelqu’un au Grand Théâtre, il y couvre une soirée officielle avec son appareil. Il connaît assez bien ce métier pour ne pas se laisser distraire par ce que tout le monde est venu regarder."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Vert-Bois-Rives, c’est Odette qui lui demande de former des volontaires et de les aider à organiser des évacuations. Il hésite, puis accepte : il veut que les gens sachent s’entraider, pas qu’ils jouent aux héros. Il doit notamment faire comprendre à Brin d’Aulne que son sérieux n’est pas en cause, même si son casque ressemble furieusement à une casserole. L’appareil est posé pour un moment, mais Pedro n’a pas changé de priorité : avant de regarder la scène, il regarde les gens."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pedro/05-brin-daulne.webp",
+          "caption": "Pedro avec Brin d’Aulne et les volontaires de Vert-Bois-Rives.",
+          "alt": "Pedro échange avec les Verdelins rassemblés, dont Brin d’Aulne coiffé d’une casserole.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },
@@ -636,14 +789,122 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Artisan du bois à Bella Riva.",
-      "paragraphs": [
-        "Dans son Atelier de Bois & Curiosités, Raffin travaille le bois et réalise des aménagements sur mesure. Il fabrique notamment les étagères claires qui habillent le club de lecture de Balthazar à Bella Riva."
-      ],
+      "summary": "Artisan du bois à La Plaine, des figurines de son atelier aux commandes de Baboush VIII.",
       "aliases": [
         "Raffin"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Reez",
+          "href": "#fiche/personnage-reez"
+        },
+        {
+          "label": "Baboush VIII",
+          "href": "#fiche/4219b1f3b04a813ba4d4f3c0ff2f2688"
+        },
+        {
+          "label": "Les Terrasses des Oliviers",
+          "href": "#fiche/41b9b1f3b04a81d7b5cad56cae1f0220"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Le garçon qui reniflait les murs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Raffin Perqueto est né à La Plaine. Il a le même âge que Balthazar et Reez. Petit, il allait à l’École Arbre, juste à côté de l’aéroport. Il était déjà fasciné par le bois. Un jour, sa maîtresse l’a surpris le nez contre un mur : il essayait de retrouver l’odeur d’un arbre. Elle lui a expliqué que l’école en avait la forme, mais qu’elle n’était pas faite du même matériau. Raffin a retenu la leçon à sa manière : depuis, il ne se fie jamais à la forme d’un objet pour savoir de quoi il est fait."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/raffin/01-ecole-arbre.webp",
+          "caption": "Raffin enfant à l’École Arbre.",
+          "alt": "Raffin renifle le mur de la classe pendant que sa maîtresse lui explique qu’il n’est pas en bois.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "L’Atelier de Bois & Curiosités"
+        },
+        {
+          "type": "paragraph",
+          "text": "À La Plaine, une enseigne gravée à la main indique l’atelier de Raffin. Derrière la porte, parmi la sciure et les outils, on trouve des animaux sculptés, des bustes et même des meubles miniatures. Raffin parle peu quand un visiteur arrive. Il suffit de lui demander ce qu’on pourrait faire d’une pièce trop étroite ou d’une poutre encombrante pour qu’il attrape son crayon et commence à dessiner. On découvre alors quelqu’un de précis, qui a souvent plusieurs idées avant même que son client ait fini de parler."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/raffin/02-atelier-la-plaine.webp",
+          "caption": "Raffin à l’Atelier de Bois & Curiosités.",
+          "alt": "Raffin examine un oiseau sculpté sur son établi à La Plaine.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Il ne s’en tient pas aux méthodes qu’il connaît déjà. Il imagine des arches en bois lamellé-collé, travaille avec des matériaux composites et met au point un revêtement pour renforcer ses constructions. Dans ses croquis, il arrive même à faire une place à des capteurs Solakaïa sans leur laisser dénaturer le toit."
+        },
+        {
+          "type": "heading_2",
+          "text": "Des commandes pour le centre-ville"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le prince Baboush VIII lui a commandé plusieurs pièces pour habiller des bâtiments du centre-ville. Raffin a dessiné des panneaux rainurés pour adoucir l’écho d’une salle de réunion et de longs bancs aux angles arrondis pour une salle d’attente municipale. Pour choisir les finitions, il a apporté de vrais échantillons : il voulait qu’on puisse passer la main sur le bois plutôt que de décider à partir d’un dessin."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/raffin/03-commande-baboush.webp",
+          "caption": "Raffin présente ses échantillons de bois à Baboush VIII.",
+          "alt": "Raffin montre différents bois à Baboush VIII, qui tient un échantillon et pose son autre main sur la table.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "À La Plaine, il travaille aussi sur des objets qui ne finiront jamais dans un bâtiment officiel. Quand une commerçante a voulu jeter le vieux comptoir de sa famille, Raffin en a tiré une série de tabourets : il avait gardé sur chacun un morceau du rebord usé, celui sur lequel les habitués s’étaient accoudés pendant des années."
+        },
+        {
+          "type": "heading_2",
+          "text": "Un chantier sous surveillance"
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est à La Plaine que Raffin a son atelier, mais l’un de ses chantiers les plus visibles se trouve à Bella Riva. Pour le club de lecture de Balthazar, il a conçu une maison avec une façade de bois clair, des touches d’ocre et de bleu nuit, et un escalier extérieur vers l’habitation. Une fois la structure debout, il a fabriqué les étagères qui habillent le rez-de-chaussée."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/raffin/04-chantier-bella-riva.webp",
+          "caption": "Le chantier du club de lecture à Bella Riva.",
+          "alt": "Raffin inspecte la façade turquoise du club en tenant ses plans.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, il n’allait plus de soi de pouvoir terminer un chantier. Les Gardiens Lisses sont venus inspecter son atelier, puis contrôler la construction à Bella Riva. Raffin vivait mal ces visites. Une fois les inspecteurs partis, il reprenait pourtant le travail. Il restait une charpente à achever, un plancher à poser et des livres qui auraient besoin d’étagères."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le sens du détail"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un jour, en passant au club, Raffin remarque qu’une planche n’est plus celle qu’il connaissait. Le fil du bois ne court pas dans le même sens. Pour les autres, l’étagère n’a pas changé ; lui voit tout de suite que quelqu’un y a touché. Ce n’est pas sa méfiance qui lui met la puce à l’oreille. Il connaît simplement le bois et se souvient du travail qu’il a fait."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/raffin/05-le-fil-du-bois.webp",
+          "caption": "Raffin examine le fil d’une planche.",
+          "alt": "Raffin passe les doigts sur une étagère pour comparer le bois.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Reez, qui tient le bar voisin du club à Bella Riva, s’amuse volontiers de sa timidité. Raffin le reprend pourtant sans hésiter sur un mot : il préfère qu’on l’appelle artisan. Chez lui, le titre vaut autant pour les petites figurines de l’atelier que pour les bâtiments qu’il laisse debout."
+        }
+      ]
     },
     {
       "name": "Rishi",
@@ -665,11 +926,107 @@ window.LDR_CHARACTER_DATA = {
         "ville"
       ],
       "summary": "Patron d’un bar à Bella Riva.",
-      "paragraphs": [
-        "Le bar de Reez réunit des commerçants et des habitants de Bella Riva, non loin du club de lecture. Reez connaît bien Raffin et Balthazar et accueille ses clients avec un goût marqué pour la plaisanterie."
-      ],
       "aliases": [],
-      "links": []
+      "links": [
+        {
+          "label": "Raffin Perqueto",
+          "href": "#fiche/personnage-raffin-perqueto"
+        },
+        {
+          "label": "Histoire de Sappling City",
+          "href": "#fiche/4259b1f3b04a8149895bcf979cbe5ee1"
+        },
+        {
+          "label": "Les Terrasses des Oliviers",
+          "href": "#fiche/41b9b1f3b04a81d7b5cad56cae1f0220"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Trop de silence à Sappling City"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reez est né à Sappling City, entre les maisons blanches et les sapins. Il a le même âge que Raffin et Balthazar. Petit, il trouvait la ville si calme qu’il criait déjà pour qu’on le remarque. Quand quelqu’un lui demandait de baisser la voix, il attendait que la personne tourne au coin de la rue pour recommencer. À Bella Riva, on le reconnaît aujourd’hui à ses rouflaquettes, à sa carrure et au rire qu’on entend avant de le voir."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/reez/01-sappling-city.webp",
+          "caption": "Reez enfant à Sappling City.",
+          "alt": "Reez appelle ses amis à pleins poumons dans une rue entre les sapins.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le papier qu’il attendait"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reez arrive à Lucullus quelques semaines avant l’apparition des Enfants Chauves, avec un projet précis : ouvrir un bar. Il a trouvé son local à Bella Riva, mais les démarches traînent. Quand un formulaire revient, il en manque un autre. À force de faire la navette, il finit par connaître l’ordre des guichets mieux que l’ordre des bouteilles derrière son futur comptoir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsqu’il obtient enfin l’autorisation d’ouvrir, le club de lecture de Balthazar est encore en chantier, juste à côté. Reez propose déjà de l’aider et de lui préparer une carte de cocktails. Son propre bar n’a pas encore de nom, mais il sait ce qu’il veut en faire : un endroit où l’on peut entrer sans invitation et finir par connaître les gens de la table d’à côté."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/reez/02-ouverture-du-bar.webp",
+          "caption": "Reez prépare l’ouverture de son bar à Bella Riva.",
+          "alt": "Reez essuie la devanture de son bar mitoyen de la librairie turquoise.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Les fêtes et le mur mitoyen"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reez aime organiser des fêtes. Un soir où il a plus de monde que de sièges, il demande aux habitués de rapporter une chaise de chez eux. Le bar se remplit de tabourets, de chaises de cuisine et d’un fauteuil que personne ne veut rendre. Raffin repart avec deux pieds branlants à réparer ; Reez lui garde la meilleure place pour le lendemain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les voisins n’apprécient pas toujours ses soirées autant que lui. Un jour, le bar fait tant de bruit que les enfants réunis au club de lecture n’entendent plus l’histoire de Balthazar. Reez traverse chez le voisin. Pour s’excuser, il baisse le volume et offre une tournée de chocolats chauds aux enfants. Cette fois, son entrée fait presque autant de bruit que ses excuses, mais il attend la fin de l’histoire avant de reprendre la tournée."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/reez/03-chocolats-chauds.webp",
+          "caption": "Une tournée de chocolats chauds au club de lecture.",
+          "alt": "Reez apporte des mugs aux enfants pendant que Balthazar tient son livre ouvert.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Une chaise pour ses amis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Raffin et Balthazar passent souvent boire un verre chez lui. Reez plaisante sur la timidité de Raffin, mais il sait le laisser parler quand ça compte. Un soir, l’artisan lui raconte qu’une planche a été remplacée dans une étagère du club. Reez fait mine de traiter l’affaire comme un crime contre la menuiserie. Puis il baisse la voix. Il leur dit de ne pas prendre l’intrusion à la légère et leur rappelle qu’ils peuvent revenir sans prévenir, tirer une chaise et parler chez lui."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/reez/04-reez-et-raffin.webp",
+          "caption": "Reez et Raffin au bar.",
+          "alt": "Reez fait rire Raffin autour d’une table dans son bar.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Bella Riva retrouve un peu de calme, les habitués reprennent leurs places en terrasse. Reez, lui, n’a toujours pas appris à rire moins fort. Plus personne ne le lui demande vraiment."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/reez/05-la-terrasse.webp",
+          "caption": "La terrasse du bar de Reez à Bella Riva.",
+          "alt": "Reez sert des habitués sur la terrasse qui jouxte le club de lecture.",
+          "width": 1439,
+          "height": 810
+        }
+      ]
     },
     {
       "name": "Loïs",
