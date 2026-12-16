@@ -455,40 +455,178 @@ window.LDR_CHARACTER_DATA = {
       ]
     },
     {
-      "name": "Orel",
+      "name": "Orel Martinov",
       "slug": "orel",
       "tags": [
         "historique",
         "ville"
       ],
-      "summary": "Ingénieur aéronautique et cartographe au sein de la résistance.",
-      "paragraphs": [
-        "Orel apporte son expertise technique aux côtés de Lorenzo. Il transforme ses observations de terrain en cartes qui servent de repères au groupe de Labavure."
+      "summary": "Ingénieur aéronautique et cartographe, co-inventeur de l’Atlas Martinov.",
+      "aliases": [
+        "Orel"
       ],
-      "aliases": [],
       "links": [
+        {
+          "label": "Lorenzo Martinov",
+          "href": "#fiche/personnage-lorenzo"
+        },
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
         }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/orel-01-cartographie.webp",
+          "caption": "Orel à sa table de cartographie à El Camino.",
+          "alt": "Orel assemble plusieurs feuilles de relevés devant une fenêtre ouverte sur les collines d’El Camino.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Grandir à El Camino"
+        },
+        {
+          "type": "paragraph",
+          "text": "Orel et son frère jumeau Lorenzo grandissent à El Camino. Leur père, Igor Martinov, est chercheur à la base spatiale ASTREL de Lucullus. Leur mère, Sylvianna Martinov, est l’une des grandes cosmonautes de l’histoire de LDR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Sylvianna leur raconte ses missions, les deux frères n’en retiennent pas les mêmes détails. Orel dessine les trajets qu’elle décrit sur les vieilles cartes rapportées par Igor. Lorenzo, lui, fabrique des maquettes des appareils qui l’y ont emmenée. Plus tard, ils travaillent de la même façon : Lorenzo conçoit les instruments de relevé, et Orel écrit les programmes qui transforment leurs mesures en cartes utilisables sur le terrain."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/orel-04-jumeaux-enfants.webp",
+          "caption": "Orel et Lorenzo enfants, à El Camino.",
+          "alt": "Dans la maison familiale, Orel dessine une carte à côté de Lorenzo et de sa maquette de capsule.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Les inventions des jumeaux Martinov"
+        },
+        {
+          "type": "bulleted_list_item",
+          "text": "L’Atlas Martinov. Une carte interactive des routes, des ponts et des pistes d’atterrissage. Chaque relevé est daté. Quand une crue emporte un pont, les équipes du génie d’El Camino peuvent distinguer un passage encore utilisable d’un tracé qui n’existe plus que sur le papier."
+        },
+        {
+          "type": "bulleted_list_item",
+          "text": "La Luciole. Une balise de secours pliable qu’on embarque dans les appareils de transport. Une fois au sol, les équipes s’en servent pour signaler leur point de rendez-vous aux équipages de secours. Sur l’Atlas, chaque Luciole porte le nom de l’équipe qui l’a posée."
+        },
+        {
+          "type": "bulleted_list_item",
+          "text": "Le Relief de poche. Une petite table qui fait apparaître le terrain en relief. Les équipes du génie et les pilotes de secours l’utilisent pour préparer leurs évacuations. Un village peut paraître tout proche à vol d’oiseau ; sur le Relief, on voit le ravin qui le sépare de la route."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/orel-02-relief-de-poche.webp",
+          "caption": "Le Relief de poche, alimenté par l’Atlas Martinov.",
+          "alt": "Orel présente à un ingénieur un modèle du relief, où apparaissent un pont et les routes qui le desservent.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Des cartes pour les Croapoteurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Orel et Lorenzo mettent leur savoir-faire au service de la résistance. Pour le groupe de Nathaniel Labavure, Orel rassemble les observations de terrain et les reporte sur des cartes que chacun peut lire. Il y applique la même règle qu’à l’Atlas : indiquer ce qui a été vérifié et laisser en blanc ce qu’on ne connaît pas encore."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/orel-03-croapoteurs.webp",
+          "caption": "Au repaire des Croapoteurs.",
+          "alt": "Orel compare les notes de son carnet à un croquis qu’un membre des Croapoteurs lui présente.",
+          "width": 1440,
+          "height": 810
+        }
       ]
     },
     {
-      "name": "Lorenzo",
+      "name": "Lorenzo Martinov",
       "slug": "lorenzo",
       "tags": [
         "historique",
         "ville"
       ],
-      "summary": "Ingénieur aéronautique engagé dans la résistance.",
-      "paragraphs": [
-        "Lorenzo travaille avec Orel. Tous deux mettent leur connaissance des questions techniques au service de la résistance, notamment lorsque le groupe cherche à s’orienter et à mieux comprendre les moyens dont il dispose."
+      "summary": "Ingénieur aéronautique, co-inventeur de l’Atlas Martinov.",
+      "aliases": [
+        "Lorenzo"
       ],
-      "aliases": [],
       "links": [
+        {
+          "label": "Orel Martinov",
+          "href": "#fiche/personnage-orel"
+        },
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Grandir à El Camino"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenzo grandit à El Camino avec son frère jumeau Orel. Leur père, Igor Martinov, est chercheur à la base spatiale ASTREL de Lucullus. Leur mère, Sylvianna Martinov, est l’une des grandes cosmonautes de l’histoire de LDR."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enfants, ils écoutent Sylvianna raconter ses missions. Orel en trace les itinéraires sur les vieilles cartes rapportées par Igor, tandis que Lorenzo construit des maquettes des appareils qui l’y ont emmenée. Plus tard, Lorenzo devient ingénieur aéronautique. Il conçoit les instruments de relevé que son frère utilise pour dresser ses cartes."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/lorenzo-01-maquette.webp",
+          "caption": "Lorenzo enfant, à El Camino.",
+          "alt": "Lorenzo peint une étoile sur la maquette de sa capsule, près de la fenêtre.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Les inventions des jumeaux Martinov"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’armée d’El Camino adopte plusieurs de leurs inventions, notamment pour le génie et les secours : l’Atlas Martinov, qui garde la trace des derniers relevés sur les routes, les ponts et les pistes ; la Luciole, une balise pliable pour signaler un point de rendez-vous aux équipages de secours ; et le Relief de poche, une table qui permet de lire le terrain en trois dimensions avant une évacuation."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/lorenzo-02-atelier.webp",
+          "caption": "Le prototype de la Luciole.",
+          "alt": "Lorenzo ajuste le capot ambré de la balise sur son établi.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/lorenzo-03-essai-luciole.webp",
+          "caption": "Un essai de la Luciole à El Camino.",
+          "alt": "Lorenzo présente la balise de secours allumée à deux membres d’un équipage.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/martinov/lorenzo-04-jumeaux-adultes.webp",
+          "caption": "Orel et Lorenzo dans leur atelier à El Camino.",
+          "alt": "Orel et Lorenzo, adultes, se tiennent près de leur carte en relief et de la Luciole.",
+          "width": 1440,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Aux côtés des Croapoteurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Lorenzo et Orel mettent leurs compétences au service de la résistance. Pour le groupe de Nathaniel Labavure, Lorenzo aide à tirer parti du matériel disponible. Orel, lui, transforme les observations recueillies sur le terrain en cartes que les autres peuvent utiliser. C’est la même répartition qu’à El Camino, avec bien moins de moyens."
         }
       ]
     },
