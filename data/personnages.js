@@ -306,11 +306,7 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Explorateur verdelin de Vert-Bois-Rives.",
-      "paragraphs": [
-        "Gidéon aime les cartes, les chemins oubliés et les histoires racontées par les anciens de Vert-Bois-Rives. Il quitte le village avec son sac de voyage et son chapeau à plume.",
-        "Cousin de Siméon Poltronom, il connaît bien les environs et accompagne Balthazar sur les chemins des Deux Rives."
-      ],
+      "summary": "Explorateur verdelin de Vert-Bois-Rives, amateur de cartes et de détours.",
       "aliases": [
         "Gideon"
       ],
@@ -322,6 +318,148 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "La Linea",
           "href": "#fiche/41b9b1f3b04a81458939f74e2370825d"
+        },
+        {
+          "label": "Brin d’Aulne",
+          "href": "#fiche/personnage-brin-daulne"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
+        {
+          "label": "Siméon Poltronom",
+          "href": "#fiche/personnage-simeon-poltronom"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Le premier pas hors du village"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ailleurs qu’à Vert-Bois-Rives, la barbe blanche de Gidéon suffit à le faire passer pour un vieil homme. Chez les Verdelins, les anciens lui trouvent encore beaucoup de jeunesse, surtout quand il promet d’être rentré avant le dîner. Petit comme les siens, il ne part jamais sans son sac de voyage ni son chapeau cabossé à plume."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il a grandi en écoutant les récits des anciens et en recopiant leurs cartes. Ce qui l’intriguait, c’était les chemins qui s’arrêtaient au bord de la feuille. Son cousin Siméon Poltronom a fini par bâtir La Linea. Gidéon, lui, a pris la route. Il se présente volontiers comme l’explorateur officiel de Vert-Bois-Rives. Au village, personne ne se souvient de l’avoir nommé."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/01-enfance.webp",
+          "caption": "Gidéon enfant découvre les cartes à Vert-Bois-Rives.",
+          "alt": "Gidéon enfant découvre les cartes à Vert-Bois-Rives.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Cinq aventures exceptionnelles, d’après Gidéon"
+        },
+        {
+          "type": "heading_2",
+          "text": "1. Le chemin des maisons blanches · Sappling City"
+        },
+        {
+          "type": "paragraph",
+          "text": "En cherchant à monter jusqu’à la cime du plus grand sapin des environs, Gidéon a trouvé un ancien sentier qui rejoignait les premières maisons blanches de Sappling City. Il a fait le trajet une seconde fois avec le facteur, qui a gagné une demi-heure sur sa tournée. Gidéon précise qu’il aurait pu lui en faire gagner une entière si le facteur n’avait pas tenu à livrer toutes ses lettres."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/02-sappling.webp",
+          "caption": "Gidéon montre le chemin des maisons blanches au facteur de Sappling City.",
+          "alt": "Gidéon montre le chemin des maisons blanches au facteur de Sappling City.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "2. La cloche sous les sapins · Bourg-Lucullus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un soir de brouillard, Gidéon a entendu sonner une cloche loin des remparts. Les gens du Bourg lui ont expliqué qu’on n’entendait pas les cloches de si loin par ce temps-là. Il y est retourné avec une lanterne et a retrouvé, sous un abri de bois, une vieille cloche dont le battant remuait dans le vent. Depuis, le jour où il raconte l’histoire, il y a toujours un peu moins de vent et un peu plus de mystère."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/03-cloche.webp",
+          "caption": "Gidéon retrouve la cloche sous les sapins de Bourg-Lucullus.",
+          "alt": "Gidéon retrouve la cloche sous les sapins de Bourg-Lucullus.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "3. La passagère clandestine · Bona Furtuna"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gidéon avait emprunté un canot pour aller dessiner la côte. Quand il s’est retourné, une chèvre avait sauté à bord et mâchait déjà le coin de sa carte. Il a dû accoster dans une crique qu’il n’avait pas prévu de relever. Il y a passé l’après-midi à dessiner les rochers. Sur son carnet, la crique s’appelle toujours l’Anse du Second, en hommage à la seule passagère qui lui ait jamais imposé sa route."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/04-canot.webp",
+          "caption": "Une chèvre s’invite à bord du canot de Gidéon à Bona Furtuna.",
+          "alt": "Une chèvre s’invite à bord du canot de Gidéon à Bona Furtuna.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "4. Le quai aux lanternes · Les Amarres"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après une grosse pluie, les lanternes d’un petit débarcadère se reflétaient dans l’eau à la place des pavés. Gidéon y est revenu en barque pour récupérer une caisse de livres laissée sur le quai. Il a ensuite dessiné le même endroit deux fois dans son carnet, à marée basse et à marée haute. C’est la seule carte de sa collection dont il conseille de lire le verso avant de partir."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/05-lanternes.webp",
+          "caption": "Gidéon récupère une caisse de livres sur le quai des Amarres.",
+          "alt": "Gidéon récupère une caisse de livres sur le quai des Amarres.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "5. La montagne pliée · Ruffiac-le-Château"
+        },
+        {
+          "type": "paragraph",
+          "text": "Voilà des années que Gidéon cherchait à expliquer pourquoi sa carte indiquait un seul sommet là où il en voyait deux. Sur les hauteurs de Ruffiac, le vent a enfin déplié un rabat qu’il prenait pour un renfort du papier. Le second sommet était là depuis le début. Il garde cette carte en bon état : c’est, dit-il, le seul endroit où il ait réussi à ranger une montagne dans sa poche."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/06-ruffiac.webp",
+          "caption": "Gidéon déplie sa carte face aux deux sommets de Ruffiac.",
+          "alt": "Gidéon déplie sa carte face aux deux sommets de Ruffiac.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Ce qu’il rapporte à Vert-Bois-Rives"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Ruffiac, près de la source du Lucullus, Balthazar l’a rencontré alors qu’il parlait à une statue. Gidéon lui a laissé une énigme sur des murs roses qui se reflètent dans le fleuve. C’est sa façon de donner une piste : il indique assez de choses pour qu’on ait envie de partir, et pas assez pour qu’on puisse faire l’économie du voyage."
+        },
+        {
+          "type": "paragraph",
+          "text": "De retour au village, il ouvre volontiers ses cartes à ceux qui veulent les voir. Brin d’Aulne pourrait l’écouter des heures. Ce qu’il admire chez lui, ce n’est pas tellement la taille de ses exploits : c’est qu’un Verdelin du village ait eu envie de découvrir le monde, puis se soit effectivement mis en route."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Bella Riva, Gidéon passe souvent à la librairie de Balthazar. Il vient rendre un livre et repart généralement avec un autre, après avoir raconté pourquoi il a mis si longtemps à rapporter le premier."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gideon/07-librairie.webp",
+          "caption": "Gidéon rend visite à Balthazar devant la librairie de Bella Riva.",
+          "alt": "Gidéon rend visite à Balthazar devant la librairie de Bella Riva.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },
@@ -912,12 +1050,108 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Graphiste du club de lecture de Bella Riva.",
-      "paragraphs": [
-        "Rishi travaille sur les affiches et la présentation du club de lecture. Il propose une identité graphique à Balthazar et prête une attention particulière aux signes, aux dessins et à leur mise en page."
-      ],
+      "summary": "Graphiste de Lucullus-les-Deux-Rives, auteur de la nouvelle identité visuelle de la mairie.",
       "aliases": [],
-      "links": []
+      "links": [
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        },
+        {
+          "label": "Loïs",
+          "href": "#fiche/personnage-lois"
+        },
+        {
+          "label": "Coup d’État des Enfants Chauves",
+          "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "De Bout du Mont à l’École d’art"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rishi est né en 1997 et a grandi à Bout du Mont, où sa famille, originaire du Sri Lanka, s’est installée dans les années 1970. Il se souvient qu’enfant, il dessinait les enseignes du quartier dans ses cahiers. Il changeait l’épaisseur des lettres ou la couleur du fond pour voir lesquelles on reconnaîtrait encore de l’autre côté de la rue. Un jour, un copain lui dit que son dessin est joli, puis lui demande ce que c’est. Rishi croise les bras. Pour lui, l’enseigne était pourtant très claire."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/01-bout-du-mont.webp",
+          "caption": "Rishi enfant croise les bras quand son copain ne reconnaît pas son dessin.",
+          "alt": "Rishi enfant croise les bras quand son copain ne reconnaît pas son dessin.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Il quitte Bout du Mont pour étudier à l’École d’art de LDR. Il vit aujourd’hui sur les hauteurs de Lucullus. Avec son mètre quatre-vingt-dix, il passe difficilement inaperçu. On sait aussi assez vite quand une remarque lui déplaît : il croise les bras et laisse les autres découvrir tout seuls ce qu’il trouvait évident."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/02-ecole-art.webp",
+          "caption": "À l’École d’art, Rishi présente deux épreuves imprimées.",
+          "alt": "À l’École d’art, Rishi présente deux épreuves imprimées.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Des premières enseignes à la mairie"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il se fait d’abord connaître auprès des commerçants. Aux Halles Pagnol, une boulangère lui commande des sachets et une enseigne qu’on puisse reconnaître même quand le marché est bondé. Rishi lui dessine un épi qui reprend la forme des arches des halles. Dans un atelier de réparation de vélos des Amarres, il peint une roue blanche sur le rideau métallique : on reconnaît le magasin même quand il est fermé. Et pour un torréfacteur de Bella Riva, il crée des étiquettes qu’on distingue au premier coup d’œil, même entre deux paquets presque identiques."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/03-halles-pagnol.webp",
+          "caption": "Rishi présente à la boulangère son enseigne et ses sachets assortis.",
+          "alt": "Rishi présente à la boulangère son enseigne et ses sachets assortis.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Klems Bougnat lui confie ensuite personnellement la refonte de l’identité visuelle de la mairie de LDR. Rishi garde les armoiries pour les usages officiels et dessine un signe plus simple pour les documents du quotidien. Il harmonise aussi les panneaux des services et revoit les avis municipaux : l’information importante doit se lire du trottoir, sans avoir à coller le nez à la vitre. C’est le travail qui le fait connaître à l’échelle de la ville."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/04-mairie.webp",
+          "caption": "Rishi présente sa nouvelle signalétique municipale à Klems Bougnat.",
+          "alt": "Rishi présente sa nouvelle signalétique municipale à Klems Bougnat.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Ce qu’une affiche ne dit pas toute seule"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, Rishi travaille sur des visuels pour le régime. C’est aussi à cette époque qu’il intervient sur l’identité de la librairie et du club de lecture de Balthazar, à Bella Riva. Quand il montre sa première affiche pour une lecture du samedi, on lui demande à quelle heure ça commence. Il explique que l’heure est déjà dans le dessin. Personne ne la trouve. Il repart vexé avec son affiche sous le bras et revient le lendemain avec l’heure écrite en gros, sans rien dire."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/05-affiche-librairie.webp",
+          "caption": "Dans sa librairie, Balthazar essaie de déchiffrer l’affiche de Rishi.",
+          "alt": "Dans sa librairie, Balthazar essaie de déchiffrer l’affiche de Rishi.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Plus tard, auprès des Croapoteurs, il dessine un signe pour la résistance : deux rives, un courant et un cercle ouvert. Certains y voient une grenouille, d’autres un fleuve. Le dessin finit par apparaître sur des murs et des bouts de tissu, recopié par des gens qu’il n’a jamais rencontrés. Cette fois, Rishi voit son dessin circuler sans avoir à expliquer lui-même ce qu’il faut y lire."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/rishi/06-croapoteurs.webp",
+          "caption": "Rishi dessine deux rives, un courant et un cercle ouvert.",
+          "alt": "Rishi dessine deux rives, un courant et un cercle ouvert.",
+          "width": 1439,
+          "height": 810
+        }
+      ]
     },
     {
       "name": "Reez",
@@ -1035,10 +1269,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Facteur et relais de la résistance.",
-      "paragraphs": [
-        "Facteur à Lucullus, Loïs connaît la ville à travers ses tournées et les habitants qu’il rencontre. Pendant le régime des Enfants Chauves, il contribue à maintenir les échanges entre les membres de la résistance."
-      ],
+      "summary": "Facteur de Lucullus-les-Deux-Rives et ancien minime du Racing Malmizer.",
       "aliases": [
         "Lois"
       ],
@@ -1046,6 +1277,96 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Pedro",
+          "href": "#fiche/personnage-pedro"
+        },
+        {
+          "label": "Gus Petit",
+          "href": "#fiche/personnage-gus-petit"
+        },
+        {
+          "label": "Le Duché de Malmizer",
+          "href": "#fiche/41b9b1f3b04a8174a0c7d8783c769f7e"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_2",
+          "text": "Des Bourgnes au François-Poutrain"
+        },
+        {
+          "type": "paragraph",
+          "text": "Loïs est né et a grandi dans le quartier des Bourgnes. Son père, poète du quartier, a rencontré sa mère, une Anglaise venue à Lucullus pour une convention de poésie. Elle devait repartir après la rencontre. Elle est restée, et ils ont fini par s’installer sur la Côte de la Mer Jaune."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enfant, Loïs allait voir le Racing Malmizer jouer au stade François-Poutrain. Il a ensuite porté le maillot du club jusqu’en minimes. Ses coéquipiers l’appelaient Fend-la-Bise : quand il prenait le ballon le long de la touche, le plus dur était encore de le rattraper. Il ne joue plus au Racing, mais il continue d’aller au stade avec son ami Pedro. Quand le photographe se retrouve au bord du terrain pour le catalogue du club, Loïs, lui, le retrouve en tribune au match suivant."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lois/01-minimes.webp",
+          "caption": "Loïs, dit Fend-la-Bise, court le long de la touche chez les minimes du Racing.",
+          "alt": "Loïs, dit Fend-la-Bise, court le long de la touche chez les minimes du Racing.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lois/02-match-pedro.webp",
+          "caption": "Loïs et Pedro assistent à un match au François-Poutrain.",
+          "alt": "Loïs et Pedro assistent à un match au François-Poutrain.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "heading_2",
+          "text": "Le meilleur facteur de LDR"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depuis plusieurs années, Loïs a la réputation d’être le meilleur facteur de LDR. Sa tournée se fait de 7 h à midi. Dans cette plage, il peut passer à n’importe quel moment : inutile de se fier à l’heure de la veille. À midi, la tournée est finie et l’après-midi lui appartient."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lois/03-tournee.webp",
+          "caption": "Loïs, en casquette rouge, distribue le courrier du matin.",
+          "alt": "Loïs, en casquette rouge, distribue le courrier du matin.",
+          "width": 1438,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Aux Bourgnes, on raconte qu’il est presque aussi rapide que l’Ultraloop. La Poste n’a jamais homologué la comparaison et Loïs fait remarquer que l’Ultraloop n’a jamais eu à monter six étages pour faire signer un recommandé. Il retrouve aussi des destinataires dont l’adresse se résume à « la maison à la porte bleue après le pont ». Les jours où il y a trois portes bleues, il commence par celle où le chien le connaît déjà."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le courrier des Croapoteurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous les Enfants Chauves, la Poste est utilisée pour surveiller les habitants. Loïs continue de faire sa tournée et devient l’un des premiers membres recrutés par Patéo chez les Croapoteurs. Sa casquette rouge, sa discrétion et son allure pressée font partie du paysage. Quand il remet à Gus Petit un paquet marqué d’une minuscule grenouille, l’échange ressemble à toutes ses autres livraisons."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lois/04-paquet-gus.webp",
+          "caption": "Loïs remet un paquet marqué d’une grenouille à Gus Petit.",
+          "alt": "Loïs remet un paquet marqué d’une grenouille à Gus Petit.",
+          "width": 1439,
+          "height": 810
+        },
+        {
+          "type": "paragraph",
+          "text": "Lors de la soirée officielle au Grand Théâtre, il aide à préparer l’évacuation. Le groupe lui trouve un titre qui ne figure dans aucun registre de la Poste : architecte de la fuite. Après la destruction du quartier général, il arrive à Vert-Bois-Rives avec trois sacs de courrier. On lui demande pourquoi il courait au milieu du chaos. Il lui restait, dit-il, deux lettres à distribuer."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lois/05-trois-sacs.webp",
+          "caption": "Loïs arrive à Vert-Bois-Rives avec ses trois sacs de lettres.",
+          "alt": "Loïs arrive à Vert-Bois-Rives avec ses trois sacs de lettres.",
+          "width": 1438,
+          "height": 810
         }
       ]
     },
@@ -1956,10 +2277,7 @@ window.LDR_CHARACTER_DATA = {
         "historique",
         "ville"
       ],
-      "summary": "Volontaire verdelin à Vert-Bois-Rives.",
-      "paragraphs": [
-        "Brin d’Aulne se porte volontaire parmi les habitants de Vert-Bois-Rives. Enthousiaste, il est reconnaissable à son casque-casserole."
-      ],
+      "summary": "Volontaire de Vert-Bois-Rives, reconnaissable à son casque-casserole.",
       "aliases": [],
       "links": [
         {
@@ -1969,6 +2287,28 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Gidéon",
+          "href": "#fiche/personnage-gideon"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Brin d’Aulne admire Gidéon. Ce qui lui plaît le plus chez lui, c’est qu’il a eu envie de voir ce qui se trouvait au-delà de Vert-Bois-Rives et qu’un jour, il est vraiment parti. Brin pourrait l’écouter raconter ses voyages pendant des heures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Pedro rassemble les volontaires du village, Brin se présente coiffé d’une casserole. Il n’a pas beaucoup d’expérience : à part une altercation avec une oie, qu’il estime avoir gagnée moralement. Pour le reste, c’est l’oie qui a gagné."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/brin-daulne/01-recits-gideon.webp",
+          "caption": "Brin d’Aulne écoute Gidéon raconter ses voyages.",
+          "alt": "Brin d’Aulne écoute Gidéon raconter ses voyages.",
+          "width": 1439,
+          "height": 810
         }
       ]
     },

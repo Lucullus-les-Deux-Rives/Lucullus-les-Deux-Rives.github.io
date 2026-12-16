@@ -3507,7 +3507,8 @@ function renderBlocks(blocks, parent, depth = 0) {
           /^\/images\/personnages\/mathis-venturier\/0[1-4]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/trichrome\/(?:frere-pallar|soeur-myssia|frere-sinal)\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:(?:gus|giuseppe)\/0[1-5]|clarisse\/0[12]|marissa\/0[1-3])-[a-z-]+\.webp$/.test(block.src) ||
-          /^\/images\/personnages\/(?:(?:raffin|reez|pedro)\/0[1-5]|tino\/0[1-4])-[a-z-]+\.webp$/.test(block.src))
+          /^\/images\/personnages\/(?:(?:raffin|reez|pedro)\/0[1-5]|tino\/0[1-4])-[a-z-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/(?:brin-daulne\/01|gideon\/0[1-7]|lois\/0[1-5]|rishi\/0[1-6])-[a-z-]+\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -4353,7 +4354,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
