@@ -6189,6 +6189,382 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "David Ben Shalom",
+      "slug": "david-ben-shalom",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Revendeur d’or à Saint-David.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "26 — Le Pays de Saint-David",
+          "href": "#fiche/41b9b1f3b04a81059309fe0d5cd30a2c"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/david-ben-shalom/01-david-a-saint-david.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "David sous les balcons de Saint-David.",
+          "caption": "David sous les balcons de Saint-David."
+        },
+        {
+          "type": "paragraph",
+          "text": "David Ben Shalom est revendeur d’or. Ce qu’il veut transmettre de Saint-David ne tient pas qu’à ses façades : il tient aux galeries et aux balcons en ferronnerie inspirés de La Nouvelle-Orléans, mais aussi aux archives et aux témoignages qui racontent l’histoire juive du quartier.",
+          "rich_text": [
+            {
+              "text": "David Ben Shalom est revendeur d’or. Ce qu’il veut transmettre de Saint-David ne tient pas qu’à ses façades : il tient aux galeries et aux balcons en ferronnerie inspirés de La Nouvelle-Orléans, mais aussi aux archives et aux témoignages qui racontent l’histoire juive du quartier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/david-ben-shalom/02-les-archives-de-saint-david.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "David consulte un album aux archives de Saint-David.",
+          "caption": "David consulte un album aux archives de Saint-David."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il ramène volontiers les grands principes à la vie de tous les jours : qui peut réserver une salle municipale, comment un artisan trouve un local, comment on rejoint le marché quand on ne conduit pas. Pour lui, laisser davantage de décisions à la commune n’a de sens que si elle a les moyens de les appliquer.",
+          "rich_text": [
+            {
+              "text": "Il ramène volontiers les grands principes à la vie de tous les jours : qui peut réserver une salle municipale, comment un artisan trouve un local, comment on rejoint le marché quand on ne conduit pas. Pour lui, laisser davantage de décisions à la commune n’a de sens que si elle a les moyens de les appliquer.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/david-ben-shalom/03-david-au-comptoir.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "David pèse de l’or à son comptoir.",
+          "caption": "David pèse de l’or à son comptoir."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat MDL dans la 26ᵉ circonscription, Le Pays de Saint-David, il souhaite proposer à Billy McAstéroïde un marché itinérant entre les deux territoires. C’est une proposition, pas un accord signé.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "26ᵉ circonscription, Le Pays de Saint-David",
+              "bold": true
+            },
+            {
+              "text": ", il souhaite proposer à Billy McAstéroïde un marché itinérant entre les deux territoires. C’est une proposition, pas un accord signé.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Edgar Baboushide",
+      "slug": "edgar-baboushide",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché au patrimoine et à la vie quotidienne de L’Isle-Baboush.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "30 — Les Terres Baboushides",
+          "href": "#fiche/41b9b1f3b04a81a5ab56f5969f7b2e80"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/edgar-baboushide/01-edgar-sur-lisle.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Edgar sur le port de L’Isle-Baboush.",
+          "caption": "Edgar sur le port de L’Isle-Baboush."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edgar porte le même nom que le fondateur des Deux Rives, mais c’est bien un personnage d’aujourd’hui. Ce qui l’intéresse dans l’histoire de Baboush Ier, c’est ce qu’on peut encore montrer aux gens de l’île : les archives, les lieux qui ont vu grandir le futur roi et les fêtes que les habitants font vivre d’une génération à l’autre.",
+          "rich_text": [
+            {
+              "text": "Edgar porte le même nom que le fondateur des Deux Rives, mais c’est bien un personnage d’aujourd’hui. Ce qui l’intéresse dans l’histoire de Baboush Ier, c’est ce qu’on peut encore montrer aux gens de l’île : les archives, les lieux qui ont vu grandir le futur roi et les fêtes que les habitants font vivre d’une génération à l’autre.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/edgar-baboushide/02-aux-archives-de-lisle.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Edgar consulte les archives de l’île.",
+          "caption": "Edgar consulte les archives de l’île."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient tout autant à ce qui permet d’y vivre toute l’année : des logements remis en état sans dénaturer les façades, des ateliers où les artisans peuvent transmettre leur métier et des transports qui collent aux horaires des élèves et des travailleurs.",
+          "rich_text": [
+            {
+              "text": "Il tient tout autant à ce qui permet d’y vivre toute l’année : des logements remis en état sans dénaturer les façades, des ateliers où les artisans peuvent transmettre leur métier et des transports qui collent aux horaires des élèves et des travailleurs.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/edgar-baboushide/03-dans-un-atelier.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Edgar visite un atelier qui restaure un volet de l’île.",
+          "caption": "Edgar visite un atelier qui restaure un volet de l’île."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat des Enfants de Baboush dans la 30ᵉ circonscription, Les Terres Baboushides, il défend davantage de décisions prises sur l’île et le rôle de représentation de la dynastie dans le cadre des institutions.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat des ",
+              "bold": false
+            },
+            {
+              "text": "Enfants de Baboush",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "30ᵉ circonscription, Les Terres Baboushides",
+              "bold": true
+            },
+            {
+              "text": ", il défend davantage de décisions prises sur l’île et le rôle de représentation de la dynastie dans le cadre des institutions.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Élise des Cimes",
+      "slug": "elise-des-cimes",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Biologiste et ancienne garde forestière dans les Monts du Lucullus.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "03 — Les Monts du Lucullus",
+          "href": "#fiche/41b9b1f3b04a8166b15df9e635068387"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/elise-des-cimes/01-elise-sur-les-hauteurs.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Élise sur les hauteurs du Lucullus.",
+          "caption": "Élise sur les hauteurs du Lucullus."
+        },
+        {
+          "type": "paragraph",
+          "text": "Biologiste et ancienne garde forestière, Élise des Cimes connaît les Monts du Lucullus par le terrain. Ce qui l’intéresse, ce n’est pas seulement ce qu’on voit du sommet : c’est aussi une haie qui relie deux bois, une source qu’on oublie en été ou un sentier trop fréquenté pour que les animaux y passent encore.",
+          "rich_text": [
+            {
+              "text": "Biologiste et ancienne garde forestière, Élise des Cimes connaît les Monts du Lucullus par le terrain. Ce qui l’intéresse, ce n’est pas seulement ce qu’on voit du sommet : c’est aussi une haie qui relie deux bois, une source qu’on oublie en été ou un sentier trop fréquenté pour que les animaux y passent encore.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/elise-des-cimes/02-garde-forestiere.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Élise en tournée à l’époque où elle était garde forestière.",
+          "caption": "Élise en tournée à l’époque où elle était garde forestière."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle ne veut pas fermer la montagne aux gens qui y vivent ou viennent la découvrir. Elle préfère laisser tranquilles les endroits les plus fragiles, entretenir les sentiers qu’on peut emprunter et travailler avec les agriculteurs du quartier Campagne pour garder des haies et protéger les points d’eau.",
+          "rich_text": [
+            {
+              "text": "Elle ne veut pas fermer la montagne aux gens qui y vivent ou viennent la découvrir. Elle préfère laisser tranquilles les endroits les plus fragiles, entretenir les sentiers qu’on peut emprunter et travailler avec les agriculteurs du quartier Campagne pour garder des haies et protéger les points d’eau.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/elise-des-cimes/03-releve-a-la-source.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Élise prélève de l’eau à la source.",
+          "caption": "Élise prélève de l’eau à la source."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate des Écologistes Lucellois dans la 3ᵉ circonscription, Les Monts du Lucullus, elle propose un parc national et une Maison des Sommets où l’on pourrait découvrir la faune et les métiers de la montagne. Ces deux lieux restent des projets.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate des ",
+              "bold": false
+            },
+            {
+              "text": "Écologistes Lucellois",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "3ᵉ circonscription, Les Monts du Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", elle propose un parc national et une Maison des Sommets où l’on pourrait découvrir la faune et les métiers de la montagne. Ces deux lieux restent des projets.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Elrond du Bout du Mont",
+      "slug": "elrond-du-bout-du-mont",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché au patrimoine du Bout du Mont, dont il veut étendre le territoire.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "22 — Les Terres du Bout du Monde",
+          "href": "#fiche/41b9b1f3b04a81b5a101ee56488f0b3b"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/elrond-du-bout-du-mont/01-elrond-au-bout-du-mont.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Elrond devant les bâtiments anciens du Bout du Mont.",
+          "caption": "Elrond devant les bâtiments anciens du Bout du Mont."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elrond tient aux fêtes et aux bâtiments anciens du Bout du Mont, mais il rêve d’une cité bien plus grande que celle qu’il veut préserver. Là où d’autres voient une forêt à laisser intacte, il imagine des quartiers en terrasses, une grande route et des bâtiments publics à la mesure de ses ambitions.",
+          "rich_text": [
+            {
+              "text": "Elrond tient aux fêtes et aux bâtiments anciens du Bout du Mont, mais il rêve d’une cité bien plus grande que celle qu’il veut préserver. Là où d’autres voient une forêt à laisser intacte, il imagine des quartiers en terrasses, une grande route et des bâtiments publics à la mesure de ses ambitions.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/elrond-du-bout-du-mont/02-un-projet-a-la-lisiere.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Elrond consulte un plan en lisière de forêt.",
+          "caption": "Elrond consulte un plan en lisière de forêt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Au Bout du Mont, on cultive les manières de la noblesse, mais on se moque volontiers de la petite taille des habitants d’Air BeHobit. C’est avec Bilbon BeHobbit que le désaccord est le plus net. Elrond revendique tout Air BeHobbit au nom d’un droit historique contesté. Bilbon ne réclame aucune terre en retour : il défend les bois, la propriété collective et le droit de son village à décider pour lui-même. Aucun rattachement n’a été décidé.",
+          "rich_text": [
+            {
+              "text": "Au Bout du Mont, on cultive les manières de la noblesse, mais on se moque volontiers de la petite taille des habitants d’Air BeHobit. C’est avec ",
+              "bold": false
+            },
+            {
+              "text": "Bilbon BeHobbit",
+              "bold": true
+            },
+            {
+              "text": " que le désaccord est le plus net. Elrond revendique tout Air BeHobbit au nom d’un droit historique contesté. Bilbon ne réclame aucune terre en retour : il défend les bois, la propriété collective et le droit de son village à décider pour lui-même. Aucun rattachement n’a été décidé.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/elrond-du-bout-du-mont/03-le-desaccord-avec-bilbon.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Elrond et Bilbon en désaccord autour d’une carte.",
+          "caption": "Elrond et Bilbon en désaccord autour d’une carte."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat du Parti des Traditions Lucelloises dans la 22ᵉ circonscription, Les Terres du Bout du Monde, Elrond porte le projet du Grand Bout du Mont. Son programme associe l’agrandissement de la cité à une politique qui hiérarchise les communautés.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat du ",
+              "bold": false
+            },
+            {
+              "text": "Parti des Traditions Lucelloises",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "22ᵉ circonscription, Les Terres du Bout du Monde",
+              "bold": true
+            },
+            {
+              "text": ", Elrond porte le projet du *Grand Bout du Mont*. Son programme associe l’agrandissement de la cité à une politique qui hiérarchise les communautés.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };

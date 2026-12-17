@@ -2382,7 +2382,7 @@ header { overflow: visible; }
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
-<script src="/data/personnages.js?version=candidats-lot-03"></script>
+<script src="/data/personnages.js?version=candidats-lot-04"></script>
 <script>
 
 /* ========================================
@@ -3548,6 +3548,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/personnages\/(?:david-ben-shalom|edgar-baboushide|elise-des-cimes|elrond-du-bout-du-mont)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:camila-coquelicao|charles-henri-delucet|chloe-pannetonne|clemence-dorvignac)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:bernard-jambonneau|bilbon-behobbit|billy-mcasteroide|boris-stakhanovitch)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:akiko-ryogan|alexandre-peauchamps|alphonse-de-ruffiac|arthur-sappling)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -4846,7 +4847,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-camila-coquelicao","personnage-charles-henri-delucet","personnage-chloe-pannetonne","personnage-clemence-dorvignac","personnage-bernard-jambonneau","personnage-bilbon-behobbit","personnage-billy-mcasteroide","personnage-boris-stakhanovitch","personnage-akiko-ryogan","personnage-alexandre-peauchamps","personnage-alphonse-de-ruffiac","personnage-arthur-sappling","personnage-vassili-kronsky","personnage-zeropolis","personnage-riwall-ii-microveneq","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-david-ben-shalom","personnage-edgar-baboushide","personnage-elise-des-cimes","personnage-elrond-du-bout-du-mont","personnage-camila-coquelicao","personnage-charles-henri-delucet","personnage-chloe-pannetonne","personnage-clemence-dorvignac","personnage-bernard-jambonneau","personnage-bilbon-behobbit","personnage-billy-mcasteroide","personnage-boris-stakhanovitch","personnage-akiko-ryogan","personnage-alexandre-peauchamps","personnage-alphonse-de-ruffiac","personnage-arthur-sappling","personnage-vassili-kronsky","personnage-zeropolis","personnage-riwall-ii-microveneq","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4886,7 +4887,7 @@ function addCharacterDetailLinks(article,page) {
 let characterPortraits = null;
 let characterPortraitRequest = null;
 function loadCharacterPortraits() {
-  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=candidats-lot-03")
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=candidats-lot-04")
     .then(response => response.ok ? response.json() : null)
     .then(value => (characterPortraits = value))
     .catch(() => null);
