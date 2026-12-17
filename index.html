@@ -2382,7 +2382,7 @@ header { overflow: visible; }
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
-<script src="/data/personnages.js?version=glossaire-lot-14"></script>
+<script src="/data/personnages.js?version=glossaire-lot-15"></script>
 <script>
 
 /* ========================================
@@ -3548,6 +3548,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/personnages\/(?:paul-peauchamps|pere-silvinio|pierrick-lecrezerus|riwall-ier-microveneq)\/0[1-5]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:moe|pam|masanori-hasegawa|pateo-ii-de-lucullus)\/0[1-5]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:madame-picquette|madame-pompincourt|maeloc-de-kervalq|margaret-cody)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:jean-dokaz|jean-guile|jorge-luculle|madame-minasovic)\/0[1-3]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -4422,6 +4423,33 @@ function isCharacterLink(url) {
 
 function indexCharacterDirectory() {
   {
+    const historical = getPage("4219b1f3b04a8130a293c6f06d04b25b");
+    if (Array.isArray(historical?.blocks) && !historical.lotFifteenEnriched) {
+      const original = historical.blocks;
+      const end = original.findIndex(block => block.type === "heading_2" && block.text === "Sources et chroniques");
+      if (end >= 2 && original[0]?.type === "image" && original[1]?.type === "paragraph" &&
+          original.slice(2, end).every(block => block.type === "paragraph" &&
+            !(block.rich_text || []).some(span => span.href))) {
+        let sources = original.slice(end);
+        historical.blocks = [...original.slice(0, 2), ...[{"type":"heading_3","text":"Riwall Ier Microveneq, le duc qui négocia l’entrée de Kerlwenn dans le royaume"},{"type":"paragraph","text":"En 1098, quand Baboush Ier rassemble les villes du Lucullus pour former le Royaume des Deux Rives, Kerlwenn a déjà ses ducs, ses chantiers navals et ses propres coutumes. Riwall Ier n’a aucune raison de livrer tout cela au premier souverain venu. Mais la pression du royaume des Francs augmente. Refuser toute alliance, c’est aussi risquer de devoir défendre seul l’indépendance du port.","rich_text":[{"text":"En ","bold":false},{"text":"1098","bold":true},{"text":", quand Baboush Ier rassemble les villes du Lucullus pour former le Royaume des Deux Rives, ","bold":false},{"text":"Kerlwenn","bold":true},{"text":" a déjà ses ducs, ses chantiers navals et ses propres coutumes. Riwall Ier n’a aucune raison de livrer tout cela au premier souverain venu. Mais la pression du royaume des Francs augmente. Refuser toute alliance, c’est aussi risquer de devoir défendre seul l’indépendance du port.","bold":false}]},{"type":"image","src":"/images/personnages/riwall-ier-microveneq/01-avant-le-pacte.webp","width":1350,"height":760,"alt":"Riwall Ier et Baboush Ier discutent sur les quais de Kerlwenn.","caption":"Riwall Ier et Baboush Ier discutent sur les quais de Kerlwenn."},{"type":"heading_3","text":"Ce que Riwall obtient sur la Chantillone"},{"type":"paragraph","text":"Baboush Ier choisit de négocier. Avec le Pacte de la Chantillone, Riwall reconnaît son autorité et fait entrer Kerlwenn dans le royaume. En échange, la ville garde son statut de duché autonome et ses coutumes bretonnes. Elle obtient aussi le monopole de la flotte royale. C’est le point fort de l’accord : Baboush gagne un port et des marins ; Riwall s’assure que les Deux Rives auront besoin de Kerlwenn, sans que Kerlwenn doive renoncer à ses propres usages.","rich_text":[{"text":"Baboush Ier choisit de négocier. Avec le ","bold":false},{"text":"Pacte de la Chantillone","bold":true},{"text":", Riwall reconnaît son autorité et fait entrer Kerlwenn dans le royaume. En échange, la ville garde son statut de duché autonome et ses coutumes bretonnes. Elle obtient aussi le monopole de la flotte royale. C’est le point fort de l’accord : Baboush gagne un port et des marins ; Riwall s’assure que les Deux Rives auront besoin de Kerlwenn, sans que Kerlwenn doive renoncer à ses propres usages.","bold":false}]},{"type":"image","src":"/images/personnages/riwall-ier-microveneq/02-le-pacte-de-la-chantillone.webp","width":1350,"height":760,"alt":"Le Pacte de la Chantillone préserve l’autonomie du duché en 1098.","caption":"Le Pacte de la Chantillone préserve l’autonomie du duché en 1098."},{"type":"heading_3","text":"Un accord qui lui survit"},{"type":"paragraph","text":"La maison Microveneq gouverne Kerlwenn depuis l’élection de Gwendal en 912. Elle a donné de l’autonomie aux guildes de pêcheurs et de charpentiers de marine avec la Charte des Marées. Riwall ne crée pas cette tradition : il négocie pour que le duché puisse la conserver dans le nouveau royaume. Bien après lui, les chantiers de la Chantillone fournissent toujours des navires à la couronne.","rich_text":[{"text":"La maison Microveneq gouverne Kerlwenn depuis l’élection de Gwendal en ","bold":false},{"text":"912","bold":true},{"text":". Elle a donné de l’autonomie aux guildes de pêcheurs et de charpentiers de marine avec la ","bold":false},{"text":"Charte des Marées","bold":true},{"text":". Riwall ne crée pas cette tradition : il négocie pour que le duché puisse la conserver dans le nouveau royaume. Bien après lui, les chantiers de la Chantillone fournissent toujours des navires à la couronne.","bold":false}]},{"type":"image","src":"/images/personnages/riwall-ier-microveneq/03-les-chantiers-de-kerlwenn.webp","width":1350,"height":760,"alt":"Les chantiers navals qui font la force de Kerlwenn.","caption":"Les chantiers navals qui font la force de Kerlwenn."}], ...sources,
+          {type:"heading_3",text:"À lire aussi"}, ...[{"type":"bookmark","text":"Baboush Ier","url":"#fiche/4219b1f3b04a81e681d9d58fedba5dcc"},{"type":"bookmark","text":"Gwendal Microveneq","url":"#fiche/4219b1f3b04a810583eed577138ed2a3"}]];
+        historical.lotFifteenEnriched = true;
+      }
+    }
+  }
+  {
+    const poet = getPage("4249b1f3b04a8072bb5cc6a0043f6710");
+    const insertions = [["C'est dans l'échoppe modeste de son père",{"type":"image","src":"/images/personnages/paul-peauchamps/01-l-atelier-de-julien-peauchamps.webp","width":1350,"height":760,"alt":"Enfant, Paul découvre les livres dans l’atelier de son père relieur.","caption":"Enfant, Paul découvre les livres dans l’atelier de son père relieur."}],["Sa destination favorite est le Mont Lucullus",{"type":"image","src":"/images/personnages/paul-peauchamps/02-ecrire-sur-le-mont-lucullus.webp","width":1350,"height":760,"alt":"Paul écrit sur les hauteurs du Mont Lucullus, au milieu des couleurs d’octobre.","caption":"Paul écrit sur les hauteurs du Mont Lucullus, au milieu des couleurs d’octobre."}],["La révélation des Brumes du Lucullus",{"type":"image","src":"/images/personnages/paul-peauchamps/03-les-brumes-a-l-imprimerie.webp","width":1350,"height":760,"alt":"En 1764, Paul découvre les premières pages des Brumes du Lucullus chez un imprimeur de Kerlwenn.","caption":"En 1764, Paul découvre les premières pages des Brumes du Lucullus chez un imprimeur de Kerlwenn."}],["La Grande Université et la Place de La Plantinerie",{"type":"image","src":"/images/personnages/paul-peauchamps/04-les-lecteurs-de-1871.webp","width":1350,"height":760,"alt":"Des lecteurs de 1871 se transmettent le recueil de Paul Peauchamps.","caption":"Des lecteurs de 1871 se transmettent le recueil de Paul Peauchamps."}]];
+    if (Array.isArray(poet?.blocks) && !poet.lotFifteenEnriched) {
+      const byBlock = new Map(insertions.map(([prefix, illustration]) =>
+        [poet.blocks.find(block => (block.text || "").startsWith(prefix)), illustration]));
+      if (byBlock.size === insertions.length && !byBlock.has(undefined)) {
+        poet.blocks = poet.blocks.flatMap(block => byBlock.has(block) ? [block, byBlock.get(block)] : [block]);
+        poet.lotFifteenEnriched = true;
+      }
+    }
+  }
+  {
     const historical = getPage("4219b1f3b04a8171a4ffd4790287a9d0");
     if (Array.isArray(historical?.blocks) && !historical.lotFourteenEnriched) {
       const original = historical.blocks;
@@ -4722,7 +4750,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4762,7 +4790,7 @@ function addCharacterDetailLinks(article,page) {
 let characterPortraits = null;
 let characterPortraitRequest = null;
 function loadCharacterPortraits() {
-  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=glossaire-lot-14")
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=glossaire-lot-15")
     .then(response => response.ok ? response.json() : null)
     .then(value => (characterPortraits = value))
     .catch(() => null);
