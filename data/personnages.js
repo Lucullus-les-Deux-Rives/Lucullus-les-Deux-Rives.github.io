@@ -5401,6 +5401,410 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Bernard Jambonneau",
+      "slug": "bernard-jambonneau",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Fidèle du Grand Défi de la Butte et attaché aux savoir-faire des Hautes Collines.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "20 — Les Hautes Collines",
+          "href": "#fiche/41b9b1f3b04a81eeba6ff3c81094d676"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/bernard-jambonneau/01-bernard-a-la-butte.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bernard Jambonneau à Butte Jambon.",
+          "caption": "Bernard Jambonneau à Butte Jambon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tous les 24 juillet, Bernard Jambonneau prend le départ du Grand Défi de la Butte. Le principe : gravir la Butte Jambon avec un jambon. Qu’il pleuve ou qu’il arrive parmi les derniers, il revient l’année suivante. Il tient autant à la course qu’à ce qui se passe autour : le marché des producteurs, le pique-nique et le défi des enfants, avec leur Petit Cochon de Bronze.",
+          "rich_text": [
+            {
+              "text": "Tous les ",
+              "bold": false
+            },
+            {
+              "text": "24 juillet",
+              "bold": true
+            },
+            {
+              "text": ", Bernard Jambonneau prend le départ du Grand Défi de la Butte. Le principe : gravir la Butte Jambon avec un jambon. Qu’il pleuve ou qu’il arrive parmi les derniers, il revient l’année suivante. Il tient autant à la course qu’à ce qui se passe autour : le marché des producteurs, le pique-nique et le défi des enfants, avec leur Petit Cochon de Bronze.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bernard-jambonneau/02-le-defi-de-la-butte.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bernard monte la Butte avec son jambon lors du Grand Défi du 24 juillet.",
+          "caption": "Bernard monte la Butte avec son jambon lors du Grand Défi du 24 juillet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans les Hautes Collines, Bernard défend les savoir-faire qu’on peut encore apprendre près de chez soi : la charcuterie à Butte Jambon, la boulangerie aux Pannetons. Il parle aussi de ce qui compte quand la fête est finie : des villages desservis, des services accessibles et des secours capables de rejoindre les habitants quand les routes sont mauvaises.",
+          "rich_text": [
+            {
+              "text": "Dans les Hautes Collines, Bernard défend les savoir-faire qu’on peut encore apprendre près de chez soi : la charcuterie à Butte Jambon, la boulangerie aux Pannetons. Il parle aussi de ce qui compte quand la fête est finie : des villages desservis, des services accessibles et des secours capables de rejoindre les habitants quand les routes sont mauvaises.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bernard-jambonneau/03-le-marche-des-producteurs.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bernard discute au marché des producteurs.",
+          "caption": "Bernard discute au marché des producteurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat du PTL dans la 20ᵉ circonscription, Les Hautes Collines, il propose une halle pour les producteurs, une école des savoir-faire et un centre de formation aux secours en montagne. Il voudrait travailler avec Alphonse de Ruffiac sur ce dernier point.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat du ",
+              "bold": false
+            },
+            {
+              "text": "PTL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "20ᵉ circonscription, Les Hautes Collines",
+              "bold": true
+            },
+            {
+              "text": ", il propose une halle pour les producteurs, une école des savoir-faire et un centre de formation aux secours en montagne. Il voudrait travailler avec Alphonse de Ruffiac sur ce dernier point.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bilbon BeHobbit",
+      "slug": "bilbon-behobbit",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Habitant d’Air BeHobbit, attaché à son potager et à la forêt.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "22 — Les Terres du Bout du Monde",
+          "href": "#fiche/41b9b1f3b04a81b5a101ee56488f0b3b"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/bilbon-behobbit/01-bilbon-a-air-behobbit.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bilbon devant une maison d’Air BeHobbit.",
+          "caption": "Bilbon devant une maison d’Air BeHobbit."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Air BeHobbit, Bilbon passe volontiers l’après-midi dans le petit potager devant sa maison, creusée dans le coteau. Si quelqu’un s’arrête pour lui parler par-dessus la clôture, il repart rarement sans quelques légumes. Au Bout du Mont, certains se moquent de sa gentillesse et lui lancent des piques qu’il prend parfois pour des compliments. Il les remercie alors très sincèrement, et il lui arrive même de les inviter à manger.",
+          "rich_text": [
+            {
+              "text": "À Air BeHobbit, Bilbon passe volontiers l’après-midi dans le petit potager devant sa maison, creusée dans le coteau. Si quelqu’un s’arrête pour lui parler par-dessus la clôture, il repart rarement sans quelques légumes. Au Bout du Mont, certains se moquent de sa gentillesse et lui lancent des piques qu’il prend parfois pour des compliments. Il les remercie alors très sincèrement, et il lui arrive même de les inviter à manger.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bilbon-behobbit/02-le-potager-devant-chez-lui.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bilbon dans le potager devant chez lui.",
+          "caption": "Bilbon dans le potager devant chez lui."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est aussi à une table qu’il préfère régler les désaccords. Quand Elrond du Bout du Mont propose d’étendre le village en défrichant des terres voisines, Bilbon s’y oppose sans réclamer ces terres pour Air BeHobbit. Il voudrait que les habitants des deux villages décident ensemble du sort de la forêt, tout en laissant chacun administrer son village.",
+          "rich_text": [
+            {
+              "text": "C’est aussi à une table qu’il préfère régler les désaccords. Quand ",
+              "bold": false
+            },
+            {
+              "text": "Elrond du Bout du Mont",
+              "bold": true
+            },
+            {
+              "text": " propose d’étendre le village en défrichant des terres voisines, Bilbon s’y oppose sans réclamer ces terres pour Air BeHobbit. Il voudrait que les habitants des deux villages décident ensemble du sort de la forêt, tout en laissant chacun administrer son village.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/bilbon-behobbit/03-les-voisins-a-sa-table.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Bilbon reçoit ses voisins à table.",
+          "caption": "Bilbon reçoit ses voisins à table."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat ATL dans la 22ᵉ circonscription, Les Terres du Bout du Monde, il propose notamment des jardins collectifs, une Maison des Voyageurs et la protection des bois par un sanctuaire dont les sentiers resteraient accessibles.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "ATL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "22ᵉ circonscription, Les Terres du Bout du Monde",
+              "bold": true
+            },
+            {
+              "text": ", il propose notamment des jardins collectifs, une Maison des Voyageurs et la protection des bois par un sanctuaire dont les sentiers resteraient accessibles.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Billy McAstéroïde",
+      "slug": "billy-mcasteroide",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux liaisons et aux services quotidiens des Confins de l’Ouest.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "27 — Les Confins de l’Ouest",
+          "href": "#fiche/41b9b1f3b04a8113b028e78ff094b422"
+        },
+        {
+          "label": "Histoire générale d’Astéroïde City",
+          "href": "#fiche/4219b1f3b04a81bdaafbd017b63476e9"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/billy-mcasteroide/01-billy-aux-confins.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Billy McAstéroïde à Astéroïde City.",
+          "caption": "Billy McAstéroïde à Astéroïde City."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Billy, on juge une route à ce qu’elle permet de faire. Une piste abîmée, ce n’est pas juste un mauvais trajet : c’est parfois le seul chemin vers l’école, le marché ou le médecin. Dans les Confins de l’Ouest, il veut qu’on commence par ces liaisons-là, même si elles desservent peu de maisons. Il applique la même logique à l’eau : avant de promettre de nouvelles conduites, il veut savoir où fuient celles que les habitants utilisent déjà.",
+          "rich_text": [
+            {
+              "text": "Pour Billy, on juge une route à ce qu’elle permet de faire. Une piste abîmée, ce n’est pas juste un mauvais trajet : c’est parfois le seul chemin vers l’école, le marché ou le médecin. Dans les Confins de l’Ouest, il veut qu’on commence par ces liaisons-là, même si elles desservent peu de maisons. Il applique la même logique à l’eau : avant de promettre de nouvelles conduites, il veut savoir où fuient celles que les habitants utilisent déjà.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/billy-mcasteroide/02-la-piste-du-canyon.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Billy sur une piste du canyon.",
+          "caption": "Billy sur une piste du canyon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Billy tient à ce que les petites communes choisissent elles-mêmes quels travaux passent en premier. Ça ne veut pas dire qu’il veut les laisser seules. Il aimerait, par exemple, que les producteurs des Confins puissent partager le transport de leurs marchandises et vendre aussi du côté de Saint-David.",
+          "rich_text": [
+            {
+              "text": "Billy tient à ce que les petites communes choisissent elles-mêmes quels travaux passent en premier. Ça ne veut pas dire qu’il veut les laisser seules. Il aimerait, par exemple, que les producteurs des Confins puissent partager le transport de leurs marchandises et vendre aussi du côté de ",
+              "bold": false
+            },
+            {
+              "text": "Saint-David",
+              "bold": true
+            },
+            {
+              "text": ".",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/billy-mcasteroide/03-les-caisses-du-marche.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Billy discute avec un producteur qui prépare ses caisses pour le marché.",
+          "caption": "Billy discute avec un producteur qui prépare ses caisses pour le marché."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat ATL dans la 27ᵉ circonscription, Les Confins de l’Ouest, il propose des trajets à la demande les jours de marché et de consultation. Il veut aussi ouvrir des discussions avec David Ben Shalom pour un marché itinérant commun. Ce marché reste une proposition, pas un accord signé.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "ATL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "27ᵉ circonscription, Les Confins de l’Ouest",
+              "bold": true
+            },
+            {
+              "text": ", il propose des trajets à la demande les jours de marché et de consultation. Il veut aussi ouvrir des discussions avec ",
+              "bold": false
+            },
+            {
+              "text": "David Ben Shalom",
+              "bold": true
+            },
+            {
+              "text": " pour un marché itinérant commun. Ce marché reste une proposition, pas un accord signé.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boris Stakhanovitch",
+      "slug": "boris-stakhanovitch",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché à la mémoire ouvrière du bassin de Pateograd.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "10 — Le Bassin de Pateograd",
+          "href": "#fiche/41b9b1f3b04a8163950dfe3772816fcc"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/boris-stakhanovitch/01-portrait-a-stakhanov.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Boris Stakhanovitch devant les immeubles du quartier.",
+          "caption": "Boris Stakhanovitch devant les immeubles du quartier."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le quartier de Stakhanov doit son nom à un ancêtre de Boris Stakhanovitch. Pour Boris, les cheminées de Pateograd racontent surtout l’histoire des gens qui travaillaient à leur pied. S’il veut un musée des travailleurs, c’est pour garder une trace de leurs métiers et de leurs luttes. Il ne voit pas pour autant l’avenir du bassin derrière une vitrine : il veut que les ateliers rouvrent et que ceux qui y travaillent aient leur mot à dire sur leur fonctionnement.",
+          "rich_text": [
+            {
+              "text": "Le quartier de Stakhanov doit son nom à un ancêtre de Boris Stakhanovitch. Pour Boris, les cheminées de Pateograd racontent surtout l’histoire des gens qui travaillaient à leur pied. S’il veut un musée des travailleurs, c’est pour garder une trace de leurs métiers et de leurs luttes. Il ne voit pas pour autant l’avenir du bassin derrière une vitrine : il veut que les ateliers rouvrent et que ceux qui y travaillent aient leur mot à dire sur leur fonctionnement.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/boris-stakhanovitch/02-sur-les-quais-de-stakhanov.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Boris longe les quais industriels de Stakhanov.",
+          "caption": "Boris longe les quais industriels de Stakhanov."
+        },
+        {
+          "type": "paragraph",
+          "text": "Boris parle d’industrie à partir de la journée de ceux qui y travaillent : le train qu’il faut prendre avant l’aube, la cantine où l’on mange entre deux services et le loyer qu’il reste à payer en rentrant. Pour lui, une usine modernisée ne change pas grand-chose si les horaires de transport ne suivent pas ou si les familles ne peuvent plus se loger à proximité.",
+          "rich_text": [
+            {
+              "text": "Boris parle d’industrie à partir de la journée de ceux qui y travaillent : le train qu’il faut prendre avant l’aube, la cantine où l’on mange entre deux services et le loyer qu’il reste à payer en rentrant. Pour lui, une usine modernisée ne change pas grand-chose si les horaires de transport ne suivent pas ou si les familles ne peuvent plus se loger à proximité.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/boris-stakhanovitch/03-a-la-table-des-travailleurs.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Boris discute avec des travailleurs à la cantine.",
+          "caption": "Boris discute avec des travailleurs à la cantine."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat du PCL dans la 10ᵉ circonscription, Le Bassin de Pateograd, il propose un complexe industriel public à Stakhanov, des conseils ouvriers et des dessertes adaptées aux horaires décalés. La gratuité des transports et la rénovation des logements aux Turluttes font aussi partie de ses engagements.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat du ",
+              "bold": false
+            },
+            {
+              "text": "PCL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "10ᵉ circonscription, Le Bassin de Pateograd",
+              "bold": true
+            },
+            {
+              "text": ", il propose un complexe industriel public à Stakhanov, des conseils ouvriers et des dessertes adaptées aux horaires décalés. La gratuité des transports et la rénovation des logements aux Turluttes font aussi partie de ses engagements.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };
