@@ -3314,13 +3314,61 @@ window.LDR_CHARACTER_DATA = {
         "ville"
       ],
       "summary": "Vendeuse de tissu à Lucullus.",
-      "paragraphs": [
-        "Madame Picquette tient un comptoir où les clients viennent notamment chercher du tissu."
-      ],
+      "paragraphs": [],
       "aliases": [
         "Picquette"
       ],
-      "links": []
+      "links": [],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-picquette/01-au-comptoir.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Picquette prépare une pièce de tissu à son comptoir.",
+          "caption": "Madame Picquette prépare une pièce de tissu à son comptoir."
+        },
+        {
+          "type": "heading_3",
+          "text": "Madame Picquette, la mercière du centre-ville"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sa boutique est coincée entre deux commerces du centre-ville. On en pousse la porte pour du tissu, on entend la clochette et, derrière le comptoir, Madame Picquette a déjà déroulé la pièce. Elle connaît les habitudes de ses clients : certains veulent voir la couleur à la lumière du jour, d’autres demandent toujours le même blanc. Elle coupe, plie et emballe le tissu dans du papier kraft.",
+          "rich_text": [
+            {
+              "text": "Sa boutique est coincée entre deux commerces du centre-ville. On en pousse la porte pour du tissu, on entend la clochette et, derrière le comptoir, Madame Picquette a déjà déroulé la pièce. Elle connaît les habitudes de ses clients : certains veulent voir la couleur à la lumière du jour, d’autres demandent toujours le même blanc. Elle coupe, plie et emballe le tissu dans du papier kraft.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "On raconte qu’elle garde sous son comptoir un panier de chutes. Quand quelqu’un vient chercher de quoi rapiécer une manche, elle y fouille avant de sortir un rouleau neuf. Il lui arrive de retrouver le bon tissu du premier coup. Quant aux clients qui passent tard, elle les raccompagne d’un « Faites attention en rentrant ». Chez elle, on peut être discret sans être indifférent.",
+          "rich_text": [
+            {
+              "text": "On raconte qu’elle garde sous son comptoir un panier de chutes. Quand quelqu’un vient chercher de quoi rapiécer une manche, elle y fouille avant de sortir un rouleau neuf. Il lui arrive de retrouver le bon tissu du premier coup. Quant aux clients qui passent tard, elle les raccompagne d’un « Faites attention en rentrant ». Chez elle, on peut être discret sans être indifférent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-picquette/02-le-panier-de-chutes.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Le panier où Madame Picquette garde les chutes de tissu.",
+          "caption": "Le panier où Madame Picquette garde les chutes de tissu."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-picquette/03-la-clochette.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Picquette sur le seuil de sa mercerie à la tombée du jour.",
+          "caption": "Madame Picquette sur le seuil de sa mercerie à la tombée du jour."
+        }
+      ]
     },
     {
       "name": "Madame Pompincourt",
@@ -3329,9 +3377,7 @@ window.LDR_CHARACTER_DATA = {
         "ville"
       ],
       "summary": "Figure des histoires que l’on raconte au Grand Clément.",
-      "paragraphs": [
-        "Son nom revient lors d’une veillée au Grand Clément, parmi les anecdotes et les légendes que se transmettent les habitués."
-      ],
+      "paragraphs": [],
       "aliases": [
         "Pompincourt"
       ],
@@ -3339,6 +3385,74 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Les Hauts de Lucetelle",
           "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-pompincourt/01-la-conteuse.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Pompincourt à sa place au Grand Clément.",
+          "caption": "Madame Pompincourt à sa place au Grand Clément."
+        },
+        {
+          "type": "heading_3",
+          "text": "Madame Pompincourt, les petits secrets du faubourg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Madame Pompincourt est née au faubourg Mazzottin, y a grandi et n’a jamais vécu ailleurs. Petite, elle s’asseyait sur les marches de chez elle pour regarder passer les livreurs et les voisins. Quand on l’envoyait chercher le pain, elle revenait avec la baguette froide et une histoire toute fraîche. Une fois adulte, elle a surtout changé de siège : au Grand Clément, elle a pris l’habitude de s’installer au bout du comptoir. Les habitués disent qu’elle est comme les vieux chewing-gums collés dessous : les années passent, elle est toujours au même endroit.",
+          "rich_text": [
+            {
+              "text": "Madame Pompincourt est née au faubourg Mazzottin, y a grandi et n’a jamais vécu ailleurs. Petite, elle s’asseyait sur les marches de chez elle pour regarder passer les livreurs et les voisins. Quand on l’envoyait chercher le pain, elle revenait avec la baguette froide et une histoire toute fraîche. Une fois adulte, elle a surtout changé de siège : au Grand Clément, elle a pris l’habitude de s’installer au bout du comptoir. Les habitués disent qu’elle est comme les vieux chewing-gums collés dessous : les années passent, elle est toujours au même endroit.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-pompincourt/02-enfance-au-faubourg.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Petite, Madame Pompincourt écoute les conversations du faubourg Mazzottin.",
+          "caption": "Petite, Madame Pompincourt écoute les conversations du faubourg Mazzottin."
+        },
+        {
+          "type": "paragraph",
+          "text": "De là, elle a appris deux ou trois petites choses. Qui faisait livrer des fleurs sans signer ? Pourquoi le cordonnier fermait-il tous les jeudis à trois heures ? Il disait qu’il faisait ses comptes. Elle l’avait vu traverser le faubourg avec ses chaussures de danse dans un sac à pain. Pompincourt aime les secrets, surtout au moment de les raconter. Il suffit de lui demander « Ah bon ? » avec un peu de conviction et elle vous fait signe de rapprocher votre chaise.",
+          "rich_text": [
+            {
+              "text": "De là, elle a appris deux ou trois petites choses. Qui faisait livrer des fleurs sans signer ? Pourquoi le cordonnier fermait-il tous les jeudis à trois heures ? Il disait qu’il faisait ses comptes. Elle l’avait vu traverser le faubourg avec ses chaussures de danse dans un sac à pain. Pompincourt aime les secrets, surtout au moment de les raconter. Il suffit de lui demander « Ah bon ? » avec un peu de conviction et elle vous fait signe de rapprocher votre chaise.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Son histoire la plus fameuse n’est pourtant pas un secret. Elle jurait avoir vu, un soir, tout le quartier des Bénédictins disparaître dans un bloc de ciment jaune. Personne n’a jamais confirmé, et ça n’a jamais empêché personne de lui en redemander les détails. Un soir de couvre-feu, un habitué l’a racontée à son tour au Grand Clément : même sans Pompincourt à table, elle a réussi à faire rire toute la salle.",
+          "rich_text": [
+            {
+              "text": "Son histoire la plus fameuse n’est pourtant pas un secret. Elle jurait avoir vu, un soir, tout le quartier des Bénédictins disparaître dans un bloc de ciment jaune. Personne n’a jamais confirmé, et ça n’a jamais empêché personne de lui en redemander les détails. Un soir de couvre-feu, un habitué l’a racontée à son tour au Grand Clément : même sans Pompincourt à table, elle a réussi à faire rire toute la salle.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-pompincourt/03-le-bloc-de-ciment-jaune.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Le bloc de ciment jaune des Bénédictins, tel que Madame Pompincourt le racontait.",
+          "caption": "Le bloc de ciment jaune des Bénédictins, tel que Madame Pompincourt le racontait."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-pompincourt/04-le-souvenir-au-grand-clement.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Les habitués du Grand Clément rient en se rappelant son histoire.",
+          "caption": "Les habitués du Grand Clément rient en se rappelant son histoire."
         }
       ]
     },
