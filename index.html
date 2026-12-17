@@ -2382,7 +2382,7 @@ header { overflow: visible; }
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
-<script src="/data/personnages.js?version=glossaire-lot-18"></script>
+<script src="/data/personnages.js?version=candidats-lot-01"></script>
 <script>
 
 /* ========================================
@@ -3548,6 +3548,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/personnages\/(?:akiko-ryogan|alexandre-peauchamps|alphonse-de-ruffiac|arthur-sappling)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:vassili-kronsky|buffalo-jack|zeropolis)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:theodore-bellamy|theran-climbet|thomas-red-cody|les-amoureux-du-lac)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:riwall-ii-microveneq|santino-mezziotti|samuel-dusty-cody|takemori-kuroda)\/0[1-5]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -4843,7 +4844,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-vassili-kronsky","personnage-zeropolis","personnage-riwall-ii-microveneq","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-akiko-ryogan","personnage-alexandre-peauchamps","personnage-alphonse-de-ruffiac","personnage-arthur-sappling","personnage-vassili-kronsky","personnage-zeropolis","personnage-riwall-ii-microveneq","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4883,7 +4884,7 @@ function addCharacterDetailLinks(article,page) {
 let characterPortraits = null;
 let characterPortraitRequest = null;
 function loadCharacterPortraits() {
-  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=glossaire-lot-18")
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=candidats-lot-01")
     .then(response => response.ok ? response.json() : null)
     .then(value => (characterPortraits = value))
     .catch(() => null);
