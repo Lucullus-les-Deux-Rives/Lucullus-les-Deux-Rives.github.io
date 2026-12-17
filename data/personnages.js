@@ -1827,14 +1827,104 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Architecte associé à Solakaïa.",
-      "paragraphs": [
-        "Jean Dokaz signe à Solakaïa un ensemble intitulé « Critique du Royaume ». Les formes géométriques des Tobleronnes, des Brochettes et des Kapla se détachent du paysage industriel de ce secteur."
-      ],
+      "paragraphs": [],
       "aliases": [],
       "links": [
         {
           "label": "Le Grand Frigo",
           "href": "#fiche/41b9b1f3b04a819f9315d55fc7eeae95"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Jean Dokaz, l’architecte qui critique le royaume en bâtissant"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Solakaïa, dans le Grand Frigo, Jean Dokaz a donné à trois constructions un titre commun : *Critique du Royaume*. Son propos passe d’abord par la silhouette des bâtiments. Il n’y a pas besoin d’une plaque pour remarquer qu’ils ne se tiennent pas comme les autres.",
+          "rich_text": [
+            {
+              "text": "À Solakaïa, dans le Grand Frigo, Jean Dokaz a donné à trois constructions un titre commun : *Critique du Royaume*. Son propos passe d’abord par la silhouette des bâtiments. Il n’y a pas besoin d’une plaque pour remarquer qu’ils ne se tiennent pas comme les autres.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Tobleronnes. Deux longues crêtes triangulaires se font face de part et d’autre d’une allée de brique. Vues d’en haut, leurs toitures en gradins composent presque un seul dessin. Au milieu des grands volumes industriels du quartier, Dokaz choisit de ne pas faire monter ses bâtiments : il les étire.",
+          "rich_text": [
+            {
+              "text": "Les Tobleronnes.",
+              "bold": true
+            },
+            {
+              "text": " Deux longues crêtes triangulaires se font face de part et d’autre d’une allée de brique. Vues d’en haut, leurs toitures en gradins composent presque un seul dessin. Au milieu des grands volumes industriels du quartier, Dokaz choisit de ne pas faire monter ses bâtiments : il les étire.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-dokaz/01-tobleronnes.webp",
+          "width": 1350,
+          "height": 781,
+          "alt": "Les Tobleronnes",
+          "caption": "Les Tobleronnes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Kapla. De grands cadres vitrés s’empilent et se décalent. L’œil s’attend à ce que les étages s’alignent ; chaque retrait ou avancée vient contrarier cette attente. Le nom évoque un jeu de construction, et la façade donne l’impression qu’on pourrait encore déplacer une pièce.",
+          "rich_text": [
+            {
+              "text": "Les Kapla.",
+              "bold": true
+            },
+            {
+              "text": " De grands cadres vitrés s’empilent et se décalent. L’œil s’attend à ce que les étages s’alignent ; chaque retrait ou avancée vient contrarier cette attente. Le nom évoque un jeu de construction, et la façade donne l’impression qu’on pourrait encore déplacer une pièce.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-dokaz/02-kapla.webp",
+          "width": 1350,
+          "height": 781,
+          "alt": "Les Kapla",
+          "caption": "Les Kapla"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Brochettes. Des plateaux épais sont enfilés sur un axe vertical. Les espaces entre les étages laissent voir le ciel et donnent à cette masse sombre une silhouette découpée. Avec les Tobleronnes, Dokaz travaillait à l’horizontale ; ici, il joue avec tout ce qu’une tour peut laisser vide.",
+          "rich_text": [
+            {
+              "text": "Les Brochettes.",
+              "bold": true
+            },
+            {
+              "text": " Des plateaux épais sont enfilés sur un axe vertical. Les espaces entre les étages laissent voir le ciel et donnent à cette masse sombre une silhouette découpée. Avec les Tobleronnes, Dokaz travaillait à l’horizontale ; ici, il joue avec tout ce qu’une tour peut laisser vide.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-dokaz/03-brochettes.webp",
+          "width": 1350,
+          "height": 781,
+          "alt": "Les Brochettes",
+          "caption": "Les Brochettes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les trois œuvres se lisent ensemble. Dokaz reprend des formes familières jusque dans leurs surnoms et s’en sert pour bousculer les habitudes du regard. À Solakaïa, sa critique ne s’accroche pas aux façades : elle est dans la façon dont elles tiennent debout.",
+          "rich_text": [
+            {
+              "text": "Les trois œuvres se lisent ensemble. Dokaz reprend des formes familières jusque dans leurs surnoms et s’en sert pour bousculer les habitudes du regard. À Solakaïa, sa critique ne s’accroche pas aux façades : elle est dans la façon dont elles tiennent debout.",
+              "bold": false
+            }
+          ]
         }
       ]
     },
@@ -2288,9 +2378,7 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Directrice de la DCRL sous les Enfants Chauves.",
-      "paragraphs": [
-        "Madame Minasovic représente la DCRL lors des cérémonies du régime. Auprès du Conseil, elle présente les conclusions des recherches d’archives et supervise le travail de ses analystes."
-      ],
+      "paragraphs": [],
       "aliases": [
         "Minasovic"
       ],
@@ -2298,6 +2386,94 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Les Hauts de Lucetelle · Grand Théâtre Marcel d’Orvignac",
+          "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Madame Minasovic, la directrice de la DCRL"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Madame Minasovic dirige la DCRL. On la voit arriver au Grand Théâtre Marcel d’Orvignac, en robe noire, les cheveux tirés en arrière, suivie de deux assistants silencieux. Elle ne s’attarde pas sur la scène. Dans l’allée, c’est le public qu’elle observe, rangée par rangée.",
+          "rich_text": [
+            {
+              "text": "Sous le régime des ",
+              "bold": false
+            },
+            {
+              "text": "Enfants Chauves",
+              "bold": true
+            },
+            {
+              "text": ", Madame Minasovic dirige la DCRL. On la voit arriver au ",
+              "bold": false
+            },
+            {
+              "text": "Grand Théâtre Marcel d’Orvignac",
+              "bold": true
+            },
+            {
+              "text": ", en robe noire, les cheveux tirés en arrière, suivie de deux assistants silencieux. Elle ne s’attarde pas sur la scène. Dans l’allée, c’est le public qu’elle observe, rangée par rangée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-minasovic/01-arrivee-au-grand-theatre.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Minasovic au Grand Théâtre Marcel d’Orvignac, dans les Hauts de Lucetelle.",
+          "caption": "Madame Minasovic au Grand Théâtre Marcel d’Orvignac, dans les Hauts de Lucetelle."
+        },
+        {
+          "type": "heading_3",
+          "text": "Le calme de Minasovic"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lors d’une réunion, Pierrick frappe la table. Des dossiers glissent, un stylo tombe. Minasovic le ramasse sans sursauter, puis répond à Pierrick sur le même ton qu’avant. Ce calme la distingue au sein du régime. Quand d’autres cherchent à impressionner la salle, elle semble surtout pressée de revenir à ce que les dossiers contiennent.",
+          "rich_text": [
+            {
+              "text": "Lors d’une réunion, Pierrick frappe la table. Des dossiers glissent, un stylo tombe. Minasovic le ramasse sans sursauter, puis répond à Pierrick sur le même ton qu’avant. Ce calme la distingue au sein du régime. Quand d’autres cherchent à impressionner la salle, elle semble surtout pressée de revenir à ce que les dossiers contiennent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-minasovic/02-le-stylo-du-conseil.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Minasovic ramasse son stylo au conseil.",
+          "caption": "Madame Minasovic ramasse son stylo au conseil."
+        },
+        {
+          "type": "heading_3",
+          "text": "Ce que les archives peuvent révéler"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans les sous-sols de la DCRL, ses analystes croisent des plans anciens, des registres, des cartes du fleuve et des récits recueillis dans les bibliothèques. Quand l’un d’eux fait remarquer que certains mots reviennent dans des contes pour enfants, elle lui ordonne d’étudier les contes eux aussi. C’est ce qui rend son travail inquiétant : sous sa direction, même une histoire racontée aux enfants peut finir sur le bureau du régime.",
+          "rich_text": [
+            {
+              "text": "Dans les sous-sols de la DCRL, ses analystes croisent des plans anciens, des registres, des cartes du fleuve et des récits recueillis dans les bibliothèques. Quand l’un d’eux fait remarquer que certains mots reviennent dans des contes pour enfants, elle lui ordonne d’étudier les contes eux aussi. C’est ce qui rend son travail inquiétant : sous sa direction, même une histoire racontée aux enfants peut finir sur le bureau du régime.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/madame-minasovic/03-les-archives.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Madame Minasovic et ses analystes dans les archives de la DCRL.",
+          "caption": "Madame Minasovic et ses analystes dans les archives de la DCRL."
         }
       ]
     },
