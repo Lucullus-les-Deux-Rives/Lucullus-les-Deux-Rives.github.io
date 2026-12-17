@@ -792,15 +792,115 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Habitante de Lucullus et amie de Balthazar.",
-      "paragraphs": [
-        "Pam fait découvrir à Balthazar la vie quotidienne de la ville à travers ses sorties et les repas entre amis. Avec Moe, elle l’accueille dans leur appartement face au Lucid. Leur mariage est célébré à Santa Maria del Lucullus."
-      ],
+      "summary": "Habitante de Lucullus, ancienne ouvreuse du cinéma du centre-ville.",
+      "paragraphs": [],
       "aliases": [],
       "links": [
         {
           "label": "Les Rives de Santa Maria",
           "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        },
+        {
+          "label": "Moe",
+          "href": "#fiche/personnage-moe"
+        },
+        {
+          "label": "Pedro",
+          "href": "#fiche/personnage-pedro"
+        },
+        {
+          "label": "Gus Petit et le Grand Clément",
+          "href": "#fiche/personnage-gus-petit"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/pam/01-chez-elle-face-au-lucid.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Pam feuillette un programme chez elle, face au LUCID.",
+          "caption": "Pam feuillette un programme chez elle, face au LUCID."
+        },
+        {
+          "type": "heading_3",
+          "text": "Pam, les soirs de Lucullus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pam aime les heures où les commerces ferment et où les salles se remplissent. Depuis son appartement, elle voit s’allumer les lettres du LUCID au-dessus du fleuve. Elle en connaît aussi le rez-de-chaussée, où elle aime passer voir les expositions en journée. Elle en ressort parfois avec le programme plié dans sa poche, même quand les œuvres ne lui ont pas plu. Elle préfère pouvoir en reparler plutôt que dire simplement qu’elle n’a pas aimé.",
+          "rich_text": [
+            {
+              "text": "Pam aime les heures où les commerces ferment et où les salles se remplissent. Depuis son appartement, elle voit s’allumer les lettres du LUCID au-dessus du fleuve. Elle en connaît aussi le rez-de-chaussée, où elle aime passer voir les expositions en journée. Elle en ressort parfois avec le programme plié dans sa poche, même quand les œuvres ne lui ont pas plu. Elle préfère pouvoir en reparler plutôt que dire simplement qu’elle n’a pas aimé.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pam/02-a-une-exposition-au-lucid.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Pam visite une exposition au rez-de-chaussée du LUCID.",
+          "caption": "Pam visite une exposition au rez-de-chaussée du LUCID."
+        },
+        {
+          "type": "heading_3",
+          "text": "L’été où elle a appris à lire une salle"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ouvreuse au cinéma du centre-ville le temps d’un été, Pam a vite compris que placer les gens ne se résumait pas à lire un numéro sur un billet. Une habituée malentendante lui demandait toujours une place près de l’allée, du côté où elle entendait le mieux. Pam a pris l’habitude de vérifier que le siège était encore libre avant d’ouvrir les portes. C’est pendant cet été qu’elle a rencontré Moe. Lui aimait parler du film en sortant ; elle remarquait surtout le moment où toute la salle se mettait à rire ensemble.",
+          "rich_text": [
+            {
+              "text": "Ouvreuse au cinéma du centre-ville le temps d’un été, Pam a vite compris que placer les gens ne se résumait pas à lire un numéro sur un billet. Une habituée malentendante lui demandait toujours une place près de l’allée, du côté où elle entendait le mieux. Pam a pris l’habitude de vérifier que le siège était encore libre avant d’ouvrir les portes. C’est pendant cet été qu’elle a rencontré Moe. Lui aimait parler du film en sortant ; elle remarquait surtout le moment où toute la salle se mettait à rire ensemble.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pam/03-ouvreuse-au-cinema.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Un été derrière la mairie : Pam accueille une habituée du cinéma.",
+          "caption": "Un été derrière la mairie : Pam accueille une habituée du cinéma."
+        },
+        {
+          "type": "heading_3",
+          "text": "Une table où il reste toujours une chaise"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chez elle, les visites s’éternisent autour du dessert. Pam passe sans mal d’une discussion sur la musique à une histoire du quartier. Quand elle invite quelqu’un au cinéma, c’est souvent sur le moment, entre deux courses. Et quand quelque chose l’inquiète, elle n’attend pas qu’on aborde le sujet. Après avoir été suivie un soir en rentrant du cinéma, elle a raconté dès le lendemain à l’inspecteur Labavure ce qu’elle avait vu et entendu, même si ses mains tremblaient encore.",
+          "rich_text": [
+            {
+              "text": "Chez elle, les visites s’éternisent autour du dessert. Pam passe sans mal d’une discussion sur la musique à une histoire du quartier. Quand elle invite quelqu’un au cinéma, c’est souvent sur le moment, entre deux courses. Et quand quelque chose l’inquiète, elle n’attend pas qu’on aborde le sujet. Après avoir été suivie un soir en rentrant du cinéma, elle a raconté dès le lendemain à l’inspecteur Labavure ce qu’elle avait vu et entendu, même si ses mains tremblaient encore.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "La photo qu’elle voulait garder"
+        },
+        {
+          "type": "paragraph",
+          "text": "À son mariage, Pam traverse la cathédrale de Santa Maria del Lucullus pendant que Marissa chante. Plus tard, devant le Grand Clément, c’est elle qui appelle Pedro pour rassembler les amis sur une photo. Il se rate au premier flash et Pam éclate de rire. Le portrait posé viendra après ; sur le moment, toute la fête tient dans ce rire.",
+          "rich_text": [
+            {
+              "text": "À son mariage, Pam traverse la cathédrale de Santa Maria del Lucullus pendant que Marissa chante. Plus tard, devant le Grand Clément, c’est elle qui appelle Pedro pour rassembler les amis sur une photo. Il se rate au premier flash et Pam éclate de rire. Le portrait posé viendra après ; sur le moment, toute la fête tient dans ce rire.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pam/04-la-photo-au-grand-clement.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Au Grand Clément, Pam éclate de rire après le premier flash de Pedro.",
+          "caption": "Au Grand Clément, Pam éclate de rire après le premier flash de Pedro."
         }
       ]
     },
@@ -810,10 +910,8 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Amateur de cinéma et ami de Balthazar.",
-      "paragraphs": [
-        "Moe rencontre Balthazar au Pachapapa avec Pam. De cette rencontre naissent des repas entre amis et des sorties en ville. Amateur de cinéma, il commente notamment un film tourné à la base d’El Camino. Il épouse Pam à Santa Maria del Lucullus."
-      ],
+      "summary": "Critique de cinéma, habitué des salles de Lucullus.",
+      "paragraphs": [],
       "aliases": [],
       "links": [
         {
@@ -823,6 +921,128 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Les Marches d’El Camino",
           "href": "#fiche/41b9b1f3b04a81f88dc7cf910cceac14"
+        },
+        {
+          "label": "Pam",
+          "href": "#fiche/personnage-pam"
+        },
+        {
+          "label": "Gus Petit et le Grand Clément",
+          "href": "#fiche/personnage-gus-petit"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/moe/01-face-au-lucid.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Moe et Pam chez eux, face au LUCID.",
+          "caption": "Moe et Pam chez eux, face au LUCID."
+        },
+        {
+          "type": "heading_3",
+          "text": "Moe, le critique qui connaît toutes les salles de LDR"
+        },
+        {
+          "type": "paragraph",
+          "text": "Critique de cinéma, Moe a un passe qui lui permet de voir tous les films de Lucullus. Il connaît par cœur le cinéma de L’Attaque, le Lathé de Glace du Sud et le Grand Lex, où il va voir les avant-premières. Mais s’il devait n’en garder qu’un, ce serait le vieux cinéma du centre-ville, derrière la mairie. Il aime ses fauteuils usés, son rideau et, surtout, c’est là qu’il a rencontré Pam.",
+          "rich_text": [
+            {
+              "text": "Critique de cinéma, Moe a un passe qui lui permet de voir tous les films de Lucullus. Il connaît par cœur le cinéma de L’Attaque, le Lathé de Glace du Sud et le ",
+              "bold": false
+            },
+            {
+              "text": "Grand Lex",
+              "bold": true
+            },
+            {
+              "text": ", où il va voir les avant-premières. Mais s’il devait n’en garder qu’un, ce serait le vieux cinéma du centre-ville, derrière la mairie. Il aime ses fauteuils usés, son rideau et, surtout, c’est là qu’il a rencontré Pam.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "L’ouvreuse du cinéma du centre-ville"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pam y travaillait comme ouvreuse pendant un été. Pour lui reparler, Moe aurait pu lui demander son avis sur le film. Il lui a plutôt demandé de lui indiquer son siège, dans une salle qu’il connaissait déjà par cœur. Elle a dû s’en douter : il est revenu à la séance suivante.",
+          "rich_text": [
+            {
+              "text": "Pam y travaillait comme ouvreuse pendant un été. Pour lui reparler, Moe aurait pu lui demander son avis sur le film. Il lui a plutôt demandé de lui indiquer son siège, dans une salle qu’il connaissait déjà par cœur. Elle a dû s’en douter : il est revenu à la séance suivante.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/moe/02-l-ouvreuse-du-centre-ville.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Au vieux cinéma du centre-ville, Moe demande à Pam de lui montrer sa place.",
+          "caption": "Au vieux cinéma du centre-ville, Moe demande à Pam de lui montrer sa place."
+        },
+        {
+          "type": "heading_3",
+          "text": "« Ça, c’est pas du décor numérique. »"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans cette même salle, Moe voit plus tard *El Camino, vous me recevez ?*, tourné à la base spatiale de la ville. Il reconnaît les lieux à l’écran et ne résiste pas à l’envie de les montrer à son voisin. Au générique, il lève son gobelet vide comme pour trinquer. Pour lui, après un bon film, la soirée continue : il y a encore tout un verre à prendre pour en parler.",
+          "rich_text": [
+            {
+              "text": "Dans cette même salle, Moe voit plus tard *El Camino, vous me recevez ?*, tourné à la base spatiale de la ville. Il reconnaît les lieux à l’écran et ne résiste pas à l’envie de les montrer à son voisin. Au générique, il lève son gobelet vide comme pour trinquer. Pour lui, après un bon film, la soirée continue : il y a encore tout un verre à prendre pour en parler.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/moe/03-un-film-sur-el-camino.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Moe et Pam regardent El Camino, vous me recevez ? au cinéma du centre-ville.",
+          "caption": "Moe et Pam regardent El Camino, vous me recevez ? au cinéma du centre-ville."
+        },
+        {
+          "type": "heading_3",
+          "text": "Le jour où les mots lui manquent"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Santa Maria del Lucullus, Moe attend Pam devant l’autel. Lui qui trouve toujours quelque chose à raconter tremble avant même qu’elle entre. Marissa commence à chanter, les portes s’ouvrent, et Moe ne retient pas ses larmes. La fête se poursuit devant le Grand Clément, entourés de leurs amis et des voisins.",
+          "rich_text": [
+            {
+              "text": "À ",
+              "bold": false
+            },
+            {
+              "text": "Santa Maria del Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", Moe attend Pam devant l’autel. Lui qui trouve toujours quelque chose à raconter tremble avant même qu’elle entre. Marissa commence à chanter, les portes s’ouvrent, et Moe ne retient pas ses larmes. La fête se poursuit devant le ",
+              "bold": false
+            },
+            {
+              "text": "Grand Clément",
+              "bold": true
+            },
+            {
+              "text": ", entourés de leurs amis et des voisins.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/moe/04-le-mariage-a-santa-maria.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Moe et Pam se marient à la cathédrale de Santa Maria del Lucullus.",
+          "caption": "Moe et Pam se marient à la cathédrale de Santa Maria del Lucullus."
         }
       ]
     },
