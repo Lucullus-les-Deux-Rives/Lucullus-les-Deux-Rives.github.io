@@ -3502,6 +3502,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/personnages\/(?:madame-picquette|madame-pompincourt|maeloc-de-kervalq|margaret-cody)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:jean-dokaz|jean-guile|jorge-luculle|madame-minasovic)\/0[1-3]-[a-z0-9-]+\.webp$/.test(block.src) ||
           block.src === "/images/personnages/baboush-iv/00-portrait-ryogan.webp" ||
           block.src === "/images/personnages/baboush-iv/06-chantier-ryogan.webp" ||
@@ -4316,6 +4317,50 @@ function isCharacterLink(url) {
 }
 
 function indexCharacterDirectory() {
+  {
+    const historical = getPage("4219b1f3b04a81e3a6fbf8bcdca8a686");
+    if (Array.isArray(historical?.blocks) && !historical.lotThirteenEnriched) {
+      const original = historical.blocks;
+      const end = original.findIndex(block => block.type === "heading_2" && block.text === "Sources et chroniques");
+      if (end >= 2 && original[0]?.type === "image" && original[1]?.type === "paragraph" &&
+          original.slice(2, end).every(block => block.type === "paragraph" &&
+            !(block.rich_text || []).some(span => span.href))) {
+        let sources = original.slice(end);
+        if ("4219b1f3b04a81e3a6fbf8bcdca8a686" === "4219b1f3b04a81e3a6fbf8bcdca8a686") {
+          sources = sources.filter((block,i,all) => {
+            const foreign = item => item?.type === "paragraph" && item.text.startsWith("Joëlle Boustille est la mère d’Émile Boutrouille") && item.text.includes("David Boustille");
+            return !(block.type === "heading_3" && block.text === "Liens familiaux" && foreign(all[i+1])) &&
+              !(foreign(block) && all[i-1]?.text === "Liens familiaux");
+          });
+        }
+        historical.blocks = [...original.slice(0, 2), ...[{"type":"heading_3","text":"Margaret « Maggie » Cody, la première femme shérif"},{"type":"paragraph","text":"Au milieu du XXᵉ siècle, Maggie Cody devient la première femme élue shérif d’Astéroïde City. Elle descend de William « Buffalo Jack » Cody, le premier shérif de la ville. Le nom est familier aux habitants ; sa façon de faire l’est moins. Excellente cavalière, elle connaît les pistes et réorganise les patrouilles. Elle renforce aussi les liens avec les autorités de la Principauté : les recherches ne devraient pas s’arrêter à la limite du territoire.","rich_text":[{"text":"Au milieu du XXᵉ siècle, ","bold":false},{"text":"Maggie Cody","bold":true},{"text":" devient la première femme élue shérif d’Astéroïde City. Elle descend de ","bold":false},{"text":"William « Buffalo Jack » Cody","bold":true},{"text":", le premier shérif de la ville. Le nom est familier aux habitants ; sa façon de faire l’est moins. Excellente cavalière, elle connaît les pistes et réorganise les patrouilles. Elle renforce aussi les liens avec les autorités de la Principauté : les recherches ne devraient pas s’arrêter à la limite du territoire.","bold":false}]},{"type":"image","src":"/images/personnages/margaret-cody/01-la-premiere-sherif.webp","width":1350,"height":760,"alt":"Margaret Cody devient la première femme élue shérif d’Astéroïde City.","caption":"Margaret Cody devient la première femme élue shérif d’Astéroïde City."},{"type":"image","src":"/images/personnages/margaret-cody/02-relier-les-postes.webp","width":1350,"height":760,"alt":"Maggie réorganise les patrouilles avec les autorités voisines.","caption":"Maggie réorganise les patrouilles avec les autorités voisines."},{"type":"heading_3","text":"La tournée de Maggie"},{"type":"paragraph","text":"On raconte qu’un jour d’orage, un courrier n’est pas rentré de sa tournée. Maggie aurait fait prévenir les postes voisins, puis serait partie à cheval vérifier les abris qu’il connaissait. Le courrier avait trouvé refuge dans une remise, avec ses sacoches bien au sec. L’anecdote donne une idée de sa façon de travailler : connaître les gens et le terrain, et ne pas hésiter à appeler du renfort.","rich_text":[{"text":"On raconte qu’un jour d’orage, un courrier n’est pas rentré de sa tournée. Maggie aurait fait prévenir les postes voisins, puis serait partie à cheval vérifier les abris qu’il connaissait. Le courrier avait trouvé refuge dans une remise, avec ses sacoches bien au sec. L’anecdote donne une idée de sa façon de travailler : connaître les gens et le terrain, et ne pas hésiter à appeler du renfort.","bold":false}]},{"type":"image","src":"/images/personnages/margaret-cody/03-le-courrier-de-l-orage.webp","width":1350,"height":760,"alt":"Le courrier retrouvé après l’orage, anecdote imaginée.","caption":"Le courrier retrouvé après l’orage, anecdote imaginée."},{"type":"heading_3","text":"« L’étoile est la même. Les ennuis aussi. »"},{"type":"paragraph","text":"Un voyageur aurait demandé à parler au « vrai shérif » en voyant Maggie derrière le bureau. Elle lui aurait montré son étoile et répondu : « L’étoile est la même. Les ennuis aussi. » C’est la réplique que la ville a retenue. La chronique, elle, retient surtout que les patrouilles et les autorités voisines travaillaient mieux ensemble à la fin de son mandat.","rich_text":[{"text":"Un voyageur aurait demandé à parler au « vrai shérif » en voyant Maggie derrière le bureau. Elle lui aurait montré son étoile et répondu : « L’étoile est la même. Les ennuis aussi. » C’est la réplique que la ville a retenue. La chronique, elle, retient surtout que les patrouilles et les autorités voisines travaillaient mieux ensemble à la fin de son mandat.","bold":false}]},{"type":"image","src":"/images/personnages/margaret-cody/04-l-etoile-est-la-meme.webp","width":1350,"height":760,"alt":"Selon le récit local, Maggie montre son étoile au voyageur.","caption":"Selon le récit local, Maggie montre son étoile au voyageur."}], ...sources,
+          {type:"heading_3",text:"À lire aussi"}, ...[{"type":"bookmark","text":"William « Buffalo Jack » Cody","url":"#fiche/4219b1f3b04a8126aee2d2103a6f8a30"}]];
+        historical.lotThirteenEnriched = true;
+      }
+    }
+  }
+  {
+    const historical = getPage("4219b1f3b04a8112a0f3d6dc7bc739cd");
+    if (Array.isArray(historical?.blocks) && !historical.lotThirteenEnriched) {
+      const original = historical.blocks;
+      const end = original.findIndex(block => block.type === "heading_2" && block.text === "Sources et chroniques");
+      if (end >= 2 && original[0]?.type === "image" && original[1]?.type === "paragraph" &&
+          original.slice(2, end).every(block => block.type === "paragraph" &&
+            !(block.rich_text || []).some(span => span.href))) {
+        let sources = original.slice(end);
+        if ("4219b1f3b04a8112a0f3d6dc7bc739cd" === "4219b1f3b04a81e3a6fbf8bcdca8a686") {
+          sources = sources.filter((block,i,all) => {
+            const foreign = item => item?.type === "paragraph" && item.text.startsWith("Joëlle Boustille est la mère d’Émile Boutrouille") && item.text.includes("David Boustille");
+            return !(block.type === "heading_3" && block.text === "Liens familiaux" && foreign(all[i+1])) &&
+              !(foreign(block) && all[i-1]?.text === "Liens familiaux");
+          });
+        }
+        historical.blocks = [...original.slice(0, 2), ...[{"type":"heading_3","text":"Maeloc de Kervalq, le navigateur qui a rassemblé la baie"},{"type":"paragraph","text":"Au haut Moyen Âge, les clans brittons de la baie de Kerlwenn vivent de la mer, mais chaque communauté défend d’abord son propre port. Les raids venus de Ruffiac changent la donne. D’après la chronique, Maeloc de Kervalq, chef de guerre et navigateur, parvient à les rassembler. De cette alliance naît le duché indépendant de Kerlwenn, avec sa propre flotte et ses lois maritimes.","rich_text":[{"text":"Au haut Moyen Âge, les clans brittons de la baie de Kerlwenn vivent de la mer, mais chaque communauté défend d’abord son propre port. Les raids venus de Ruffiac changent la donne. D’après la chronique, ","bold":false},{"text":"Maeloc de Kervalq","bold":true},{"text":", chef de guerre et navigateur, parvient à les rassembler. De cette alliance naît le ","bold":false},{"text":"duché indépendant de Kerlwenn","bold":true},{"text":", avec sa propre flotte et ses lois maritimes.","bold":false}]},{"type":"image","src":"/images/personnages/maeloc-de-kervalq/01-naviguer-dans-la-baie.webp","width":1350,"height":760,"alt":"Maeloc navigue dans la baie de Kerlwenn.","caption":"Maeloc navigue dans la baie de Kerlwenn."},{"type":"heading_3","text":"Une baie, plusieurs ports"},{"type":"paragraph","text":"On imagine volontiers Maeloc réunissant les chefs sur un quai plutôt que dans une salle d’apparat. Il aurait pu leur poser une question toute simple : quand une tempête vous empêche de rentrer chez vous, de quel port attendez-vous qu’il vous ouvre ses portes ? Ce n’est pas une parole conservée par la chronique, mais c’est une façon de raconter ce que son alliance change : une communauté ne veille plus seulement sur ses propres bateaux.","rich_text":[{"text":"On imagine volontiers Maeloc réunissant les chefs sur un quai plutôt que dans une salle d’apparat. Il aurait pu leur poser une question toute simple : quand une tempête vous empêche de rentrer chez vous, de quel port attendez-vous qu’il vous ouvre ses portes ? Ce n’est pas une parole conservée par la chronique, mais c’est une façon de raconter ce que son alliance change : une communauté ne veille plus seulement sur ses propres bateaux.","bold":false}]},{"type":"image","src":"/images/personnages/maeloc-de-kervalq/02-les-clans-sur-le-quai.webp","width":1350,"height":760,"alt":"La réunion des clans sur le quai, scène imaginée.","caption":"La réunion des clans sur le quai, scène imaginée."},{"type":"heading_3","text":"Ce que les Kervalq en ont fait"},{"type":"paragraph","text":"Ses successeurs gouvernent depuis le Château des Embruns, sur un éperon rocheux qui domine la Chantillone. Sous leur dynastie, le port grandit autour de la pêche, du sel et des chantiers navals. La lignée ducale s’achève en 912, lorsque Erwan III de Kervalq disparaît en mer sans héritier mâle. Le duché, lui, lui survit.","rich_text":[{"text":"Ses successeurs gouvernent depuis le ","bold":false},{"text":"Château des Embruns","bold":true},{"text":", sur un éperon rocheux qui domine la Chantillone. Sous leur dynastie, le port grandit autour de la pêche, du sel et des chantiers navals. La lignée ducale s’achève en ","bold":false},{"text":"912","bold":true},{"text":", lorsque ","bold":false},{"text":"Erwan III de Kervalq","bold":true},{"text":" disparaît en mer sans héritier mâle. Le duché, lui, lui survit.","bold":false}]},{"type":"image","src":"/images/personnages/maeloc-de-kervalq/03-le-port-des-kervalq.webp","width":1350,"height":760,"alt":"Le port de Kerlwenn sous les successeurs de Maeloc.","caption":"Le port de Kerlwenn sous les successeurs de Maeloc."}], ...sources,
+          {type:"heading_3",text:"À lire aussi"}, ...[{"type":"bookmark","text":"Erwan III de Kervalq","url":"#fiche/4219b1f3b04a816ab242c19d6bb912d2"}]];
+        historical.lotThirteenEnriched = true;
+      }
+    }
+  }
   const jorgeLuculle = getPage("4219b1f3b04a81a7949dc928b7f9758e");
   if (Array.isArray(jorgeLuculle?.blocks) && !jorgeLuculle.lotTwelveEnriched) {
     const original = jorgeLuculle.blocks;
@@ -4543,7 +4588,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4583,7 +4628,7 @@ function addCharacterDetailLinks(article,page) {
 let characterPortraits = null;
 let characterPortraitRequest = null;
 function loadCharacterPortraits() {
-  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=glossaire-lot-12")
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=glossaire-lot-13")
     .then(response => response.ok ? response.json() : null)
     .then(value => (characterPortraits = value))
     .catch(() => null);
