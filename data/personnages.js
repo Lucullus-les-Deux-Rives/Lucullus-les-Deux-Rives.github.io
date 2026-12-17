@@ -2156,14 +2156,108 @@ window.LDR_CHARACTER_DATA = {
         "ville"
       ],
       "summary": "Ancien ingénieur de Pateograd.",
-      "paragraphs": [
-        "Vassili Kronsky a supervisé des canalisations industrielles à Pateograd. Il conserve des cartes anciennes de la ville et connaît l’histoire des réseaux souterrains de ce territoire."
-      ],
+      "paragraphs": [],
       "aliases": [],
       "links": [
         {
           "label": "Le Bassin de Pateograd",
           "href": "#fiche/41b9b1f3b04a8163950dfe3772816fcc"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Un gamin des quais de Pateograd"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vassili Kronsky a grandi à Pateograd, entre les immeubles de brique et les ateliers du fleuve. En rentrant de l’école, il suivait les grosses conduites qui longeaient les usines. Dès qu’un tuyau disparaissait dans un mur, il faisait le tour du bâtiment pour voir s’il ressortait de l’autre côté. Dans son premier carnet, les rues étaient à peine dessinées. Ce qu’il voulait savoir, c’était où allait l’eau.",
+          "rich_text": [
+            {
+              "text": "Vassili Kronsky a grandi à Pateograd, entre les immeubles de brique et les ateliers du fleuve. En rentrant de l’école, il suivait les grosses conduites qui longeaient les usines. Dès qu’un tuyau disparaissait dans un mur, il faisait le tour du bâtiment pour voir s’il ressortait de l’autre côté. Dans son premier carnet, les rues étaient à peine dessinées. Ce qu’il voulait savoir, c’était où allait l’eau.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vassili-kronsky/01-le-carnet-de-pateograd.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Vassili enfant relève le tracé des conduites de Pateograd.",
+          "caption": "Vassili enfant relève le tracé des conduites de Pateograd."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il a commencé comme aide dans un atelier d’entretien avant de devenir ingénieur et de superviser les canalisations industrielles du quartier. À force de confronter ses relevés aux plans de l’usine, il s’est convaincu que des galeries anciennes subsistaient sous Pateograd. Ses collègues n’y croyaient guère. Vassili, lui, a gardé ses cartes, même après avoir quitté l’usine.",
+          "rich_text": [
+            {
+              "text": "Il a commencé comme aide dans un atelier d’entretien avant de devenir ingénieur et de superviser les canalisations industrielles du quartier. À force de confronter ses relevés aux plans de l’usine, il s’est convaincu que des galeries anciennes subsistaient sous Pateograd. Ses collègues n’y croyaient guère. Vassili, lui, a gardé ses cartes, même après avoir quitté l’usine.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "Gus Petit, l’ami qui frappait encore à sa porte"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ils se sont connus jeunes, à l’époque où Gus vivait encore de la pêche. Un matin, venu livrer du poisson à Pateograd, Gus a trouvé Vassili sur le quai, furieux de voir ses feuilles flotter au pied des marches. Il a repêché les plans à l’épuisette et les a fait sécher sur le pont de son bateau. Vassili est revenu le lendemain avec du pain et du café, sous prétexte de vérifier s’il ne manquait pas une page. Il est revenu la semaine suivante sans prétexte du tout.",
+          "rich_text": [
+            {
+              "text": "Ils se sont connus jeunes, à l’époque où Gus vivait encore de la pêche. Un matin, venu livrer du poisson à Pateograd, Gus a trouvé Vassili sur le quai, furieux de voir ses feuilles flotter au pied des marches. Il a repêché les plans à l’épuisette et les a fait sécher sur le pont de son bateau. Vassili est revenu le lendemain avec du pain et du café, sous prétexte de vérifier s’il ne manquait pas une page. Il est revenu la semaine suivante sans prétexte du tout.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vassili-kronsky/02-les-plans-repeches.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Gus Petit repêche les plans de Vassili sur les quais de Pateograd.",
+          "caption": "Gus Petit repêche les plans de Vassili sur les quais de Pateograd."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leurs vies ont pris des chemins différents. Gus a quitté la pêche et ouvert le Grand Clément avec Clarisse ; Vassili, lui, s’est fait de plus en plus solitaire. Mais Gus est resté de ceux qui passaient le voir sans avoir rien à lui demander. Il savait qu’il fallait parfois attendre un peu devant sa porte en métal. Une fois ouverte, les deux hommes s’empoignaient dans une accolade et Vassili sortait ses petits verres du placard. Il appelait Gus « mon frère ». Gus lui demandait s’il était toujours vivant. La plaisanterie les faisait rire à chaque fois. Ils partageaient aussi une appartenance dont ils parlaient peu : tous deux étaient des Fils du Dragon.",
+          "rich_text": [
+            {
+              "text": "Leurs vies ont pris des chemins différents. Gus a quitté la pêche et ouvert le Grand Clément avec Clarisse ; Vassili, lui, s’est fait de plus en plus solitaire. Mais Gus est resté de ceux qui passaient le voir sans avoir rien à lui demander. Il savait qu’il fallait parfois attendre un peu devant sa porte en métal. Une fois ouverte, les deux hommes s’empoignaient dans une accolade et Vassili sortait ses petits verres du placard. Il appelait Gus « mon frère ». Gus lui demandait s’il était toujours vivant. La plaisanterie les faisait rire à chaque fois. Ils partageaient aussi une appartenance dont ils parlaient peu : tous deux étaient des Fils du Dragon.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vassili-kronsky/03-gus-sur-le-pas-de-la-porte.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Gus et Vassili se retrouvent devant la porte de métal.",
+          "caption": "Gus et Vassili se retrouvent devant la porte de métal."
+        },
+        {
+          "type": "heading_3",
+          "text": "Les cartes du Ruban Noir"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand l’enquête du Ruban Noir a mené aux souterrains de la ville, Gus a pensé à Vassili avant de penser à ses cartes. Il savait depuis longtemps que son ami n’inventait pas ces galeries. Vassili a fini par confier ses relevés à l’inspecteur Labavure et a accompagné le groupe sous terre. On l’avait longtemps pris pour un fou à force de l’entendre parler de ces passages. Cette fois, c’est lui qu’on suivait.",
+          "rich_text": [
+            {
+              "text": "Quand l’enquête du Ruban Noir a mené aux souterrains de la ville, Gus a pensé à Vassili avant de penser à ses cartes. Il savait depuis longtemps que son ami n’inventait pas ces galeries. Vassili a fini par confier ses relevés à l’inspecteur Labavure et a accompagné le groupe sous terre. On l’avait longtemps pris pour un fou à force de l’entendre parler de ces passages. Cette fois, c’est lui qu’on suivait.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vassili-kronsky/04-les-cartes-du-ruban-noir.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Vassili montre ses plans à l’inspecteur Labavure.",
+          "caption": "Vassili montre ses plans à l’inspecteur Labavure."
         }
       ]
     },
@@ -3610,14 +3704,84 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Figure des Gardiens Lisses.",
-      "paragraphs": [
-        "Zeropolis apparaît lors des contrôles et des convocations imposés aux habitants sous les Enfants Chauves. Il assiste aux réunions de l’entourage de Pierrick Lecrezerus."
-      ],
+      "paragraphs": [],
       "aliases": [],
       "links": [
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Sous le régime des Enfants Chauves, Zeropolis dirige les Gardiens Lisses. C’est lui que les habitants voient entrer dans un commerce pour une inspection ou apparaître au bout d’un couloir lors d’une convocation. Il est immense, le crâne rasé, le visage marqué d’une longue balafre sur l’œil gauche. Mais ce qui inquiète le plus, c’est son calme : il peut laisser quelqu’un chercher ses mots sans jamais détourner les yeux.",
+          "rich_text": [
+            {
+              "text": "Sous le régime des Enfants Chauves, Zeropolis dirige les ",
+              "bold": false
+            },
+            {
+              "text": "Gardiens Lisses",
+              "bold": true
+            },
+            {
+              "text": ". C’est lui que les habitants voient entrer dans un commerce pour une inspection ou apparaître au bout d’un couloir lors d’une convocation. Il est immense, le crâne rasé, le visage marqué d’une longue balafre sur l’œil gauche. Mais ce qui inquiète le plus, c’est son calme : il peut laisser quelqu’un chercher ses mots sans jamais détourner les yeux.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/zeropolis/02-le-couloir-des-convocations.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Zeropolis dans le couloir des convocations.",
+          "caption": "Zeropolis dans le couloir des convocations."
+        },
+        {
+          "type": "heading_3",
+          "text": "Une inspection à La Plaine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Zeropolis se présente à l’atelier de Raffin Perqueto, il annonce un contrôle de routine. Pourtant, il ne lui reproche ni un retard ni une commande mal faite : à ses yeux, l’atelier produit trop. Raffin fait bien son travail et c’est précisément ce qu’on lui demande de justifier. Les Gardiens repartent, mais le doute reste. Désormais, même travailler comme d’habitude peut attirer leur attention.",
+          "rich_text": [
+            {
+              "text": "Quand Zeropolis se présente à l’atelier de Raffin Perqueto, il annonce un contrôle de routine. Pourtant, il ne lui reproche ni un retard ni une commande mal faite : à ses yeux, l’atelier produit *trop*. Raffin fait bien son travail et c’est précisément ce qu’on lui demande de justifier. Les Gardiens repartent, mais le doute reste. Désormais, même travailler comme d’habitude peut attirer leur attention.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/zeropolis/01-inspection-a-la-plaine.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Zeropolis arrive à l’atelier de Raffin à La Plaine.",
+          "caption": "Zeropolis arrive à l’atelier de Raffin à La Plaine."
+        },
+        {
+          "type": "heading_3",
+          "text": "Là où Kahl impose la discipline"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zeropolis et le commandant Kahl ont la même carrure impressionnante, mais ils n’inspirent pas la même crainte. Kahl attend que ses ordres soient suivis. Zeropolis laisse planer le doute sur ce qu’il fera une fois qu’ils l’auront été. Dans le hall des convocations, il s’incline pourtant dès que le commandant paraît. Le chef des Gardiens Lisses tient les habitants sous pression ; devant Kahl, c’est à lui de céder le passage.",
+          "rich_text": [
+            {
+              "text": "Zeropolis et le commandant Kahl ont la même carrure impressionnante, mais ils n’inspirent pas la même crainte. Kahl attend que ses ordres soient suivis. Zeropolis laisse planer le doute sur ce qu’il fera une fois qu’ils l’auront été. Dans le hall des convocations, il s’incline pourtant dès que le commandant paraît. Le chef des Gardiens Lisses tient les habitants sous pression ; devant Kahl, c’est à lui de céder le passage.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/zeropolis/03-zeropolis-devant-kahl.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Zeropolis s’efface devant le commandant Kahl.",
+          "caption": "Zeropolis s’efface devant le commandant Kahl."
         }
       ]
     },
