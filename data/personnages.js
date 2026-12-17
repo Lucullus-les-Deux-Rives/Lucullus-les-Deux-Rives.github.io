@@ -4983,6 +4983,424 @@ window.LDR_CHARACTER_DATA = {
         }
       ],
       "summary": "Duc-amiral de Kerlwenn, mort à bord du Morbihan en 1232."
+    },
+    {
+      "name": "Akiko Ryogan",
+      "slug": "akiko-ryogan",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attachée aux fêtes historiques et au quartier de Ryogan.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "19 — Les Trois Orients",
+          "href": "#fiche/41b9b1f3b04a8197a149d9d3fadf2a18"
+        },
+        {
+          "label": "Histoire de Ryogan et du Pays de Boto",
+          "href": "#fiche/41f9b1f3b04a812a8d1cfd49b062b05a"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/akiko-ryogan/01-akiko-a-ryogan.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Akiko Ryogan dans son quartier.",
+          "caption": "Akiko Ryogan dans son quartier."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akiko Ryogan est attachée à un quartier qui raconte son histoire dans la rue. Le 12 juin, les fêtes historiques de Ryogan font défiler les cortèges, les chars et les bannières qui rappellent les liens du quartier avec le Pays de Boto. Quand Akiko parle de transmettre cette histoire, elle tient à ces détails concrets : le fanion qu’on ressort chaque année et la fête que les habitants reconnaissent comme la leur.",
+          "rich_text": [
+            {
+              "text": "Akiko Ryogan est attachée à un quartier qui raconte son histoire dans la rue. Le 12 juin, les fêtes historiques de Ryogan font défiler les cortèges, les chars et les bannières qui rappellent les liens du quartier avec le Pays de Boto. Quand Akiko parle de transmettre cette histoire, elle tient à ces détails concrets : le fanion qu’on ressort chaque année et la fête que les habitants reconnaissent comme la leur.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/akiko-ryogan/02-le-cortege-du-12-juin.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Akiko applaudit au passage du cortège du 12 juin.",
+          "caption": "Akiko applaudit au passage du cortège du 12 juin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour elle, Ryogan n’a pas à choisir entre ses traditions et les échanges avec ses voisins. Elle défend le rapprochement avec le Pays de Boto, notamment pour que des étudiants puissent aller y étudier, et veut que Chong-Chong, Ryogan et Tibébé travaillent ensemble sans que leurs mairies ni leurs fêtes se confondent.",
+          "rich_text": [
+            {
+              "text": "Pour elle, Ryogan n’a pas à choisir entre ses traditions et les échanges avec ses voisins. Elle défend le rapprochement avec le Pays de Boto, notamment pour que des étudiants puissent aller y étudier, et veut que Chong-Chong, Ryogan et Tibébé travaillent ensemble sans que leurs mairies ni leurs fêtes se confondent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/akiko-ryogan/03-les-quais-du-comptoir.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Akiko sur les quais de l’ancien comptoir.",
+          "caption": "Akiko sur les quais de l’ancien comptoir."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Akiko se présente pour le MDL dans la 19e circonscription, Les Trois Orients. Elle propose une semaine commune de festivités qui laisserait leur place et leur budget propres aux fêtes historiques de Ryogan. Le rapprochement avec Boto reste un projet à négocier, pas un accord signé.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Akiko se présente pour le ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "19e circonscription, Les Trois Orients",
+              "bold": true
+            },
+            {
+              "text": ". Elle propose une semaine commune de festivités qui laisserait leur place et leur budget propres aux fêtes historiques de Ryogan. Le rapprochement avec Boto reste un projet à négocier, pas un accord signé.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alexandre Peauchamps",
+      "slug": "alexandre-peauchamps",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Descendant de Paul Peauchamps, attaché à l’accès au savoir.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "15 — Le Grand Quartier des Savoirs",
+          "href": "#fiche/41b9b1f3b04a81359fe2d47c02c912fc"
+        },
+        {
+          "label": "Paul Peauchamps, son ancêtre",
+          "href": "#fiche/4249b1f3b04a8072bb5cc6a0043f6710"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/alexandre-peauchamps/01-portrait-aux-savoirs.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alexandre Peauchamps dans le Grand Quartier des Savoirs.",
+          "caption": "Alexandre Peauchamps dans le Grand Quartier des Savoirs."
+        },
+        {
+          "type": "paragraph",
+          "text": "À La Plantinerie, le nom de Paul Peauchamps est celui d’une place. Dans le Grand Quartier des Savoirs, c’est celui de l’université. Pour Alexandre, c’est aussi un nom de famille : il descend de ce poète lucellois du XVIIIᵉ siècle, dont les vers ont marqué plusieurs générations. Dans sa profession de foi, Alexandre dit voir dans cet héritage une responsabilité, pas un privilège.",
+          "rich_text": [
+            {
+              "text": "À La Plantinerie, le nom de Paul Peauchamps est celui d’une place. Dans le Grand Quartier des Savoirs, c’est celui de l’université. Pour Alexandre, c’est aussi un nom de famille : il descend de ce poète lucellois du XVIIIᵉ siècle, dont les vers ont marqué plusieurs générations. Dans sa profession de foi, Alexandre dit voir dans cet héritage une responsabilité, pas un privilège.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/alexandre-peauchamps/02-la-place-paul-peauchamps.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alexandre devant la statue de son aïeul à La Plantinerie.",
+          "caption": "Alexandre devant la statue de son aïeul à La Plantinerie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce qu’il veut transmettre, ce ne sont pas seulement les livres de son ancêtre. Il défend une bibliothèque où l’on pourrait lire gratuitement, des études accessibles aux jeunes qui n’ont pas les moyens de se loger près de leur école, et la possibilité de poursuivre une formation sans renoncer au sport. C’est aussi pour cela que, dans sa vision du quartier, les Chiens Rouges ont leur place aux côtés de l’université, de l’École des Mines et de l’École d’art.",
+          "rich_text": [
+            {
+              "text": "Ce qu’il veut transmettre, ce ne sont pas seulement les livres de son ancêtre. Il défend une bibliothèque où l’on pourrait lire gratuitement, des études accessibles aux jeunes qui n’ont pas les moyens de se loger près de leur école, et la possibilité de poursuivre une formation sans renoncer au sport. C’est aussi pour cela que, dans sa vision du quartier, les Chiens Rouges ont leur place aux côtés de l’université, de l’École des Mines et de l’École d’art.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/alexandre-peauchamps/03-un-livre-a-luniversite.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alexandre lit sur un banc de l’université Paul-Peauchamps.",
+          "caption": "Alexandre lit sur un banc de l’université Paul-Peauchamps."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Alexandre est candidat du MDL dans la 15ᵉ circonscription, Le Grand Quartier des Savoirs. Il propose de relier ces quatre pôles par une promenade piétonne et cyclable, et de créer des bourses Paul-Peauchamps pour des parcours aussi bien scientifiques qu’artistiques ou sportifs.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Alexandre est candidat du ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "15ᵉ circonscription, Le Grand Quartier des Savoirs",
+              "bold": true
+            },
+            {
+              "text": ". Il propose de relier ces quatre pôles par une promenade piétonne et cyclable, et de créer des bourses Paul-Peauchamps pour des parcours aussi bien scientifiques qu’artistiques ou sportifs.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alphonse de Ruffiac",
+      "slug": "alphonse-de-ruffiac",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché au village de Ruffiac-le-Château et à sa station de montagne.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "25 — Les Hautes Terres de Ruffiac",
+          "href": "#fiche/41b9b1f3b04a8188bd36de153e50e2f9"
+        },
+        {
+          "label": "Histoire de Ruffiac-le-Château",
+          "href": "#fiche/4219b1f3b04a809986abf498ee778c14"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/alphonse-de-ruffiac/01-alphonse-a-ruffiac.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alphonse de Ruffiac dans les Hautes Terres.",
+          "caption": "Alphonse de Ruffiac dans les Hautes Terres."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Alphonse de Ruffiac, le village ne se résume pas à la route qui monte vers les pistes. Il distingue deux lieux qui n’ont pas les mêmes besoins : Ruffiac-le-Château, où l’on vit toute l’année, et Ruffiac 3000, où l’activité suit encore beaucoup le rythme des saisons. Il défend la restauration du château et tient autant aux logements et aux commerces du village qu’au développement de la station.",
+          "rich_text": [
+            {
+              "text": "Pour Alphonse de Ruffiac, le village ne se résume pas à la route qui monte vers les pistes. Il distingue deux lieux qui n’ont pas les mêmes besoins : ",
+              "bold": false
+            },
+            {
+              "text": "Ruffiac-le-Château",
+              "bold": true
+            },
+            {
+              "text": ", où l’on vit toute l’année, et ",
+              "bold": false
+            },
+            {
+              "text": "Ruffiac 3000",
+              "bold": true
+            },
+            {
+              "text": ", où l’activité suit encore beaucoup le rythme des saisons. Il défend la restauration du château et tient autant aux logements et aux commerces du village qu’au développement de la station.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/alphonse-de-ruffiac/02-au-pied-des-remparts.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alphonse au pied des remparts de Ruffiac-le-Château.",
+          "caption": "Alphonse au pied des remparts de Ruffiac-le-Château."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son idée de Ruffiac se comprend mieux un jour sans neige. Il veut qu’on puisse encore y trouver de quoi travailler, faire ses courses et se loger, même quand les remontées sont à l’arrêt. À ses yeux, ouvrir la montagne aux visiteurs ne doit pas revenir à décider de son avenir depuis la plaine.",
+          "rich_text": [
+            {
+              "text": "Son idée de Ruffiac se comprend mieux un jour sans neige. Il veut qu’on puisse encore y trouver de quoi travailler, faire ses courses et se loger, même quand les remontées sont à l’arrêt. À ses yeux, ouvrir la montagne aux visiteurs ne doit pas revenir à décider de son avenir depuis la plaine.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/alphonse-de-ruffiac/03-ruffiac-3000-vu-des-pistes.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Alphonse regarde les pistes de Ruffiac 3000.",
+          "caption": "Alphonse regarde les pistes de Ruffiac 3000."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat du PTL dans la 25ᵉ circonscription, Les Hautes Terres de Ruffiac, il souhaite développer les activités d’été et créer un centre de secours alpins. Il propose aussi de prolonger la ligne 11 vers Ruffiac 3000, via un accord à négocier avec Siméon Poltronom, sans rattacher Ruffiac à La Linea.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat du ",
+              "bold": false
+            },
+            {
+              "text": "PTL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "25ᵉ circonscription, Les Hautes Terres de Ruffiac",
+              "bold": true
+            },
+            {
+              "text": ", il souhaite développer les activités d’été et créer un centre de secours alpins. Il propose aussi de prolonger la ligne 11 vers Ruffiac 3000, via un accord à négocier avec Siméon Poltronom, sans rattacher Ruffiac à La Linea.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arthur Sappling",
+      "slug": "arthur-sappling",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux forêts, aux scieries et aux hameaux du Pays de Sappling.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "31 — Le Pays de Sappling",
+          "href": "#fiche/41b9b1f3b04a81deb3ccd27c7ac565d5"
+        },
+        {
+          "label": "Histoire générale de Sappling City",
+          "href": "#fiche/4259b1f3b04a8149895bcf979cbe5ee1"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/arthur-sappling/01-portrait-a-sappling.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Arthur Sappling devant les maisons blanches.",
+          "caption": "Arthur Sappling devant les maisons blanches."
+        },
+        {
+          "type": "paragraph",
+          "text": "On connaît les maisons blanches de Sappling City et la file devant le premier Master Sappling. Arthur Sappling, lui, s’intéresse surtout à ce qui commence derrière les dernières maisons : les sentiers, les vieux bois et les petites scieries. Pour lui, protéger les arbres les plus anciens et faire vivre les artisans du bois ne sont pas deux causes opposées. Certains bois doivent pouvoir vieillir sans qu’on y touche ; ailleurs, les petites scieries devraient pouvoir sécher et stocker leur bois sur place, plutôt que d’envoyer toute la valeur du travail hors du pays.",
+          "rich_text": [
+            {
+              "text": "On connaît les maisons blanches de Sappling City et la file devant le premier Master Sappling. Arthur Sappling, lui, s’intéresse surtout à ce qui commence derrière les dernières maisons : les sentiers, les vieux bois et les petites scieries. Pour lui, protéger les arbres les plus anciens et faire vivre les artisans du bois ne sont pas deux causes opposées. Certains bois doivent pouvoir vieillir sans qu’on y touche ; ailleurs, les petites scieries devraient pouvoir sécher et stocker leur bois sur place, plutôt que d’envoyer toute la valeur du travail hors du pays.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/arthur-sappling/02-le-sentier-des-vieux-sapins.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Arthur sur un sentier de la forêt de Sappling.",
+          "caption": "Arthur sur un sentier de la forêt de Sappling."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/arthur-sappling/03-a-la-petite-scierie.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Arthur en visite dans une petite scierie du Pays de Sappling.",
+          "caption": "Arthur en visite dans une petite scierie du Pays de Sappling."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son attention va aussi aux hameaux. Dans son programme, un trajet jusqu’à Sappling City se pense à partir de l’heure du marché ou d’un rendez-vous médical, pas seulement à partir d’une carte des routes. C’est le même souci du quotidien qui lui fait parler du prix du chauffage et de l’entretien des chemins.",
+          "rich_text": [
+            {
+              "text": "Son attention va aussi aux hameaux. Dans son programme, un trajet jusqu’à Sappling City se pense à partir de l’heure du marché ou d’un rendez-vous médical, pas seulement à partir d’une carte des routes. C’est le même souci du quotidien qui lui fait parler du prix du chauffage et de l’entretien des chemins.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Arthur est candidat EL dans la 31ᵉ circonscription, Le Pays de Sappling. Il propose de tester un transport à la demande entre les hameaux et Sappling City, et de réunir habitants, forestiers, artisans et associations dans un conseil des forêts ouvert au public.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Arthur est candidat ",
+              "bold": false
+            },
+            {
+              "text": "EL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "31ᵉ circonscription, Le Pays de Sappling",
+              "bold": true
+            },
+            {
+              "text": ". Il propose de tester un transport à la demande entre les hameaux et Sappling City, et de réunir habitants, forestiers, artisans et associations dans un conseil des forêts ouvert au public.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/arthur-sappling/04-les-boites-master-sappling.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Arthur distribue des boîtes de Master Sappling pendant sa campagne.",
+          "caption": "Arthur distribue des boîtes de Master Sappling pendant sa campagne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pendant sa campagne, Arthur distribue du poulet frit Master Sappling aux habitants qu’il rencontre.",
+          "rich_text": [
+            {
+              "text": "Pendant sa campagne, Arthur distribue du poulet frit Master Sappling aux habitants qu’il rencontre.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };
