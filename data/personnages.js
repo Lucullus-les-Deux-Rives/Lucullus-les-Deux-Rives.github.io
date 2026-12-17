@@ -2335,12 +2335,98 @@ window.LDR_CHARACTER_DATA = {
           "height": 810
         },
         {
-          "type": "paragraph",
-          "text": "Grand et sec, lunettes rondes et toge jaune pâle qui semble taillée dans du papier, Pallar a l’air d’un ingénieur convaincu que toute chose doit avoir sa place. Dans ses discours, il applique cette idée à la ville : aménager les rues et les quartiers doit, selon lui, faire entrer Lucullus dans l’ordre voulu par les Enfants Chauves."
+          "type": "heading_3",
+          "text": "L’affaire du passage des Forges"
         },
         {
           "type": "paragraph",
-          "text": "À la Tour des Premières Lueurs, il ne se contente pas de demander à Balthazar pourquoi il est revenu. Il lui demande si le mariage était vraiment la raison de son retour, comme si la moindre hésitation pouvait révéler une intention cachée. Au sein du Conseil, il traduit la doctrine en dossiers et en projets."
+          "text": "Avant le Conseil, Pallar travaille au réaménagement d’un îlot ouvrier. Un gardien lui signale qu’il reste un homme dans un bâtiment évacué. Rouvrir le passage reviendrait, pour Pallar, à admettre que le périmètre n’a jamais été vide. Il refuse de laisser entrer les secours. L’homme meurt, et le gardien témoigne au procès. Condamné au Tartare, Pallar continuera de parler d’une « évacuation réussie ». Il compte les bâtiments vidés, jamais celui qui n’en est pas sorti.",
+          "rich_text": [
+            {
+              "text": "Avant le Conseil, Pallar travaille au réaménagement d’un îlot ouvrier. Un gardien lui signale qu’il reste un homme dans un bâtiment évacué. Rouvrir le passage reviendrait, pour Pallar, à admettre que le périmètre n’a jamais été vide. Il refuse de laisser entrer les secours. L’homme meurt, et le gardien témoigne au procès. Condamné au Tartare, Pallar continuera de parler d’une « évacuation réussie ». Il compte les bâtiments vidés, jamais celui qui n’en est pas sorti.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-pallar/01-l-affaire.webp",
+          "alt": "Le gardien alerte Pallar au passage des Forges.",
+          "caption": "Le gardien alerte Pallar au passage des Forges.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Du Tartare au Conseil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après sa condamnation, Pallar est détenu au Tartare. Pierrick Lecrezerus vient en personne le faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+          "rich_text": [
+            {
+              "text": "Après sa condamnation, Pallar est détenu au Tartare. Pierrick Lecrezerus vient en personne le faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-pallar/02-le-tartare.webp",
+          "alt": "Pierrick vient chercher frère Pallar au Tartare, au-dessus du lac de lave.",
+          "caption": "Pierrick vient chercher frère Pallar au Tartare, au-dessus du lac de lave.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-pallar/03-le-conseil.webp",
+          "alt": "Pallar déplie un plan devant le Conseil Trichrome.",
+          "caption": "Pallar déplie un plan devant le Conseil Trichrome.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Frère Pallar · L’urbaniste du Conseil Trichrome"
+        },
+        {
+          "type": "paragraph",
+          "text": "Grand et sec, lunettes rondes et toge jaune pâle qui semble taillée dans du papier, Pallar a l’allure d’un ingénieur qui ne supporte pas qu’une chose dépasse. Au Conseil Trichrome, il applique la même idée aux rues, aux quartiers et aux gens qui y vivent. Il appelle cela l’« urbanisme comme purification ». Le régime publie ses discours dans *L’Esprit luisant*, le recueil de propagande que Balthazar doit proposer dans son club de lecture.",
+          "rich_text": [
+            {
+              "text": "Grand et sec, lunettes rondes et toge jaune pâle qui semble taillée dans du papier, Pallar a l’allure d’un ingénieur qui ne supporte pas qu’une chose dépasse. Au Conseil Trichrome, il applique la même idée aux rues, aux quartiers et aux gens qui y vivent. Il appelle cela l’« urbanisme comme purification ». Le régime publie ses discours dans *L’Esprit luisant*, le recueil de propagande que Balthazar doit proposer dans son club de lecture.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "Une audience à la Tour des Premières Lueurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand le Conseil convoque Balthazar, Pallar lui demande si le mariage était vraiment la raison de son retour à Lucullus. La réponse l’intéresse moins que l’hésitation qui pourrait la précéder. Dans cette salle, avoir des amis ou revenir pour les retrouver peut devenir un motif de soupçon.",
+          "rich_text": [
+            {
+              "text": "Quand le Conseil convoque Balthazar, Pallar lui demande si le mariage était vraiment la raison de son retour à Lucullus. La réponse l’intéresse moins que l’hésitation qui pourrait la précéder. Dans cette salle, avoir des amis ou revenir pour les retrouver peut devenir un motif de soupçon.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "Le mot de trop"
+        },
+        {
+          "type": "paragraph",
+          "text": "Même devant Pierrick, Pallar tient à employer le mot qu’il juge exact. Un jour, il qualifie la vigueur du dirigeant d’« historique », puis se reprend : il voulait dire « politique ». Quand Pierrick lui reproche son premier choix, Pallar insiste pourtant : c’était le seul terme exact. Il ne cherche pas à défier son chef ; il supporte simplement mal de laisser une formulation qu’il croit juste être remplacée par une autre. C’est le même entêtement qu’il met au service des projets du régime.",
+          "rich_text": [
+            {
+              "text": "Même devant Pierrick, Pallar tient à employer le mot qu’il juge exact. Un jour, il qualifie la vigueur du dirigeant d’« historique », puis se reprend : il voulait dire « politique ». Quand Pierrick lui reproche son premier choix, Pallar insiste pourtant : c’était le seul terme exact. Il ne cherche pas à défier son chef ; il supporte simplement mal de laisser une formulation qu’il croit juste être remplacée par une autre. C’est le même entêtement qu’il met au service des projets du régime.",
+              "bold": false
+            }
+          ]
         }
       ]
     },
@@ -2376,6 +2462,58 @@ window.LDR_CHARACTER_DATA = {
           "alt": "Sœur Myssia, en toge blanche et les doigts joints, fixe le regard devant les fenêtres de la Tour.",
           "width": 1440,
           "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "La chambre fermée"
+        },
+        {
+          "type": "paragraph",
+          "text": "Myssia dirige un foyer où elle dit accueillir des gens dont personne ne veut. Elle commence à prendre leurs décisions à leur place, puis à leur interdire de partir. Lorsqu’une pensionnaire veut témoigner, Myssia la tue. Au procès, elle parle encore de la victime comme de quelqu’un qu’elle avait pris sous son aile. Pour elle, ce n’est pas sa protection qui a fait du mal : c’est la jeune femme qui a refusé d’être protégée.",
+          "rich_text": [
+            {
+              "text": "Myssia dirige un foyer où elle dit accueillir des gens dont personne ne veut. Elle commence à prendre leurs décisions à leur place, puis à leur interdire de partir. Lorsqu’une pensionnaire veut témoigner, Myssia la tue. Au procès, elle parle encore de la victime comme de quelqu’un qu’elle avait pris sous son aile. Pour elle, ce n’est pas sa protection qui a fait du mal : c’est la jeune femme qui a refusé d’être protégée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/soeur-myssia/01-l-affaire.webp",
+          "alt": "La pensionnaire fait face à Myssia dans le couloir du foyer.",
+          "caption": "La pensionnaire fait face à Myssia dans le couloir du foyer.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Du Tartare au Conseil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après sa condamnation, Myssia est détenue au Tartare. Pierrick Lecrezerus vient en personne la faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+          "rich_text": [
+            {
+              "text": "Après sa condamnation, Myssia est détenue au Tartare. Pierrick Lecrezerus vient en personne la faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/soeur-myssia/02-le-tartare.webp",
+          "alt": "Pierrick vient chercher sœur Myssia au Tartare, au-dessus du lac de lave.",
+          "caption": "Pierrick vient chercher sœur Myssia au Tartare, au-dessus du lac de lave.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/soeur-myssia/03-le-conseil.webp",
+          "alt": "Myssia siège au Conseil Trichrome.",
+          "caption": "Myssia siège au Conseil Trichrome.",
+          "width": 1200,
+          "height": 800
         },
         {
           "type": "paragraph",
@@ -2419,6 +2557,58 @@ window.LDR_CHARACTER_DATA = {
           "alt": "Frère Sinal, en toge rouge, lève les yeux de son carnet avec un sourire de façade.",
           "width": 1440,
           "height": 810
+        },
+        {
+          "type": "heading_3",
+          "text": "Le dernier confident"
+        },
+        {
+          "type": "paragraph",
+          "text": "Avant le Tartare, Sinal est le genre d’homme à qui l’on raconte ce qu’on ne dirait à personne d’autre. Un ancien ami comprend trop tard que cette confiance ne va que dans un sens. Quand il menace de témoigner contre lui, Sinal le tue. Ce qu’il reproche à son ami, même après sa condamnation, ce n’est pas de l’avoir accusé : c’est d’avoir parlé d’une conversation privée.",
+          "rich_text": [
+            {
+              "text": "Avant le Tartare, Sinal est le genre d’homme à qui l’on raconte ce qu’on ne dirait à personne d’autre. Un ancien ami comprend trop tard que cette confiance ne va que dans un sens. Quand il menace de témoigner contre lui, Sinal le tue. Ce qu’il reproche à son ami, même après sa condamnation, ce n’est pas de l’avoir accusé : c’est d’avoir parlé d’une conversation privée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-sinal/01-l-affaire.webp",
+          "alt": "La dernière conversation de Sinal avec son ami.",
+          "caption": "La dernière conversation de Sinal avec son ami.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Du Tartare au Conseil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après sa condamnation, Sinal est détenu au Tartare. Pierrick Lecrezerus vient en personne le faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+          "rich_text": [
+            {
+              "text": "Après sa condamnation, Sinal est détenu au Tartare. Pierrick Lecrezerus vient en personne le faire sortir des galeries souterraines et lui propose de rejoindre les Enfants Chauves.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-sinal/02-le-tartare.webp",
+          "alt": "Pierrick vient chercher frère Sinal au Tartare, au-dessus du lac de lave.",
+          "caption": "Pierrick vient chercher frère Sinal au Tartare, au-dessus du lac de lave.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/frere-sinal/03-le-conseil.webp",
+          "alt": "Sinal écoute le Conseil en prenant des notes.",
+          "caption": "Sinal écoute le Conseil en prenant des notes.",
+          "width": 1200,
+          "height": 800
         },
         {
           "type": "paragraph",
