@@ -3773,14 +3773,117 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Interlocuteur de la Famiglia à Bella Riva.",
-      "paragraphs": [
-        "Santino connaît bien les rues et les usages de Bella Riva. Il rencontre Balthazar lors de son installation et sert d’intermédiaire avec les figures influentes du quartier."
-      ],
+      "summary": "Consigliere de Don Giuseppe Mezziotti à Bella Riva.",
+      "paragraphs": [],
       "aliases": [
         "Santino"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Don Giuseppe Mezziotti",
+          "href": "#fiche/personnage-don-giuseppe-mezziotti"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/santino-mezziotti/01-santino-a-bella-riva.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Santino Mezziotti sur les quais de Bella Riva.",
+          "caption": "Santino Mezziotti sur les quais de Bella Riva."
+        },
+        {
+          "type": "paragraph",
+          "text": "Santino grandit à Bella Riva, entre les quais et les arrière-salles des commerces. Enfant, il rend des services aux marchands du quartier : une course à faire, une clé à rapporter, un message à transmettre. Les adultes parlent devant lui comme s’il ne les écoutait pas. Il se souvient pourtant de tout, jusqu’au nom des gens à qui on lui a demandé de ne rien dire.",
+          "rich_text": [
+            {
+              "text": "Santino grandit à Bella Riva, entre les quais et les arrière-salles des commerces. Enfant, il rend des services aux marchands du quartier : une course à faire, une clé à rapporter, un message à transmettre. Les adultes parlent devant lui comme s’il ne les écoutait pas. Il se souvient pourtant de tout, jusqu’au nom des gens à qui on lui a demandé de ne rien dire.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/santino-mezziotti/02-les-courses-du-quartier.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Enfant, Santino fait des courses pour les marchands de Bella Riva.",
+          "caption": "Enfant, Santino fait des courses pour les marchands de Bella Riva."
+        },
+        {
+          "type": "heading_3",
+          "text": "Une place à la table de Giuseppe"
+        },
+        {
+          "type": "paragraph",
+          "text": "Don Giuseppe le remarque un soir où Santino rapporte les clés d’un commerçant bien après la fermeture. Le garçon n’a pas dîné. Giuseppe lui fait mettre un couvert, puis lui dit de revenir le lendemain. À force, on n’attend plus que Santino frappe pour lui ouvrir. Giuseppe le prend sous son aile et l’élève comme son fils. C’est dans cette maison que Santino devient un Mezziotti.",
+          "rich_text": [
+            {
+              "text": "Don Giuseppe le remarque un soir où Santino rapporte les clés d’un commerçant bien après la fermeture. Le garçon n’a pas dîné. Giuseppe lui fait mettre un couvert, puis lui dit de revenir le lendemain. À force, on n’attend plus que Santino frappe pour lui ouvrir. Giuseppe le prend sous son aile et l’élève comme son fils. C’est dans cette maison que Santino devient un Mezziotti.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/santino-mezziotti/03-un-couvert-de-plus.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Giuseppe met un couvert de plus pour Santino.",
+          "caption": "Giuseppe met un couvert de plus pour Santino."
+        },
+        {
+          "type": "heading_3",
+          "text": "L’affaire des volets clos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Des années plus tard, plusieurs commerçants ferment boutique le même matin. À Bella Riva, on parle aussitôt d’un affront à la Famiglia. Santino va leur parler et découvre qu’ils refusent de payer une dette qu’ils n’ont jamais contractée. Quelqu’un réclame l’argent au nom de Giuseppe. Santino fait venir l’homme devant les commerçants, lui demande de répéter qui l’a envoyé et le laisse s’expliquer. Les boutiques rouvrent le lendemain. Les marchands, eux, se rappellent surtout que Santino a pris le temps de frapper à leurs portes avant de trancher.",
+          "rich_text": [
+            {
+              "text": "Des années plus tard, plusieurs commerçants ferment boutique le même matin. À Bella Riva, on parle aussitôt d’un affront à la Famiglia. Santino va leur parler et découvre qu’ils refusent de payer une dette qu’ils n’ont jamais contractée. Quelqu’un réclame l’argent au nom de Giuseppe. Santino fait venir l’homme devant les commerçants, lui demande de répéter qui l’a envoyé et le laisse s’expliquer. Les boutiques rouvrent le lendemain. Les marchands, eux, se rappellent surtout que Santino a pris le temps de frapper à leurs portes avant de trancher.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/santino-mezziotti/04-laffaire-des-volets-clos.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Santino écoute les commerçants lors de l’affaire des volets clos.",
+          "caption": "Santino écoute les commerçants lors de l’affaire des volets clos."
+        },
+        {
+          "type": "heading_3",
+          "text": "La voix de la Famiglia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Devenu le consigliere de Don Giuseppe, Santino reste souvent près de la porte pendant les grandes discussions. Mais quand il vient inviter le nouveau libraire à rencontrer le Don, c’est lui qui choisit les mots : rien ne presse, mais mieux vaut ne pas tarder. Costume anthracite, cheveux noirs tirés en arrière, cigare éteint entre les doigts, il n’a pas besoin de hausser le ton. Même quand Gidéon soulève le linge d’un panier de cannoli, il se contente d’un « Ils ne sont pas pour vous », sans préciser pour qui ils sont.",
+          "rich_text": [
+            {
+              "text": "Devenu le ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "consigliere",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " de Don Giuseppe, Santino reste souvent près de la porte pendant les grandes discussions. Mais quand il vient inviter le nouveau libraire à rencontrer le Don, c’est lui qui choisit les mots : rien ne presse, mais mieux vaut ne pas tarder. Costume anthracite, cheveux noirs tirés en arrière, cigare éteint entre les doigts, il n’a pas besoin de hausser le ton. Même quand Gidéon soulève le linge d’un panier de cannoli, il se contente d’un « Ils ne sont pas pour vous », sans préciser pour qui ils sont.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Odette",
@@ -4550,6 +4653,172 @@ window.LDR_CHARACTER_DATA = {
           "href": "#fiche/41b9b1f3b04a81e49f7be276684e132e"
         }
       ]
+    },
+    {
+      "name": "Riwall II Microveneq",
+      "slug": "riwall-ii-microveneq",
+      "tags": [
+        "historique"
+      ],
+      "aliases": [
+        "Riwall II",
+        "Riwall II de Kerlwenn"
+      ],
+      "links": [
+        {
+          "label": "Riwall Ier Microveneq",
+          "href": "#fiche/4219b1f3b04a8130a293c6f06d04b25b"
+        },
+        {
+          "label": "Histoire générale de Kerlwenn",
+          "href": "#fiche/41e9b1f3b04a80759085f233eecb4e7d"
+        },
+        {
+          "label": "Campagne du Pays Corse",
+          "href": "#fiche/4259b1f3b04a80ce8386df49d0d48ded"
+        },
+        {
+          "label": "Bataille navale de Kerlwenn",
+          "href": "#fiche/4259b1f3b04a802087e5cd74e23de977"
+        }
+      ],
+      "paragraphs": [],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/riwall-ii-microveneq/01-portrait-duc-amiral.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Riwall II Microveneq, duc-amiral de Kerlwenn.",
+          "caption": "Riwall II Microveneq, duc-amiral de Kerlwenn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Plus d’un siècle après le pacte conclu par Riwall Ier, Kerlwenn fournit toujours des navires à la couronne. Riwall II est le duc qui commande cette flotte sous Baboush IV. En 1231, il mène l’escadre de Kerlwenn pendant la campagne du Pays Corse et participe au blocus de Porto-Boustillano. Pour le royaume, c’est la preuve que sa puissance ne s’arrête pas aux rives du Lucullus.",
+          "rich_text": [
+            {
+              "text": "Plus d’un siècle après le pacte conclu par Riwall Ier, Kerlwenn fournit toujours des navires à la couronne. Riwall II est le duc qui commande cette flotte sous ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Baboush IV",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ". En ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "1231",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ", il mène l’escadre de Kerlwenn pendant la campagne du Pays Corse et participe au blocus de ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Porto-Boustillano",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ". Pour le royaume, c’est la preuve que sa puissance ne s’arrête pas aux rives du Lucullus.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/riwall-ii-microveneq/02-au-large-de-porto-boustillano.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "L’escadre de Kerlwenn au large de Porto-Boustillano, en 1231.",
+          "caption": "L’escadre de Kerlwenn au large de Porto-Boustillano, en 1231."
+        },
+        {
+          "type": "heading_3",
+          "text": "Le dernier voyage du Morbihan"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’année suivante, l’arrivée de la flotte française met Kerlwenn en première ligne. Riwall embarque sur Le Morbihan, son navire amiral. La chronique en fait un homme courageux, mais impétueux : il préfère sortir du port plutôt que d’attendre derrière les remparts. L’escadre de Kerlwenn est vaincue. Riwall refuse d’abaisser son pavillon et meurt à bord au début de septembre 1232.",
+          "rich_text": [
+            {
+              "text": "L’année suivante, l’arrivée de la flotte française met Kerlwenn en première ligne. Riwall embarque sur ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Le Morbihan",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ", son navire amiral. La chronique en fait un homme courageux, mais impétueux : il préfère sortir du port plutôt que d’attendre derrière les remparts. L’escadre de Kerlwenn est vaincue. Riwall refuse d’abaisser son pavillon et meurt à bord au début de septembre ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "1232",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/riwall-ii-microveneq/03-le-dernier-depart-du-morbihan.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Le dernier départ du Morbihan.",
+          "caption": "Le dernier départ du Morbihan."
+        },
+        {
+          "type": "heading_3",
+          "text": "Les marins qui continuent sans lui"
+        },
+        {
+          "type": "paragraph",
+          "text": "La défaite ne met pas fin à la participation de Kerlwenn à la guerre. Le capitaine Yannick de Kerlwenn, son second, rassemble des survivants. Ils rejoignent ensuite les forces de Baboush IV au Mont Lucullus. Riwall II ne voit donc pas la victoire : entre la bataille navale et celle du Mont, ce sont ses marins qui portent encore le nom de Kerlwenn.",
+          "rich_text": [
+            {
+              "text": "La défaite ne met pas fin à la participation de Kerlwenn à la guerre. Le capitaine ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Yannick de Kerlwenn",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ", son second, rassemble des survivants. Ils rejoignent ensuite les forces de Baboush IV au Mont Lucullus. Riwall II ne voit donc pas la victoire : entre la bataille navale et celle du Mont, ce sont ses marins qui portent encore le nom de Kerlwenn.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/riwall-ii-microveneq/04-les-survivants-de-kerlwenn.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Après la défaite, les survivants se rassemblent autour du capitaine Yannick.",
+          "caption": "Après la défaite, les survivants se rassemblent autour du capitaine Yannick."
+        }
+      ],
+      "summary": "Duc-amiral de Kerlwenn, mort à bord du Morbihan en 1232."
     }
   ]
 };
