@@ -5805,6 +5805,390 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Camila Coquelicão",
+      "slug": "camila-coquelicao",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Travaille au Saudade, à Amardinho, et défend l’accès aux ateliers de création.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "09 — Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/camila-coquelicao/01-camila-sur-les-rives.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Camila Coquelicão sur les Rives de Santa Maria.",
+          "caption": "Camila Coquelicão sur les Rives de Santa Maria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Camila Coquelicão travaille au Saudade, le bar de Marissa et Tino à Amardinho. Quand Camila parle de création, elle part de choses très concrètes : un endroit où répéter sans déranger les voisins, du matériel pour tourner un premier film ou un atelier où apprendre sans devoir payer l’équipement. Dans le quartier brésilien, elle défend des studios et des ateliers gratuits. À Amardinho, elle imagine un lieu où l’on pourrait apprendre, fabriquer et montrer son travail sans avoir à quitter les Rives.",
+          "rich_text": [
+            {
+              "text": "Camila Coquelicão travaille au Saudade, le bar de Marissa et Tino à Amardinho. Quand Camila parle de création, elle part de choses très concrètes : un endroit où répéter sans déranger les voisins, du matériel pour tourner un premier film ou un atelier où apprendre sans devoir payer l’équipement. Dans le quartier brésilien, elle défend des studios et des ateliers gratuits. À Amardinho, elle imagine un lieu où l’on pourrait apprendre, fabriquer et montrer son travail sans avoir à quitter les Rives.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/camila-coquelicao/02-une-repetition-au-saudade.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Camila écoute une répétition au Saudade.",
+          "caption": "Camila écoute une répétition au Saudade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle tient aussi aux commerces indépendants et au patrimoine portugais de Coquelicão. Dans sa vision du quartier, on pourrait passer d’un atelier à un jardin partagé, puis rentrer par Val-du-Nord sans que la correspondance soit la partie la plus compliquée de la journée.",
+          "rich_text": [
+            {
+              "text": "Elle tient aussi aux commerces indépendants et au patrimoine portugais de Coquelicão. Dans sa vision du quartier, on pourrait passer d’un atelier à un jardin partagé, puis rentrer par Val-du-Nord sans que la correspondance soit la partie la plus compliquée de la journée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/camila-coquelicao/03-le-funiculaire-de-santa-maria.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Camila remonte vers Santa Maria par le funiculaire.",
+          "caption": "Camila remonte vers Santa Maria par le funiculaire."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate GI dans la 9ᵉ circonscription, Les Rives de Santa Maria, elle propose une Cité des Créateurs à Amardinho, un pass pour les 16–25 ans et une gare Val-du-Nord plus accessible. Ce sont des projets, pas des équipements déjà ouverts.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "GI",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "9ᵉ circonscription, Les Rives de Santa Maria",
+              "bold": true
+            },
+            {
+              "text": ", elle propose une Cité des Créateurs à Amardinho, un pass pour les 16–25 ans et une gare Val-du-Nord plus accessible. Ce sont des projets, pas des équipements déjà ouverts.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Charles-Henri Delucet",
+      "slug": "charles-henri-delucet",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux commerces et au patrimoine du centre de Lucullus.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "01 — Le Cœur de Lucullus",
+          "href": "#fiche/41b9b1f3b04a8183b2d4ddf5fa2bd732"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/charles-henri-delucet/01-portrait-au-coeur-de-lucullus.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Charles-Henri Delucet au Cœur de Lucullus.",
+          "caption": "Charles-Henri Delucet au Cœur de Lucullus."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Charles-Henri Delucet, le centre-ville doit rester un endroit où l’on vit, pas seulement un lieu où l’on passe. Autour de la gare Lucetelle, il s’intéresse autant aux commerces du quartier qu’aux correspondances entre les trains et le métro. Près de la mairie, ce sont les devantures vides qu’il voudrait voir rouvrir.",
+          "rich_text": [
+            {
+              "text": "Pour Charles-Henri Delucet, le centre-ville doit rester un endroit où l’on vit, pas seulement un lieu où l’on passe. Autour de la gare Lucetelle, il s’intéresse autant aux commerces du quartier qu’aux correspondances entre les trains et le métro. Près de la mairie, ce sont les devantures vides qu’il voudrait voir rouvrir.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/charles-henri-delucet/02-sous-le-clocher-de-lucetelle.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Charles-Henri passe sous le clocher de Lucetelle.",
+          "caption": "Charles-Henri passe sous le clocher de Lucetelle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient aussi à ce qu’on puisse visiter le château du Lucullus et mieux connaître son histoire. Il voit dans cette restauration un moyen de faire découvrir la ville, mais compte aussi sur des investissements privés pour relancer les commerces et attirer des entreprises à Nouvelle Amsterdam. C’est ce qui distingue sa façon de penser le centre : il veut préserver ce qui fait son caractère tout en y ramenant de l’activité.",
+          "rich_text": [
+            {
+              "text": "Il tient aussi à ce qu’on puisse visiter le château du Lucullus et mieux connaître son histoire. Il voit dans cette restauration un moyen de faire découvrir la ville, mais compte aussi sur des investissements privés pour relancer les commerces et attirer des entreprises à Nouvelle Amsterdam. C’est ce qui distingue sa façon de penser le centre : il veut préserver ce qui fait son caractère tout en y ramenant de l’activité.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/charles-henri-delucet/03-les-commerces-du-centre.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Charles-Henri échange avec une commerçante du centre.",
+          "caption": "Charles-Henri échange avec une commerçante du centre."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat UGL dans la 1ʳᵉ circonscription, Le Cœur de Lucullus, il présente ces propositions dans son plan Lucullus Capitale 2035. Les travaux restent soumis aux études et aux votes ; rien n’est encore financé.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "UGL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "1ʳᵉ circonscription, Le Cœur de Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", il présente ces propositions dans son plan *Lucullus Capitale 2035*. Les travaux restent soumis aux études et aux votes ; rien n’est encore financé.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chloé Pannetonne",
+      "slug": "chloe-pannetonne",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Maîtresse à l’École des Petits Pieds, attachée à la vie des Hautes Collines.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "20 — Les Hautes Collines",
+          "href": "#fiche/41b9b1f3b04a81eeba6ff3c81094d676"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/chloe-pannetonne/01-chloe-aux-pannetons.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Chloé Pannetonne aux Pannetons.",
+          "caption": "Chloé Pannetonne aux Pannetons."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chloé Pannetonne est maîtresse à l’École des Petits Pieds. Pour Chloé Pannetonne, les Pannetons ne devraient pas être un quartier qu’on quitte dès qu’il faut étudier, trouver un atelier ou chercher un logement. Elle tient aux commerces et aux savoir-faire des Hautes Collines, mais aussi à ce qui permet de les transmettre : des locaux abordables, des trajets réguliers et des endroits où les jeunes peuvent se retrouver sans devoir descendre en ville.",
+          "rich_text": [
+            {
+              "text": "Chloé Pannetonne est maîtresse à l’École des Petits Pieds. Pour Chloé Pannetonne, les Pannetons ne devraient pas être un quartier qu’on quitte dès qu’il faut étudier, trouver un atelier ou chercher un logement. Elle tient aux commerces et aux savoir-faire des Hautes Collines, mais aussi à ce qui permet de les transmettre : des locaux abordables, des trajets réguliers et des endroits où les jeunes peuvent se retrouver sans devoir descendre en ville.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/chloe-pannetonne/02-a-lecole-des-petits-pieds.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Chloé dans sa classe à l’École des Petits Pieds.",
+          "caption": "Chloé dans sa classe à l’École des Petits Pieds."
+        },
+        {
+          "type": "paragraph",
+          "text": "Au Grand Défi de la Butte, Bernard Jambonneau tient à la montée avec son jambon. Chloé, elle, insiste sur ce qui permet à tout le monde d’y venir : une fête gratuite, des navettes et une place pour les jeunes dans l’organisation. Tous deux veulent garder la fête vivante, même s’ils n’en tirent pas le même projet politique.",
+          "rich_text": [
+            {
+              "text": "Au ",
+              "bold": false
+            },
+            {
+              "text": "Grand Défi de la Butte",
+              "bold": true
+            },
+            {
+              "text": ", Bernard Jambonneau tient à la montée avec son jambon. Chloé, elle, insiste sur ce qui permet à tout le monde d’y venir : une fête gratuite, des navettes et une place pour les jeunes dans l’organisation. Tous deux veulent garder la fête vivante, même s’ils n’en tirent pas le même projet politique.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/chloe-pannetonne/03-sur-le-chemin-de-la-butte.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Chloé en chemin vers la fête de la Butte.",
+          "caption": "Chloé en chemin vers la fête de la Butte."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate LEC dans la 20ᵉ circonscription, Les Hautes Collines, Chloé propose de relier les villages par des navettes électriques, de rapprocher les services publics des habitants et de développer une coopérative locale, sans fusionner les communes.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "LEC",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "20ᵉ circonscription, Les Hautes Collines",
+              "bold": true
+            },
+            {
+              "text": ", Chloé propose de relier les villages par des navettes électriques, de rapprocher les services publics des habitants et de développer une coopérative locale, sans fusionner les communes.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clémence d’Orvignac",
+      "slug": "clemence-dorvignac",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Metteuse en scène au Grand Théâtre Marcel d’Orvignac.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "04 — Les Hauts de Lucetelle",
+          "href": "#fiche/41b9b1f3b04a8126a0c1d658f15dad13"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/clemence-dorvignac/01-clemence-aux-hauts-de-lucetelle.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Clémence d’Orvignac devant le Grand Théâtre Marcel d’Orvignac.",
+          "caption": "Clémence d’Orvignac devant le Grand Théâtre Marcel d’Orvignac."
+        },
+        {
+          "type": "paragraph",
+          "text": "Clémence d’Orvignac est metteuse en scène au Grand Théâtre Marcel d’Orvignac. Quand Clémence d’Orvignac parle du Grand Théâtre, elle pense autant aux élèves qui n’y sont jamais entrés qu’aux artistes qui y montent sur scène. Elle veut que les écoles puissent y emmener leurs classes et que le prix d’une place ne suffise pas à tenir des familles à l’écart.",
+          "rich_text": [
+            {
+              "text": "Clémence d’Orvignac est metteuse en scène au Grand Théâtre Marcel d’Orvignac. Quand Clémence d’Orvignac parle du Grand Théâtre, elle pense autant aux élèves qui n’y sont jamais entrés qu’aux artistes qui y montent sur scène. Elle veut que les écoles puissent y emmener leurs classes et que le prix d’une place ne suffise pas à tenir des familles à l’écart.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/clemence-dorvignac/02-la-repetition-au-theatre.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Clémence dirige une répétition au théâtre.",
+          "caption": "Clémence dirige une répétition au théâtre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans le faubourg Mazzottin, elle défend aussi des lieux plus ordinaires : les petites boutiques, les rues où l’on fait ses courses et le Grand Clément, qu’elle veut préserver. Pour elle, rénover un quartier doit permettre à ceux qui y vivent et y travaillent de rester, pas seulement attirer de nouveaux visiteurs.",
+          "rich_text": [
+            {
+              "text": "Dans le faubourg Mazzottin, elle défend aussi des lieux plus ordinaires : les petites boutiques, les rues où l’on fait ses courses et le ",
+              "bold": false
+            },
+            {
+              "text": "Grand Clément",
+              "bold": true
+            },
+            {
+              "text": ", qu’elle veut préserver. Pour elle, rénover un quartier doit permettre à ceux qui y vivent et y travaillent de rester, pas seulement attirer de nouveaux visiteurs.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/clemence-dorvignac/03-devant-le-grand-clement.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Clémence passe devant le Grand Clément.",
+          "caption": "Clémence passe devant le Grand Clément."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate MDL dans la 4ᵉ circonscription, Les Hauts de Lucetelle, elle propose un Pass Culture et un Campus des Possibles qui réunirait orientation, formation, médiathèque et espaces de création. Le campus reste un projet.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "4ᵉ circonscription, Les Hauts de Lucetelle",
+              "bold": true
+            },
+            {
+              "text": ", elle propose un Pass Culture et un *Campus des Possibles* qui réunirait orientation, formation, médiathèque et espaces de création. Le campus reste un projet.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };
