@@ -5693,6 +5693,36 @@ function initPortail() {
    CHARGEMENT DE L'ENCYCLOPÉDIE
 ======================================== */
 
+function applyRiwallChronology(root) {
+  const signatoryId = "4219b1f3b04a8130a293c6f06d04b25b";
+  const pactBlocks = new Set([
+    "41e9b1f3b04a80d290cbc7eb2af0ce75",
+    "41e9b1f3b04a80e1b633e664ecfa2541",
+    "41f9b1f3b04a811491fcf7ad2101c9f9",
+    "4249b1f3b04a81989762d08d5bf41a75",
+    "4249b1f3b04a8127a878f0214c2f5a1e",
+    "4249b1f3b04a81239faac3d9a1efc5c7"
+  ]);
+  const rename = value => typeof value === "string" ? value.replace(/\bRiwall II\b/g, "Riwall Ier") : value;
+  const walk = (value, withinPact = false) => {
+    if (!value || typeof value !== "object") return;
+    if (Array.isArray(value)) {
+      for (const item of value) walk(item, withinPact);
+      return;
+    }
+    const here = withinPact || pactBlocks.has(cleanId(value.id));
+    if ([value.id, value.page_id].some(id => cleanId(id) === signatoryId) && typeof value.title === "string") {
+      value.title = rename(value.title);
+    }
+    const link = String(value.href || value.url || "").split("?")[0].replace(/-/g, "").toLowerCase();
+    for (const key of ["text", "caption", "plain_text"]) {
+      if ((here || link.endsWith(signatoryId)) && typeof value[key] === "string") value[key] = rename(value[key]);
+    }
+    for (const item of Object.values(value)) if (typeof item === "object") walk(item, here);
+  };
+  walk(root);
+}
+
 async function startEncyclopedia() {
   try {
     const response = await fetch(
@@ -5717,6 +5747,7 @@ async function startEncyclopedia() {
       );
     }
 
+    applyRiwallChronology(data.root);
     buildIndex(data.root);
     const history = getPage(SECTION_IDS.histoire);
     if (history && typeof LDR_COUP_FICHE !== "undefined") {
