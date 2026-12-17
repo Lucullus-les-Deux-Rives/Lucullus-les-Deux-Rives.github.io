@@ -2836,9 +2836,7 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Officier du haut commandement d’El Camino.",
-      "paragraphs": [
-        "Le général Hugue Meninge représente la base El Camino lors d’une grande cérémonie du régime au théâtre. Il y conduit une délégation d’officiers."
-      ],
+      "paragraphs": [],
       "aliases": [
         "Hugue Meninge"
       ],
@@ -2850,6 +2848,130 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Les Marches d’El Camino",
           "href": "#fiche/41b9b1f3b04a81f88dc7cf910cceac14"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/hugue-meninge/01-le-general.webp",
+          "alt": "Le général Hugue Meninge, officier du haut commandement d’El Camino.",
+          "caption": "Le général Hugue Meninge, officier du haut commandement d’El Camino.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Hugue Meninge · L’uniforme avant le pouvoir"
+        },
+        {
+          "type": "paragraph",
+          "text": "Né à El Camino, Hugue grandit en écoutant son père, déjà général, raconter ses campagnes. Il lui fait parfois reprendre un récit depuis le début pour savoir ce qui est arrivé aux hommes que l’histoire laisse de côté. C’est de ces soirées que naît sa vocation. Il veut commander un jour, mais il veut d’abord apprendre ce qu’on peut demander à ceux qui portent l’uniforme.",
+          "rich_text": [
+            {
+              "text": "Né à ",
+              "bold": false
+            },
+            {
+              "text": "El Camino",
+              "bold": true
+            },
+            {
+              "text": ", Hugue grandit en écoutant son père, déjà général, raconter ses campagnes. Il lui fait parfois reprendre un récit depuis le début pour savoir ce qui est arrivé aux hommes que l’histoire laisse de côté. C’est de ces soirées que naît sa vocation. Il veut commander un jour, mais il veut d’abord apprendre ce qu’on peut demander à ceux qui portent l’uniforme.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hugue-meninge/02-les-recits-de-son-pere.webp",
+          "alt": "Hugue, enfant, écoute les récits de son père.",
+          "caption": "Hugue, enfant, écoute les récits de son père.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "L’épreuve des Marches"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeune officier, Hugue se fait remarquer au retour d’un exercice dans les hauteurs d’El Camino. Le brouillard tombe, un soldat se blesse et le groupe prend du retard. Meninge renonce à l’objectif de l’exercice et revient avec tout le monde. On lui reproche son retard au débriefing ; il maintient qu’annoncer un exercice réussi alors qu’un homme manque à l’appel aurait été une faute plus grave.",
+          "rich_text": [
+            {
+              "text": "Jeune officier, Hugue se fait remarquer au retour d’un exercice dans les hauteurs d’El Camino. Le brouillard tombe, un soldat se blesse et le groupe prend du retard. Meninge renonce à l’objectif de l’exercice et revient avec tout le monde. On lui reproche son retard au débriefing ; il maintient qu’annoncer un exercice réussi alors qu’un homme manque à l’appel aurait été une faute plus grave.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hugue-meninge/03-l-exercice.webp",
+          "alt": "Hugue et ses hommes reviennent d’un exercice dans le brouillard.",
+          "caption": "Hugue et ses hommes reviennent d’un exercice dans le brouillard.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "paragraph",
+          "text": "Plus tard, de fortes pluies isolent des habitations d’El Camino. Meninge met les véhicules de la base à disposition et ouvre un hangar chauffé aux familles. Le lendemain, alors qu’on l’attend pour la photo officielle, il est encore dans le hangar à demander aux habitants qui n’a pas pu rentrer chez lui.",
+          "rich_text": [
+            {
+              "text": "Plus tard, de fortes pluies isolent des habitations d’El Camino. Meninge met les véhicules de la base à disposition et ouvre un hangar chauffé aux familles. Le lendemain, alors qu’on l’attend pour la photo officielle, il est encore dans le hangar à demander aux habitants qui n’a pas pu rentrer chez lui.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hugue-meninge/04-les-secours.webp",
+          "alt": "Hugue participe aux secours à El Camino.",
+          "caption": "Hugue participe aux secours à El Camino.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Le haut commandement d’El Camino"
+        },
+        {
+          "type": "paragraph",
+          "text": "Devenu général, Meninge représente sa base lors d’une grande cérémonie des Enfants Chauves, au théâtre. Massif, le crâne rasé, les yeux clairs et une fine moustache, il avance parmi ses officiers, la poitrine couverte de décorations. Il salue à peine. Le roman ne dit pas ce qu’il pense du régime : il montre l’effet de sa présence. Au milieu des discours et des symboles du Conseil, le public se rappelle que l’armée est dans la salle.",
+          "rich_text": [
+            {
+              "text": "Devenu général, Meninge représente sa base lors d’une grande cérémonie des Enfants Chauves, au théâtre. Massif, le crâne rasé, les yeux clairs et une fine moustache, il avance parmi ses officiers, la poitrine couverte de décorations. Il salue à peine. Le roman ne dit pas ce qu’il pense du régime : il montre l’effet de sa présence. Au milieu des discours et des symboles du Conseil, le public se rappelle que l’armée est dans la salle.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hugue-meninge/05-au-theatre.webp",
+          "alt": "Hugue Meninge et la délégation d’El Camino entrent au théâtre.",
+          "caption": "Hugue Meninge et la délégation d’El Camino entrent au théâtre.",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "type": "heading_3",
+          "text": "Un autre uniforme au Parlement"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand vient la campagne parlementaire de 2027, Hugue ne se présente pas. Il préfère rester à son poste et pousse l’un de ses officiers, le général Esteban Camino, à briguer le siège des Marches d’El Camino. On peut y voir la limite de sa distance avec la politique : Meninge ne veut pas du siège pour lui-même, mais il tient à ce que quelqu’un de la base y porte la voix d’El Camino. À ce stade, Esteban est candidat, pas élu.",
+          "rich_text": [
+            {
+              "text": "Quand vient la campagne parlementaire de 2027, Hugue ne se présente pas. Il préfère rester à son poste et pousse l’un de ses officiers, le ",
+              "bold": false
+            },
+            {
+              "text": "général Esteban Camino",
+              "bold": true
+            },
+            {
+              "text": ", à briguer le siège des Marches d’El Camino. On peut y voir la limite de sa distance avec la politique : Meninge ne veut pas du siège pour lui-même, mais il tient à ce que quelqu’un de la base y porte la voix d’El Camino. À ce stade, Esteban est candidat, pas élu.",
+              "bold": false
+            }
+          ]
         }
       ]
     },
