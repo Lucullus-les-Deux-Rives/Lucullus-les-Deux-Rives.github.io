@@ -1738,6 +1738,26 @@ header { overflow: visible; }
   #geographie .territory-image-card { transition:none; }
 }
 </style>
+<style id="directory-card-art">
+.notion-content a.directory-art-card, #search-results a.directory-art-card {
+  position:relative; isolation:isolate; overflow:hidden; justify-content:flex-end;
+  background:linear-gradient(145deg,#4676a7,#173e68); color:white !important; text-shadow:0 1px 3px #102e50;
+}
+.directory-art-card .directory-art, .directory-art-card .directory-shade {
+  position:absolute; inset:0; pointer-events:none; z-index:-1;
+}
+.directory-art-card .directory-art {
+  background-size:cover; background-position:center; background-repeat:no-repeat;
+  filter:blur(2px); transform:scale(1.045);
+}
+.directory-art-card .directory-shade {
+  background:linear-gradient(0deg,rgba(12,37,70,.93),rgba(31,83,136,.52) 65%,rgba(52,101,154,.35));
+}
+.notion-content a.directory-art-card small, #search-results a.directory-art-card small { color:#e0edff; }
+.notion-content a.directory-art-card:hover, #search-results a.directory-art-card:hover,
+.notion-content a.directory-art-card:focus-visible { background:linear-gradient(145deg,#4676a7,#173e68); color:white !important; }
+@media(prefers-reduced-motion:reduce) { .directory-art-card { transition:none; } }
+</style>
 </head>
 
 <body class="portail-actif">
@@ -3931,6 +3951,30 @@ function renderProjectBlocks(page, container) {
   return rendered;
 }
 
+// Illustrations des fiches dans les répertoires de l’encyclopédie.
+function decorateDirectoryCards(root) {
+  for (const card of root.querySelectorAll("a.encyclopedia-card, a.notion-link-card")) {
+    if (card.classList.contains("territory-image-card") || card.classList.contains("directory-art-card")) continue;
+    const id = card.getAttribute("href")?.match(/^#fiche\/(.+)$/)?.[1];
+    if (!id) continue;
+    const page = getPage(id);
+    const cover = getImageConfig(page)?.cover;
+    const coverPath = cover ? safeImagePath(cover) : null;
+    const illustration = (page?.blocks || []).find(block =>
+      block.type === "image" && /^\/(?:assets\/notion|images)\/.+\.(?:png|jpe?g|webp|gif)$/i.test(block.src || ""));
+    const imagePath = coverPath || illustration?.src;
+    card.classList.add("directory-art-card");
+    if (imagePath) {
+      const art = el("span", "directory-art");
+      art.setAttribute("aria-hidden", "true");
+      art.style.backgroundImage = "url(" + JSON.stringify(imagePath) + ")";
+      const shade = el("span", "directory-shade");
+      shade.setAttribute("aria-hidden", "true");
+      card.prepend(art, shade);
+    }
+  }
+}
+
 function addSubpages(page, container, excluded = new Set()) {
   const seen = new Set(excluded);
   const subpages = (page.subpages || []).filter(child => {
@@ -4909,6 +4953,7 @@ function renderSection(id, sectionId) {
   if (sectionId === "geographie") addGeographyGuides(article);
   if (sectionId === "histoire") addHistoryContents(article);
 
+  decorateDirectoryCards(article);
   container.appendChild(createAtlasReadingLayout(page, article, sectionId));
 }
 
@@ -5279,6 +5324,7 @@ function renderDetail(page) {
     article.appendChild(readMore);
   }
   addCharacterDetailLinks(article,page);
+  decorateDirectoryCards(article);
   const layout = createAtlasReadingLayout(page, article, section, true);
   if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
   if (page.characterSpoiler) {
@@ -5477,7 +5523,7 @@ function setupSearch() {
       }
       grid.appendChild(a);
     }
-    if (!global) target.appendChild(grid);
+    if (!global) { decorateDirectoryCards(grid); target.appendChild(grid); }
   }
 
   if (input && results) input.addEventListener("input", () => {
