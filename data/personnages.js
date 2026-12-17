@@ -2173,10 +2173,8 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "ville"
       ],
-      "summary": "Officiant à Santa Maria del Lucullus.",
-      "paragraphs": [
-        "Le père Silvinio officie à Santa Maria del Lucullus. Il célèbre le mariage de Pam et Moe, auquel participent les amis et les musiciens du quartier."
-      ],
+      "summary": "Franciscain et officiant à Santa Maria del Lucullus.",
+      "paragraphs": [],
       "aliases": [
         "Silvinio"
       ],
@@ -2184,6 +2182,136 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Les Rives de Santa Maria",
           "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        },
+        {
+          "label": "Histoire générale d’El Camino",
+          "href": "#fiche/4259b1f3b04a80928b97c81305ed033a"
+        },
+        {
+          "label": "Pam",
+          "href": "#fiche/personnage-pam"
+        },
+        {
+          "label": "Moe",
+          "href": "#fiche/personnage-moe"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Le père Silvinio, le bandit qui est revenu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bien avant d’ouvrir les portes de Santa Maria, Silvinio était connu comme un bandit. Il avait l’habitude de quitter un endroit avant qu’on lui demande son nom. C’est pourtant en revenant au même endroit, plusieurs jours de suite, qu’il a commencé à changer de vie.",
+          "rich_text": [
+            {
+              "text": "Bien avant d’ouvrir les portes de Santa Maria, Silvinio était connu comme un bandit. Il avait l’habitude de quitter un endroit avant qu’on lui demande son nom. C’est pourtant en revenant au même endroit, plusieurs jours de suite, qu’il a commencé à changer de vie.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "La porte du frère Mateo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un soir de pluie, près d’El Camino, Silvinio frappe à la porte d’un hospice franciscain. Il demande un abri pour la nuit. Le frère Mateo lui donne de quoi se sécher et une soupe. Au moment où Silvinio se lève pour partir, le religieux lui demande de l’aider le lendemain : le toit fuit au-dessus du lit d’un pensionnaire, et à son âge il ne monte plus à l’échelle.",
+          "rich_text": [
+            {
+              "text": "Un soir de pluie, près d’El Camino, Silvinio frappe à la porte d’un hospice franciscain. Il demande un abri pour la nuit. Le frère Mateo lui donne de quoi se sécher et une soupe. Au moment où Silvinio se lève pour partir, le religieux lui demande de l’aider le lendemain : le toit fuit au-dessus du lit d’un pensionnaire, et à son âge il ne monte plus à l’échelle.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pere-silvinio/01-la-porte-de-l-hospice.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Le frère Mateo ouvre la porte de l’hospice à Silvinio, près d’El Camino.",
+          "caption": "Le frère Mateo ouvre la porte de l’hospice à Silvinio, près d’El Camino."
+        },
+        {
+          "type": "paragraph",
+          "text": "Silvinio revient au matin, répare le toit et repart. Quelques jours plus tard, une nouvelle pluie le ramène à l’hospice. Cette fois, il ne vient pas chercher un abri : il veut savoir si le lit est resté sec. Le frère Mateo lui répond que oui, puis lui tend le pain à couper pour le repas. Silvinio reste.",
+          "rich_text": [
+            {
+              "text": "Silvinio revient au matin, répare le toit et repart. Quelques jours plus tard, une nouvelle pluie le ramène à l’hospice. Cette fois, il ne vient pas chercher un abri : il veut savoir si le lit est resté sec. Le frère Mateo lui répond que oui, puis lui tend le pain à couper pour le repas. Silvinio reste.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pere-silvinio/02-le-toit-de-l-hospice.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Silvinio revient au matin réparer le toit.",
+          "caption": "Silvinio revient au matin réparer le toit."
+        },
+        {
+          "type": "heading_3",
+          "text": "Apprendre à rester"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il ne prend pas l’habit du jour au lendemain. Il commence par donner un coup de main à l’hospice. Un jour, il raconte au frère Mateo ce qu’il faisait avant leur rencontre. Le franciscain ne lui dit pas que tout est oublié. Il lui demande à qui il pourrait rendre ce qu’il avait pris. Silvinio met du temps à répondre. Sa foi grandit au fil de ces journées, entre le travail de l’hospice, la prière et les premières fois où il ose retourner voir des gens qu’il avait lésés.",
+          "rich_text": [
+            {
+              "text": "Il ne prend pas l’habit du jour au lendemain. Il commence par donner un coup de main à l’hospice. Un jour, il raconte au frère Mateo ce qu’il faisait avant leur rencontre. Le franciscain ne lui dit pas que tout est oublié. Il lui demande à qui il pourrait rendre ce qu’il avait pris. Silvinio met du temps à répondre. Sa foi grandit au fil de ces journées, entre le travail de l’hospice, la prière et les premières fois où il ose retourner voir des gens qu’il avait lésés.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est auprès de ces franciscains qu’il découvre l’histoire de Baptisto et Natãn del Puente Pequeño, les deux frères égarés sur le chemin de Compostelle auxquels la tradition attribue le nom d’El Camino. Plus tard, devenu prêtre, Silvinio se réclame de leur ordre. Il aime raconter que, pour lui aussi, le chemin a commencé par un détour.",
+          "rich_text": [
+            {
+              "text": "C’est auprès de ces franciscains qu’il découvre l’histoire de ",
+              "bold": false
+            },
+            {
+              "text": "Baptisto et Natãn del Puente Pequeño",
+              "bold": true
+            },
+            {
+              "text": ", les deux frères égarés sur le chemin de Compostelle auxquels la tradition attribue le nom d’El Camino. Plus tard, devenu prêtre, Silvinio se réclame de leur ordre. Il aime raconter que, pour lui aussi, le chemin a commencé par un détour.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pere-silvinio/03-le-pain-de-l-hospice.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Silvinio partage le pain à la table de l’hospice.",
+          "caption": "Silvinio partage le pain à la table de l’hospice."
+        },
+        {
+          "type": "heading_3",
+          "text": "Sur le perron de Santa Maria"
+        },
+        {
+          "type": "paragraph",
+          "text": "Des années plus tard, le jour du mariage de Pam et Moe, les invités s’attardent devant la cathédrale. Tino accorde sa guitare, Marissa s’échauffe la voix. Silvinio ouvre les bras : « Entrez mes enfants ! Le bonheur n’attend pas ! » Ce jour-là, c’est lui qui tient la porte.",
+          "rich_text": [
+            {
+              "text": "Des années plus tard, le jour du mariage de Pam et Moe, les invités s’attardent devant la cathédrale. Tino accorde sa guitare, Marissa s’échauffe la voix. Silvinio ouvre les bras : « Entrez mes enfants ! Le bonheur n’attend pas ! » Ce jour-là, c’est lui qui tient la porte.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pere-silvinio/04-le-perron-de-santa-maria.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Des années plus tard, le père Silvinio ouvre les bras aux invités sur le perron de Santa Maria.",
+          "caption": "Des années plus tard, le père Silvinio ouvre les bras aux invités sur le perron de Santa Maria."
         }
       ]
     },
@@ -2472,10 +2600,8 @@ window.LDR_CHARACTER_DATA = {
       "tags": [
         "historique"
       ],
-      "summary": "Dirigeant du régime des Enfants Chauves.",
-      "paragraphs": [
-        "Pierrick Lecrezerus prend la tête de la ville après la destitution de Klems Bougnat. Il présente le Programme d’Ordre Civique comme une réponse à la crise et incarne publiquement le régime des Enfants Chauves, qui lui donne le titre de Chef Suprême."
-      ],
+      "summary": "Élu d’opposition, puis dirigeant du régime des Enfants Chauves.",
+      "paragraphs": [],
       "aliases": [
         "Lecrezerus",
         "Chef Suprême"
@@ -2484,6 +2610,276 @@ window.LDR_CHARACTER_DATA = {
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Commandant Kahl",
+          "href": "#fiche/personnage-commandant-kahl"
+        },
+        {
+          "label": "Frère Pallar",
+          "href": "#fiche/personnage-frere-pallar"
+        },
+        {
+          "label": "Sœur Myssia",
+          "href": "#fiche/personnage-soeur-myssia"
+        },
+        {
+          "label": "Frère Sinal",
+          "href": "#fiche/personnage-frere-sinal"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Pierrick Lecrezerus, de l’élu au Chef Suprême"
+        },
+        {
+          "type": "heading_3",
+          "text": "De Malmizer aux bancs de l’opposition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pierrick Lecrezerus naît à Malmizer en 1946. Il y grandit et continue d’y vivre quand, à vingt ans, il entre au conseil municipal de Lucullus-les-Deux-Rives. La ville est alors dirigée par Joëlle Boustille ; lui siège dans l’opposition.",
+          "rich_text": [
+            {
+              "text": "Pierrick Lecrezerus naît à ",
+              "bold": false
+            },
+            {
+              "text": "Malmizer en 1946",
+              "bold": true
+            },
+            {
+              "text": ". Il y grandit et continue d’y vivre quand, à vingt ans, il entre au conseil municipal de Lucullus-les-Deux-Rives. La ville est alors dirigée par ",
+              "bold": false
+            },
+            {
+              "text": "Joëlle Boustille",
+              "bold": true
+            },
+            {
+              "text": " ; lui siège dans l’opposition.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "À la mairie, Pierrick se fait connaître par ses sorties en séance. Il peut rester silencieux pendant tout un débat, puis prendre la parole et lancer une réplique dont on parle encore le lendemain. En dehors du conseil, il se montre plus discret. Il discute avec ceux qui partagent ses idées, les revoit et les présente les uns aux autres. Au fil des années, hommes et femmes se regroupent autour de lui. Tous ne le suivent pas pour les mêmes raisons, mais ils prennent l’habitude de compter sur lui pour porter leurs désaccords à la mairie.",
+          "rich_text": [
+            {
+              "text": "À la mairie, Pierrick se fait connaître par ses sorties en séance. Il peut rester silencieux pendant tout un débat, puis prendre la parole et lancer une réplique dont on parle encore le lendemain. En dehors du conseil, il se montre plus discret. Il discute avec ceux qui partagent ses idées, les revoit et les présente les uns aux autres. Au fil des années, hommes et femmes se regroupent autour de lui. Tous ne le suivent pas pour les mêmes raisons, mais ils prennent l’habitude de compter sur lui pour porter leurs désaccords à la mairie.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pierrick-lecrezerus/01-a-vingt-ans-dans-l-opposition.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "À vingt ans, Pierrick Lecrezerus siège dans l’opposition municipale.",
+          "caption": "À vingt ans, Pierrick Lecrezerus siège dans l’opposition municipale."
+        },
+        {
+          "type": "heading_3",
+          "text": "La rencontre avec Kahl"
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est en tant qu’élu que Pierrick visite les docks de Pateograd et rencontre Kahl. L’ancien joueur de hockey travaille alors sur les quais. On a l’habitude de lui demander un coup de main parce qu’il est grand et fort. Pierrick remarque surtout à quel point Kahl tient à ne pas décevoir ceux qui comptent sur lui. Pour Kahl, c’est l’occasion de servir à autre chose qu’à prêter ses bras. Pour Pierrick, c’est le début d’une fidélité qui durera bien au-delà des docks.",
+          "rich_text": [
+            {
+              "text": "C’est en tant qu’élu que Pierrick visite les docks de Pateograd et rencontre Kahl. L’ancien joueur de hockey travaille alors sur les quais. On a l’habitude de lui demander un coup de main parce qu’il est grand et fort. Pierrick remarque surtout à quel point Kahl tient à ne pas décevoir ceux qui comptent sur lui. Pour Kahl, c’est l’occasion de servir à autre chose qu’à prêter ses bras. Pour Pierrick, c’est le début d’une fidélité qui durera bien au-delà des docks.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/03-les-docks-de-pateograd.webp",
+          "alt": "Pierrick rencontre Kahl aux docks de Pateograd.",
+          "caption": "Pierrick rencontre Kahl aux docks de Pateograd."
+        },
+        {
+          "type": "heading_3",
+          "text": "La peur avant le pouvoir"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand l’affaire du Ruban Noir ébranle Lucullus, Pierrick n’est donc pas un inconnu qui profite soudain de la crise. Il a derrière lui des années d’opposition et des gens prêts à le suivre. C’est à ce moment-là que son discours change de portée : il ne se contente plus de contester les décisions du maire. Il prétend être le seul à pouvoir rétablir l’ordre.",
+          "rich_text": [
+            {
+              "text": "Quand l’affaire du Ruban Noir ébranle Lucullus, Pierrick n’est donc pas un inconnu qui profite soudain de la crise. Il a derrière lui des années d’opposition et des gens prêts à le suivre. C’est à ce moment-là que son discours change de portée : il ne se contente plus de contester les décisions du maire. Il prétend être le seul à pouvoir rétablir l’ordre.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pierrick met alors publiquement en cause Klems Bougnat. Il présente le maire comme incapable de protéger les habitants. Un incident au dépôt municipal alimente la campagne contre la mairie. Puis un rassemblement à la Halle Pagnol, organisé contre la surveillance, tourne au drame. L’origine du premier coup de feu reste incertaine. Pierrick, lui, désigne la mairie comme responsable et présente son Programme d’Ordre Civique comme une réponse à la crise. Klems est destitué. Pierrick prend la tête de la ville et le régime lui donne le titre de Chef Suprême.",
+          "rich_text": [
+            {
+              "text": "Pierrick met alors publiquement en cause ",
+              "bold": false
+            },
+            {
+              "text": "Klems Bougnat",
+              "bold": true
+            },
+            {
+              "text": ". Il présente le maire comme incapable de protéger les habitants. Un incident au dépôt municipal alimente la campagne contre la mairie. Puis un rassemblement à la ",
+              "bold": false
+            },
+            {
+              "text": "Halle Pagnol",
+              "bold": true
+            },
+            {
+              "text": ", organisé contre la surveillance, tourne au drame. L’origine du premier coup de feu reste incertaine. Pierrick, lui, désigne la mairie comme responsable et présente son ",
+              "bold": false
+            },
+            {
+              "text": "Programme d’Ordre Civique",
+              "bold": true
+            },
+            {
+              "text": " comme une réponse à la crise. Klems est destitué. Pierrick prend la tête de la ville et le régime lui donne le titre de ",
+              "bold": false
+            },
+            {
+              "text": "Chef Suprême",
+              "bold": true
+            },
+            {
+              "text": ".",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pierrick-lecrezerus/02-le-discours-de-l-ordre-civique.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Pierrick présente le Programme d’Ordre Civique.",
+          "caption": "Pierrick présente le Programme d’Ordre Civique."
+        },
+        {
+          "type": "heading_3",
+          "text": "Les hommes dont il s’entoure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kahl n’est pas le seul à qui Pierrick offre une place. Il fait sortir du Tartare trois détenus : frère Pallar, frère Sinal et sœur Myssia. Ils deviennent le Conseil Trichrome. Avec eux, la discipline n’est plus seulement une promesse de campagne : le régime fait du silence une vertu et présente la surveillance comme une forme de protection. On le voit jusque dans les spectacles officiels, où le public est censé donner l’image d’une ville unanime.",
+          "rich_text": [
+            {
+              "text": "Kahl n’est pas le seul à qui Pierrick offre une place. Il fait sortir du ",
+              "bold": false
+            },
+            {
+              "text": "Tartare",
+              "bold": true
+            },
+            {
+              "text": " trois détenus : ",
+              "bold": false
+            },
+            {
+              "text": "frère Pallar",
+              "bold": true
+            },
+            {
+              "text": ", ",
+              "bold": false
+            },
+            {
+              "text": "frère Sinal",
+              "bold": true
+            },
+            {
+              "text": " et ",
+              "bold": false
+            },
+            {
+              "text": "sœur Myssia",
+              "bold": true
+            },
+            {
+              "text": ". Ils deviennent le ",
+              "bold": false
+            },
+            {
+              "text": "Conseil Trichrome",
+              "bold": true
+            },
+            {
+              "text": ". Avec eux, la discipline n’est plus seulement une promesse de campagne : le régime fait du silence une vertu et présente la surveillance comme une forme de protection. On le voit jusque dans les spectacles officiels, où le public est censé donner l’image d’une ville unanime.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pierrick-lecrezerus/03-le-conseil-trichrome.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Pierrick avec frère Pallar, sœur Myssia et frère Sinal.",
+          "caption": "Pierrick avec frère Pallar, sœur Myssia et frère Sinal."
+        },
+        {
+          "type": "heading_3",
+          "text": "Ce que son « ordre » change dans les rues"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le couvre-feu vide les terrasses. Des journaux ferment, les arrestations se multiplient et des habitants sont envoyés au Tartare. À Bella Riva, même un club de lecture doit obtenir l’aval des autorités. Plus tard, les Gardiens Lisses emportent de la bibliothèque de la Vieille Ville des cartes, des archives du port et des recueils de légendes. Ce détail dit ce que Pierrick cherche à imposer : il veut décider de ce que les Lucellois peuvent lire et de ce qu’ils transmettront.",
+          "rich_text": [
+            {
+              "text": "Le couvre-feu vide les terrasses. Des journaux ferment, les arrestations se multiplient et des habitants sont envoyés au Tartare. À Bella Riva, même un club de lecture doit obtenir l’aval des autorités. Plus tard, les Gardiens Lisses emportent de la bibliothèque de la Vieille Ville des cartes, des archives du port et des recueils de légendes. Ce détail dit ce que Pierrick cherche à imposer : il veut décider de ce que les Lucellois peuvent lire et de ce qu’ils transmettront.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "heading_3",
+          "text": "Une ville qui refuse de se taire"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans le troisième tome, Pierrick va voir Klems en prison. Leur désaccord porte sur ce qui fait tenir une ville. Pierrick pense qu’elle ne peut pas survivre si chacun raconte une histoire différente. Klems lui répond que c’est précisément de ces histoires qu’elle vit. La résistance au régime lui donne tort sur ce point : les habitants conservent leurs lettres, leurs journaux et leurs souvenirs, et continuent à se parler.",
+          "rich_text": [
+            {
+              "text": "Dans le troisième tome, Pierrick va voir Klems en prison. Leur désaccord porte sur ce qui fait tenir une ville. Pierrick pense qu’elle ne peut pas survivre si chacun raconte une histoire différente. Klems lui répond que c’est précisément de ces histoires qu’elle vit. La résistance au régime lui donne tort sur ce point : les habitants conservent leurs lettres, leurs journaux et leurs souvenirs, et continuent à se parler.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pierrick-lecrezerus/04-klems-et-pierrick-au-tartare.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "À travers les grilles du Tartare, Pierrick et Klems s’opposent sur l’avenir de la ville.",
+          "caption": "À travers les grilles du Tartare, Pierrick et Klems s’opposent sur l’avenir de la ville."
+        },
+        {
+          "type": "paragraph",
+          "text": "À la chute du régime, Pierrick est arrêté. Au procès, des commerçants, d’anciens détenus et des résistants racontent ce qu’ils ont vécu. Les portraits qui occupaient les places ne donnent plus le récit officiel des événements. À leur place, le mémorial du Tartare et les archives conservent les témoignages de ceux que le régime avait voulu faire taire.",
+          "rich_text": [
+            {
+              "text": "À la chute du régime, Pierrick est arrêté. Au procès, des commerçants, d’anciens détenus et des résistants racontent ce qu’ils ont vécu. Les portraits qui occupaient les places ne donnent plus le récit officiel des événements. À leur place, le mémorial du Tartare et les archives conservent les témoignages de ceux que le régime avait voulu faire taire.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pierrick-lecrezerus/05-le-proces-vu-des-temoins.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Après la chute du régime, les habitants livrent leurs témoignages au procès.",
+          "caption": "Après la chute du régime, les habitants livrent leurs témoignages au procès."
         }
       ]
     },
