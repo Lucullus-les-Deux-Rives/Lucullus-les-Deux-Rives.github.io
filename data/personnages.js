@@ -2437,16 +2437,187 @@ window.LDR_CHARACTER_DATA = {
         "historique"
       ],
       "summary": "Commandant des Gardiens Lisses.",
-      "paragraphs": [
-        "Kahl représente les Gardiens Lisses auprès de la direction des Enfants Chauves. Il encadre des convocations au Conseil et s’exprime avec franchise, y compris devant Pierrick Lecrezerus."
-      ],
+      "paragraphs": [],
       "aliases": [
-        "Kahl"
+        "Kahl",
+        "Bösartig Kahl"
       ],
       "links": [
         {
           "label": "Coup d’État des Enfants Chauves",
           "href": "#fiche/coup-etat-enfants-chauves"
+        },
+        {
+          "label": "Pierrick Lecrezerus",
+          "href": "#fiche/personnage-pierrick-lecrezerus"
+        }
+      ],
+      "biography": [
+        {
+          "type": "heading_3",
+          "text": "Bösartig Kahl · Le colosse de Stakhanov"
+        },
+        {
+          "type": "paragraph",
+          "text": "47 ans · Né à Stakhanov · Ancien joueur des Porkepic",
+          "rich_text": [
+            {
+              "text": "47 ans · Né à Stakhanov · Ancien joueur des Porkepic",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kahl grandit dans le quartier soviétique. Déjà chauve et plus grand que tous les autres enfants, il avait un visage qui faisait croire qu’il était en colère même quand il ne l’était pas. On venait le chercher pour porter ce que personne ne pouvait soulever, ou pour accompagner quelqu’un qui voulait avoir l’air plus convaincant. Kahl rendait service de bon cœur. Il mettait parfois du temps à comprendre pourquoi on avait tenu à ce qu’il vienne.",
+          "rich_text": [
+            {
+              "text": "Kahl grandit dans le quartier soviétique. Déjà chauve et plus grand que tous les autres enfants, il avait un visage qui faisait croire qu’il était en colère même quand il ne l’était pas. On venait le chercher pour porter ce que personne ne pouvait soulever, ou pour accompagner quelqu’un qui voulait avoir l’air plus convaincant. Kahl rendait service de bon cœur. Il mettait parfois du temps à comprendre pourquoi on avait tenu à ce qu’il vienne.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/01-enfance-a-stakhanov.webp",
+          "alt": "Kahl, enfant, donne un coup de main dans son quartier de Stakhanov.",
+          "caption": "Kahl, enfant, donne un coup de main dans son quartier de Stakhanov.",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "type": "heading_3",
+          "text": "Les Porkepic de la Lucul’Ice Arena"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans sa jeunesse, il joue au hockey chez les Porkepic. Son entraîneur comprend vite que le grand Kahl fait hésiter les adversaires avant même d’avoir touché le palet. Il l’envoie bousculer tout le monde, et Kahl s’exécute : à ses yeux, c’est ce que le coach attend de lui pour aider l’équipe. Il lui arrive de demander à un joueur s’il va bien avant même que l’arbitre ait fini de siffler.",
+          "rich_text": [
+            {
+              "text": "Dans sa jeunesse, il joue au hockey chez les ",
+              "bold": false
+            },
+            {
+              "text": "Porkepic",
+              "bold": true
+            },
+            {
+              "text": ". Son entraîneur comprend vite que le grand Kahl fait hésiter les adversaires avant même d’avoir touché le palet. Il l’envoie bousculer tout le monde, et Kahl s’exécute : à ses yeux, c’est ce que le coach attend de lui pour aider l’équipe. Il lui arrive de demander à un joueur s’il va bien avant même que l’arbitre ait fini de siffler.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/02-les-porkepic.webp",
+          "alt": "Kahl écoute son entraîneur sur le banc des Porkepic.",
+          "caption": "Kahl écoute son entraîneur sur le banc des Porkepic.",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "type": "heading_3",
+          "text": "La rencontre sur les docks de Pateograd"
+        },
+        {
+          "type": "paragraph",
+          "text": "Après le hockey, Kahl travaille sur les docks de Pateograd. C’est là qu’il rencontre Pierrick, alors élu, à l’occasion d’une visite. Pierrick voit ce que l’entraîneur avait vu avant lui : un homme dont la seule présence impressionne, et qui se donne à fond dès qu’il croit qu’on compte sur lui. Kahl prend cette confiance au sérieux. Il suit Pierrick, jusqu’à prendre le commandement des Gardiens Lisses sous les Enfants Chauves.",
+          "rich_text": [
+            {
+              "text": "Après le hockey, Kahl travaille sur les docks de ",
+              "bold": false
+            },
+            {
+              "text": "Pateograd",
+              "bold": true
+            },
+            {
+              "text": ". C’est là qu’il rencontre ",
+              "bold": false
+            },
+            {
+              "text": "Pierrick",
+              "bold": true
+            },
+            {
+              "text": ", alors élu, à l’occasion d’une visite. Pierrick voit ce que l’entraîneur avait vu avant lui : un homme dont la seule présence impressionne, et qui se donne à fond dès qu’il croit qu’on compte sur lui. Kahl prend cette confiance au sérieux. Il suit Pierrick, jusqu’à prendre le commandement des ",
+              "bold": false
+            },
+            {
+              "text": "Gardiens Lisses",
+              "bold": true
+            },
+            {
+              "text": " sous les Enfants Chauves.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/03-les-docks-de-pateograd.webp",
+          "alt": "Kahl rencontre Pierrick aux docks de Pateograd.",
+          "caption": "Kahl rencontre Pierrick aux docks de Pateograd.",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "type": "heading_3",
+          "text": "Le commandant des Gardiens Lisses"
+        },
+        {
+          "type": "paragraph",
+          "text": "À la Tour des Premières Lueurs, Kahl fait exécuter des convocations auxquelles les habitants ne peuvent pas se soustraire.",
+          "rich_text": [
+            {
+              "text": "À la Tour des Premières Lueurs, Kahl fait exécuter des convocations auxquelles les habitants ne peuvent pas se soustraire.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/04-la-tour-des-premieres-lueurs.webp",
+          "alt": "Kahl reçoit Balthazar à la Tour des Premières Lueurs.",
+          "caption": "Kahl reçoit Balthazar à la Tour des Premières Lueurs.",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "type": "paragraph",
+          "text": "Pourtant, à Ruffiac, il reprend un capitaine et lui interdit tout usage inutile de la force.",
+          "rich_text": [
+            {
+              "text": "Pourtant, à Ruffiac, il reprend un capitaine et lui interdit tout usage inutile de la force.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/commandant-kahl/05-le-controle-de-ruffiac.webp",
+          "alt": "À Ruffiac, Kahl demande au capitaine de laisser partir une habitante.",
+          "caption": "À Ruffiac, Kahl demande au capitaine de laisser partir une habitante.",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "type": "paragraph",
+          "text": "Il lui arrive aussi de contredire Pierrick : quand celui-ci prétend pouvoir corriger la mémoire d’une ville, Kahl lui répond qu’il pourrait surtout la briser. Il continue à servir le régime. C’est ce qui rend son parcours troublant : il sait parfois reconnaître qu’un ordre va trop loin, mais il lui est plus difficile de dire non à l’homme qui le lui donne.",
+          "rich_text": [
+            {
+              "text": "Il lui arrive aussi de contredire Pierrick : quand celui-ci prétend pouvoir corriger la mémoire d’une ville, Kahl lui répond qu’il pourrait surtout la briser. Il continue à servir le régime. C’est ce qui rend son parcours troublant : il sait parfois reconnaître qu’un ordre va trop loin, mais il lui est plus difficile de dire non à l’homme qui le lui donne.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/coup/07-conseil-regime.webp",
+          "alt": "Pierrick et le commandant Kahl au siège du pouvoir.",
+          "caption": "Pierrick et le commandant Kahl au siège du pouvoir.",
+          "width": 980,
+          "height": 552
         }
       ]
     },
