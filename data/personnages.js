@@ -8507,6 +8507,522 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Marguerite Béré",
+      "slug": "marguerite-bere",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les jardins, la fraîcheur des rues et le réemploi dans le Vieux Lucullus.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "02 — Le Vieux Lucullus",
+          "href": "#fiche/41b9b1f3b04a818896daed1f87ebc3b3"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/eccf0a4833c45a81a4f0.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/marguerite-bere/01-marguerite-a-bere.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marguerite dans une ruelle de Béré.",
+          "caption": "Marguerite dans une ruelle de Béré."
+        },
+        {
+          "type": "paragraph",
+          "text": "Marguerite ne voit pas pourquoi il faudrait choisir entre les vieilles pierres de Lucullus et des rues où l’on trouve de l’ombre l’été. Quand elle parle de Béré, elle imagine surtout des jardins où les voisins pourraient cultiver ensemble et des marchés où l’on retrouverait les producteurs du coin. Aux Loubars, elle veut soutenir les artisans qui réparent ce qu’on aurait autrement jeté. À l’Opéra, elle défend la même idée jusque dans les coulisses : réutiliser les décors d’un spectacle à l’autre.",
+          "rich_text": [
+            {
+              "text": "Marguerite ne voit pas pourquoi il faudrait choisir entre les vieilles pierres de Lucullus et des rues où l’on trouve de l’ombre l’été. Quand elle parle de Béré, elle imagine surtout des jardins où les voisins pourraient cultiver ensemble et des marchés où l’on retrouverait les producteurs du coin. Aux Loubars, elle veut soutenir les artisans qui réparent ce qu’on aurait autrement jeté. À l’Opéra, elle défend la même idée jusque dans les coulisses : réutiliser les décors d’un spectacle à l’autre.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marguerite-bere/02-au-pied-de-laqueduc.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marguerite au pied de l’Aqueduc.",
+          "caption": "Marguerite au pied de l’Aqueduc."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’Aqueduc est le lieu qui résume le mieux sa vision du Vieux Lucullus. Elle voudrait le restaurer et en faire une promenade qui relie les quartiers, avec assez de végétation pour que les gens y cherchent la fraîcheur et que les pollinisateurs y trouvent de quoi se nourrir.",
+          "rich_text": [
+            {
+              "text": "L’",
+              "bold": false
+            },
+            {
+              "text": "Aqueduc",
+              "bold": true
+            },
+            {
+              "text": " est le lieu qui résume le mieux sa vision du Vieux Lucullus. Elle voudrait le restaurer et en faire une promenade qui relie les quartiers, avec assez de végétation pour que les gens y cherchent la fraîcheur et que les pollinisateurs y trouvent de quoi se nourrir.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marguerite-bere/03-un-atelier-aux-loubars.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Chez un artisan de la réparation aux Loubars.",
+          "caption": "Chez un artisan de la réparation aux Loubars."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate EL dans la 2ᵉ circonscription, Le Vieux Lucullus, elle propose le Jardin des Racines, un parc botanique gratuit près de l’Aqueduc, avec des vergers et une banque de semences. Le jardin reste un projet. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "EL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "2ᵉ circonscription, Le Vieux Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", elle propose le *Jardin des Racines*, un parc botanique gratuit près de l’Aqueduc, avec des vergers et une banque de semences. Le jardin reste un projet.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/eccf0a4833c45a81a4f0.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marius Cigalon",
+      "slug": "marius-cigalon",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Vieux grincheux des Terrasses, ennemi déclaré de Balthazar Mezziotti.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "08 — Les Terrasses des Oliviers",
+          "href": "#fiche/41b9b1f3b04a81d7b5cad56cae1f0220"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/7458757bf92bfd73efd1.pdf"
+        },
+        {
+          "label": "Balthazar Mezziotti",
+          "href": "#fiche/personnage-balthazar-mezziotti"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/marius-cigalon/01-marius-au-petit-port.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marius au petit port de Marcel Pagnol.",
+          "caption": "Marius au petit port de Marcel Pagnol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Marius Cigalon est un vieux grincheux de Marcel Pagnol. Il tient à ses halles, à ses oliviers et à ses terrains de pétanque, mais il n’a rien du voisin bourru qui cache un cœur tendre. Quand il sait qu’une remarque va faire mal, ça ne l’arrête pas. Souvent, c’est même pour ça qu’il la fait.",
+          "rich_text": [
+            {
+              "text": "Marius Cigalon est un vieux grincheux de Marcel Pagnol. Il tient à ses halles, à ses oliviers et à ses terrains de pétanque, mais il n’a rien du voisin bourru qui cache un cœur tendre. Quand il sait qu’une remarque va faire mal, ça ne l’arrête pas. Souvent, c’est même pour ça qu’il la fait.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marius-cigalon/02-au-boulodrome-marius-boulegan.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marius conteste un point au boulodrome Marius-Boulegan.",
+          "caption": "Marius conteste un point au boulodrome Marius-Boulegan."
+        },
+        {
+          "type": "paragraph",
+          "text": "S’il y a quelqu’un qu’il ne supporte pas, c’est Balthazar Mezziotti. Le libraire de Little Italy n’a pas besoin de lui adresser la parole pour l’agacer : voir du monde entrer à son club de lecture suffit. Ils se retrouvent maintenant face à face aux élections, mais le bulletin de vote n’a rien inventé. Marius déteste Balthazar, même quand il n’y a pas de campagne.",
+          "rich_text": [
+            {
+              "text": "S’il y a quelqu’un qu’il ne supporte pas, c’est ",
+              "bold": false
+            },
+            {
+              "text": "Balthazar Mezziotti",
+              "bold": true
+            },
+            {
+              "text": ". Le libraire de Little Italy n’a pas besoin de lui adresser la parole pour l’agacer : voir du monde entrer à son club de lecture suffit. Ils se retrouvent maintenant face à face aux élections, mais le bulletin de vote n’a rien inventé. Marius déteste Balthazar, même quand il n’y a pas de campagne.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marius-cigalon/03-devant-la-librairie.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marius passe devant la librairie de Balthazar sans y entrer.",
+          "caption": "Marius passe devant la librairie de Balthazar sans y entrer."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat PTL dans la 8ᵉ circonscription, Les Terrasses des Oliviers, Marius défend les commerces familiaux et les oliveraies. Il propose une Maison des Traditions Méditerranéennes et un marché permanent de producteurs. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "PTL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "8ᵉ circonscription, Les Terrasses des Oliviers",
+              "bold": true
+            },
+            {
+              "text": ", Marius défend les commerces familiaux et les oliveraies. Il propose une *Maison des Traditions Méditerranéennes* et un marché permanent de producteurs.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/7458757bf92bfd73efd1.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nadia Bellanger",
+      "slug": "nadia-bellanger",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend le logement abordable et les services accessibles dans le Cœur de Lucullus.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "01 — Le Cœur de Lucullus",
+          "href": "#fiche/41b9b1f3b04a8183b2d4ddf5fa2bd732"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/f56aa1960bc2cc8f294d.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/nadia-bellanger/01-nadia-a-nouvelle-amsterdam.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Nadia le long d’un canal de Nouvelle Amsterdam.",
+          "caption": "Nadia le long d’un canal de Nouvelle Amsterdam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Nadia, le Cœur de Lucullus n’est pas qu’une adresse prestigieuse. C’est le quartier où l’on devrait pouvoir faire ses courses chez un indépendant, pousser la porte d’un musée sans billet et trouver un logement qu’on peut payer. À Nouvelle Amsterdam, elle veut que les nouveaux logements puissent accueillir des habitants de différents revenus, pas seulement ceux qui ont les moyens d’habiter au bord des canaux.",
+          "rich_text": [
+            {
+              "text": "Pour Nadia, le Cœur de Lucullus n’est pas qu’une adresse prestigieuse. C’est le quartier où l’on devrait pouvoir faire ses courses chez un indépendant, pousser la porte d’un musée sans billet et trouver un logement qu’on peut payer. À ",
+              "bold": false
+            },
+            {
+              "text": "Nouvelle Amsterdam",
+              "bold": true
+            },
+            {
+              "text": ", elle veut que les nouveaux logements puissent accueillir des habitants de différents revenus, pas seulement ceux qui ont les moyens d’habiter au bord des canaux.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/nadia-bellanger/02-dans-le-hall-de-lucetelle.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Dans le hall de Lucetelle.",
+          "caption": "Dans le hall de Lucetelle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle regarde aussi ce qui se passe entre deux endroits. À la gare Lucetelle, une correspondance n’est vraiment pratique que si tout le monde peut la prendre. Au stade Émile Boutrouille, elle s’intéresse autant aux jeunes qui viennent s’entraîner qu’au prix des places pour les familles qui viennent les voir jouer.",
+          "rich_text": [
+            {
+              "text": "Elle regarde aussi ce qui se passe entre deux endroits. À la ",
+              "bold": false
+            },
+            {
+              "text": "gare Lucetelle",
+              "bold": true
+            },
+            {
+              "text": ", une correspondance n’est vraiment pratique que si tout le monde peut la prendre. Au ",
+              "bold": false
+            },
+            {
+              "text": "stade Émile Boutrouille",
+              "bold": true
+            },
+            {
+              "text": ", elle s’intéresse autant aux jeunes qui viennent s’entraîner qu’au prix des places pour les familles qui viennent les voir jouer.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/nadia-bellanger/03-a-lentrainement-au-stade.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Dans les tribunes du stade Émile Boutrouille pendant un entraînement.",
+          "caption": "Dans les tribunes du stade Émile Boutrouille pendant un entraînement."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate LEC dans la 1ʳᵉ circonscription, Le Cœur de Lucullus, elle propose notamment de réserver 30 % des nouveaux logements à des prix abordables ou au logement social, et d’instaurer progressivement la gratuité du TRM. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "LEC",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "1ʳᵉ circonscription, Le Cœur de Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", elle propose notamment de réserver 30 % des nouveaux logements à des prix abordables ou au logement social, et d’instaurer progressivement la gratuité du TRM.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/f56aa1960bc2cc8f294d.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nova Solakaïa",
+      "slug": "nova-solakaia",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend la recherche et la formation au Grand Frigo.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "13 — Le Grand Frigo",
+          "href": "#fiche/41b9b1f3b04a819f9315d55fc7eeae95"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/6f5725f4d9a2fa1db9bb.pdf"
+        },
+        {
+          "label": "Léonie Plantin",
+          "href": "#fiche/personnage-leonie-plantin"
+        },
+        {
+          "label": "Lucie des Arts",
+          "href": "#fiche/personnage-lucie-des-arts"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/nova-solakaia/01-nova-a-solakaia.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Nova près des panneaux de Solakaïa.",
+          "caption": "Nova près des panneaux de Solakaïa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nova parle volontiers d’espace, mais elle mesure aussi le progrès à des choses très terre à terre. À Baboushkaïa, c’est un logement qui demande moins d’énergie pour rester chaud. À Midnight City, c’est la possibilité de rentrer chez soi quand on finit tard. Et à Solakaïa, elle s’intéresse à ce qu’on peut faire de l’énergie produite dans le quartier, y compris quand le soleil ne donne plus.",
+          "rich_text": [
+            {
+              "text": "Nova parle volontiers d’espace, mais elle mesure aussi le progrès à des choses très terre à terre. À ",
+              "bold": false
+            },
+            {
+              "text": "Baboushkaïa",
+              "bold": true
+            },
+            {
+              "text": ", c’est un logement qui demande moins d’énergie pour rester chaud. À ",
+              "bold": false
+            },
+            {
+              "text": "Midnight City",
+              "bold": true
+            },
+            {
+              "text": ", c’est la possibilité de rentrer chez soi quand on finit tard. Et à ",
+              "bold": false
+            },
+            {
+              "text": "Solakaïa",
+              "bold": true
+            },
+            {
+              "text": ", elle s’intéresse à ce qu’on peut faire de l’énergie produite dans le quartier, y compris quand le soleil ne donne plus.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/nova-solakaia/02-une-rue-de-baboushkaia.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Une discussion dans une rue de Baboushkaïa.",
+          "caption": "Une discussion dans une rue de Baboushkaïa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec Léonie Plantin et Lucie des Arts, elle défend des liens entre les écoles, les ateliers et les laboratoires. Sa priorité à elle, c’est que la recherche ne reste pas derrière des portes fermées : qu’on puisse se former à un nouveau métier, s’essayer à un simulateur ou comprendre ce qu’on apprend grâce à un satellite.",
+          "rich_text": [
+            {
+              "text": "Avec ",
+              "bold": false
+            },
+            {
+              "text": "Léonie Plantin",
+              "bold": true
+            },
+            {
+              "text": " et ",
+              "bold": false
+            },
+            {
+              "text": "Lucie des Arts",
+              "bold": true
+            },
+            {
+              "text": ", elle défend des liens entre les écoles, les ateliers et les laboratoires. Sa priorité à elle, c’est que la recherche ne reste pas derrière des portes fermées : qu’on puisse se former à un nouveau métier, s’essayer à un simulateur ou comprendre ce qu’on apprend grâce à un satellite.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/nova-solakaia/03-a-midnight-city.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Nova sous les néons de Midnight City.",
+          "caption": "Nova sous les néons de Midnight City."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate GI dans la 13ᵉ circonscription, Le Grand Frigo, elle propose d’ouvrir un centre de contrôle de l’ASTREL à Neo City. Ce centre viendrait compléter la base historique d’El Camino, pas la remplacer. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "GI",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "13ᵉ circonscription, Le Grand Frigo",
+              "bold": true
+            },
+            {
+              "text": ", elle propose d’ouvrir un centre de contrôle de l’",
+              "bold": false
+            },
+            {
+              "text": "ASTREL",
+              "bold": true
+            },
+            {
+              "text": " à ",
+              "bold": false
+            },
+            {
+              "text": "Neo City",
+              "bold": true
+            },
+            {
+              "text": ". Ce centre viendrait compléter la base historique d’",
+              "bold": false
+            },
+            {
+              "text": "El Camino",
+              "bold": true
+            },
+            {
+              "text": ", pas la remplacer.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/6f5725f4d9a2fa1db9bb.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
