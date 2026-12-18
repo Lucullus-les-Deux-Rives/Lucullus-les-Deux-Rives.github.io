@@ -8019,6 +8019,494 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Li Chong-Ming",
+      "slug": "li-chong-ming",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux trois quartiers de Chong-Chong, Ryogan et Tibébé.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "19 — Les Trois Orients",
+          "href": "#fiche/41b9b1f3b04a8197a149d9d3fadf2a18"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/f0598de3bde5b6c82cc6.pdf"
+        },
+        {
+          "label": "Hiroshi Takamura",
+          "href": "#fiche/personnage-hiroshi-takamura"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/li-chong-ming/01-li-a-chong-chong.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Li dans les rues commerçantes de Chong-Chong.",
+          "caption": "Li dans les rues commerçantes de Chong-Chong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Li Chong-Ming parle des Trois Orients, il ne commence pas par les frontières. Il parle des boutiques de Chong-Chong, des fêtes de Ryogan et des jardins de Tibébé. Il tient à ce que ces trois quartiers gardent leurs habitudes et leurs lieux de rencontre. Ce qu’il voudrait changer, c’est la difficulté de passer de l’un à l’autre et de décider ensemble de ce qui les concerne tous.",
+          "rich_text": [
+            {
+              "text": "Quand Li Chong-Ming parle des Trois Orients, il ne commence pas par les frontières. Il parle des boutiques de Chong-Chong, des fêtes de Ryogan et des jardins de Tibébé. Il tient à ce que ces trois quartiers gardent leurs habitudes et leurs lieux de rencontre. Ce qu’il voudrait changer, c’est la difficulté de passer de l’un à l’autre et de décider ensemble de ce qui les concerne tous.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/li-chong-ming/02-rencontre-a-ryogan.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Une discussion autour d’un thé à Ryogan.",
+          "caption": "Une discussion autour d’un thé à Ryogan."
+        },
+        {
+          "type": "paragraph",
+          "text": "La querelle du Zoozoo résume bien sa façon de voir les choses. Li veut que les Trois Orients puissent participer aux décisions sur le parc, sans que la protection des animaux dépende du seul budget des quartiers. Le rattachement qu’il défend reste contesté. Avec Hiroshi Takamura, il souhaite aussi rapprocher les Trois Orients du pays de Boto par les échanges culturels et les transports.",
+          "rich_text": [
+            {
+              "text": "La querelle du ",
+              "bold": false
+            },
+            {
+              "text": "Zoozoo",
+              "bold": true
+            },
+            {
+              "text": " résume bien sa façon de voir les choses. Li veut que les Trois Orients puissent participer aux décisions sur le parc, sans que la protection des animaux dépende du seul budget des quartiers. Le rattachement qu’il défend reste contesté. Avec ",
+              "bold": false
+            },
+            {
+              "text": "Hiroshi Takamura",
+              "bold": true
+            },
+            {
+              "text": ", il souhaite aussi rapprocher les Trois Orients du pays de Boto par les échanges culturels et les transports.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/li-chong-ming/03-li-au-zoozoo.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Li devant les pandas du Zoozoo.",
+          "caption": "Li devant les pandas du Zoozoo."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat ATO dans la 19ᵉ circonscription, Les Trois Orients, il propose L’Union des Trois Orients : une administration et un budget en commun, mais seulement si les habitants de Chong-Chong, Ryogan et Tibébé y consentent lors de trois référendums. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "ATO",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "19ᵉ circonscription, Les Trois Orients",
+              "bold": true
+            },
+            {
+              "text": ", il propose ",
+              "bold": false
+            },
+            {
+              "text": "L’Union des Trois Orients",
+              "bold": true
+            },
+            {
+              "text": " : une administration et un budget en commun, mais seulement si les habitants de Chong-Chong, Ryogan et Tibébé y consentent lors de trois référendums.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/f0598de3bde5b6c82cc6.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lucie des Arts",
+      "slug": "lucie-des-arts",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les ateliers et l’accès à l’art dans la Grande Plaine.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "23 — La Grande Plaine",
+          "href": "#fiche/41b9b1f3b04a81e1b73ad8bee4a11f9b"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/f5852274d27007c3a7da.pdf"
+        },
+        {
+          "label": "Léonie Plantin",
+          "href": "#fiche/personnage-leonie-plantin"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/lucie-des-arts/01-lucie-au-lmoma.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Lucie devant le LMOMA.",
+          "caption": "Lucie devant le LMOMA."
+        },
+        {
+          "type": "paragraph",
+          "text": "À la Grande Plaine, Lucie regarde autant ce qui se passe derrière les portes du LMOMA que ce qui est accroché à ses murs. Elle défend un musée où l’on peut entrer sans s’y connaître, voir des artistes travailler et, pourquoi pas, revenir pour essayer à son tour. Pour les jeunes qui créent déjà, elle insiste sur un besoin moins spectaculaire : un atelier qu’on peut se payer et où l’on peut laisser son travail en cours jusqu’au lendemain.",
+          "rich_text": [
+            {
+              "text": "À la Grande Plaine, Lucie regarde autant ce qui se passe derrière les portes du ",
+              "bold": false
+            },
+            {
+              "text": "LMOMA",
+              "bold": true
+            },
+            {
+              "text": " que ce qui est accroché à ses murs. Elle défend un musée où l’on peut entrer sans s’y connaître, voir des artistes travailler et, pourquoi pas, revenir pour essayer à son tour. Pour les jeunes qui créent déjà, elle insiste sur un besoin moins spectaculaire : un atelier qu’on peut se payer et où l’on peut laisser son travail en cours jusqu’au lendemain.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lucie-des-arts/02-lucie-dans-un-atelier.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Lucie dans l’atelier d’une mosaïste.",
+          "caption": "Lucie dans l’atelier d’une mosaïste."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle partage avec Léonie Plantin et Nova Solakaïa l’idée que les écoles, les ateliers et les laboratoires ont intérêt à se parler. Son point de départ à elle, c’est la création : elle voudrait que les projets nés dans la Plaine aient leur place au musée, mais aussi dans les fêtes de quartier et les salles associatives.",
+          "rich_text": [
+            {
+              "text": "Elle partage avec ",
+              "bold": false
+            },
+            {
+              "text": "Léonie Plantin",
+              "bold": true
+            },
+            {
+              "text": " et ",
+              "bold": false
+            },
+            {
+              "text": "Nova Solakaïa",
+              "bold": true
+            },
+            {
+              "text": " l’idée que les écoles, les ateliers et les laboratoires ont intérêt à se parler. Son point de départ à elle, c’est la création : elle voudrait que les projets nés dans la Plaine aient leur place au musée, mais aussi dans les fêtes de quartier et les salles associatives.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/lucie-des-arts/03-lucie-a-une-exposition.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Dans une exposition de la Grande Plaine.",
+          "caption": "Dans une exposition de la Grande Plaine."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate GI dans la 23ᵉ circonscription, La Grande Plaine, elle propose d’agrandir le LMOMA et de créer la Cité lucelloise des Possibles, qui réunirait notamment une académie des arts, une manufacture créative et des logements étudiants. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "GI",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "23ᵉ circonscription, La Grande Plaine",
+              "bold": true
+            },
+            {
+              "text": ", elle propose d’agrandir le LMOMA et de créer la *Cité lucelloise des Possibles*, qui réunirait notamment une académie des arts, une manufacture créative et des logements étudiants.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/f5852274d27007c3a7da.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Manuel Azulejos",
+      "slug": "manuel-azulejos",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Tient aux commerces d’Azulejos et au marché partagé avec Vulcane.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "24 — Les Terres du Passage",
+          "href": "#fiche/41b9b1f3b04a8102884cfd296c0a958b"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/8001bebca8391aff055a.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/manuel-azulejos/01-manuel-a-azulejos.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Manuel dans les rues d’Azulejos.",
+          "caption": "Manuel dans les rues d’Azulejos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Manuel, les façades d’Azulejos ne valent pas seulement le détour pour leurs carreaux bleus. Elles abritent des tables où l’on mange portugais et des boutiques qui se transmettent en famille. C’est à ces commerces qu’il pense quand il parle de préserver le quartier, autant qu’à la Festa dos Azulejos qu’il veut voir durer.",
+          "rich_text": [
+            {
+              "text": "Pour Manuel, les façades d’Azulejos ne valent pas seulement le détour pour leurs carreaux bleus. Elles abritent des tables où l’on mange portugais et des boutiques qui se transmettent en famille. C’est à ces commerces qu’il pense quand il parle de préserver le quartier, autant qu’à la ",
+              "bold": false
+            },
+            {
+              "text": "Festa dos Azulejos",
+              "bold": true
+            },
+            {
+              "text": " qu’il veut voir durer.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/manuel-azulejos/02-au-marche-souterrain.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Manuel échange avec une commerçante au marché souterrain.",
+          "caption": "Manuel échange avec une commerçante au marché souterrain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le marché souterrain est son point de rencontre avec Vulcane. C’est aussi ce qui le lie à Vulcania Fuego : ils restent amis même s’ils briguent le même siège. Ils prévoient de passer la soirée électorale ensemble, prêts à se réjouir pour l’autre si les résultats ne tournent pas en leur faveur.",
+          "rich_text": [
+            {
+              "text": "Le ",
+              "bold": false
+            },
+            {
+              "text": "marché souterrain",
+              "bold": true
+            },
+            {
+              "text": " est son point de rencontre avec Vulcane. C’est aussi ce qui le lie à ",
+              "bold": false
+            },
+            {
+              "text": "Vulcania Fuego",
+              "bold": true
+            },
+            {
+              "text": " : ils restent amis même s’ils briguent le même siège. Ils prévoient de passer la soirée électorale ensemble, prêts à se réjouir pour l’autre si les résultats ne tournent pas en leur faveur.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/manuel-azulejos/03-a-la-festa-dos-azulejos.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Les guirlandes s’allument à la Festa dos Azulejos.",
+          "caption": "Les guirlandes s’allument à la Festa dos Azulejos."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat PTL dans la 24ᵉ circonscription, Les Terres du Passage, Manuel propose le Grand Pacte du Passage. Il veut que les deux quartiers travaillent ensemble pour soutenir le marché, préserver le patrimoine et moderniser la centrale géothermique de Vulcane. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "PTL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "24ᵉ circonscription, Les Terres du Passage",
+              "bold": true
+            },
+            {
+              "text": ", Manuel propose le *Grand Pacte du Passage*. Il veut que les deux quartiers travaillent ensemble pour soutenir le marché, préserver le patrimoine et moderniser la centrale géothermique de Vulcane.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/8001bebca8391aff055a.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marcel Glaceton",
+      "slug": "marcel-glaceton",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché au port de la Mer Jaune et aux métiers de la côte.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "12 — La Côte de la Mer Jaune",
+          "href": "#fiche/41b9b1f3b04a8185becbd2893c42b8a1"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/e26049558e59b4c8ff18.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/marcel-glaceton/01-marcel-sur-les-quais.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marcel sur les quais de la Mer Jaune.",
+          "caption": "Marcel sur les quais de la Mer Jaune."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand Marcel parle de la Mer Jaune, il pense d’abord aux gens qui vivent du port : ceux qui sortent pêcher, ceux qui réparent les bateaux et ceux qui accueillent les voyageurs. Il voudrait que les jeunes de la côte puissent apprendre ces métiers sur place. Et quand il imagine des quais plus actifs, il parle aussi de secours en mer et de protection contre les inondations : pour lui, on ne peut pas agrandir le port sans mieux protéger ceux qui y travaillent.",
+          "rich_text": [
+            {
+              "text": "Quand Marcel parle de la Mer Jaune, il pense d’abord aux gens qui vivent du port : ceux qui sortent pêcher, ceux qui réparent les bateaux et ceux qui accueillent les voyageurs. Il voudrait que les jeunes de la côte puissent apprendre ces métiers sur place. Et quand il imagine des quais plus actifs, il parle aussi de secours en mer et de protection contre les inondations : pour lui, on ne peut pas agrandir le port sans mieux protéger ceux qui y travaillent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marcel-glaceton/02-a-la-lucul-ice.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Au bord de la glace à la Lucul’Ice Arena.",
+          "caption": "Au bord de la glace à la Lucul’Ice Arena."
+        },
+        {
+          "type": "paragraph",
+          "text": "La côte de Marcel ne s’arrête pas au dernier quai. Il tient à la Lucul’Ice Arena, où il aimerait que les jeunes puissent s’entraîner autant que les grandes équipes. À Glace du Sud, la gare est déjà bien équipée : Marcel veut s’appuyer sur elle pour mieux relier le port au réseau ferroviaire.",
+          "rich_text": [
+            {
+              "text": "La côte de Marcel ne s’arrête pas au dernier quai. Il tient à la ",
+              "bold": false
+            },
+            {
+              "text": "Lucul’Ice Arena",
+              "bold": true
+            },
+            {
+              "text": ", où il aimerait que les jeunes puissent s’entraîner autant que les grandes équipes. À Glace du Sud, la gare est déjà bien équipée : Marcel veut s’appuyer sur elle pour mieux relier le port au réseau ferroviaire.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/marcel-glaceton/03-au-marche-aux-poissons.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Marcel discute avec un poissonnier de la Mer Jaune au petit matin.",
+          "caption": "Marcel discute avec un poissonnier de la Mer Jaune au petit matin."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat UGL dans la 12ᵉ circonscription, La Côte de la Mer Jaune, il propose le Grand Port de la Mer Jaune, une académie maritime et une liaison ferroviaire entre la gare de Glace du Sud et le port. Ces aménagements restent des projets. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "UGL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "12ᵉ circonscription, La Côte de la Mer Jaune",
+              "bold": true
+            },
+            {
+              "text": ", il propose le *Grand Port de la Mer Jaune*, une académie maritime et une liaison ferroviaire entre la gare de Glace du Sud et le port. Ces aménagements restent des projets.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/e26049558e59b4c8ff18.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
