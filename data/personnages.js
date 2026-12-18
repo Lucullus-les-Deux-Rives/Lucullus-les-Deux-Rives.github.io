@@ -7559,6 +7559,466 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Joël Boustille",
+      "slug": "joel-boustille",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Fils de Joëlle Boustille, attaché aux Terres Perdues.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "11 — Les Terres Perdues",
+          "href": "#fiche/41b9b1f3b04a81f0b8ddedd3b95f0351"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/55ce044eb9433e7de06e.pdf"
+        },
+        {
+          "label": "Joëlle Boustille",
+          "href": "#fiche/4229b1f3b04a8081ad6ad273345d0a53"
+        },
+        {
+          "label": "Émile Boutrouille",
+          "href": "#fiche/4229b1f3b04a80ce909ed259da90cbdc"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/joel-boustille/01-joel-aux-sachotines.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Joël aux Sachotines.",
+          "caption": "Joël aux Sachotines."
+        },
+        {
+          "type": "paragraph",
+          "text": "Joël est le fils de Joëlle Boustille, ancienne maire de Lucullus, et le frère d’Émile Boutrouille. Quand il parle de sa mère, il revient aux travaux qui ont changé la vie de la ville : les quais, l’Hôtel de Ville et le déplacement du port vers Stakhanov. Il revendique cet héritage, mais c’est dans les Terres Perdues qu’il veut faire ses preuves.",
+          "rich_text": [
+            {
+              "text": "Joël est le fils de ",
+              "bold": false
+            },
+            {
+              "text": "Joëlle Boustille",
+              "bold": true
+            },
+            {
+              "text": ", ancienne maire de Lucullus, et le frère d’",
+              "bold": false
+            },
+            {
+              "text": "Émile Boutrouille",
+              "bold": true
+            },
+            {
+              "text": ". Quand il parle de sa mère, il revient aux travaux qui ont changé la vie de la ville : les quais, l’Hôtel de Ville et le déplacement du port vers Stakhanov. Il revendique cet héritage, mais c’est dans les Terres Perdues qu’il veut faire ses preuves.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/joel-boustille/02-devant-larena-joelle-boustille.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Joël devant l’Arena Joëlle Boustille.",
+          "caption": "Joël devant l’Arena Joëlle Boustille."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aux Sachotines et dans le quartier qui porte le nom de sa mère, il parle de logements et de commerces. Au Zézénith et à l’hippodrome, il s’intéresse surtout à ce qui se passe après le spectacle : comment on rentre chez soi, et combien de familles ont pu se payer une place.",
+          "rich_text": [
+            {
+              "text": "Aux Sachotines et dans le quartier qui porte le nom de sa mère, il parle de logements et de commerces. Au Zézénith et à l’hippodrome, il s’intéresse surtout à ce qui se passe après le spectacle : comment on rentre chez soi, et combien de familles ont pu se payer une place.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/joel-boustille/03-a-la-sortie-du-zezenith.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "À la sortie du Zézénith.",
+          "caption": "À la sortie du Zézénith."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat AL dans la 11ᵉ circonscription, Les Terres Perdues, il propose des billets à tarif social, des navettes nocturnes et la création d’une école des métiers de la fête. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "AL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "11ᵉ circonscription, Les Terres Perdues",
+              "bold": true
+            },
+            {
+              "text": ", il propose des billets à tarif social, des navettes nocturnes et la création d’une école des métiers de la fête.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/55ce044eb9433e7de06e.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karim Al-Baboush",
+      "slug": "karim-al-baboush",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché au patrimoine et aux artisans de Bab Al Baboush.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "05 — Le Sultanat de Baboush",
+          "href": "#fiche/41b9b1f3b04a816dba92c367b752780d"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/802ba2953c45b4a4595e.pdf"
+        },
+        {
+          "label": "Leïla Ben Youssef",
+          "href": "#fiche/personnage-leila-ben-youssef"
+        },
+        {
+          "label": "Edgar Baboushide",
+          "href": "#fiche/personnage-edgar-baboushide"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/karim-al-baboush/01-karim-a-bab-al-baboush.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Karim au-dessus des étals de Bab Al Baboush.",
+          "caption": "Karim au-dessus des étals de Bab Al Baboush."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Karim, le souk de Bab Al Baboush n’est pas un décor. C’est un endroit où l’on apprend un métier, où les familles tiennent boutique et où les visiteurs passent sans que le quartier cesse de vivre pour ses habitants. Il voudrait que les artisans puissent transmettre leur activité sans voir les grandes enseignes prendre toute la place.",
+          "rich_text": [
+            {
+              "text": "Pour Karim, le souk de Bab Al Baboush n’est pas un décor. C’est un endroit où l’on apprend un métier, où les familles tiennent boutique et où les visiteurs passent sans que le quartier cesse de vivre pour ses habitants. Il voudrait que les artisans puissent transmettre leur activité sans voir les grandes enseignes prendre toute la place.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/karim-al-baboush/02-un-artisan-au-souk.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Un échange avec un artisan sous les arcades du souk.",
+          "caption": "Un échange avec un artisan sous les arcades du souk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son attachement au Sultanat se lit aussi dans les maisons qu’il voudrait restaurer, les jardins qu’il veut préserver et les fêtes qu’il tient à faire durer. Il souhaite que les habitants puissent décider davantage de la façon dont ces lieux sont entretenus et dont les souks sont gérés.",
+          "rich_text": [
+            {
+              "text": "Son attachement au Sultanat se lit aussi dans les maisons qu’il voudrait restaurer, les jardins qu’il veut préserver et les fêtes qu’il tient à faire durer. Il souhaite que les habitants puissent décider davantage de la façon dont ces lieux sont entretenus et dont les souks sont gérés.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/karim-al-baboush/03-devant-le-palais-du-sultan.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Karim en chemin vers le palais du Sultan.",
+          "caption": "Karim en chemin vers le palais du Sultan."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat de l’Union Sultanienne dans la 5ᵉ circonscription, Le Sultanat de Baboush, il propose une charte d’autonomie culturelle et administrative, dans le cadre des institutions de la Principauté. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat de l’",
+              "bold": false
+            },
+            {
+              "text": "Union Sultanienne",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "5ᵉ circonscription, Le Sultanat de Baboush",
+              "bold": true
+            },
+            {
+              "text": ", il propose une charte d’autonomie culturelle et administrative, dans le cadre des institutions de la Principauté.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/802ba2953c45b4a4595e.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Leïla Ben Youssef",
+      "slug": "leila-ben-youssef",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les logements abordables et les petits ateliers du Sultanat.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "05 — Le Sultanat de Baboush",
+          "href": "#fiche/41b9b1f3b04a816dba92c367b752780d"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/886eb01cc5b2bed643e3.pdf"
+        },
+        {
+          "label": "Karim Al-Baboush",
+          "href": "#fiche/personnage-karim-al-baboush"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/leila-ben-youssef/01-leila-dans-une-ruelle.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Leïla dans une ruelle de Bab Al Baboush.",
+          "caption": "Leïla dans une ruelle de Bab Al Baboush."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Leïla, restaurer une maison du Sultanat n’a pas beaucoup de sens si les gens qui y vivent doivent partir dès que les travaux sont finis. Elle applique la même idée aux souks : préserver les façades, oui, mais aussi garder des loyers que les artisans peuvent payer et des locaux où les jeunes peuvent ouvrir leur premier atelier.",
+          "rich_text": [
+            {
+              "text": "Pour Leïla, restaurer une maison du Sultanat n’a pas beaucoup de sens si les gens qui y vivent doivent partir dès que les travaux sont finis. Elle applique la même idée aux souks : préserver les façades, oui, mais aussi garder des loyers que les artisans peuvent payer et des locaux où les jeunes peuvent ouvrir leur premier atelier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/leila-ben-youssef/02-avec-une-artisane-du-souk.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Leïla discute avec une artisane du souk.",
+          "caption": "Leïla discute avec une artisane du souk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Comme Karim Al-Baboush, elle tient au patrimoine du Sultanat. Là où Karim défend d’abord l’autonomie de ses institutions, Leïla veut surtout que les habitants puissent décider où va l’argent public. Elle imagine des rives avec des jardins partagés et des promenades où l’on vient aussi bien pour cultiver quelques légumes que pour s’asseoir au frais.",
+          "rich_text": [
+            {
+              "text": "Comme ",
+              "bold": false
+            },
+            {
+              "text": "Karim Al-Baboush",
+              "bold": true
+            },
+            {
+              "text": ", elle tient au patrimoine du Sultanat. Là où Karim défend d’abord l’autonomie de ses institutions, Leïla veut surtout que les habitants puissent décider où va l’argent public. Elle imagine des rives avec des jardins partagés et des promenades où l’on vient aussi bien pour cultiver quelques légumes que pour s’asseoir au frais.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/leila-ben-youssef/03-sur-les-rives-de-bab-al-baboush.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sur les rives de Bab Al Baboush au coucher du soleil.",
+          "caption": "Sur les rives de Bab Al Baboush au coucher du soleil."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate LEC dans la 5ᵉ circonscription, Le Sultanat de Baboush, elle propose un conseil citoyen élu et la Cité des Mille Jardins, un projet de logements abordables autour de patios, avec des services de proximité. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "LEC",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "5ᵉ circonscription, Le Sultanat de Baboush",
+              "bold": true
+            },
+            {
+              "text": ", elle propose un conseil citoyen élu et la *Cité des Mille Jardins*, un projet de logements abordables autour de patios, avec des services de proximité.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/886eb01cc5b2bed643e3.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Léonie Plantin",
+      "slug": "leonie-plantin",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend le droit d’essayer et de recommencer dans le Grand Quartier des Savoirs.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "15 — Le Grand Quartier des Savoirs",
+          "href": "#fiche/41b9b1f3b04a81359fe2d47c02c912fc"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/8c94aa58b85f4f91f584.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/leonie-plantin/01-leonie-universite.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Léonie sur les marches de l’Université Paul Peauchamps.",
+          "caption": "Léonie sur les marches de l’Université Paul Peauchamps."
+        },
+        {
+          "type": "paragraph",
+          "text": "À 30 ans, Léonie Plantin a l’allure d’une jeune entrepreneuse : blazer ample, baskets, et un faible pour les idées qu’on peut mettre à l’essai. Dans le Grand Quartier des Savoirs, elle voudrait qu’une étudiante de l’École d’art et un élève des Mines puissent pousser la même porte, bricoler un prototype ensemble et revenir la semaine suivante avec une meilleure version. Pour elle, un premier essai raté ne devrait pas mettre fin à un projet.",
+          "rich_text": [
+            {
+              "text": "À 30 ans, Léonie Plantin a l’allure d’une jeune entrepreneuse : blazer ample, baskets, et un faible pour les idées qu’on peut mettre à l’essai. Dans le Grand Quartier des Savoirs, elle voudrait qu’une étudiante de l’École d’art et un élève des Mines puissent pousser la même porte, bricoler un prototype ensemble et revenir la semaine suivante avec une meilleure version. Pour elle, un premier essai raté ne devrait pas mettre fin à un projet.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/leonie-plantin/02-prototype-ecole-des-mines.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Un prototype de tram solaire à l’École des Mines.",
+          "caption": "Un prototype de tram solaire à l’École des Mines."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est aussi ce qui la rapproche de Lucie des Arts et de Nova Solakaïa : dans leur « Triangle de l’innovation », la formation, la création et la recherche se donnent un coup de main. Léonie insiste sur un point très concret : avoir du talent ne paie ni le loyer ni le trajet jusqu’à l’atelier.",
+          "rich_text": [
+            {
+              "text": "C’est aussi ce qui la rapproche de ",
+              "bold": false
+            },
+            {
+              "text": "Lucie des Arts",
+              "bold": true
+            },
+            {
+              "text": " et de ",
+              "bold": false
+            },
+            {
+              "text": "Nova Solakaïa",
+              "bold": true
+            },
+            {
+              "text": " : dans leur « Triangle de l’innovation », la formation, la création et la recherche se donnent un coup de main. Léonie insiste sur un point très concret : avoir du talent ne paie ni le loyer ni le trajet jusqu’à l’atelier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/leonie-plantin/03-visite-ecole-art.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Léonie dans un atelier de l’École d’art.",
+          "caption": "Léonie dans un atelier de l’École d’art."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate GI dans la 15ᵉ circonscription, Le Grand Quartier des Savoirs, elle propose la Cité des Talents, le Pass Première Chance pour aider les jeunes à se former et à gagner en autonomie, et le Lucullus Next Festival. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "GI",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "15ᵉ circonscription, Le Grand Quartier des Savoirs",
+              "bold": true
+            },
+            {
+              "text": ", elle propose la *Cité des Talents*, le *Pass Première Chance* pour aider les jeunes à se former et à gagner en autonomie, et le *Lucullus Next Festival*.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/8c94aa58b85f4f91f584.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
