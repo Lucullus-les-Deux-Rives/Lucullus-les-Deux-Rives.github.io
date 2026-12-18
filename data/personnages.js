@@ -6941,6 +6941,790 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Gérard Gloria",
+      "slug": "gerard-gloria",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux mineurs de la Gloria et à leur histoire.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "21 — La Vallée de la Chantillonne",
+          "href": "#fiche/41b9b1f3b04a8134a02bf653aa7b608d"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/gerard-gloria/01-gerard-dans-la-vallee.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gérard dans la vallée de la Chantillonne.",
+          "caption": "Gérard dans la vallée de la Chantillonne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Gérard, les mines d’or de la Gloria racontent d’abord l’histoire de ceux qui y travaillent. Il voudrait qu’on conserve la mémoire des mineurs et de leurs luttes, sans oublier les équipes qui descendent encore aujourd’hui. À ses yeux, moderniser une mine n’a de sens que si le travail y devient plus sûr sans que les emplois disparaissent.",
+          "rich_text": [
+            {
+              "text": "Pour Gérard, les mines d’or de la Gloria racontent d’abord l’histoire de ceux qui y travaillent. Il voudrait qu’on conserve la mémoire des mineurs et de leurs luttes, sans oublier les équipes qui descendent encore aujourd’hui. À ses yeux, moderniser une mine n’a de sens que si le travail y devient plus sûr sans que les emplois disparaissent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gerard-gloria/02-a-la-sortie-de-la-mine.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gérard discute avec les mineurs à la sortie des mines d’or de la Gloria.",
+          "caption": "Gérard discute avec les mineurs à la sortie des mines d’or de la Gloria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il regarde aussi ce qui se passe une fois la journée finie : le train qu’il faut prendre pour rentrer, les logements à La Fée et les ateliers de Jakopoulos où les jeunes pourraient se former. C’est sur ces sujets qu’il entend travailler avec Boris Stakhanovitch, de l’autre côté, dans le bassin de Pateograd.",
+          "rich_text": [
+            {
+              "text": "Il regarde aussi ce qui se passe une fois la journée finie : le train qu’il faut prendre pour rentrer, les logements à La Fée et les ateliers de Jakopoulos où les jeunes pourraient se former. C’est sur ces sujets qu’il entend travailler avec ",
+              "bold": false
+            },
+            {
+              "text": "Boris Stakhanovitch",
+              "bold": true
+            },
+            {
+              "text": ", de l’autre côté, dans le bassin de Pateograd.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gerard-gloria/03-la-memoire-des-mineurs.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gérard devant les photos des anciennes équipes.",
+          "caption": "Gérard devant les photos des anciennes équipes."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat PCL dans la 21ᵉ circonscription, La Vallée de la Chantillonne, il propose de placer les mines sous propriété publique, de donner une voix aux mineurs dans leur gestion et de consacrer une partie de leurs bénéfices aux services de la vallée.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "PCL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "21ᵉ circonscription, La Vallée de la Chantillonne",
+              "bold": true
+            },
+            {
+              "text": ", il propose de placer les mines sous propriété publique, de donner une voix aux mineurs dans leur gestion et de consacrer une partie de leurs bénéfices aux services de la vallée.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hélène Jakopoulos",
+      "slug": "helene-jakopoulos",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attachée aux savoir-faire de Jakopoulos et à la formation dans la vallée.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "21 — La Vallée de la Chantillonne",
+          "href": "#fiche/41b9b1f3b04a8134a02bf653aa7b608d"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/helene-jakopoulos/01-helene-a-jakopoulos.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hélène au-dessus de Jakopoulos.",
+          "caption": "Hélène au-dessus de Jakopoulos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hélène ne veut pas que les jeunes de la Chantillonne aient à choisir entre partir pour apprendre un métier et rester faute d’autre option. À Jakopoulos, elle tient au patrimoine grec, aux tables du quartier et aux ateliers qui transmettent leurs savoir-faire. À La Fée, elle imagine un lieu où l’on pourrait se former sans quitter la vallée.",
+          "rich_text": [
+            {
+              "text": "Hélène ne veut pas que les jeunes de la Chantillonne aient à choisir entre partir pour apprendre un métier et rester faute d’autre option. À Jakopoulos, elle tient au patrimoine grec, aux tables du quartier et aux ateliers qui transmettent leurs savoir-faire. À La Fée, elle imagine un lieu où l’on pourrait se former sans quitter la vallée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/helene-jakopoulos/02-un-atelier-a-jakopoulos.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hélène dans un atelier de poterie.",
+          "caption": "Hélène dans un atelier de poterie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec Gérard Gloria, elle s’entend sur la sécurité des mineurs et la nécessité de garder une trace de leur histoire. En revanche, elle ne partage pas son projet de nationaliser les mines d’or : elle préfère les maintenir en activité avec des règles sociales et environnementales plus strictes, tout en développant d’autres métiers dans la vallée.",
+          "rich_text": [
+            {
+              "text": "Avec ",
+              "bold": false
+            },
+            {
+              "text": "Gérard Gloria",
+              "bold": true
+            },
+            {
+              "text": ", elle s’entend sur la sécurité des mineurs et la nécessité de garder une trace de leur histoire. En revanche, elle ne partage pas son projet de nationaliser les mines d’or : elle préfère les maintenir en activité avec des règles sociales et environnementales plus strictes, tout en développant d’autres métiers dans la vallée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/helene-jakopoulos/03-les-photos-de-la-gloria.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hélène et Gérard consultent les photos des mineurs.",
+          "caption": "Hélène et Gérard consultent les photos des mineurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate MDL dans la 21ᵉ circonscription, La Vallée de la Chantillonne, elle propose une Cité des Talents à La Fée, avec des antennes aux mines de la Gloria et à Jakopoulos.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "21ᵉ circonscription, La Vallée de la Chantillonne",
+              "bold": true
+            },
+            {
+              "text": ", elle propose une Cité des Talents à La Fée, avec des antennes aux mines de la Gloria et à Jakopoulos.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Henri Dubourgnès",
+      "slug": "henri-dubourgnes",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Habitant des Bourgnes, amateur de pêche et de promenades au village.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "16 — Les Coteaux de Bourgnes",
+          "href": "#fiche/41b9b1f3b04a8133872cff07db42294c"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/henri-dubourgnes/01-henri-devant-les-boutiques.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Henri flâne devant les boutiques des Bourgnes.",
+          "caption": "Henri flâne devant les boutiques des Bourgnes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Henri aime flâner devant les boutiques des Bourgnes, aller pêcher et cueillir un peu de raisin. Henri ne se lance pas dans un grand discours quand on lui parle des Bourgnes. Il commence par les vignes, les vieilles maisons et la petite église. Il ne voit pas pourquoi le village devrait se couvrir de tours pour avoir des commerces qui tiennent, du travail pour les jeunes et des soins à portée des anciens.",
+          "rich_text": [
+            {
+              "text": "Henri aime flâner devant les boutiques des Bourgnes, aller pêcher et cueillir un peu de raisin. Henri ne se lance pas dans un grand discours quand on lui parle des Bourgnes. Il commence par les vignes, les vieilles maisons et la petite église. Il ne voit pas pourquoi le village devrait se couvrir de tours pour avoir des commerces qui tiennent, du travail pour les jeunes et des soins à portée des anciens.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/henri-dubourgnes/02-henri-a-la-peche.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Henri pêche au bord de l’eau.",
+          "caption": "Henri pêche au bord de l’eau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient à ce que les domaines puissent rester indépendants et que les gestes des vignerons se transmettent. Il veut aussi préserver une autre mémoire des Bourgnes : celle que gardent les archives, le mémorial et les témoignages des habitants.",
+          "rich_text": [
+            {
+              "text": "Il tient à ce que les domaines puissent rester indépendants et que les gestes des vignerons se transmettent. Il veut aussi préserver une autre mémoire des Bourgnes : celle que gardent les archives, le mémorial et les témoignages des habitants.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/henri-dubourgnes/03-henri-cueille-son-raisin.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Henri cueille une grappe de raisin.",
+          "caption": "Henri cueille une grappe de raisin."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat PTL dans la 16ᵉ circonscription, Les Coteaux de Bourgnes, il propose de protéger les terres viticoles, de faire reconnaître les vins de Bourgnes et de mieux desservir le village, notamment par la M9. Son programme national défend aussi la préférence nationale en matière d’immigration.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "PTL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "16ᵉ circonscription, Les Coteaux de Bourgnes",
+              "bold": true
+            },
+            {
+              "text": ", il propose de protéger les terres viticoles, de faire reconnaître les vins de Bourgnes et de mieux desservir le village, notamment par la M9. Son programme national défend aussi la préférence nationale en matière d’immigration.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hiroshi Takamura",
+      "slug": "hiroshi-takamura",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux fêtes de Boto et aux échanges avec Ryogan.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "32 — Le Pays de Boto",
+          "href": "#fiche/41b9b1f3b04a81e08a25c544c69fb7b5"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/hiroshi-takamura/01-hiroshi-au-pays-de-boto.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hiroshi au Pays de Boto.",
+          "caption": "Hiroshi au Pays de Boto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Hiroshi, les fêtes de Boto se transmettent autant dans les ateliers qu’au milieu des cortèges. Il aimerait que les associations de Boto et de Ryogan mettent en commun leurs archives et que les artisans puissent accueillir des apprentis venus de l’autre côté. Coopérer, pour lui, ne veut pas dire que les quartiers doivent se fondre les uns dans les autres.",
+          "rich_text": [
+            {
+              "text": "Pour Hiroshi, les fêtes de Boto se transmettent autant dans les ateliers qu’au milieu des cortèges. Il aimerait que les associations de Boto et de Ryogan mettent en commun leurs archives et que les artisans puissent accueillir des apprentis venus de l’autre côté. Coopérer, pour lui, ne veut pas dire que les quartiers doivent se fondre les uns dans les autres.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hiroshi-takamura/02-un-atelier-a-boto.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hiroshi chez un fabricant de lanternes.",
+          "caption": "Hiroshi chez un fabricant de lanternes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il soutient Akiko Ryogan dans son projet de rapprocher Boto des Trois Orients. Ce rapprochement commence par des choses très concrètes : un trajet moins compliqué, des cours de langue et un logement pour les jeunes qui partent étudier de l’autre côté.",
+          "rich_text": [
+            {
+              "text": "Il soutient ",
+              "bold": false
+            },
+            {
+              "text": "Akiko Ryogan",
+              "bold": true
+            },
+            {
+              "text": " dans son projet de rapprocher Boto des Trois Orients. Ce rapprochement commence par des choses très concrètes : un trajet moins compliqué, des cours de langue et un logement pour les jeunes qui partent étudier de l’autre côté.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/hiroshi-takamura/03-avec-akiko-aux-archives.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Hiroshi et Akiko Ryogan regardent les photos des anciens cortèges.",
+          "caption": "Hiroshi et Akiko Ryogan regardent les photos des anciens cortèges."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat ATO dans la 32ᵉ circonscription, Le Pays de Boto, il défend le pacte Ryogan–Boto. La Maison de l’Amitié et les nouvelles liaisons restent des projets.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "ATO",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "32ᵉ circonscription, Le Pays de Boto",
+              "bold": true
+            },
+            {
+              "text": ", il défend le pacte Ryogan–Boto. La Maison de l’Amitié et les nouvelles liaisons restent des projets.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Irina Pateovna",
+      "slug": "irina-pateovna",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attachée à la mémoire ouvrière et à l’avenir du bassin de Pateograd.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "10 — Le Bassin de Pateograd",
+          "href": "#fiche/41b9b1f3b04a8163950dfe3772816fcc"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/irina-pateovna/01-irina-sur-les-quais.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Irina sur les quais de Pateograd.",
+          "caption": "Irina sur les quais de Pateograd."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Irina, les cheminées de Pateograd racontent l’histoire des familles qui ont fait vivre le bassin. Elle ne veut ni les raser pour faire oublier le passé ni laisser les friches se dégrader. Dans les anciennes manufactures, elle imagine des ateliers et des lieux où les habitants pourraient venir travailler, apprendre ou simplement se retrouver.",
+          "rich_text": [
+            {
+              "text": "Pour Irina, les cheminées de Pateograd racontent l’histoire des familles qui ont fait vivre le bassin. Elle ne veut ni les raser pour faire oublier le passé ni laisser les friches se dégrader. Dans les anciennes manufactures, elle imagine des ateliers et des lieux où les habitants pourraient venir travailler, apprendre ou simplement se retrouver.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/irina-pateovna/02-dans-lancienne-manufacture.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Irina dans l’ancienne manufacture avant sa reconversion.",
+          "caption": "Irina dans l’ancienne manufacture avant sa reconversion."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Stakhanov, elle veut que les usines polluent moins sans que les ouvriers en paient le prix. Aux Turluttes, elle s’intéresse davantage aux logements, aux jardins et aux endroits où les jeunes peuvent se retrouver. Là où Boris Stakhanovitch défend la propriété publique des grandes industries, Irina préfère conditionner les aides aux emplois maintenus et aux pollutions réellement réduites.",
+          "rich_text": [
+            {
+              "text": "À Stakhanov, elle veut que les usines polluent moins sans que les ouvriers en paient le prix. Aux Turluttes, elle s’intéresse davantage aux logements, aux jardins et aux endroits où les jeunes peuvent se retrouver. Là où Boris Stakhanovitch défend la propriété publique des grandes industries, Irina préfère conditionner les aides aux emplois maintenus et aux pollutions réellement réduites.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/irina-pateovna/03-avec-les-habitants-aux-turluttes.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Irina avec des habitants des Turluttes.",
+          "caption": "Irina avec des habitants des Turluttes."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate LEC dans la 10ᵉ circonscription, Le Bassin de Pateograd, elle propose de rénover les logements ouvriers et de relier Pateograd, Stakhanov et les Turluttes par une coulée verte.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "LEC",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "10ᵉ circonscription, Le Bassin de Pateograd",
+              "bold": true
+            },
+            {
+              "text": ", elle propose de rénover les logements ouvriers et de relier Pateograd, Stakhanov et les Turluttes par une coulée verte.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jean-Claude Montagnard",
+      "slug": "jean-claude-montagnard",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Vieux montagnard des Monts du Lucullus, qu’il quitte rarement.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "03 — Les Monts du Lucullus",
+          "href": "#fiche/41b9b1f3b04a8166b15df9e635068387"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-claude-montagnard/01-jean-claude-sur-sa-montagne.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jean-Claude sur son sentier.",
+          "caption": "Jean-Claude sur son sentier."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jean-Claude est un vieux montagnard qui descend rarement de ses hauteurs. Il passe parfois voir la statue de Baboush IV et aime s’arrêter pour regarder Lucullus en contrebas. Quand Jean-Claude parle des Monts du Lucullus, il ne commence pas par le sommet. Il parle du marché où les producteurs du quartier Campagne pourraient vendre toute l’année, du refuge où l’on peut s’arrêter et du trajet qu’il faut faire pour consulter un médecin. Il tient à ce que les habitants puissent décider eux-mêmes de ce qui manque à leur village.",
+          "rich_text": [
+            {
+              "text": "Jean-Claude est un vieux montagnard qui descend rarement de ses hauteurs. Il passe parfois voir la statue de Baboush IV et aime s’arrêter pour regarder Lucullus en contrebas. Quand Jean-Claude parle des Monts du Lucullus, il ne commence pas par le sommet. Il parle du marché où les producteurs du quartier Campagne pourraient vendre toute l’année, du refuge où l’on peut s’arrêter et du trajet qu’il faut faire pour consulter un médecin. Il tient à ce que les habitants puissent décider eux-mêmes de ce qui manque à leur village.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-claude-montagnard/02-devant-la-statue-de-baboush-iv.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jean-Claude devant la statue de Baboush IV.",
+          "caption": "Jean-Claude devant la statue de Baboush IV."
+        },
+        {
+          "type": "paragraph",
+          "text": "Comme Élise des Cimes, il veut protéger les paysages et garder les sentiers accessibles. Mais là où elle propose un parc national, lui préfère confier davantage de décisions aux villages et aux coopératives locales.",
+          "rich_text": [
+            {
+              "text": "Comme ",
+              "bold": false
+            },
+            {
+              "text": "Élise des Cimes",
+              "bold": true
+            },
+            {
+              "text": ", il veut protéger les paysages et garder les sentiers accessibles. Mais là où elle propose un parc national, lui préfère confier davantage de décisions aux villages et aux coopératives locales.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jean-claude-montagnard/03-lucullus-vue-den-haut.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jean-Claude regarde Lucullus depuis les hauteurs.",
+          "caption": "Jean-Claude regarde Lucullus depuis les hauteurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat ATL dans la 3ᵉ circonscription, Les Monts du Lucullus, il propose une Maison des Terres Libres qui réunirait notamment une halle, des ateliers partagés et une maison de santé. Elle reste à l’état de projet.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "ATL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "3ᵉ circonscription, Les Monts du Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", il propose une Maison des Terres Libres qui réunirait notamment une halle, des ateliers partagés et une maison de santé. Elle reste à l’état de projet.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jeanne Vigneronne",
+      "slug": "jeanne-vigneronne",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attachée aux vignes et à la vie des Bourgnes.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "16 — Les Coteaux de Bourgnes",
+          "href": "#fiche/41b9b1f3b04a8133872cff07db42294c"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/jeanne-vigneronne/01-jeanne-dans-les-coteaux.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jeanne dans les coteaux.",
+          "caption": "Jeanne dans les coteaux."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeanne se méfie des grandes leçons données depuis un bureau. Quand elle parle des vignes, elle commence par ce qui change vraiment la journée des vignerons : l’eau disponible en été, le prix du matériel et les mauvaises récoltes qu’il faut pouvoir encaisser sans mettre le domaine en péril.",
+          "rich_text": [
+            {
+              "text": "Jeanne se méfie des grandes leçons données depuis un bureau. Quand elle parle des vignes, elle commence par ce qui change vraiment la journée des vignerons : l’eau disponible en été, le prix du matériel et les mauvaises récoltes qu’il faut pouvoir encaisser sans mettre le domaine en péril.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jeanne-vigneronne/02-au-bord-des-vignes.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jeanne discute avec une vigneronne.",
+          "caption": "Jeanne discute avec une vigneronne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Comme Henri Dubourgnès, elle tient à ce que les Bourgnes restent un village où l’on peut vivre, pas seulement un joli coin où passer le dimanche. Elle veut rénover les vieilles maisons plutôt que bâtir sur les terres fertiles. Dans les vignes, elle insiste sur le partage du matériel, la vente directe et l’aide aux producteurs qui veulent passer au bio.",
+          "rich_text": [
+            {
+              "text": "Comme ",
+              "bold": false
+            },
+            {
+              "text": "Henri Dubourgnès",
+              "bold": true
+            },
+            {
+              "text": ", elle tient à ce que les Bourgnes restent un village où l’on peut vivre, pas seulement un joli coin où passer le dimanche. Elle veut rénover les vieilles maisons plutôt que bâtir sur les terres fertiles. Dans les vignes, elle insiste sur le partage du matériel, la vente directe et l’aide aux producteurs qui veulent passer au bio.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/jeanne-vigneronne/03-dans-les-rues-des-bourgnes.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Jeanne dans les rues des Bourgnes.",
+          "caption": "Jeanne dans les rues des Bourgnes."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate EL dans la 16ᵉ circonscription, Les Coteaux de Bourgnes, elle défend le projet Les Vignes Vivantes de Bourgnes et propose d’améliorer la desserte du village.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "EL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "16ᵉ circonscription, Les Coteaux de Bourgnes",
+              "bold": true
+            },
+            {
+              "text": ", elle défend le projet *Les Vignes Vivantes de Bourgnes* et propose d’améliorer la desserte du village.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "João Amardinho",
+      "slug": "joao-amardinho",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attaché aux commerces et aux cultures des Rives de Santa Maria.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "09 — Les Rives de Santa Maria",
+          "href": "#fiche/41b9b1f3b04a819da18ec91e818a30b3"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/joao-amardinho/01-joao-a-amardinho.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "João à Amardinho.",
+          "caption": "João à Amardinho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quand João parle des Rives de Santa Maria, il passe d’une devanture à l’autre : les restaurants du quartier brésilien, les commerces familiaux de Coquelicão et les ateliers d’Amardinho. Il tient aux azulejos et aux fêtes qui donnent à chaque quartier son caractère, mais aussi à ce qui permet aux commerçants d’y rester et aux jeunes de s’y installer.",
+          "rich_text": [
+            {
+              "text": "Quand João parle des Rives de Santa Maria, il passe d’une devanture à l’autre : les restaurants du quartier brésilien, les commerces familiaux de Coquelicão et les ateliers d’Amardinho. Il tient aux azulejos et aux fêtes qui donnent à chaque quartier son caractère, mais aussi à ce qui permet aux commerçants d’y rester et aux jeunes de s’y installer.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/joao-amardinho/02-aux-halles-cubaines.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "João discute avec une commerçante aux Halles cubaines.",
+          "caption": "João discute avec une commerçante aux Halles cubaines."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec Camila Coquelicão, il partage l’idée que les Rives ont besoin de lieux où l’on peut créer et se retrouver. João insiste davantage sur les commerces et sur les trajets du quotidien. À Val-du-Nord, il voudrait qu’une correspondance soit plus simple, notamment pour ceux qui se déplacent en fauteuil ou avec une poussette.",
+          "rich_text": [
+            {
+              "text": "Avec ",
+              "bold": false
+            },
+            {
+              "text": "Camila Coquelicão",
+              "bold": true
+            },
+            {
+              "text": ", il partage l’idée que les Rives ont besoin de lieux où l’on peut créer et se retrouver. João insiste davantage sur les commerces et sur les trajets du quotidien. À Val-du-Nord, il voudrait qu’une correspondance soit plus simple, notamment pour ceux qui se déplacent en fauteuil ou avec une poussette.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/joao-amardinho/03-a-la-gare-val-du-nord.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "João devant la gare Val-du-Nord.",
+          "caption": "João devant la gare Val-du-Nord."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat MDL dans la 9ᵉ circonscription, Les Rives de Santa Maria, il propose de moderniser Val-du-Nord et d’ouvrir une Maison des Cultures du Monde où l’on pourrait apprendre une langue, assister à une exposition ou cuisiner ensemble. Ces deux aménagements restent des projets.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "9ᵉ circonscription, Les Rives de Santa Maria",
+              "bold": true
+            },
+            {
+              "text": ", il propose de moderniser Val-du-Nord et d’ouvrir une Maison des Cultures du Monde où l’on pourrait apprendre une langue, assister à une exposition ou cuisiner ensemble. Ces deux aménagements restent des projets.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };
