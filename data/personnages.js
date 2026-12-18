@@ -9763,6 +9763,366 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Victoire de Thermes",
+      "slug": "victoire-de-thermes",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Veut ouvrir davantage les Thermes historiques et leur quartier.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "06 — Le Domaine Princier",
+          "href": "#fiche/41b9b1f3b04a81bfb8becc8530bd2025"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/b9eee33153d1b322f511.pdf"
+        },
+        {
+          "label": "Philippe de Saint-Frank",
+          "href": "#fiche/personnage-philippe-de-saint-frank"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/victoire-de-thermes/01-thermes.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Victoire aux Thermes historiques.",
+          "caption": "Victoire aux Thermes historiques."
+        },
+        {
+          "type": "paragraph",
+          "text": "Victoire tient aux bains historiques, mais elle regarde aussi ce qui se passe en sortant : peut-on rejoindre le tram facilement, trouver un restaurant sur la Balade des Chinois ou traverser la place du 17 Juillet le soir ?",
+          "rich_text": [
+            {
+              "text": "Victoire tient aux bains historiques, mais elle regarde aussi ce qui se passe en sortant : peut-on rejoindre le tram facilement, trouver un restaurant sur la Balade des Chinois ou traverser la place du 17 Juillet le soir ?",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/victoire-de-thermes/02-balade.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Victoire sur la Balade des Chinois.",
+          "caption": "Victoire sur la Balade des Chinois."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour elle, recevoir des visiteurs doit aussi profiter à ceux qui vivent et travaillent dans le Domaine Princier.",
+          "rich_text": [
+            {
+              "text": "Pour elle, recevoir des visiteurs doit aussi profiter à ceux qui vivent et travaillent dans le Domaine Princier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/victoire-de-thermes/03-place.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Victoire sur la place du 17 Juillet à la tombée du jour.",
+          "caption": "Victoire sur la place du 17 Juillet à la tombée du jour."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidate UGL dans la 6ᵉ circonscription, elle veut moderniser les Thermes avec un projet de grand hôtel, de jardins publics et de palais des congrès. Contrairement à Philippe de Saint-Frank, elle souhaite que le prince garde un rôle symbolique. L’extension des Thermes reste un projet, sans budget définitif. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidate ",
+              "bold": false
+            },
+            {
+              "text": "UGL dans la 6ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", elle veut moderniser les Thermes avec un projet de grand hôtel, de jardins publics et de palais des congrès. Contrairement à Philippe de Saint-Frank, elle souhaite que le prince garde un rôle symbolique. L’extension des Thermes reste un projet, sans budget définitif.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/b9eee33153d1b322f511.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vladimir Frigov",
+      "slug": "vladimir-frigov",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les travailleurs et les coopératives du Grand Frigo.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "13 — Le Grand Frigo",
+          "href": "#fiche/41b9b1f3b04a819f9315d55fc7eeae95"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/7481e03099a83d9c8fa8.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/vladimir-frigov/01-baboushkaia.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vladimir à Baboushkaïa.",
+          "caption": "Vladimir à Baboushkaïa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vladimir revient souvent à la même contradiction : le Grand Frigo produit de l’énergie, mais à Baboushkaïa, des familles peinent encore à se chauffer.",
+          "rich_text": [
+            {
+              "text": "Vladimir revient souvent à la même contradiction : le Grand Frigo produit de l’énergie, mais à Baboushkaïa, des familles peinent encore à se chauffer.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vladimir-frigov/02-neo-city.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vladimir en discussion à Neo City.",
+          "caption": "Vladimir en discussion à Neo City."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Neo City, il juge les innovations à ce qu’elles changent pour ceux qui travaillent : si une machine enlève une tâche pénible, le bénéfice ne devrait pas aller qu’à l’entreprise. Et à Midnight City, il défend les gens qui terminent leur service quand les transports se font rares.",
+          "rich_text": [
+            {
+              "text": "À Neo City, il juge les innovations à ce qu’elles changent pour ceux qui travaillent : si une machine enlève une tâche pénible, le bénéfice ne devrait pas aller qu’à l’entreprise. Et à Midnight City, il défend les gens qui terminent leur service quand les transports se font rares.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vladimir-frigov/03-midnight-city.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vladimir à Midnight City à la fin d’un service.",
+          "caption": "Vladimir à Midnight City à la fin d’un service."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat PCL dans la 13ᵉ circonscription, il propose une Banque du Peuple pour financer les coopératives et les prêts sociaux. Il souhaite remplacer la monarchie par une république, par référendum. La banque reste un projet. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "PCL dans la 13ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", il propose une Banque du Peuple pour financer les coopératives et les prêts sociaux. Il souhaite remplacer la monarchie par une république, par référendum. La banque reste un projet.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/7481e03099a83d9c8fa8.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vulcania Fuego",
+      "slug": "vulcania-fuego",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend la chaleur de Vulcane et les artisans d’Azulejos.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "24 — Les Terres du Passage",
+          "href": "#fiche/41b9b1f3b04a8102884cfd296c0a958b"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/c63828faef2f0f33dd3a.pdf"
+        },
+        {
+          "label": "Manuel Azulejos",
+          "href": "#fiche/personnage-manuel-azulejos"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/vulcania-fuego/01-vulcane.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vulcania près de la centrale de Vulcane.",
+          "caption": "Vulcania près de la centrale de Vulcane."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Vulcania, la chaleur de Vulcane ne devrait pas servir qu’à produire de l’électricité. Elle imagine qu’elle puisse chauffer les logements, les commerces et même les serres.",
+          "rich_text": [
+            {
+              "text": "Pour Vulcania, la chaleur de Vulcane ne devrait pas servir qu’à produire de l’électricité. Elle imagine qu’elle puisse chauffer les logements, les commerces et même les serres.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vulcania-fuego/02-artisan.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vulcania dans un atelier de céramique à Azulejos.",
+          "caption": "Vulcania dans un atelier de céramique à Azulejos."
+        },
+        {
+          "type": "paragraph",
+          "text": "À Azulejos, elle tient tout autant aux façades de céramique qu’aux artisans qui savent les réparer. Pour la Festa dos Azulejos, elle préfère des décors qu’on pourra ressortir l’année suivante à des décorations qu’on jette le lendemain.",
+          "rich_text": [
+            {
+              "text": "À Azulejos, elle tient tout autant aux façades de céramique qu’aux artisans qui savent les réparer. Pour la Festa dos Azulejos, elle préfère des décors qu’on pourra ressortir l’année suivante à des décorations qu’on jette le lendemain.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/vulcania-fuego/03-marche.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Vulcania et Manuel au marché.",
+          "caption": "Vulcania et Manuel au marché."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidate EL dans la 24ᵉ circonscription, elle veut moderniser la centrale de Vulcane et créer un réseau de chaleur. Elle reste proche de son rival Manuel Azulejos : ils ne sont pas d’accord sur tout, mais ils ont prévu de passer la soirée électorale ensemble au marché, quel que soit le résultat. Le réseau de chaleur et les serres restent des projets. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidate ",
+              "bold": false
+            },
+            {
+              "text": "EL dans la 24ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", elle veut moderniser la centrale de Vulcane et créer un réseau de chaleur. Elle reste proche de son rival Manuel Azulejos : ils ne sont pas d’accord sur tout, mais ils ont prévu de passer la soirée électorale ensemble au marché, quel que soit le résultat. Le réseau de chaleur et les serres restent des projets.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/c63828faef2f0f33dd3a.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yann Le Boustillec",
+      "slug": "yann-le-boustillec",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les quais et la vie de Kerlwenn toute l’année.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "29 — La Côte de Kerlwenn",
+          "href": "#fiche/41b9b1f3b04a8146bc77cc0cca4d4507"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/736082237a9896fd9e7c.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/yann-le-boustillec/01-quais.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Yann discute sur les quais de Chantillone.",
+          "caption": "Yann discute sur les quais de Chantillone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yann parle de Kerlwenn en commençant par les quais. Pour lui, le port n’est pas qu’un endroit où se promener : c’est là qu’on débarque le poisson, qu’on répare les bateaux et que des jeunes peuvent apprendre un métier.",
+          "rich_text": [
+            {
+              "text": "Yann parle de Kerlwenn en commençant par les quais. Pour lui, le port n’est pas qu’un endroit où se promener : c’est là qu’on débarque le poisson, qu’on répare les bateaux et que des jeunes peuvent apprendre un métier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/yann-le-boustillec/02-sentier.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Yann sur un sentier de la côte de Kerlwenn.",
+          "caption": "Yann sur un sentier de la côte de Kerlwenn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient aussi aux sentiers du littoral et aux petits marchés qui font vivre la côte quand les visiteurs sont repartis.",
+          "rich_text": [
+            {
+              "text": "Il tient aussi aux sentiers du littoral et aux petits marchés qui font vivre la côte quand les visiteurs sont repartis.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/yann-le-boustillec/03-marche.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Yann au marché hors saison.",
+          "caption": "Yann au marché hors saison."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat AL dans la 29ᵉ circonscription, La Côte de Kerlwenn, il défend une halle de vente adaptée aux arrivages et propose de tester une navette accessible entre le port, les quartiers, le marché et les services de santé. Il veut aussi que pêcheurs, habitants et commerçants participent aux décisions du port. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "AL dans la 29ᵉ circonscription, La Côte de Kerlwenn",
+              "bold": true
+            },
+            {
+              "text": ", il défend une halle de vente adaptée aux arrivages et propose de tester une navette accessible entre le port, les quartiers, le marché et les services de santé. Il veut aussi que pêcheurs, habitants et commerçants participent aux décisions du port.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/736082237a9896fd9e7c.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
