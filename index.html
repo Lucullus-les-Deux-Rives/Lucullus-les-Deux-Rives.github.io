@@ -4922,38 +4922,136 @@ function indexCharacterDirectory() {
       ["marchands de Bab Al Baboush", "marchands d’Al-Mazir"]
     ]);
     reviseFamilyText("4249b1f3b04a809c9704c3657bd22d04", [
-      ["Aldéric de Hautepin (infanterie)", "Aldéric de Hautepin (infanterie, homonyme du comte de 1098)"],
-      ["le chef germanique Aldéric de Hautepin reprochent", "le chef germanique Aldéric de Hautepin, homonyme du comte de Bourg-Lucullus de 1098, reprochent"],
       ["Vers 08h30, alors que les combats avaient pratiquement cessé", "Selon une version de la chronique, vers 08h30, alors que les combats avaient pratiquement cessé"]
     ]);
     reviseFamilyText("4219b1f3b04a8171a4ffd4790287a9d0", [
-      ["Pateo et Aldéric de Hautepin demandent", "Pateo et Aldéric de Hautepin, homonyme du comte de 1098, demandent"],
       ["Le 15 septembre, alors que les combats touchent à leur fin, Pateo et Clément sont retrouvés morts à l’écart du champ de bataille.",
        "Selon une version de la chronique, Pateo et Clément auraient été retrouvés morts ensemble le 15 septembre. D’autres récits laissent le lieu et les circonstances de la mort de Clément incertains."]
     ]);
-    const codyPage = getPage("4219b1f3b04a81bdaafbd017b63476e9");
-    const codyNames = [
-      ["Thomas « Red »", "4219b1f3b04a813bac27c8545a5e15bf"],
-      ["Henry « Iron Star »", "4219b1f3b04a811faed2e27db77ca719"],
-      ["Margaret « Maggie »", "4219b1f3b04a81e3a6fbf8bcdca8a686"],
-      ["Samuel « Dusty »", "4219b1f3b04a81149c7cfa8bbd18ece8"],
-      ["Jack Cody II", "4219b1f3b04a810aac78c5d860f51147"]
+    // Dates, filiation et élections de la famille Cody.
+    const cody = [
+      {
+        "id": "4219b1f3b04a8126aee2d2103a6f8a30",
+        "name": "William « Buffalo Jack » Cody",
+        "life": "1836–1904",
+        "mandate": "1872–1893",
+        "relation": "L’ancêtre de la lignée",
+        "family": "William est le père de Thomas « Red » Cody et le grand-père d’Henry « Iron Star » Cody. Il est l’ancêtre des cinq autres shérifs Cody.",
+        "election": "Les habitants l’élisent premier shérif pour son expérience d’éclaireur et sa capacité à régler les différends."
+      },
+      {
+        "id": "4219b1f3b04a813bac27c8545a5e15bf",
+        "name": "Thomas « Red » Cody",
+        "life": "1860–1934",
+        "mandate": "1893–1918",
+        "relation": "Fils de Buffalo Jack",
+        "family": "Thomas est le fils de William « Buffalo Jack » Cody et le père d’Henry « Iron Star » Cody.",
+        "election": "Les habitants l’élisent pour sa capacité à protéger les routes minières et à organiser les premières patrouilles permanentes du bureau."
+      },
+      {
+        "id": "4219b1f3b04a811faed2e27db77ca719",
+        "name": "Henry « Iron Star » Cody",
+        "life": "1885–1960",
+        "mandate": "1918–1949",
+        "relation": "Petit-fils de Buffalo Jack",
+        "family": "Henry est le fils de Thomas « Red » Cody, le petit-fils de William « Buffalo Jack » Cody et le père de Margaret « Maggie » Cody.",
+        "election": "Les habitants l’élisent pour sa capacité à moderniser le service sans perdre la confiance des gens du canyon."
+      },
+      {
+        "id": "4219b1f3b04a81e3a6fbf8bcdca8a686",
+        "name": "Margaret « Maggie » Cody",
+        "life": "1917–2003",
+        "mandate": "1949–1984",
+        "relation": "Arrière-petite-fille de Buffalo Jack",
+        "family": "Margaret est la fille d’Henry « Iron Star » Cody, l’arrière-petite-fille de William « Buffalo Jack » Cody et la mère de Samuel « Dusty » Cody.",
+        "election": "Les habitants l’élisent pour leur confiance en son jugement et sa capacité à réorganiser les patrouilles. Elle devient la première femme shérif de la ville."
+      },
+      {
+        "id": "4219b1f3b04a81149c7cfa8bbd18ece8",
+        "name": "Samuel « Dusty » Cody",
+        "life": "1950–2022",
+        "mandate": "1984–2017",
+        "relation": "Arrière-arrière-petit-fils de Buffalo Jack",
+        "family": "Samuel est le fils de Margaret « Maggie » Cody, l’arrière-arrière-petit-fils de William « Buffalo Jack » Cody et le père de Jack Cody II.",
+        "election": "Les habitants l’élisent pour sa connaissance du terrain et sa capacité à mieux coordonner les patrouilles avec les secours."
+      },
+      {
+        "id": "4219b1f3b04a810aac78c5d860f51147",
+        "name": "Jack Cody II",
+        "life": "Né en 1983",
+        "mandate": "Depuis 2017 (en poste en 2027)",
+        "relation": "Arrière-arrière-arrière-petit-fils de Buffalo Jack",
+        "family": "Jack est le fils de Samuel « Dusty » Cody et l’arrière-arrière-arrière-petit-fils de William « Buffalo Jack » Cody.",
+        "election": "Les habitants l’élisent pour sa connaissance des environs et les liens qu’il entretient avec les éleveurs, les mineurs et les commerçants."
+      }
     ];
-    const codyParagraph = codyPage?.blocks?.find(b =>
+    const codyLink = person => ({text:person.name,href:"#fiche/"+person.id});
+    const textBlock = (type,text) => ({type,text,rich_text:[{text}]});
+    const richBlock = (type,rich_text) => ({type,text:rich_text.map(span=>span.text).join(""),rich_text});
+    cody.forEach((person,i) => {
+      const blocks = getPage(person.id)?.blocks;
+      if (!Array.isArray(blocks)) return;
+      const intro = blocks.findIndex(block => block.type === "paragraph");
+      if (intro >= 0) blocks[intro] = richBlock("paragraph", [
+        {text:"Dates de vie : ",bold:true},{text:person.life+" · "},
+        {text:"Mandat de shérif : ",bold:true},{text:person.mandate}
+      ]);
+      const familyStart = blocks.findIndex(block => block.type === "heading_3" && block.text === "Liens familiaux");
+      if (familyStart >= 0) {
+        let end = familyStart + 1;
+        while (blocks[end]?.type === "paragraph" && (end === familyStart + 1 || blocks[end].text?.startsWith("Les habitants l’élisent"))) end++;
+        blocks.splice(familyStart,end-familyStart);
+      }
+      const links = [...new Set([0,i-1,i+1])].filter(j => j !== i && j >= 0 && j < cody.length).map(j=>cody[j]);
+      blocks.push(textBlock("heading_3","Liens familiaux"),
+        textBlock("paragraph",person.family),
+        textBlock("paragraph",person.election+" La charge n’est pas héréditaire."));
+      if (links.length) {
+        const rich = [{text:"Dans la même famille : "}];
+        links.forEach((linked,j) => {
+          if (j) rich.push({text:" · "});
+          rich.push(codyLink(linked));
+        });
+        blocks.push(richBlock("paragraph",rich));
+      }
+    });
+    const cityBlocks = getPage("4219b1f3b04a81bdaafbd017b63476e9")?.blocks;
+    const codyIntro = cityBlocks?.findIndex(b =>
       b.text === "Après Buffalo Jack, plusieurs membres de la famille Cody choisissent de poursuivre sa carrière."
       || b.text?.startsWith("Thomas « Red », Henry « Iron Star », Margaret « Maggie », Samuel « Dusty » et Jack Cody II appartiennent")
+      || b.text?.startsWith("Les six shérifs Cody appartiennent à la même famille.")
     );
-    if (codyParagraph) {
-      const rich = [];
-      codyNames.forEach(([text,id],i) => {
-        if (i) rich.push({text:i===codyNames.length-1 ? " et " : ", "});
-        rich.push({text,href:"#fiche/"+id});
-      });
-      rich.push({text:" appartiennent tous à la même famille et descendent de "});
-      rich.push({text:"William « Buffalo Jack » Cody",href:"#fiche/4219b1f3b04a8126aee2d2103a6f8a30"});
-      rich.push({text:". Les chroniques établissent que Thomas est le fils de William et Henry son petit-fils, sans préciser les autres liens de génération en génération."});
-      codyParagraph.rich_text = rich;
-      codyParagraph.text = rich.map(s=>s.text).join("");
+    if (codyIntro >= 0) {
+      let end = codyIntro + 1;
+      while (cityBlocks[end]?.type === "bulleted_list_item" &&
+             cody.some(person => cityBlocks[end].text?.startsWith(person.name))) end++;
+      cityBlocks.splice(codyIntro,end-codyIntro,
+        textBlock("paragraph","Les six shérifs Cody appartiennent à la même famille. À chaque succession, les habitants élisent la personne qu’ils jugent la plus apte à exercer la charge. L’étoile ne se transmet pas avec le nom."),
+        ...cody.map(person => richBlock("bulleted_list_item",[
+          codyLink(person),{text:" · "+person.life+" · Mandat : "+person.mandate+" · "+person.relation}
+        ])));
+    }
+
+    // Géraud de Hauteroche remplace le seul homonyme de 1232.
+    const battleId = "4249b1f3b04a809c9704c3657bd22d04";
+    reviseFamilyText(battleId,[
+      ["Aldéric de Hautepin (infanterie, homonyme du comte de 1098)","Géraud de Hauteroche (infanterie de Bourg-Lucullus)"],
+      ["Aldéric de Hautepin (infanterie)","Géraud de Hauteroche (infanterie de Bourg-Lucullus)"],
+      ["le chef germanique Aldéric de Hautepin, homonyme du comte de Bourg-Lucullus de 1098","le capitaine de Bourg-Lucullus Géraud de Hauteroche"],
+      ["le chef germanique Aldéric de Hautepin","le capitaine de Bourg-Lucullus Géraud de Hauteroche"],
+      ["menés par Aldéric de Hautepin","menés par Géraud de Hauteroche"]
+    ]);
+    reviseFamilyText("4219b1f3b04a8171a4ffd4790287a9d0",[
+      ["Pateo et Aldéric de Hautepin, homonyme du comte de 1098, demandent","Pateo et Géraud de Hauteroche demandent"],
+      ["Pateo et Aldéric de Hautepin demandent","Pateo et Géraud de Hauteroche demandent"]
+    ]);
+    const battleBlocks = getPage(battleId)?.blocks;
+    const gerHeading = "Géraud de Hauteroche, compagnon de Clément";
+    if (battleBlocks && !battleBlocks.some(block=>block.text === gerHeading)) {
+      const section = battleBlocks.findIndex(block=>block.type==="heading_2" && block.text==="Épisodes et lieux liés");
+      battleBlocks.splice(section < 0 ? battleBlocks.length : section,0,
+        textBlock("heading_3",gerHeading),
+        ...["À Bourg-Lucullus, les Hauteroche gardaient les portes de la ville. Géraud a grandi dans le bruit des clefs et des rondes. Devenu capitaine de la garde, il connaissait ses hommes par leur prénom bien avant que quiconque songe à écrire le sien dans une chronique.","Il n’était ni le parent ni le vassal de Clément de Malmizer, mais son compagnon d’armes. Tous deux avaient pris l’habitude de se retrouver sur le vieux pont de Malmizer, là où le duc pouvait parler sans sa cour. Clément aimait chez lui une qualité rare : Géraud ne lui disait pas ce qu’un duc voulait entendre."].map(p=>textBlock("paragraph",p)));
     }
   }
 }
