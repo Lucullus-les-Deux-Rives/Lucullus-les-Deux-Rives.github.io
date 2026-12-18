@@ -2382,7 +2382,7 @@ header { overflow: visible; }
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
-<script src="/data/personnages.js?version=candidats-lot-09"></script>
+<script src="/data/personnages.js?version=candidats-lot-10"></script>
 <script>
 
 /* ========================================
@@ -3548,6 +3548,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/personnages\/(?:marguerite-bere|marius-cigalon|nadia-bellanger|nova-solakaia)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:li-chong-ming|lucie-des-arts|manuel-azulejos|marcel-glaceton)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:joel-boustille|karim-al-baboush|leila-ben-youssef|leonie-plantin)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:gerard-gloria|helene-jakopoulos|henri-dubourgnes|hiroshi-takamura|irina-pateovna|jean-claude-montagnard|jeanne-vigneronne|joao-amardinho)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -4851,7 +4852,7 @@ function indexCharacterDirectory() {
       const id = "personnage-" + item.slug;
       if (getPage(id)) continue;
       const blocks = [...(summary ? [summary] : []), ...paragraphs].map(text => ({type:"paragraph",text}));
-      if (["personnage-li-chong-ming","personnage-lucie-des-arts","personnage-manuel-azulejos","personnage-marcel-glaceton","personnage-joel-boustille","personnage-karim-al-baboush","personnage-leila-ben-youssef","personnage-leonie-plantin","personnage-gerard-gloria","personnage-helene-jakopoulos","personnage-henri-dubourgnes","personnage-hiroshi-takamura","personnage-irina-pateovna","personnage-jean-claude-montagnard","personnage-jeanne-vigneronne","personnage-joao-amardinho","personnage-emilie-des-enfants-rouges","personnage-fatima-benedictine","personnage-gaston-loubard","personnage-general-esteban-camino","personnage-david-ben-shalom","personnage-edgar-baboushide","personnage-elise-des-cimes","personnage-elrond-du-bout-du-mont","personnage-camila-coquelicao","personnage-charles-henri-delucet","personnage-chloe-pannetonne","personnage-clemence-dorvignac","personnage-bernard-jambonneau","personnage-bilbon-behobbit","personnage-billy-mcasteroide","personnage-boris-stakhanovitch","personnage-akiko-ryogan","personnage-alexandre-peauchamps","personnage-alphonse-de-ruffiac","personnage-arthur-sappling","personnage-vassili-kronsky","personnage-zeropolis","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
+      if (["personnage-marguerite-bere","personnage-marius-cigalon","personnage-nadia-bellanger","personnage-nova-solakaia","personnage-li-chong-ming","personnage-lucie-des-arts","personnage-manuel-azulejos","personnage-marcel-glaceton","personnage-joel-boustille","personnage-karim-al-baboush","personnage-leila-ben-youssef","personnage-leonie-plantin","personnage-gerard-gloria","personnage-helene-jakopoulos","personnage-henri-dubourgnes","personnage-hiroshi-takamura","personnage-irina-pateovna","personnage-jean-claude-montagnard","personnage-jeanne-vigneronne","personnage-joao-amardinho","personnage-emilie-des-enfants-rouges","personnage-fatima-benedictine","personnage-gaston-loubard","personnage-general-esteban-camino","personnage-david-ben-shalom","personnage-edgar-baboushide","personnage-elise-des-cimes","personnage-elrond-du-bout-du-mont","personnage-camila-coquelicao","personnage-charles-henri-delucet","personnage-chloe-pannetonne","personnage-clemence-dorvignac","personnage-bernard-jambonneau","personnage-bilbon-behobbit","personnage-billy-mcasteroide","personnage-boris-stakhanovitch","personnage-akiko-ryogan","personnage-alexandre-peauchamps","personnage-alphonse-de-ruffiac","personnage-arthur-sappling","personnage-vassili-kronsky","personnage-zeropolis","personnage-santino-mezziotti","personnage-pere-silvinio","personnage-pierrick-lecrezerus","personnage-moe","personnage-pam","personnage-madame-picquette","personnage-madame-pompincourt","personnage-jean-dokaz","personnage-madame-minasovic","personnage-hugue-meninge","personnage-commandant-kahl","personnage-balthazar-mezziotti","personnage-pateo-miette","personnage-nathaniel-labavure","personnage-orel","personnage-lorenzo","personnage-mathis-venturier","personnage-frere-pallar","personnage-soeur-myssia","personnage-frere-sinal","personnage-gus-petit","personnage-don-giuseppe-mezziotti","personnage-clarisse","personnage-marisa","personnage-tino","personnage-raffin-perqueto","personnage-reez","personnage-pedro","personnage-brin-daulne","personnage-gideon","personnage-lois","personnage-rishi","personnage-odette","personnage-simeon-poltronom","personnage-francis-mario","personnage-violette-de-suie","personnage-bruno-juiffe"].includes(id) && Array.isArray(item.biography)) {
         blocks.push(...item.biography);
       }
       if (links.length) {
@@ -4894,7 +4895,7 @@ function addCharacterDetailLinks(article,page) {
 let characterPortraits = null;
 let characterPortraitRequest = null;
 function loadCharacterPortraits() {
-  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=candidats-lot-09")
+  characterPortraitRequest ||= fetch("/data/personnages-portraits.json?version=candidats-lot-10")
     .then(response => response.ok ? response.json() : null)
     .then(value => (characterPortraits = value))
     .catch(() => null);
