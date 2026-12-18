@@ -4875,6 +4875,87 @@ function indexCharacterDirectory() {
   }
   const collator = new Intl.Collator("fr",{sensitivity:"base",numeric:true});
   characterDirectory = [...new Set(byName.values())].sort((a,b) => collator.compare(a.name,b.name));
+  // Raccords du glossaire et des chroniques, décembre 2026.
+  {
+    function reviseFamilyText(pageId, edits) {
+      function rewriteSpans(spans, before, after) {
+        if (!Array.isArray(spans) || !spans.length) return;
+        const whole = spans.map(s => s.text || "").join("");
+        const at = whole.indexOf(before);
+        if (at < 0) return;
+        const end = at + before.length;
+        let pos = 0;
+        for (const span of spans) {
+          const raw = span.text || "";
+          const next = pos + raw.length;
+          if (pos < end && next > at) {
+            span.text = raw.slice(0, Math.max(at - pos, 0))
+              + (pos <= at ? after : "")
+              + raw.slice(Math.max(end - pos, 0));
+          }
+          pos = next;
+        }
+      }
+      function visit(blocks) {
+        for (const b of blocks || []) {
+          for (const [before, after] of edits) {
+            for (const k of ["text", "caption", "alt"]) {
+              if (typeof b[k] === "string") b[k] = b[k].replace(before, after);
+            }
+            rewriteSpans(b.rich_text, before, after);
+            for (const cell of b.cells || []) rewriteSpans(cell, before, after);
+          }
+          visit(b.children);
+        }
+      }
+      visit(getPage(pageId)?.blocks);
+    }
+    reviseFamilyText("4229b1f3b04a8081ad6ad273345d0a53", [
+      ["avec qui elle aura deux enfants, dont Émile Boutrouille (qui conservera le nom maternel pour sa carrière publique et marchera dans ses pas à la tête de la mairie).",
+       "avec qui elle aura deux fils : Émile Boutrouille et Joël Boustille. Émile marchera dans ses pas à la tête de la mairie."]
+    ]);
+    reviseFamilyText("4229b1f3b04a80ce909ed259da90cbdc", [
+      ["Joëlle Boustille (qui porta ou adopta la forme originelle du patronyme familial) et descendant",
+       "Joëlle Boustille, frère de Joël Boustille et descendant"]
+    ]);
+    reviseFamilyText("4219b1f3b04a8190b67dcb7441914114", [
+      ["marchands de Bab Al Baboush", "marchands d’Al-Mazir"]
+    ]);
+    reviseFamilyText("4249b1f3b04a809c9704c3657bd22d04", [
+      ["Aldéric de Hautepin (infanterie)", "Aldéric de Hautepin (infanterie, homonyme du comte de 1098)"],
+      ["le chef germanique Aldéric de Hautepin reprochent", "le chef germanique Aldéric de Hautepin, homonyme du comte de Bourg-Lucullus de 1098, reprochent"],
+      ["Vers 08h30, alors que les combats avaient pratiquement cessé", "Selon une version de la chronique, vers 08h30, alors que les combats avaient pratiquement cessé"]
+    ]);
+    reviseFamilyText("4219b1f3b04a8171a4ffd4790287a9d0", [
+      ["Pateo et Aldéric de Hautepin demandent", "Pateo et Aldéric de Hautepin, homonyme du comte de 1098, demandent"],
+      ["Le 15 septembre, alors que les combats touchent à leur fin, Pateo et Clément sont retrouvés morts à l’écart du champ de bataille.",
+       "Selon une version de la chronique, Pateo et Clément auraient été retrouvés morts ensemble le 15 septembre. D’autres récits laissent le lieu et les circonstances de la mort de Clément incertains."]
+    ]);
+    const codyPage = getPage("4219b1f3b04a81bdaafbd017b63476e9");
+    const codyNames = [
+      ["Thomas « Red »", "4219b1f3b04a813bac27c8545a5e15bf"],
+      ["Henry « Iron Star »", "4219b1f3b04a811faed2e27db77ca719"],
+      ["Margaret « Maggie »", "4219b1f3b04a81e3a6fbf8bcdca8a686"],
+      ["Samuel « Dusty »", "4219b1f3b04a81149c7cfa8bbd18ece8"],
+      ["Jack Cody II", "4219b1f3b04a810aac78c5d860f51147"]
+    ];
+    const codyParagraph = codyPage?.blocks?.find(b =>
+      b.text === "Après Buffalo Jack, plusieurs membres de la famille Cody choisissent de poursuivre sa carrière."
+      || b.text?.startsWith("Thomas « Red », Henry « Iron Star », Margaret « Maggie », Samuel « Dusty » et Jack Cody II appartiennent")
+    );
+    if (codyParagraph) {
+      const rich = [];
+      codyNames.forEach(([text,id],i) => {
+        if (i) rich.push({text:i===codyNames.length-1 ? " et " : ", "});
+        rich.push({text,href:"#fiche/"+id});
+      });
+      rich.push({text:" appartiennent tous à la même famille et descendent de "});
+      rich.push({text:"William « Buffalo Jack » Cody",href:"#fiche/4219b1f3b04a8126aee2d2103a6f8a30"});
+      rich.push({text:". Les chroniques établissent que Thomas est le fils de William et Henry son petit-fils, sans préciser les autres liens de génération en génération."});
+      codyParagraph.rich_text = rich;
+      codyParagraph.text = rich.map(s=>s.text).join("");
+    }
+  }
 }
 
 function addCharacterDetailLinks(article,page) {
