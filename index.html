@@ -3596,7 +3596,8 @@ function renderBlocks(blocks, parent, depth = 0) {
           /^\/images\/personnages\/(?:baboush-v\/0[1-4]|brindelin-feuillebrune\/0[1-3]|clement-de-malmizer\/0[1-4]|commandant-kahl\/0[1-5])-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:erwan-iii-de-kervalq\/0[1-4]|frere-pallar\/0[1-3]|frere-sinal\/0[1-3]|soeur-myssia\/0[1-3])-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:hugue-meninge\/0[1-5]|goulven-iii-microveneq\/0[1-3]|gwendal-microveneq\/0[13]|henry-cody\/0[1-3])-[a-z0-9-]+\.webp$/.test(block.src) ||
-          /^\/images\/personnages\/(?:hubert-de-malmizer\/0[1-3]|ismael-ier\/0[0234]|jack-cody-ii\/0[1-3]|jacques-boulon\/0[0-4])-[a-z0-9-]+\.webp$/.test(block.src))
+          /^\/images\/personnages\/(?:hubert-de-malmizer\/0[1-3]|ismael-ier\/0[0234]|jack-cody-ii\/0[1-3]|jacques-boulon\/0[0-4])-[a-z0-9-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/geraud-de-hauteroche\/(?:01-bourg-lucullus|02-le-pont-de-malmizer|03-mont-lucullus)\.webp$/.test(block.src))
       ) {
         const img = el("img");
 
@@ -4873,6 +4874,117 @@ function indexCharacterDirectory() {
     if (summary) row.summary = summary;
     row.links = links;
   }
+  // Géraud de Hauteroche : une seule fiche, avec ou sans l’export Notion à jour.
+  {
+    const id = "43a9b1f3b04a816a97def9a1d809e926";
+    const title = "Géraud de Hauteroche";
+    const historicalParent = getPage("4219b1f3b04a8186843dd8e12032e2a8") || parent;
+    const fiche = getPage(id) || {id,title,subpages:[]};
+    fiche.blocks = [
+      {
+        "type": "image",
+        "src": "/images/personnages/geraud-de-hauteroche/01-bourg-lucullus.webp",
+        "width": 724,
+        "height": 724,
+        "caption": "Géraud aux portes de Bourg-Lucullus",
+        "alt": "Géraud aux portes de Bourg-Lucullus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Capitaine de la garde de Bourg-Lucullus et compagnon d’armes de Clément de Malmizer, attesté lors de la bataille du Mont Lucullus en 1232."
+      },
+      {
+        "type": "heading_3",
+        "text": "Bourg-Lucullus, une famille de gardiens"
+      },
+      {
+        "type": "paragraph",
+        "text": "À Bourg-Lucullus, les Hauteroche gardaient les portes de la ville. Géraud a grandi dans le bruit des clefs et des rondes. Devenu capitaine de la garde, il connaissait ses hommes par leur prénom bien avant que quiconque songe à écrire le sien dans une chronique."
+      },
+      {
+        "type": "heading_3",
+        "text": "Un compagnon de Clément, pas un vassal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Géraud n’était ni le parent ni le vassal de Clément de Malmizer, mais son compagnon d’armes. Tous deux avaient pris l’habitude de se retrouver sur le vieux pont de Malmizer, là où le duc pouvait parler sans sa cour. Clément aimait chez lui une qualité rare : Géraud ne lui disait pas ce qu’un duc voulait entendre."
+      },
+      {
+        "type": "image",
+        "src": "/images/personnages/geraud-de-hauteroche/02-le-pont-de-malmizer.webp",
+        "width": 960,
+        "height": 960,
+        "caption": "Géraud et Clément sur le vieux pont de Malmizer",
+        "alt": "Géraud et Clément sur le vieux pont de Malmizer"
+      },
+      {
+        "type": "heading_3",
+        "text": "Au Mont Lucullus"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1232, Géraud commande les fantassins de Bourg-Lucullus au sein de la coalition de Baboush IV. Quand il conteste une décision du roi aux côtés de Pateo II, il ne change pas de camp. Au dénouement, ses hommes tiennent avec les lanciers du duc, tandis que Clément intervient avec sa cavalerie."
+      },
+      {
+        "type": "image",
+        "src": "/images/personnages/geraud-de-hauteroche/03-mont-lucullus.webp",
+        "width": 724,
+        "height": 724,
+        "caption": "Géraud et ses hommes au Mont Lucullus",
+        "alt": "Géraud et ses hommes au Mont Lucullus"
+      },
+      {
+        "type": "heading_3",
+        "text": "Deux noms à distinguer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Géraud de Hauteroche, capitaine en 1232, n’est pas Géraud de Hautepin, dit « le Bâtisseur » au Xe siècle. Le comte Aldéric de Hautepin, lui, appartient au récit de la fondation du royaume en 1098."
+      },
+      {
+        "type": "heading_3",
+        "text": "Sources et chroniques"
+      },
+      {
+        "type": "bookmark",
+        "text": "Bataille du Mont Lucullus (1232)",
+        "url": "#fiche/4249b1f3b04a809c9704c3657bd22d04"
+      },
+      {
+        "type": "bookmark",
+        "text": "Clément de Malmizer",
+        "url": "#fiche/4219b1f3b04a81f085bcdf0cd9b2a744"
+      },
+      {
+        "type": "bookmark",
+        "text": "Pateo II de Lucullus",
+        "url": "#fiche/4219b1f3b04a8171a4ffd4790287a9d0"
+      },
+      {
+        "type": "bookmark",
+        "text": "Baboush IV",
+        "url": "#fiche/4219b1f3b04a81f29290d4f332defc6a"
+      },
+      {
+        "type": "bookmark",
+        "text": "Histoire générale de Bourg-Lucullus",
+        "url": "#fiche/4259b1f3b04a8128a26feb4b65e95869"
+      }
+    ];
+    if (!getPage(id)) buildIndex(fiche,historicalParent);
+    const row = add(title,["historique"],fiche);
+    row.summary = "Capitaine de la garde de Bourg-Lucullus et compagnon d’armes de Clément de Malmizer, attesté lors de la bataille du Mont Lucullus en 1232.";
+    for (const target of ["4249b1f3b04a809c9704c3657bd22d04","4219b1f3b04a81f085bcdf0cd9b2a744","4219b1f3b04a8171a4ffd4790287a9d0","4259b1f3b04a8128a26feb4b65e95869"]) {
+      const blocks = getPage(target)?.blocks;
+      if (!Array.isArray(blocks)) continue;
+      const href = "#fiche/"+id;
+      // Remplace le renvoi Notion exporté par un lien interne au site.
+      const sourceIndex = blocks.findIndex(b => b.type === "paragraph" &&
+        b.text?.startsWith("Voir aussi : Géraud de Hauteroche"));
+      if (sourceIndex >= 0) blocks.splice(sourceIndex,1);
+      if (!blocks.some(b=>b.url===href)) blocks.push({type:"bookmark",text:title,url:href});
+    }
+  }
   const collator = new Intl.Collator("fr",{sensitivity:"base",numeric:true});
   characterDirectory = [...new Set(byName.values())].sort((a,b) => collator.compare(a.name,b.name));
   // Raccords du glossaire et des chroniques, décembre 2026.
@@ -4923,6 +5035,9 @@ function indexCharacterDirectory() {
     ]);
     reviseFamilyText("4249b1f3b04a809c9704c3657bd22d04", [
       ["Vers 08h30, alors que les combats avaient pratiquement cessé", "Selon une version de la chronique, vers 08h30, alors que les combats avaient pratiquement cessé"]
+    ]);
+    reviseFamilyText("4219b1f3b04a81f085bcdf0cd9b2a744", [
+      ["rejoint l'armée royale sur les hauteurs du Mont Lucullus","rejoint la coalition de Baboush IV sur les hauteurs du Mont Lucullus"]
     ]);
     reviseFamilyText("4219b1f3b04a8171a4ffd4790287a9d0", [
       ["Le 15 septembre, alors que les combats touchent à leur fin, Pateo et Clément sont retrouvés morts à l’écart du champ de bataille.",
@@ -5710,7 +5825,7 @@ function navigate() {
     window.history.replaceState(window.history.state, "", "#" + hash);
   }
   if (hash === "fiche/personnage-riwall-ii-microveneq") {
-    hash = "fiche/4219b1f3b04a8190b67dcb7441914114";
+    hash = "fiche/4219b1f3b04a8130a293c6f06d04b25b";
     window.history.replaceState(window.history.state, "", "#" + hash);
   }
   const legacySocietySections = { institutions: "societe-institutions", economie: "societe-economie", urbanisme: "societe-projets" };
