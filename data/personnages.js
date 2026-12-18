@@ -6565,6 +6565,382 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Émilie des Enfants Rouges",
+      "slug": "emilie-des-enfants-rouges",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Attachée à la forêt des Enfants Rouges et à la pêche des Caillettes.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "18 — La Côte des Caillettes",
+          "href": "#fiche/41b9b1f3b04a818fa3c2f5c76b40b514"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/emilie-des-enfants-rouges/01-emilie-a-la-lisiere.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Émilie à la lisière de la forêt des Enfants Rouges.",
+          "caption": "Émilie à la lisière de la forêt des Enfants Rouges."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Émilie, les Caillettes ne s’arrêtent ni à la lisière des bois ni au bout du quai. Elle veut qu’on puisse encore se promener sous les vieux arbres, laisser les animaux tranquilles là où ils en ont besoin et voir les pêcheurs rentrer au port avec de quoi vivre de leur métier.",
+          "rich_text": [
+            {
+              "text": "Pour Émilie, les Caillettes ne s’arrêtent ni à la lisière des bois ni au bout du quai. Elle veut qu’on puisse encore se promener sous les vieux arbres, laisser les animaux tranquilles là où ils en ont besoin et voir les pêcheurs rentrer au port avec de quoi vivre de leur métier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/emilie-des-enfants-rouges/02-sous-les-vieux-arbres.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Émilie sur un sentier sous les vieux arbres.",
+          "caption": "Émilie sur un sentier sous les vieux arbres."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce qu’elle veut transmettre aux enfants n’est pas qu’une leçon sur la nature : c’est la possibilité d’aller voir ce qui vit dans les bois, puis de descendre jusqu’à la côte et de comprendre comment on y travaille. Là où Élise des Cimes s’attache aux montagnes, Émilie s’intéresse surtout à ce qui relie la forêt au littoral.",
+          "rich_text": [
+            {
+              "text": "Ce qu’elle veut transmettre aux enfants n’est pas qu’une leçon sur la nature : c’est la possibilité d’aller voir ce qui vit dans les bois, puis de descendre jusqu’à la côte et de comprendre comment on y travaille. Là où Élise des Cimes s’attache aux montagnes, Émilie s’intéresse surtout à ce qui relie la forêt au littoral.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/emilie-des-enfants-rouges/03-au-quai-des-caillettes.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Émilie échange avec des pêcheurs au port des Caillettes.",
+          "caption": "Émilie échange avec des pêcheurs au port des Caillettes."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate des Écologistes Lucellois dans la 18ᵉ circonscription, La Côte des Caillettes, elle propose un parc national qui protégerait aussi une partie du littoral, ainsi qu’un port moins polluant qui laisse sa place à la pêche artisanale.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate des ",
+              "bold": false
+            },
+            {
+              "text": "Écologistes Lucellois",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "18ᵉ circonscription, La Côte des Caillettes",
+              "bold": true
+            },
+            {
+              "text": ", elle propose un parc national qui protégerait aussi une partie du littoral, ainsi qu’un port moins polluant qui laisse sa place à la pêche artisanale.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fatima Bénédictine",
+      "slug": "fatima-benedictine",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Travaille au musée d’art des Bénédictins.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "07 — Les Bas-Faubourgs",
+          "href": "#fiche/41b9b1f3b04a81d78be4c295e6bda588"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/fatima-benedictine/01-fatima-aux-benedictins.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Fatima au bord de l’eau, aux Bénédictins.",
+          "caption": "Fatima au bord de l’eau, aux Bénédictins."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fatima travaille au musée d’art des Bénédictins. Patéo Miette passe souvent la voir. Enfin, visiter le musée, à l’en croire… Pour Fatima, l’adresse où l’on grandit ne devrait pas décider de ce qu’on peut faire de sa vie. Aux Bénédictins, elle parle de choses très concrètes : un logement qu’on peut chauffer, un rendez-vous médical près de chez soi et des cours de natation auxquels un enfant peut aller même si ses parents ne peuvent pas payer l’entrée.",
+          "rich_text": [
+            {
+              "text": "Fatima travaille au musée d’art des Bénédictins. Patéo Miette passe souvent la voir. Enfin, visiter le musée, à l’en croire… Pour Fatima, l’adresse où l’on grandit ne devrait pas décider de ce qu’on peut faire de sa vie. Aux Bénédictins, elle parle de choses très concrètes : un logement qu’on peut chauffer, un rendez-vous médical près de chez soi et des cours de natation auxquels un enfant peut aller même si ses parents ne peuvent pas payer l’entrée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/fatima-benedictine/02-pres-du-centre-daccueil.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Fatima discute avec des voisins près du centre d’accueil.",
+          "caption": "Fatima discute avec des voisins près du centre d’accueil."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle voit le centre d’accueil des migrants comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
+          "rich_text": [
+            {
+              "text": "Elle voit le centre d’accueil des migrants comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/fatima-benedictine/03-pateo-au-musee.webp",
+          "width": 1350,
+          "height": 760,
+          "alt": "Patéo passe voir Fatima au musée d’art des Bénédictins.",
+          "caption": "Patéo passe voir Fatima au musée d’art des Bénédictins."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidate LEC dans la 7ᵉ circonscription, Les Bas-Faubourgs, elle propose notamment de rendre la piscine Carlo Ancelotti gratuite pour les mineurs et de réunir soins, aide administrative et locaux associatifs dans une Grande Maison des Solidarités. Ce sont des projets.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidate ",
+              "bold": false
+            },
+            {
+              "text": "LEC",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "7ᵉ circonscription, Les Bas-Faubourgs",
+              "bold": true
+            },
+            {
+              "text": ", elle propose notamment de rendre la piscine Carlo Ancelotti gratuite pour les mineurs et de réunir soins, aide administrative et locaux associatifs dans une Grande Maison des Solidarités. Ce sont des projets.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gaston Loubard",
+      "slug": "gaston-loubard",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Retraité du Vieux Lucullus, observateur grincheux des passants.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "02 — Le Vieux Lucullus",
+          "href": "#fiche/41b9b1f3b04a818896daed1f87ebc3b3"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/gaston-loubard/01-gaston-a-sa-fenetre.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gaston observe les passants depuis sa fenêtre.",
+          "caption": "Gaston observe les passants depuis sa fenêtre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depuis qu’il est à la retraite, Gaston passe de longues heures à sa fenêtre. Il regarde les gens passer et, à voir sa mine, il a rarement quelque chose de gentil à en dire. Pour Gaston, une façade restaurée ne suffit pas à faire vivre une rue. Il faut encore des gens qui savent travailler la pierre, refaire une devanture ou apprendre ces gestes à quelqu’un. C’est aux Loubars qu’il voudrait faire une place à ces métiers, avec des ateliers qui ne soient pas réservés aux visiteurs.",
+          "rich_text": [
+            {
+              "text": "Depuis qu’il est à la retraite, Gaston passe de longues heures à sa fenêtre. Il regarde les gens passer et, à voir sa mine, il a rarement quelque chose de gentil à en dire. Pour Gaston, une façade restaurée ne suffit pas à faire vivre une rue. Il faut encore des gens qui savent travailler la pierre, refaire une devanture ou apprendre ces gestes à quelqu’un. C’est aux Loubars qu’il voudrait faire une place à ces métiers, avec des ateliers qui ne soient pas réservés aux visiteurs.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gaston-loubard/02-sous-laqueduc.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gaston sous l’Aqueduc.",
+          "caption": "Gaston sous l’Aqueduc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son idée du Vieux Lucullus passe aussi par les pavés de la Vieille Ville, l’Aqueduc et l’Opéra. À Béré, il défend à la fois les commerces et les logements : les rues qu’il veut restaurer sont d’abord celles où les gens vivent.",
+          "rich_text": [
+            {
+              "text": "Son idée du Vieux Lucullus passe aussi par les pavés de la Vieille Ville, l’Aqueduc et l’Opéra. À Béré, il défend à la fois les commerces et les logements : les rues qu’il veut restaurer sont d’abord celles où les gens vivent.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/gaston-loubard/03-dans-les-loubars.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Gaston rend visite à un artisan dans les Loubars.",
+          "caption": "Gaston rend visite à un artisan dans les Loubars."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat du Parti des Traditions Lucelloises dans la 2ᵉ circonscription, Le Vieux Lucullus, il propose une Maison des Traditions qui réunirait des archives, des ateliers et une école des métiers anciens. Elle n’existe pas encore. Son programme national défend aussi un renforcement du pouvoir du Prince et des conditions discriminatoires d’accès à la citoyenneté.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat du ",
+              "bold": false
+            },
+            {
+              "text": "Parti des Traditions Lucelloises",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "2ᵉ circonscription, Le Vieux Lucullus",
+              "bold": true
+            },
+            {
+              "text": ", il propose une Maison des Traditions qui réunirait des archives, des ateliers et une école des métiers anciens. Elle n’existe pas encore. Son programme national défend aussi un renforcement du pouvoir du Prince et des conditions discriminatoires d’accès à la citoyenneté.",
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Général Esteban Camino",
+      "slug": "general-esteban-camino",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Général d’El Camino et ami fidèle de Hugues Meninge.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "34 — Les Marches d’El Camino",
+          "href": "#fiche/41b9b1f3b04a81f88dc7cf910cceac14"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/general-esteban-camino/01-esteban-a-el-camino.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Esteban à El Camino.",
+          "caption": "Esteban à El Camino."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esteban Camino sert sous les ordres de Hugues Meninge, dont il est aussi un ami fidèle. Quand celui-ci a choisi de rester à la tête de l’armée plutôt que de se présenter au Parlement, c’est à Esteban qu’il a demandé de porter la candidature des Marches.",
+          "rich_text": [
+            {
+              "text": "Esteban Camino sert sous les ordres de ",
+              "bold": false
+            },
+            {
+              "text": "Hugues Meninge",
+              "bold": true
+            },
+            {
+              "text": ", dont il est aussi un ami fidèle. Quand celui-ci a choisi de rester à la tête de l’armée plutôt que de se présenter au Parlement, c’est à Esteban qu’il a demandé de porter la candidature des Marches.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/general-esteban-camino/02-avec-hugues-et-les-secours.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Esteban échange avec son ami Hugues Meninge et les secours.",
+          "caption": "Esteban échange avec son ami Hugues Meninge et les secours."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esteban parle de sécurité en commençant par des questions très concrètes : est-ce que tout le monde comprend une alerte, et est-ce que les secours peuvent arriver quand une route est coupée ? Il voit aussi dans la recherche spatiale un moyen de mieux connaître le territoire et de former les jeunes des Marches à des métiers qu’ils pourraient exercer près de chez eux.",
+          "rich_text": [
+            {
+              "text": "Esteban parle de sécurité en commençant par des questions très concrètes : est-ce que tout le monde comprend une alerte, et est-ce que les secours peuvent arriver quand une route est coupée ? Il voit aussi dans la recherche spatiale un moyen de mieux connaître le territoire et de former les jeunes des Marches à des métiers qu’ils pourraient exercer près de chez eux.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/general-esteban-camino/03-dans-un-atelier-technique.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Esteban visite un atelier de formation.",
+          "caption": "Esteban visite un atelier de formation."
+        },
+        {
+          "type": "paragraph",
+          "text": "En campagne en 2027. Candidat UGL dans la 34ᵉ circonscription, Les Marches d’El Camino, il propose des exercices de sécurité civile avec les écoles et les secours, des formations en alternance et des visites de laboratoires ouvertes au public.",
+          "rich_text": [
+            {
+              "text": "En campagne en 2027.",
+              "bold": true
+            },
+            {
+              "text": " Candidat ",
+              "bold": false
+            },
+            {
+              "text": "UGL",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "34ᵉ circonscription, Les Marches d’El Camino",
+              "bold": true
+            },
+            {
+              "text": ", il propose des exercices de sécurité civile avec les écoles et les secours, des formations en alternance et des visites de laboratoires ouvertes au public.",
+              "bold": false
+            }
+          ]
+        }
+      ]
     }
   ]
 };
