@@ -9387,6 +9387,382 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Robert Bourgluc",
+      "slug": "robert-bourgluc",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les commerces et les trajets du quotidien au Grand Bourg-Lucullus.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "28 — Le Grand Bourg-Lucullus",
+          "href": "#fiche/41b9b1f3b04a8105918bdefff75e858c"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/5a84b72f22602fdae757.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/robert-bourgluc/01-marche.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Robert discute avec un marchand sous les halles du Bourg-Lucullus.",
+          "caption": "Robert discute avec un marchand sous les halles du Bourg-Lucullus."
+        },
+        {
+          "type": "paragraph",
+          "text": "Robert regarde le Grand Bourg-Lucullus à pied. Ce qui lui importe, c’est qu’on puisse traverser la rue devant l’école sans se faire peur, passer sous les halles un jour de marché sans contourner les livraisons, et voir rouvrir les boutiques dont les vitrines sont vides depuis des mois.",
+          "rich_text": [
+            {
+              "text": "Robert regarde le Grand Bourg-Lucullus à pied. Ce qui lui importe, c’est qu’on puisse traverser la rue devant l’école sans se faire peur, passer sous les halles un jour de marché sans contourner les livraisons, et voir rouvrir les boutiques dont les vitrines sont vides depuis des mois.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/robert-bourgluc/02-devanture.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Robert devant une boutique vide du Bourg.",
+          "caption": "Robert devant une boutique vide du Bourg."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il défend la restauration des vieilles façades, mais préfère qu’on refasse la rue une seule fois plutôt que de l’ouvrir de nouveau pour les réseaux quelques mois plus tard.",
+          "rich_text": [
+            {
+              "text": "Il défend la restauration des vieilles façades, mais préfère qu’on refasse la rue une seule fois plutôt que de l’ouvrir de nouveau pour les réseaux quelques mois plus tard.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/robert-bourgluc/03-ecole.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Robert discute avec une famille à la sortie de l’école.",
+          "caption": "Robert discute avec une famille à la sortie de l’école."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat UGL dans la 28ᵉ circonscription, il propose des baux d’essai pour les artisans et les commerçants, ainsi qu’un accueil de proximité pour aider les habitants dans leurs démarches. Il veut aussi rendre publics les coûts et les délais des chantiers. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "UGL dans la 28ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", il propose des baux d’essai pour les artisans et les commerçants, ainsi qu’un accueil de proximité pour aider les habitants dans leurs démarches. Il veut aussi rendre publics les coûts et les délais des chantiers.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/5a84b72f22602fdae757.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sophie Keynal",
+      "slug": "sophie-keynal",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend un observatoire plus ouvert et le patrimoine du duché de Malmizer.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "17 — Le Duché de Malmizer",
+          "href": "#fiche/41b9b1f3b04a8174a0c7d8783c769f7e"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/dab27c2c73f57660f46f.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/sophie-keynal/01-observatoire.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sophie à l’observatoire de Malmizer, à la nuit tombée.",
+          "caption": "Sophie à l’observatoire de Malmizer, à la nuit tombée."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Sophie, l’observatoire du duché ne devrait pas être un endroit qu’on regarde de loin. Elle voudrait qu’un enfant puisse y voir Saturne pour la première fois, qu’un étudiant puisse s’y former et que les chercheurs puissent y travailler avec ceux de l’ASTREL, à El Camino.",
+          "rich_text": [
+            {
+              "text": "Pour Sophie, l’observatoire du duché ne devrait pas être un endroit qu’on regarde de loin. Elle voudrait qu’un enfant puisse y voir Saturne pour la première fois, qu’un étudiant puisse s’y former et que les chercheurs puissent y travailler avec ceux de l’ASTREL, à El Camino.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/sophie-keynal/02-chateau.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sophie en discussion avec un artisan au château du Duc.",
+          "caption": "Sophie en discussion avec un artisan au château du Duc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle défend le même esprit au château du Duc : restaurer les lieux, mais aussi les ouvrir aux visites et y faire une place aux artisans.",
+          "rich_text": [
+            {
+              "text": "Elle défend le même esprit au château du Duc : restaurer les lieux, mais aussi les ouvrir aux visites et y faire une place aux artisans.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/sophie-keynal/03-casablanca.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sophie sur un quai de la gare Casablanca.",
+          "caption": "Sophie sur un quai de la gare Casablanca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle se présente pour la première fois en 2027, sous les couleurs du MDL, face à Klems Bougnat dans la 17ᵉ circonscription. Son projet de Cité des Étoiles prévoit un planétarium et une réserve de ciel étoilé pour limiter la lumière autour de l’observatoire actuel. Elle préfère laisser au prince un rôle symbolique et donner plus de poids au Parlement. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Elle se présente pour la première fois en 2027, sous les couleurs du ",
+              "bold": false
+            },
+            {
+              "text": "MDL",
+              "bold": true
+            },
+            {
+              "text": ", face à ",
+              "bold": false
+            },
+            {
+              "text": "Klems Bougnat",
+              "bold": true
+            },
+            {
+              "text": " dans la ",
+              "bold": false
+            },
+            {
+              "text": "17ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ". Son projet de *Cité des Étoiles* prévoit un planétarium et une réserve de ciel étoilé pour limiter la lumière autour de l’observatoire actuel. Elle préfère laisser au prince un rôle symbolique et donner plus de poids au Parlement.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/dab27c2c73f57660f46f.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sylvie Sachotine",
+      "slug": "sylvie-sachotine",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les jardins, les chevaux de l’Hippodrome et des concerts moins gourmands en ressources.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "11 — Les Terres Perdues",
+          "href": "#fiche/41b9b1f3b04a81f0b8ddedd3b95f0351"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/db428f1a1b9acb6c8690.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/sylvie-sachotine/01-sachotines.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sylvie discute avec une habitante des Sachotines.",
+          "caption": "Sylvie discute avec une habitante des Sachotines."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sylvie tient à ce qu’il reste des endroits où l’on peut prendre l’air sans payer une entrée. Aux Sachotines, elle imagine des potagers dont les récoltes pourraient servir aux cantines.",
+          "rich_text": [
+            {
+              "text": "Sylvie tient à ce qu’il reste des endroits où l’on peut prendre l’air sans payer une entrée. Aux Sachotines, elle imagine des potagers dont les récoltes pourraient servir aux cantines.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/sylvie-sachotine/02-hippodrome.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sylvie près des chevaux de l’Hippodrome.",
+          "caption": "Sylvie près des chevaux de l’Hippodrome."
+        },
+        {
+          "type": "paragraph",
+          "text": "À l’Hippodrome, elle pense aussi aux chevaux qu’on ne voit plus courir et voudrait leur réserver des pâturages. Au Zézénith, son idée est de garder la fête tout en réduisant les déchets et en facilitant le retour en transports.",
+          "rich_text": [
+            {
+              "text": "À l’Hippodrome, elle pense aussi aux chevaux qu’on ne voit plus courir et voudrait leur réserver des pâturages. Au Zézénith, son idée est de garder la fête tout en réduisant les déchets et en facilitant le retour en transports.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/sylvie-sachotine/03-zezenith.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sylvie au Zézénith avant un concert.",
+          "caption": "Sylvie au Zézénith avant un concert."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidate EL dans la 11ᵉ circonscription, elle propose un grand parc naturel gratuit, des jardins partagés et un refuge pour les chevaux retraités. Le parc et le refuge restent à créer. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidate ",
+              "bold": false
+            },
+            {
+              "text": "EL dans la 11ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", elle propose un grand parc naturel gratuit, des jardins partagés et un refuge pour les chevaux retraités. Le parc et le refuge restent à créer.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/db428f1a1b9acb6c8690.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tony La Sardine",
+      "slug": "tony-la-sardine",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend les gens du port et l’autonomie des Caillettes au sein de la Principauté.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "18 — La Côte des Caillettes",
+          "href": "#fiche/41b9b1f3b04a818fa3c2f5c76b40b514"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/1e85414f7b0c608cddb1.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/tony-la-sardine/01-grand-port.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Tony au retour des pêcheurs au Grand Port des Caillettes.",
+          "caption": "Tony au retour des pêcheurs au Grand Port des Caillettes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Tony, le Grand Port des Caillettes, ce sont d’abord les gens qui y travaillent : ceux qui sortent en mer, ceux qui réparent les bateaux et ceux qui vendent le poisson. Il voudrait que les pêcheurs puissent vendre directement leur prise à la criée.",
+          "rich_text": [
+            {
+              "text": "Pour Tony, le Grand Port des Caillettes, ce sont d’abord les gens qui y travaillent : ceux qui sortent en mer, ceux qui réparent les bateaux et ceux qui vendent le poisson. Il voudrait que les pêcheurs puissent vendre directement leur prise à la criée.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tony-la-sardine/02-atelier.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Tony dans un atelier de réparation navale.",
+          "caption": "Tony dans un atelier de réparation navale."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient à ce que les travailleurs du port aient leur mot à dire sur les investissements. Et quand il parle de solidarité, il revient à son image préférée : une sardine seule ne change pas le courant, un banc entier, peut-être.",
+          "rich_text": [
+            {
+              "text": "Il tient à ce que les travailleurs du port aient leur mot à dire sur les investissements. Et quand il parle de solidarité, il revient à son image préférée : une sardine seule ne change pas le courant, un banc entier, peut-être.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/tony-la-sardine/03-foret.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Tony en lisière de la forêt des Enfants Rouges, au-dessus du port.",
+          "caption": "Tony en lisière de la forêt des Enfants Rouges, au-dessus du port."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat AL dans la 18ᵉ circonscription, Tony défend plus d’autonomie pour les Caillettes au sein de la Principauté, pas leur séparation. Il propose aussi de protéger la forêt des Enfants Rouges et de créer une Grande Fête de la Sardine. La fête et la nouvelle criée restent des projets. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "AL dans la 18ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", Tony défend plus d’autonomie pour les Caillettes ",
+              "bold": false
+            },
+            {
+              "text": "au sein de la Principauté",
+              "bold": true
+            },
+            {
+              "text": ", pas leur séparation. Il propose aussi de protéger la forêt des Enfants Rouges et de créer une Grande Fête de la Sardine. La fête et la nouvelle criée restent des projets.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/1e85414f7b0c608cddb1.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
