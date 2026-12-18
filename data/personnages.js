@@ -9023,6 +9023,370 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Océane Givrelle",
+      "slug": "oceane-givrelle",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend la pêche artisanale et la protection du littoral de la Mer Jaune.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "12 — La Côte de la Mer Jaune",
+          "href": "#fiche/41b9b1f3b04a8185becbd2893c42b8a1"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/4e03be9a11dc029ffef2.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/oceane-givrelle/01-quais.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Océane discute avec un pêcheur sur les quais de la Mer Jaune.",
+          "caption": "Océane discute avec un pêcheur sur les quais de la Mer Jaune."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sur les quais de la Mer Jaune, Océane s’intéresse autant à la vie du port qu’à ce qui se passe sous la surface. Elle tient à ce que les pêcheurs puissent continuer à vivre de leur métier.",
+          "rich_text": [
+            {
+              "text": "Sur les quais de la Mer Jaune, Océane s’intéresse autant à la vie du port qu’à ce qui se passe sous la surface. Elle tient à ce que les pêcheurs puissent continuer à vivre de leur métier.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/oceane-givrelle/02-littoral.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Océane observe le littoral à marée basse.",
+          "caption": "Océane observe le littoral à marée basse."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidate EL dans la 12ᵉ circonscription, elle défend un sanctuaire marin qui ferait une place à la protection stricte, à la pêche artisanale, à la recherche et à la découverte du littoral. Elle propose une Maison des Océans pour rendre la recherche accessible aux habitants. Ces deux aménagements restent des projets.",
+          "rich_text": [
+            {
+              "text": "Candidate ",
+              "bold": false
+            },
+            {
+              "text": "EL dans la 12ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", elle défend un sanctuaire marin qui ferait une place à la protection stricte, à la pêche artisanale, à la recherche et à la découverte du littoral. Elle propose une ",
+              "bold": false
+            },
+            {
+              "text": "Maison des Océans",
+              "bold": true
+            },
+            {
+              "text": " pour rendre la recherche accessible aux habitants. Ces deux aménagements restent des projets.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/oceane-givrelle/03-luculice.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Dans les tribunes de Lucul’Ice.",
+          "caption": "Dans les tribunes de Lucul’Ice."
+        },
+        {
+          "type": "paragraph",
+          "text": "À la Glacière, elle s’intéresse au réemploi et à une idée toute simple : récupérer la chaleur produite par la patinoire Lucul’Ice pour chauffer les bâtiments voisins. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "À la Glacière, elle s’intéresse au réemploi et à une idée toute simple : récupérer la chaleur produite par la patinoire Lucul’Ice pour chauffer les bâtiments voisins.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/4e03be9a11dc029ffef2.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pasquale Boustillano",
+      "slug": "pasquale-boustillano",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend le patrimoine de la Triade et propose une politique discriminatoire fondée sur l’ascendance.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "33 — La Triade Corse",
+          "href": "#fiche/41b9b1f3b04a8156a4e9e10547eda74b"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/3e20357d962c18c6e9e3.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/pasquale-boustillano/01-quais.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Pasquale discute sur les quais de Porto-Boustillano.",
+          "caption": "Pasquale discute sur les quais de Porto-Boustillano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour Pasquale, le patrimoine de la Triade se joue autant sur les quais de Porto-Boustillano que sur les places de Bona Fortuna et de Strada Longa.",
+          "rich_text": [
+            {
+              "text": "Pour Pasquale, le patrimoine de la Triade se joue autant sur les quais de Porto-Boustillano que sur les places de Bona Fortuna et de Strada Longa.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pasquale-boustillano/02-marche.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Pasquale traverse le marché de Strada Longa.",
+          "caption": "Pasquale traverse le marché de Strada Longa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient aux fêtes locales, aux ateliers de langue régionale et aux commerces qui restent ouverts à l’année. Les jours de marché, il voudrait qu’une navette permette de passer d’une commune à l’autre sans voiture.",
+          "rich_text": [
+            {
+              "text": "Il tient aux fêtes locales, aux ateliers de langue régionale et aux commerces qui restent ouverts à l’année. Les jours de marché, il voudrait qu’une navette permette de passer d’une commune à l’autre sans voiture.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pasquale-boustillano/03-reunion.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Des habitants contestent la proposition de Pasquale lors d’une réunion.",
+          "caption": "Des habitants contestent la proposition de Pasquale lors d’une réunion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mais le candidat PTL de la 33ᵉ circonscription ne défend pas la même place pour tous les habitants. Sous le nom de « préférence locale », il veut que l’origine familiale compte dans l’accès à certaines aides. Deux voisins dans la même situation pourraient ainsi être traités différemment en raison de leur ascendance. C’est le volet raciste de son programme. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Mais le candidat ",
+              "bold": false
+            },
+            {
+              "text": "PTL de la 33ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": " ne défend pas la même place pour tous les habitants. Sous le nom de « préférence locale », il veut que l’origine familiale compte dans l’accès à certaines aides. Deux voisins dans la même situation pourraient ainsi être traités différemment en raison de leur ascendance. C’est le volet raciste de son programme.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/3e20357d962c18c6e9e3.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Philippe de Saint-Frank",
+      "slug": "philippe-de-saint-frank",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Défend l’ouverture du patrimoine princier et un rôle politique accru pour le prince.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "06 — Le Domaine Princier",
+          "href": "#fiche/41b9b1f3b04a81bfb8becc8530bd2025"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/447776b19bac76f4a424.pdf"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/philippe-de-saint-frank/01-basilique.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Sur le parvis de la basilique Saint-Frank.",
+          "caption": "Sur le parvis de la basilique Saint-Frank."
+        },
+        {
+          "type": "paragraph",
+          "text": "Philippe tient aux cérémonies de la basilique Saint-Frank, mais il aimerait aussi que les habitants puissent entrer dans des salles du Palais qu’ils ne connaissent que de l’extérieur.",
+          "rich_text": [
+            {
+              "text": "Philippe tient aux cérémonies de la basilique Saint-Frank, mais il aimerait aussi que les habitants puissent entrer dans des salles du Palais qu’ils ne connaissent que de l’extérieur.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/philippe-de-saint-frank/02-jardins.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Une discussion dans les jardins du Palais.",
+          "caption": "Une discussion dans les jardins du Palais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le patrimoine princier, à ses yeux, doit se visiter et se transmettre. Il imagine une académie où l’on formerait les futurs diplomates et administrateurs sur concours, avec des bourses pour que les études ne soient pas réservées aux plus aisés.",
+          "rich_text": [
+            {
+              "text": "Le patrimoine princier, à ses yeux, doit se visiter et se transmettre. Il imagine une académie où l’on formerait les futurs diplomates et administrateurs sur concours, avec des bourses pour que les études ne soient pas réservées aux plus aisés.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/philippe-de-saint-frank/03-parlement.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Philippe en discussion au Parlement.",
+          "caption": "Philippe en discussion au Parlement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat MR dans la 6ᵉ circonscription, le Domaine Princier, il se distingue de Victoire de Thermes : là où elle préfère un rôle symbolique pour le prince, Philippe voudrait que celui-ci puisse renvoyer une loi au Parlement pour un second examen, sans avoir le dernier mot. Ni cette réforme ni l’académie n’existent encore. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "MR dans la 6ᵉ circonscription, le Domaine Princier",
+              "bold": true
+            },
+            {
+              "text": ", il se distingue de Victoire de Thermes : là où elle préfère un rôle symbolique pour le prince, Philippe voudrait que celui-ci puisse renvoyer une loi au Parlement pour un second examen, sans avoir le dernier mot. Ni cette réforme ni l’académie n’existent encore.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/447776b19bac76f4a424.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Richard Casinot",
+      "slug": "richard-casinot",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Voit dans la Grande Plaine un pôle économique, sportif et culturel.",
+      "paragraphs": [],
+      "aliases": [],
+      "links": [
+        {
+          "label": "23 — La Grande Plaine",
+          "href": "#fiche/41b9b1f3b04a81e1b73ad8bee4a11f9b"
+        },
+        {
+          "label": "Programme de campagne (PDF)",
+          "href": "/assets/notion/89b5c92a7194a59ed3d0.pdf"
+        },
+        {
+          "label": "Lucie des Arts",
+          "href": "#fiche/personnage-lucie-des-arts"
+        }
+      ],
+      "biography": [
+        {
+          "type": "image",
+          "src": "/images/personnages/richard-casinot/01-aeroport.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Richard dans le hall de Lucullus Capitale.",
+          "caption": "Richard dans le hall de Lucullus Capitale."
+        },
+        {
+          "type": "paragraph",
+          "text": "Richard voit dans la Grande Plaine un quartier capable d’accueillir aussi bien les voyageurs qui débarquent à Lucullus Capitale que les supporters venus pour le derby.",
+          "rich_text": [
+            {
+              "text": "Richard voit dans la Grande Plaine un quartier capable d’accueillir aussi bien les voyageurs qui débarquent à Lucullus Capitale que les supporters venus pour le derby.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/richard-casinot/02-football.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Richard observe un entraînement au bord du terrain.",
+          "caption": "Richard observe un entraînement au bord du terrain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il tient à ce que les Chiens Rouges et le Lucin FC gardent chacun leur identité, même s’ils partagent un jour des terrains d’entraînement. Côté culture, il verrait bien le LMOMA accueillir davantage d’expositions internationales grâce au mécénat.",
+          "rich_text": [
+            {
+              "text": "Il tient à ce que les Chiens Rouges et le Lucin FC gardent chacun leur identité, même s’ils partagent un jour des terrains d’entraînement. Côté culture, il verrait bien le LMOMA accueillir davantage d’expositions internationales grâce au mécénat.",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/richard-casinot/03-lmoma.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Richard commente une œuvre au LMOMA.",
+          "caption": "Richard commente une œuvre au LMOMA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidat UGL dans la 23ᵉ circonscription, Richard ne voit pas les derniers terrains libres comme Lucie des Arts : il y privilégie des bureaux et des emplois, là où elle défend des espaces pour créer. Ils peuvent se retrouver sur les transports, mais pas sur ce qu’il faut construire en premier. Le quartier d’affaires et le troisième terminal restent des projets, pas des réalisations. Programme de campagne (PDF)",
+          "rich_text": [
+            {
+              "text": "Candidat ",
+              "bold": false
+            },
+            {
+              "text": "UGL dans la 23ᵉ circonscription",
+              "bold": true
+            },
+            {
+              "text": ", Richard ne voit pas les derniers terrains libres comme Lucie des Arts : il y privilégie des bureaux et des emplois, là où elle défend des espaces pour créer. Ils peuvent se retrouver sur les transports, mais pas sur ce qu’il faut construire en premier. Le quartier d’affaires et le troisième terminal restent des projets, pas des réalisations.",
+              "bold": false
+            },
+            {
+              "text": " Programme de campagne (PDF)",
+              "href": "/assets/notion/89b5c92a7194a59ed3d0.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 };
