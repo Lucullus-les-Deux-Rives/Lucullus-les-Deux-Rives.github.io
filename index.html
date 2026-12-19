@@ -1712,6 +1712,23 @@ header { overflow: visible; }
   body #retour-en-haut:not(.visible) { opacity:0; }
 }
 </style>
+<style id="cody-family-tree-styles">
+.ldr-cody-tree{--cody-ink:#eaf1fa;--cody-muted:#c6d6ea;--cody-gold:#f0c983;--cody-line:#8b734c;box-sizing:border-box;margin:28px 0;padding:clamp(14px,4vw,27px);border:1px solid #6b654e;border-radius:20px;background:linear-gradient(145deg,#24344d,#172437 70%);color:var(--cody-ink);overflow-wrap:anywhere}
+.ldr-cody-tree h2{margin:0 0 7px;color:var(--cody-ink);font-size:clamp(22px,4vw,30px)}
+.ldr-cody-tree .cody-tree-kicker{display:block;color:var(--cody-gold);font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.ldr-cody-tree .cody-tree-intro{margin:0 0 18px;color:var(--cody-muted);max-width:60ch}
+.ldr-cody-tree .cody-tree-list{list-style:none;padding:0 0 0 27px;margin:0;display:grid;gap:12px;position:relative}
+.ldr-cody-tree .cody-tree-list::before{content:"";position:absolute;inset:23px auto 23px 10px;width:2px;background:var(--cody-line)}
+.ldr-cody-tree .cody-tree-card{position:relative;min-width:0;margin:0;padding:11px 14px;border:1px solid #4d627e;border-radius:11px;background:#1a293e}
+.ldr-cody-tree .cody-tree-card::before{content:"";position:absolute;top:21px;left:-23px;width:10px;height:10px;box-sizing:border-box;border:2px solid var(--cody-gold);border-radius:50%;background:#24344d}
+.ldr-cody-tree .cody-tree-card.is-current{border-color:var(--cody-gold);background:#25354b}
+.ldr-cody-tree .cody-tree-card.is-current::before{background:var(--cody-gold)}
+.ldr-cody-tree .cody-tree-step{display:block;color:var(--cody-muted);font-size:12px;line-height:1.35;margin-bottom:4px}
+.ldr-cody-tree .cody-tree-name{display:inline-block;color:var(--cody-gold);font-size:16px;line-height:1.25;font-weight:750}
+.ldr-cody-tree a.cody-tree-name{text-decoration:underline;text-underline-offset:.18em}
+.ldr-cody-tree a.cody-tree-name:focus-visible{outline:2px solid var(--cody-gold);outline-offset:3px;border-radius:3px}
+.ldr-cody-tree .cody-tree-details{display:flex;flex-wrap:wrap;column-gap:17px;row-gap:2px;margin-top:5px;font-size:13px;color:var(--cody-ink)}
+</style>
 <style id="territory-directory-art">
 #geographie .encyclopedia-card.territory-image-card {
   position:relative; isolation:isolate; overflow:hidden; justify-content:flex-end;
@@ -3446,6 +3463,32 @@ function renderTable(block, parent) {
 ======================================== */
 
 const royalImageOverrides = new Map(Object.entries({"/assets/notion/78e2ef104c66736461c8.png":{"src":"/images/personnages/baboush-iv/00-portrait-ryogan.webp","width":1200,"height":675,"alt":"Portrait de Baboush IV."},"/images/personnages/baboush-iv/01-le-chantier-du-chateau.webp":{"src":"/images/personnages/baboush-iv/06-chantier-ryogan.webp","width":1200,"height":675},"/assets/notion/95238b1b2699c827a840.png":{"src":"/images/personnages/baboush-iv/07-the-ryogan.webp","width":1200,"height":675},"/assets/notion/ebe7d0825405320429b3.png":{"src":"/images/personnages/baboush-iv/08-kagemori-ryogan.webp","width":1200,"height":675},"/assets/notion/3bfc2e1a0a260d36ca23.png":{"src":"/images/personnages/baboush-v/00-portrait-moustache.webp","width":1200,"height":676,"alt":"Portrait de Baboush V."},"/images/personnages/baboush-v/01-le-couronnement.webp":{"src":"/images/personnages/baboush-v/05-couronnement-moustache.webp","width":1200,"height":800},"/images/personnages/baboush-v/02-le-prince-de-cire.webp":{"src":"/images/personnages/baboush-v/06-cire-moustache.webp","width":1200,"height":800},"/images/personnages/baboush-v/03-les-plans-du-palais.webp":{"src":"/images/personnages/baboush-v/07-maquette-moustache.webp","width":1200,"height":800},"/assets/notion/f39cd1c44c14b35f969f.png":{"src":"/images/personnages/baboush-iv/09-banquet-ryogan.webp","width":1200,"height":676},"/assets/notion/1d9190f671c31a0c1bd9.png":{"src":"/images/personnages/baboush-iv/10-roi-a-cheval-ryogan.webp","width":1200,"height":675},"/images/personnages/hubert-de-malmizer/02-les-deux-projets.webp":{"src":"/images/personnages/baboush-v/11-hubert-conseil-moustache.webp","width":1200,"height":800},"/assets/notion/06a13641727158e1d41c.png":{"src":"/images/personnages/baboush-ii/00-portrait-harmonise.webp","width":1200,"height":675}}));
+function renderCodyFamilyTree(block, parent) {
+  if (!Array.isArray(block.members) || !block.members.length) return;
+  const section = el("section","ldr-cody-tree");
+  section.setAttribute("aria-label","Arbre généalogique de la famille Cody");
+  section.append(
+    el("span","cody-tree-kicker","Astéroïde City · Six générations"),
+    el("h2","","Arbre généalogique des Cody"),
+    el("p","cody-tree-intro","De Buffalo Jack à Jack II : six shérifs d’une même famille. Chacun a été élu pour ses qualités ; la charge n’était pas héréditaire.")
+  );
+  const list = el("ol","cody-tree-list");
+  list.setAttribute("role","list");
+  const steps = ["À l’origine de la lignée","Fils de William","Fils de Thomas","Fille d’Henry","Fils de Maggie","Fils de Samuel"];
+  for (const [i,person] of block.members.entries()) {
+    const current = i === block.members.length - 1;
+    const card = el("li","cody-tree-card" + (current ? " is-current" : ""));
+    const title = el(current ? "strong" : "a","cody-tree-name",person.name);
+    if (!current) title.href = "#fiche/" + person.id;
+    const details = el("div","cody-tree-details");
+    details.append(el("span","","Vie : " + person.life),el("span","","Mandat : " + person.mandate));
+    card.append(el("span","cody-tree-step","Génération " + (i+1) + " · " + steps[i] + (current ? " · Cette fiche" : "")),title,details);
+    list.appendChild(card);
+  }
+  section.appendChild(list);
+  parent.appendChild(section);
+}
+
 function renderBlocks(blocks, parent, depth = 0) {
   if (depth > 30) {
     return;
@@ -3459,6 +3502,13 @@ function renderBlocks(blocks, parent, depth = 0) {
     const block = correction ? {...originalBlock,...correction} : originalBlock;
     const type = block.type;
     const text = block.text || "";
+
+    if (type === "ldr_cody_tree") {
+      list = null;
+      listType = null;
+      renderCodyFamilyTree(block,parent);
+      continue;
+    }
 
     if (
       type === "child_page" ||
@@ -5130,6 +5180,14 @@ function indexCharacterDirectory() {
         blocks.push(richBlock("paragraph",rich));
       }
     });
+    const jack = cody[cody.length-1];
+    const jackBlocks = getPage(jack.id)?.blocks;
+    if (Array.isArray(jackBlocks) && !jackBlocks.some(block=>block.type==="ldr_cody_tree")) {
+      const afterDates = jackBlocks.findIndex(block=>block.type==="paragraph");
+      jackBlocks.splice(afterDates < 0 ? 0 : afterDates + 1,0,{
+        type:"ldr_cody_tree", members:cody.map(({id,name,life,mandate})=>({id,name,life,mandate}))
+      });
+    }
     const cityBlocks = getPage("4219b1f3b04a81bdaafbd017b63476e9")?.blocks;
     const codyIntro = cityBlocks?.findIndex(b =>
       b.text === "Après Buffalo Jack, plusieurs membres de la famille Cody choisissent de poursuivre sa carrière."
@@ -5140,11 +5198,13 @@ function indexCharacterDirectory() {
       let end = codyIntro + 1;
       while (cityBlocks[end]?.type === "bulleted_list_item" &&
              cody.some(person => cityBlocks[end].text?.startsWith(person.name))) end++;
+      if (cityBlocks[end]?.text?.startsWith("Voir l’arbre généalogique dans la fiche de Jack Cody II")) end++;
       cityBlocks.splice(codyIntro,end-codyIntro,
         textBlock("paragraph","Les six shérifs Cody appartiennent à la même famille. À chaque succession, les habitants élisent la personne qu’ils jugent la plus apte à exercer la charge. L’étoile ne se transmet pas avec le nom."),
         ...cody.map(person => richBlock("bulleted_list_item",[
           codyLink(person),{text:" · "+person.life+" · Mandat : "+person.mandate+" · "+person.relation}
-        ])));
+        ])),
+        richBlock("paragraph",[{text:"Voir l’arbre généalogique dans la fiche de Jack Cody II",href:"#fiche/"+jack.id}]));
     }
 
     // Géraud de Hauteroche remplace le seul homonyme de 1232.
