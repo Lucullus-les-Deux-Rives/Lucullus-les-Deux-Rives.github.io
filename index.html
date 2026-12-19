@@ -1712,6 +1712,56 @@ header { overflow: visible; }
   body #retour-en-haut:not(.visible) { opacity:0; }
 }
 </style>
+<style id="ldr-history-dossiers">
+.ldr-dossier{--d-ink:#f4f8ff;--d-muted:#becfe2;--d-ice:#b5ddff;--d-gold:#eeca87;--d-line:#3b5271;margin:0 auto 28px;color:var(--d-ink);min-width:0}
+.ldr-dossier *, .ldr-dossier *::before,.ldr-dossier *::after{box-sizing:border-box}
+.ldr-dossier-hero{display:grid;grid-template-columns:1.04fr 1fr;min-height:300px;padding:0;overflow:hidden;border:1px solid #6d8cb36f;border-radius:22px;background:#1a2e47}
+.ldr-dossier-hero.is-text-only{grid-template-columns:1fr;min-height:0;background:linear-gradient(125deg,#203b5a,#182b45 68%)}
+.ldr-dossier-copy{padding:clamp(23px,3vw,34px);align-self:center;min-width:0}
+.ldr-dossier h1,.ldr-dossier h2{color:var(--d-ink);font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em;line-height:1.08;overflow-wrap:anywhere}
+.ldr-dossier h1{font-size:clamp(32px,4.2vw,59px);margin:10px 0 15px}
+.ldr-dossier h2{font-size:clamp(22px,3vw,30px);margin:3px 0 12px}
+.ldr-dossier-kicker{display:block;color:var(--d-gold);font-size:11px;font-weight:750;line-height:1.5;letter-spacing:.13em;text-transform:uppercase}
+.ldr-dossier-dek{margin:0;color:#e0eaf8;font-size:clamp(14px,1.45vw,16px);max-width:49ch}
+.ldr-dossier-art{margin:0;position:relative;min-width:0;min-height:220px;background:#223b58}
+.ldr-dossier-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.ldr-dossier-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1a2e47,transparent 23%);pointer-events:none}
+.ldr-dossier-art figcaption{position:absolute;z-index:1;right:10px;bottom:9px;max-width:75%;padding:2px 6px;color:#eff4fc;border-radius:4px;background:#0f2034d9;font-size:10px}
+.ldr-dossier-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:1px;margin:14px 0;background:var(--d-line);border:1px solid var(--d-line);border-radius:14px;overflow:hidden}
+.ldr-dossier-facts div{padding:10px 13px;background:#14263d}
+.ldr-dossier-facts dt{color:var(--d-ice);font-weight:750;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.ldr-dossier-facts dd{margin:2px 0 0;font-size:14px;font-weight:700;color:var(--d-ink)}
+.ldr-dossier-nav{display:flex;justify-content:flex-start;gap:6px;flex-wrap:wrap;margin:15px 0 22px}
+.ldr-dossier-jump{display:block;border:1px solid #4d7193;border-radius:25px;background:#12243a;color:var(--d-ice);font:inherit;font-size:12px;padding:5px 10px;cursor:pointer;text-align:left}
+.ldr-dossier :is(a,button):focus-visible{outline:2px solid var(--d-gold);outline-offset:3px}
+.ldr-dossier-section{padding:0;margin:0 0 22px}.ldr-dossier-uncertain{margin:0 0 22px}
+.ldr-dossier-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;list-style:none;padding:13px 0 0;margin:0;position:relative}
+.ldr-dossier-steps::before{content:"";position:absolute;inset:4px 5px auto;height:1px;background:#b89a626f}
+.ldr-dossier-step{position:relative;min-width:0;background:#162941;border:1px solid var(--d-line);border-radius:12px;padding:10px 12px}
+.ldr-dossier-step::before{content:"";position:absolute;top:-13px;left:11px;width:7px;height:7px;border-radius:50%;background:var(--d-gold);outline:3px solid #122239}
+.ldr-dossier-step small{display:block;color:var(--d-gold);font-weight:700;letter-spacing:.06em;font-size:10px;text-transform:uppercase}
+.ldr-dossier-step strong{display:block;font-size:14px;margin:3px 0 0}
+.ldr-dossier-step p{color:var(--d-muted);margin:3px 0 0;font-size:13px;line-height:1.35}
+.ldr-dossier-actors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.ldr-dossier-person{display:block;border:1px solid var(--d-line);border-radius:12px;overflow:hidden;background:#162941;color:var(--d-ink);text-decoration:none}
+.ldr-dossier-person:hover{border-color:var(--d-gold);color:var(--d-gold)}
+.ldr-dossier-person img{display:block;width:100%;height:105px;object-fit:cover;object-position:50% 30%}
+.ldr-dossier-person .ldr-dossier-person-label{display:block;padding:7px 10px 8px}
+.ldr-dossier-person strong,.ldr-dossier-person small{display:block;line-height:1.35}
+.ldr-dossier-person strong{font-size:13px}.ldr-dossier-person small{color:var(--d-muted);font-size:11px}
+.ldr-dossier-uncertain{padding:11px 15px;border:1px solid #a68a5e;border-left-width:3px;border-radius:12px;background:#2c2a2b}
+.ldr-dossier-uncertain h2{font-size:23px;color:#f4d59e;margin-bottom:4px}.ldr-dossier-uncertain p{margin:0;color:#e7e4e0;font-size:14px}
+.ldr-dossier-index{margin:0;border:1px solid var(--d-line);border-radius:12px;padding:9px 13px;background:#14263d;color:var(--d-ink)}
+.ldr-dossier-index summary{color:var(--d-ice);cursor:pointer;font-weight:700;font-size:14px}
+.ldr-dossier-index ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;list-style:none;margin:9px 0 0;padding:0}
+.ldr-dossier-index button{border:0;background:none;color:var(--d-ice);text-align:left;text-decoration:underline;text-underline-offset:.2em;padding:3px;cursor:pointer;font:inherit;font-size:13px;overflow-wrap:anywhere}
+.ldr-dossier-body,.ldr-dossier-section,.ldr-dossier-uncertain,.ldr-dossier-chapter{scroll-margin-top:115px}
+@media(max-width:700px){
+ .ldr-dossier{margin:0 auto 17px}.ldr-dossier-hero{grid-template-columns:1fr;min-height:0;border-radius:15px}.ldr-dossier-art{grid-row:1;min-height:142px}.ldr-dossier-art::after{background:linear-gradient(0deg,#172b465f,transparent 50%)}.ldr-dossier-copy{padding:14px 15px 16px}.ldr-dossier h1{font-size:clamp(30px,8.5vw,39px);margin:6px 0 8px}.ldr-dossier-facts{grid-template-columns:repeat(3,minmax(0,1fr));margin:9px 0}.ldr-dossier-facts div{padding:6px}.ldr-dossier-facts dt{font-size:9px}.ldr-dossier-facts dd{font-size:11px;line-height:1.3}
+ .ldr-dossier-nav{margin:9px 0 16px}.ldr-dossier-jump{font-size:11px;padding:4px 7px}.ldr-dossier-section,.ldr-dossier-uncertain{margin-bottom:15px}.ldr-dossier-steps{grid-template-columns:1fr;gap:6px;padding:0 0 0 17px}.ldr-dossier-steps::before{inset:12px auto 12px 5px;height:auto;width:1px}.ldr-dossier-step::before{top:12px;left:-15px;width:6px;height:6px}.ldr-dossier-step{padding:6px 9px}.ldr-dossier-step p{font-size:12px}.ldr-dossier-actors{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.ldr-dossier-person img{height:83px}
+ .ldr-dossier-index ul{grid-template-columns:1fr}.ldr-dossier-body,.ldr-dossier-section,.ldr-dossier-uncertain,.ldr-dossier-chapter{scroll-margin-top:73px}
+}
+</style>
 <style id="cody-family-tree-styles">
 .ldr-cody-tree{--cody-ink:#eaf1fa;--cody-muted:#c6d6ea;--cody-gold:#f0c983;--cody-line:#8b734c;box-sizing:border-box;margin:28px 0;padding:clamp(14px,4vw,27px);border:1px solid #6b654e;border-radius:20px;background:linear-gradient(145deg,#24344d,#172437 70%);color:var(--cody-ink);overflow-wrap:anywhere}
 .ldr-cody-tree h2{margin:0 0 7px;color:var(--cody-ink);font-size:clamp(22px,4vw,30px)}
@@ -5786,6 +5836,201 @@ function addRelatedKnowledge(target, id) {
   target.appendChild(section);
 }
 
+// L’habillage des dossiers n’altère pas les textes, images et renvois de la source.
+const LDR_DOSSIER_PILOTS = {
+  "4249b1f3b04a809c9704c3657bd22d04": {
+    kicker:"Dossier historique · XIIIᵉ siècle",
+    title:"Bataille du Mont Lucullus",
+    intro:"Clément bloque le fleuve à Malmizer. Quatre jours plus tard, la coalition de Baboush IV l’emporte sur le Mont Lucullus. Cette victoire ouvre la voie à l’unification de la capitale.",
+    facts:[["Date","12–15 sept. 1232"],["Lieux","Malmizer · Mont Lucullus"],["Issue","Victoire de la coalition"]],
+    timelineTitle:"De Malmizer au Mont Lucullus",
+    timeline:[
+      ["11 septembre · prélude","Le fleuve est bloqué","Clément empêche les navires de remonter vers Luculle."],
+      ["12 septembre","Le camp tient","La coalition s’installe sur les hauteurs du Mont."],
+      ["14 septembre","La coalition est encerclée","Les défenseurs se replient vers le sommet."],
+      ["15 septembre","La victoire et deux disparitions","Baboush IV l’emporte. Le sort des deux ducs assombrit la victoire."]
+    ],
+    figures:[
+      ["4219b1f3b04a81f29290d4f332defc6a","Baboush IV","Roi, à la tête de la coalition"],
+      ["4219b1f3b04a81f085bcdf0cd9b2a744","Clément de Malmizer","Duc, défenseur du fleuve"],
+      ["4219b1f3b04a8171a4ffd4790287a9d0","Pateo II de Lucullus","Duc, à la tête des lanciers"],
+      ["43a9b1f3b04a816a97def9a1d809e926","Géraud de Hauteroche","Capitaine de Bourg-Lucullus"]
+    ],
+    uncertainty:"Un récit rapporte que Pateo II et Clément ont été retrouvés morts ensemble. D’autres laissent incertains le lieu et les circonstances de la mort de Clément."
+  },
+  "4219b1f3b04a81bdaafbd017b63476e9": {
+    kicker:"Chronique · Astéroïde City",
+    intro:"Une pluie de météorites lance la ruée vers l’or. Fondée en 1872, Astéroïde City garde la mémoire de ses pionniers et de six générations de shérifs Cody.",
+    facts:[["Premier repère","1864 · La pluie de météorites"],["Fondation","1872"],["Lieu","Astéroïde City"]],
+    timelineTitle:"Du cratère à la ville des Cody",
+    timeline:[
+      ["1864","Les étoiles tombent","La découverte de l’or attire les premiers prospecteurs."],
+      ["1865–1870","La ruée vers l’or","Les pionniers s’installent et la rue principale prend forme."],
+      ["1872","Astéroïde City est fondée","William « Buffalo Jack » Cody devient le premier shérif."],
+      ["2027","Jack Cody II porte l’étoile","Six générations, une famille ; la charge reste élective."]
+    ]
+  }
+};
+
+function isHistoricalDossier(page, section, districtNumber) {
+  const id = cleanId(page.id);
+  if (districtNumber || id === cleanId(SECTION_IDS.histoire)) return false;
+  if (LDR_DOSSIER_PILOTS[id] || id === cleanId("coup-etat-enfants-chauves")) return true;
+  if (section !== "histoire") return false;
+  const title = normalize(page.title).replace(/[’']/g," ");
+  return /^(?:(?:le|la|les|l)\s+)?(?:histoire\s+(?:generale|d[eus]?\b)|bataille\b|campagne\b|grande marche\b|revolution\b|saint-chapeau\b)/.test(title) &&
+    (page.blocks || []).some(b=>b.type?.startsWith("heading_"));
+}
+
+function dossierIllustration(page) {
+  const candidates = (page.blocks || []).filter(block => block.type === "image" &&
+    typeof block.src === "string" &&
+    /^\/(?:assets\/notion|images)\/[a-z0-9._%/-]+\.(?:png|webp|jpe?g|avif)$/i.test(block.src) &&
+    !block.src.includes("..") && !block.src.includes("//"));
+  const first = candidates[0];
+  if (first) return {src:first.src,caption:first.caption || ""};
+  const cover = safeImagePath(getImageConfig(page)?.cover);
+  return cover ? {src:cover, caption:""} : null;
+}
+
+function dossierFacts(page) {
+  const table = (page.blocks || []).find(block=>block.type==="table");
+  const rows = table?.children || [];
+  const labels = {"date":"Date","dates":"Dates","lieu":"Lieu","lieux":"Lieux","issue":"Issue"};
+  const facts = [];
+  for (const row of rows) {
+    const cells = (row.cells || []).map(cell=>Array.isArray(cell) ? cell.map(s=>s.text||"").join("").trim() : "");
+    const label = labels[normalize(cells[0] || "")];
+    if (!label || !cells[1] || facts.some(([old])=>old===label)) continue;
+    const value = cells[1].replace(/\s+/g," ");
+    if (value.length < 105) facts.push([label,value]);
+  }
+  return facts.slice(0,3);
+}
+
+function dossierJump(target, label, cls = "ldr-dossier-jump") {
+  const button = el("button",cls,label);
+  button.type = "button";
+  button.addEventListener("click", () => {
+    target.tabIndex = -1;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:"start"});
+  });
+  return button;
+}
+
+function renderHistoricalDossier(page, article) {
+  const id = cleanId(page.id);
+  const title = String(page.title || "").trim();
+  const pilot = LDR_DOSSIER_PILOTS[id] || {};
+  const historyTitle = normalize(title);
+  const event = /bataille|campagne|revolution|grande marche|coup d/.test(historyTitle);
+  const source = (page.blocks || []).find(b => b.type === "paragraph" &&
+    typeof b.text === "string" && b.text.trim().length >= 45);
+  const plain = (source?.text || "").trim().replace(/\s+/g," ");
+  const excerpt = plain.length > 255 ? plain.slice(0,253).replace(/\s+\S*$/,"") + "…" : plain;
+  const wrap = el("div","ldr-dossier");
+  const hero = el("section","ldr-dossier-hero");
+  const summary = el("div","ldr-dossier-copy");
+  summary.append(el("span","ldr-dossier-kicker",pilot.kicker || (event ? "Dossier historique" : "Chronique de la Principauté")),el("h1","",pilot.title || title));
+  if (pilot.intro || excerpt) summary.appendChild(el("p","ldr-dossier-dek",pilot.intro || excerpt));
+  hero.appendChild(summary);
+  const cover = dossierIllustration(page);
+  if (cover) {
+    const fig = el("figure","ldr-dossier-art");
+    const img = el("img");
+    img.src = cover.src;
+    img.alt = cover.caption || "Illustration de la chronique";
+    img.addEventListener("error",()=>{fig.remove();hero.classList.add("is-text-only");},{once:true});
+    fig.append(img,el("figcaption","",cover.caption || "Illustration de la chronique"));
+    hero.appendChild(fig);
+  } else hero.classList.add("is-text-only");
+  wrap.appendChild(hero);
+
+  const info = pilot.facts || dossierFacts(page);
+  if (info.length) {
+    const facts = el("dl","ldr-dossier-facts");
+    for (const [k,v] of info) {
+      const row = el("div");
+      row.append(el("dt","",k),el("dd","",v));
+      facts.appendChild(row);
+    }
+    wrap.appendChild(facts);
+  }
+
+  const nav = el("nav","ldr-dossier-nav");
+  nav.setAttribute("aria-label","Dans ce dossier");
+  wrap.appendChild(nav);
+  const sourceHeading = el("h2","ldr-dossier-chapter","Le récit complet");
+  article.classList.add("ldr-dossier-body");
+  if (pilot.timeline) {
+    const timeline = el("section","ldr-dossier-section");
+    timeline.append(el("span","ldr-dossier-kicker","01 · Le fil des événements"),el("h2","",pilot.timelineTitle));
+    const steps = el("ol","ldr-dossier-steps");
+    for (const [date,label,description] of pilot.timeline) {
+      const card = el("li","ldr-dossier-step");
+      card.append(el("small","",date),el("strong","",label),el("p","",description));
+      steps.appendChild(card);
+    }
+    timeline.appendChild(steps);
+    nav.appendChild(dossierJump(timeline,"En quatre temps"));
+    wrap.appendChild(timeline);
+  }
+  if (pilot.figures) {
+    const figures = el("section","ldr-dossier-section");
+    const cards = el("div","ldr-dossier-actors");
+    figures.append(el("span","ldr-dossier-kicker","02 · Les personnages"),el("h2","","Quatre figures de la bataille"),cards);
+    for (const [target,label,role] of pilot.figures) {
+      const person = getPage(target);
+      if (!person) continue;
+      const link = el("a","ldr-dossier-person");
+      link.href = ficheLink(person);
+      const portrait = dossierIllustration(person);
+      if (portrait) {
+        const img = el("img");
+        img.src = portrait.src; img.alt = ""; img.loading = "lazy";
+        img.addEventListener("error",()=>img.remove(),{once:true});
+        link.appendChild(img);
+      }
+      const detail = el("span","ldr-dossier-person-label");
+      detail.append(el("strong","",label),el("small","",role));
+      link.appendChild(detail);
+      cards.appendChild(link);
+    }
+    if (cards.childElementCount) {
+      nav.appendChild(dossierJump(figures,"Les figures"));
+      wrap.appendChild(figures);
+    }
+  }
+  if (pilot.uncertainty) {
+    const note = el("aside","ldr-dossier-uncertain");
+    note.append(el("span","ldr-dossier-kicker","03 · Versions du récit"),
+      el("h2","","Ce que les chroniques ne tranchent pas"),el("p","",pilot.uncertainty));
+    nav.appendChild(dossierJump(note,"Versions du récit"));
+    wrap.appendChild(note);
+  }
+
+  const titles = Array.from(article.querySelectorAll(":scope > h2, :scope > h3"));
+  const primary = titles.filter(h=>h.tagName==="H2" && !/^sources et chroniques$|^episodes et lieux lies$/i.test(normalize(h.textContent.trim())));
+  const outline = (primary.length >= 3 ? primary : titles).filter(h=>h.textContent.trim()).slice(0,18);
+  if (outline.length >= 2) {
+    const index = el("details","ldr-dossier-index");
+    const entries = el("ul");
+    index.append(el("summary","","Sommaire du récit"),entries);
+    for (const heading of outline) {
+      heading.classList.add("ldr-dossier-chapter");
+      const li=el("li");
+      li.appendChild(dossierJump(heading,heading.textContent.trim(),"ldr-dossier-chapter-link"));
+      entries.appendChild(li);
+    }
+    nav.appendChild(dossierJump(index,"Sommaire"));
+    wrap.appendChild(index);
+  }
+  nav.appendChild(dossierJump(sourceHeading,"Récit complet"));
+  article.prepend(sourceHeading);
+  return wrap;
+}
+
 function renderDetail(page) {
   const box = document.getElementById(
     "fiche-contenu"
@@ -5815,11 +6060,17 @@ function renderDetail(page) {
   const city = places.length === 1 ? places[0][0] : null;
   const title = page.title || "Fiche";
 
-  const banner = el("div", "editorial-banner");
-  banner.appendChild(back);
-  banner.appendChild(el("h1", "", title));
-  addCover(page, banner);
-  box.appendChild(banner);
+  const historic = isHistoricalDossier(page, section, number);
+  if (!historic) {
+    const banner = el("div", "editorial-banner");
+    banner.appendChild(back);
+    banner.appendChild(el("h1", "", title));
+    addCover(page, banner);
+    box.appendChild(banner);
+  } else {
+    if (section === "histoire") back.textContent = "← Retour à l’histoire";
+    box.appendChild(back);
+  }
 
   const article = el(
     "article",
@@ -5846,7 +6097,13 @@ function renderDetail(page) {
   }
   addCharacterDetailLinks(article,page);
   decorateDirectoryCards(article);
-  const layout = createAtlasReadingLayout(page, article, section, true);
+  let layout;
+  if (historic) {
+    box.appendChild(renderHistoricalDossier(page,article));
+    article.classList.add("atlas-article");
+    layout = el("div","atlas-reading-layout");
+    layout.appendChild(article);
+  } else layout = createAtlasReadingLayout(page, article, section, true);
   if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
   if (page.characterSpoiler) {
     const spoiler = el("details", "notion-note");
