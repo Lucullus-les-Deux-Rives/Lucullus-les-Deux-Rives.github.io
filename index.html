@@ -5592,7 +5592,7 @@ function renderSection(id, sectionId) {
   if (sectionId === "histoire") addHistoryContents(article);
 
   article.classList.add("ldr-editorial-prose");
-  const brief=readingSummary(page,{intro:LDR_READING_PAGE_INTROS[sectionId]});
+  const brief=readingSummary(page,{intro:LDR_READING_PAGE_INTROS[sectionId], showPeople:sectionId !== "histoire"});
   if(brief) container.appendChild(brief);
   decorateDirectoryCards(article);
   container.appendChild(createAtlasReadingLayout(page, article, sectionId));
@@ -6127,7 +6127,7 @@ function readingSummary(page, options={}) {
   const intro=options.intro || custom.intro || readingIntro(page);
   const facts=options.facts || custom.facts || readingFacts(page);
   const timeline=custom.timeline || readingTimeline(page);
-  const figures=readingNames(page);
+  const figures=options.showPeople === false ? [] : readingNames(page);
   if (!options.hero && !intro && !facts.length && !timeline.length && !figures.length) return null;
   const wrap=el("section","ldr-dossier ldr-reading-brief");
   if (options.hero) {
