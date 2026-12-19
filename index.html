@@ -4138,7 +4138,7 @@ function decorateDirectoryCards(root) {
       histoire:dossierIllustration(getPage("4249b1f3b04a809c9704c3657bd22d04") || {})?.src,
       agenda:dossierIllustration(getPage("4229b1f3b04a8176b3cbc59212a7c246") || {})?.src
     };
-    const art = dossierIllustration(page || {})?.src || sectionFallback[section] || "/images/banniere-accueil.jpg";
+    const art = districtGalleryArt(page) || dossierIllustration(page || {})?.src || sectionFallback[section] || "/images/banniere-accueil.jpg";
     card.classList.add("directory-art-card");
     const layer=el("span","directory-art");
     layer.setAttribute("aria-hidden","true");
@@ -4321,6 +4321,14 @@ function renderGroupedBlocks(page, target, skipHeading = "") {
 }
 
 const TERRITORY_DIRECTORY_ART = [{"n":"01","image":"/assets/notion/9ca9a0ed1b67358c89e2.jpg"},{"n":"02","image":"/assets/notion/116a97c4a4672004490d.jpg"},{"n":"03","image":"/assets/notion/3962d2ea6147a9cd4103.jpg"},{"n":"04","image":"/assets/notion/2af0237f123780c23eea.jpg"},{"n":"05","image":"/assets/notion/b1b44cef529c8e63cdd7.png"},{"n":"06","image":"/assets/notion/df7c0d60f4491d5f5e9e.jpg"},{"n":"07","image":"/assets/notion/5c88a8adbcd48f57aed3.jpg"},{"n":"08","image":"/assets/notion/6fe2a3cf63dddb253fe8.jpg"},{"n":"09","image":"/assets/notion/89df2165ae62eca1f1c5.png"},{"n":"10","image":"/assets/notion/a112a761c95f89492496.png"},{"n":"11","image":"/assets/notion/67e09b23aa571613a922.png"},{"n":"12","image":"/assets/notion/e88fd2d4a63ee81aae4d.png"},{"n":"13","map":"capital","center":[1643,1504]},{"n":"14","map":"capital","center":[1182,1751]},{"n":"15","map":"capital","center":[2213,947]},{"n":"16","map":"capital","center":[2062,1457]},{"n":"17","map":"capital","center":[2120,499]},{"n":"18","map":"capital","center":[2314,226]},{"n":"19","map":"capital","center":[1697,398]},{"n":"20","map":"capital","center":[1008,632]},{"n":"21","map":"capital","center":[1226,439]},{"n":"22","map":"capital","center":[1596,194]},{"n":"23","map":"capital","center":[601,1175]},{"n":"24","map":"capital","center":[2525,851]},{"n":"25","map":"metro","center":[2542,2258]},{"n":"26","map":"metro","center":[90,1255]},{"n":"27","map":"metro","center":[1660,44]},{"n":"28","map":"metro","center":[2506,2092]},{"n":"29","map":"metro","center":[2543,1163]},{"n":"30","map":"metro","center":[1987,1155]},{"n":"31","map":"metro","center":[2683,2000]},{"n":"32","map":"metro","center":[995,100]},{"n":"33","map":"metro","center":[1483,1182]},{"n":"34","map":"metro","center":[2554,3330]},{"n":"35","map":"metro","center":[833,2352]}];
+// Les galeries fournies pour les circonscriptions alimentent aussi leurs miniatures.
+function districtGalleryArt(page) {
+  if (!page || typeof LDR_DISTRICT_GALLERIES === "undefined") return null;
+  const gallery = LDR_DISTRICT_GALLERIES[cleanId(page.id)];
+  const cover = Array.isArray(gallery) ? gallery[0]?.src : null;
+  return typeof cover === "string" &&
+    /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-5])\/\d{2}-[a-z0-9-]+\.webp$/.test(cover) ? cover : null;
+}
 function decorateTerritoryDirectory(directory) {
   for (const card of directory.querySelectorAll(".encyclopedia-card")) {
     const title = card.textContent.trim();
@@ -4330,8 +4338,10 @@ function decorateTerritoryDirectory(directory) {
     if (!entry) continue;
     const art = el("span", "territory-art");
     art.setAttribute("aria-hidden", "true");
-    if (entry.image) {
-      art.style.backgroundImage = 'url("' + entry.image + '")';
+    const page = getPage(card.getAttribute("href")?.match(/^#fiche\/([^/]+)/)?.[1]);
+    const photo = entry.image || districtGalleryArt(page);
+    if (photo) {
+      art.style.backgroundImage = "url(" + JSON.stringify(photo) + ")";
     } else {
       const capital = entry.map === "capital";
       const [w,h] = capital ? [2820,1860] : [2880,3549];
