@@ -5921,11 +5921,22 @@ function setupSearch() {
     }).join(" ");
   }
 
-  const entries = [...pages.values()].map(page => ({
-    page,
-    section: findSection(page.id),
-    searchable: normalize(page.title + " " + blockText(page.blocks))
-  }));
+  const searchKey = value => characterKey(value).replace(/\s+/g," ");
+  const aliasesByPage = new Map((characterDirectory || []).filter(row => row.page)
+    .map(row => [cleanId(row.page.id), [row.name, ...row.aliases]]));
+  const historicalAliases = {
+    "4219b1f3b04a8130a293c6f06d04b25b": ["Riwall II", "Riwall II Microveneq"]
+  };
+  const entries = [...pages.values()].map(page => {
+    const id = cleanId(page.id);
+    const title = searchKey(page.title);
+    const labels = [...(aliasesByPage.get(id) || []), ...(historicalAliases[id] || [])];
+    const aliases = [...new Map(labels.map(label=>[searchKey(label),label])).entries()]
+      .filter(([key])=>key && key!==title)
+      .map(([key,label])=>({key,label}));
+    return {page, section:findSection(page.id), title, aliases,
+      searchable:searchKey(page.title + " " + blockText(page.blocks))};
+  });
 
   const categories = {
     accueil:"Découvrir", geographie:"Géographie", histoire:"Histoire",
@@ -5954,18 +5965,39 @@ function setupSearch() {
   }
 
   function getMatches(value, filter = "tout") {
-    const q = normalize(value.trim());
+    const q = searchKey(value);
     if (q.length < 2) return [];
-    const words = q.split(/\s+/).filter(Boolean);
-    return entries.filter(entry =>
-      (filter === "tout" || searchSection(entry) === filter) &&
-      words.every(word => entry.searchable.includes(word))
-    ).sort((a,b) => {
-      const at = normalize(a.page.title), bt = normalize(b.page.title);
-      const ar = at === q ? 0 : at.startsWith(q) ? 1 : at.includes(q) ? 2 : 3;
-      const br = bt === q ? 0 : bt.startsWith(q) ? 1 : bt.includes(q) ? 2 : 3;
-      return ar - br || at.localeCompare(bt, "fr");
-    }).slice(0, 40);
+    const words = q.split(" ");
+    const scope = entries.filter(entry => filter === "tout" || searchSection(entry) === filter);
+    const ranked = [];
+    for (const entry of scope) {
+      const alias = entry.aliases.find(a => a.key === q) ||
+        (q.length >= 5 ? entry.aliases.find(a => a.key.startsWith(q)) : null);
+      const score = entry.title === q ? 0 : alias?.key === q ? 1 :
+        entry.title.startsWith(q) ? 2 : alias ? 3 : entry.title.includes(q) ? 4 :
+        words.every(word => entry.searchable.includes(word)) ? 5 : -1;
+      if (score >= 0) ranked.push({...entry,score,alias:score===1 || score===3 ? alias : null});
+    }
+    const compare = (a,b) => a.score - b.score || a.title.localeCompare(b.title,"fr");
+    if (ranked.length) return ranked.sort(compare).slice(0,40);
+
+    // Une seule petite faute, sur un mot de titre assez long, et seulement sans résultat exact.
+    function almost(a,b) {
+      if (a.length < 5 || b.length < 5 || Math.abs(a.length-b.length)>1 || a[0]!==b[0]) return false;
+      let i=0;
+      while (i<a.length && i<b.length && a[i]===b[i]) i++;
+      if (a.length===b.length) return a.slice(i+1)===b.slice(i+1) ||
+        (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
+      return a.length>b.length ? a.slice(i+1)===b.slice(i) : a.slice(i)===b.slice(i+1);
+    }
+    for (const entry of scope) {
+      const terms = entry.title.split(" ");
+      const missing = words.filter(word => !terms.some(term => term.startsWith(word)));
+      if (missing.length === 1 && terms.some(term => almost(missing[0],term))) {
+        ranked.push({...entry,score:6,approximate:true});
+      }
+    }
+    return ranked.sort(compare).slice(0,8);
   }
 
   function renderMatches(target, matches, global) {
@@ -5981,7 +6013,8 @@ function setupSearch() {
       if (global) {
         a.appendChild(el("small", "", categories[searchSection(entry)] || "Encyclopédie"));
         a.appendChild(el("strong", "", entry.page.title));
-        a.appendChild(el("span", "", "Consulter la fiche →"));
+        a.appendChild(el("span", "", entry.alias ? "Autre nom : " + entry.alias.label :
+          entry.approximate ? "Résultat proche · Consulter la fiche" : "Consulter la fiche →"));
         a.addEventListener("click", () => setPanel(false));
       } else {
         a.textContent = entry.page.title;
