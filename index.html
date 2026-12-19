@@ -1825,6 +1825,58 @@ header { overflow: visible; }
 .notion-content a.directory-art-card:focus-visible { background:linear-gradient(145deg,#4676a7,#173e68); color:white !important; }
 @media(prefers-reduced-motion:reduce) { .directory-art-card { transition:none; } }
 </style>
+<style id="ldr-editorial-reading">
+:root{--paper:#f7f1e5;--paper-muted:#eee7d8;--paper-line:#d8cebb;--ldr-reading-gold:#95682e}
+.ldr-reading-brief{margin-block:0 24px}
+.ldr-reading-lead{padding:clamp(14px,2.4vw,25px);border:1px solid #425e80;border-left:3px solid #d6ad70;border-radius:13px;background:linear-gradient(115deg,#203957,#162945)}
+.ldr-reading-lead .ldr-dossier-dek{margin-top:5px;max-width:69ch}
+.ldr-reading-brief .ldr-dossier-section{margin:18px 0 0}
+.ldr-dossier-facts dd,.ldr-dossier-step,.ldr-dossier-person-label{overflow-wrap:anywhere}
+.ldr-dossier-steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.ldr-dossier-actors{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+.ldr-editorial-prose.reading-surface,.ldr-agenda-story{background:var(--paper);color:var(--ink)}
+.ldr-agenda-story{padding:clamp(15px,3vw,34px);border-radius:14px;margin:12px 0}
+.ldr-editorial-prose > :is(h2,h3),.ldr-editorial-prose .grouped-content > :is(h2,h3){font-family:Georgia,serif;text-wrap:pretty;line-height:1.2}
+.ldr-editorial-prose > h2:not(.ldr-reading-title),.ldr-agenda-story > h3{
+  max-width:76ch;border-block-start:1px solid var(--paper-line);padding-block-start:.9em;margin-block:1.8em .65em;color:var(--ink)
+}
+.ldr-editorial-prose > h3{margin-block:1.45em .55em}
+.ldr-editorial-prose > .ldr-reading-title{border-left:3px solid var(--ldr-reading-gold);padding:.05em 0 .11em .55em;margin:0 0 1.15em;color:var(--ink);font-size:clamp(26px,3.8vw,40px)}
+.ldr-editorial-prose > p:not([class]),.ldr-editorial-prose > .grouped-content:not(.transport-planner) > p:not([class]){
+  max-width:68ch;color:var(--ink);line-height:1.78;text-align:start
+}
+@media(min-width:850px){
+  .ldr-editorial-prose > p:not([class]),.ldr-editorial-prose > .grouped-content:not(.transport-planner) > p:not([class]){
+    text-align:justify;hyphens:auto
+  }
+}
+@media(max-width:700px){
+  .ldr-dossier-facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,104px),1fr))}
+  .ldr-dossier-steps{grid-template-columns:1fr}
+  .ldr-dossier-actors{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ldr-reading-brief{margin-bottom:16px}
+}
+a.directory-art-card:is(.encyclopedia-card,.notion-link-card,.traditions-item,.ldr-related-reading-link),.home-directory-grid a.directory-art-card{
+  position:relative;isolation:isolate;overflow:hidden;background:#142b49;color:#fff!important;text-shadow:0 1px 3px #102e50
+}
+.directory-art-card .directory-shade{
+  background:linear-gradient(100deg,rgba(12,37,70,.93),rgba(12,37,70,.79));
+}
+#geographie .territory-shade{
+  background:linear-gradient(0deg,rgba(12,37,70,.96),rgba(12,37,70,.80) 70%,rgba(12,37,70,.48));
+}
+a.directory-art-card :is(strong,small,span:not(.directory-art,.directory-shade)){color:#edf5ff!important}
+a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visible{outline:2px solid #e8ba72;outline-offset:3px}
+@media(min-width:701px){.ldr-dossier-actors{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#agenda .ldr-reading-lead .ldr-dossier-dek{color:#e0eaf8}
+#agenda a.directory-art-card:is(.traditions-item,.agenda-event-card),
+#agenda .agenda-month-events a.directory-art-card,#accueil a.button.directory-art-card,
+#accueil .mobile-quick-nav a.directory-art-card{
+  position:relative;isolation:isolate;overflow:hidden;background:#142b49;color:#fff!important
+}
+#agenda .agenda-event-card.directory-art-card .agenda-event-date{color:#fff;background:#142b49;border-color:#58718b}
+
+</style>
 </head>
 
 <body class="portail-actif">
@@ -4071,25 +4123,27 @@ function renderProjectBlocks(page, container) {
 
 // Illustrations des fiches dans les répertoires de l’encyclopédie.
 function decorateDirectoryCards(root) {
-  for (const card of root.querySelectorAll("a.encyclopedia-card, a.notion-link-card")) {
+  const cards = "a.encyclopedia-card, a.notion-link-card, .home-directory-grid a, a.traditions-item, a.ldr-related-reading-link, a.agenda-event-card, .agenda-month-events a, #accueil a.button, .mobile-quick-nav a";
+  for (const card of root.querySelectorAll(cards)) {
     if (card.classList.contains("territory-image-card") || card.classList.contains("directory-art-card")) continue;
-    const id = card.getAttribute("href")?.match(/^#fiche\/(.+)$/)?.[1];
-    if (!id) continue;
-    const page = getPage(id);
-    const cover = getImageConfig(page)?.cover;
-    const coverPath = cover ? safeImagePath(cover) : null;
-    const illustration = (page?.blocks || []).find(block =>
-      block.type === "image" && /^\/(?:assets\/notion|images)\/.+\.(?:png|jpe?g|webp|gif)$/i.test(block.src || ""));
-    const imagePath = coverPath || illustration?.src;
+    const href=card.getAttribute("href") || "";
+    if (!href.startsWith("#")) continue;
+    const detail=href.match(/^#(?:fiche|agenda\/fete)\/([^/]+)/);
+    const section=SECTION_ANCHORS[href.slice(1)] || href.slice(1);
+    const page=getPage(detail?.[1] || SECTION_IDS[section]);
+    const sectionFallback={
+      geographie:"/images/ldr-home-map.webp",
+      histoire:dossierIllustration(getPage("4249b1f3b04a809c9704c3657bd22d04") || {})?.src,
+      agenda:dossierIllustration(getPage("4229b1f3b04a8176b3cbc59212a7c246") || {})?.src
+    };
+    const art = dossierIllustration(page || {})?.src || sectionFallback[section] || "/images/banniere-accueil.jpg";
     card.classList.add("directory-art-card");
-    if (imagePath) {
-      const art = el("span", "directory-art");
-      art.setAttribute("aria-hidden", "true");
-      art.style.backgroundImage = "url(" + JSON.stringify(imagePath) + ")";
-      const shade = el("span", "directory-shade");
-      shade.setAttribute("aria-hidden", "true");
-      card.prepend(art, shade);
-    }
+    const layer=el("span","directory-art");
+    layer.setAttribute("aria-hidden","true");
+    layer.style.backgroundImage="url("+JSON.stringify(art)+")";
+    const shade=el("span","directory-shade");
+    shade.setAttribute("aria-hidden","true");
+    card.prepend(layer,shade);
   }
 }
 
@@ -5443,7 +5497,8 @@ function renderSection(id, sectionId) {
 
   if (sectionId === "personnages") {
     renderCharacterDirectory(article);
-    container.append(article);
+    const brief=readingSummary({...page,blocks:[]},{intro:LDR_READING_PAGE_INTROS.personnages});
+    container.append(brief,article);
     return;
   }
   let renderedProjects;
@@ -5524,6 +5579,9 @@ function renderSection(id, sectionId) {
   if (sectionId === "geographie") addGeographyGuides(article);
   if (sectionId === "histoire") addHistoryContents(article);
 
+  article.classList.add("ldr-editorial-prose");
+  const brief=readingSummary(page,{intro:LDR_READING_PAGE_INTROS[sectionId]});
+  if(brief) container.appendChild(brief);
   decorateDirectoryCards(article);
   container.appendChild(createAtlasReadingLayout(page, article, sectionId));
 }
@@ -5919,6 +5977,222 @@ function dossierJump(target, label, cls = "ldr-dossier-jump") {
   return button;
 }
 
+// Extraits du texte public uniquement. On ne déduit ni dates ni filiations.
+const LDR_READING_PAGE_INTROS = {
+  geographie:"Explore les deux rives, du centre de Lucullus aux territoires de la métropole. Les cartes donnent accès aux circonscriptions, aux quartiers et aux principaux lieux.",
+  histoire:"Des premières cités au bord du fleuve à la Principauté d’aujourd’hui : retrouve les grandes dates, les lieux et les figures de Lucullus-les-Deux-Rives.",
+  personnages:"Retrouve les habitants et les figures historiques de Lucullus-les-Deux-Rives. Le glossaire mène à leur biographie, à leurs portraits et à leurs liens avec d’autres fiches.",
+  societe:"Découvre les institutions, les activités et le quotidien de la Principauté, ainsi que les projets qui font évoluer la ville.",
+  transports:"Prépare un trajet ou explore les réseaux de la Principauté : métro et VAL, trains et TBL, funiculaires et autres mobilités.",
+  elections:"Retrouve les candidatures, leurs programmes et les affiches des élections parlementaires des 7 et 14 février 2027."
+};
+const LDR_READING_PILOTS = {
+  "4259b1f3b04a81d2920dce5920259027":{
+    intro:"Le projet de gare Casablanca divise le Triumvirat. Le désaccord ferroviaire tourne à la guerre civile au printemps 2015, sous Baboush VII. La paix du 12 juin rétablit la Commune.",
+    facts:[["Dates","14 avril–12 juin 2015"],["Déclencheur","Le projet de gare Casablanca"],["Issue","Rétablissement de la Commune"]],
+    timeline:[["Début 2015","La gare Casablanca divise le Triumvirat",""],["14 avril 2015","Fondation du Parti révolutionnaire",""],["19 avril 2015","Bataille des Grenouilles",""],["12 juin 2015","La paix rétablit la Commune",""]]
+  },
+  "coupetatenfantschauves":{
+    intro:"Les Enfants Chauves écartent Klems Bougnat et imposent leur régime. Après sa chute, Klems reprend ses fonctions de maire le 15 décembre 2025.",
+    facts:[["Période","Histoire contemporaine"],["Retour de Klems","15 décembre 2025"]],
+    timeline:[["Avant le régime","L’affaire du Ruban Noir et la campagne contre le maire",""],["Basculement","Destitution de Klems et installation du régime",""],["Chute du régime","Libération des détenus du Tartare",""],["15 décembre 2025","Klems reprend ses fonctions de maire",""]]
+  },
+  "4259b1f3b04a80928b97c81305ed033a":{
+    intro:"Au sud de la Principauté, El Camino passe d’un bourg rural éloigné à un centre qui accueille l’Armée de Terre, l’Armée de l’Air et l’agence spatiale ASTREL.",
+    facts:[["Lieu","Sud de la Principauté"],["Rattachement","1871"],["Grands aménagements","Années 1950"]],
+    timeline:[["Préhistoire","Premières traces de présence humaine",""],["1871","Rattachement à la Principauté populaire",""],["Années 1950","Les grands aménagements transforment le bourg",""]]
+  },
+  "4229b1f3b04a80e5b123f1c4699080dd":{
+    intro:"En août 1572, des familles juives quittent Lucullus pour fuir les persécutions. Guidées par David Boustille, elles gagnent les terres du bayou, où naît Saint-David.",
+    facts:[["Dates","25–30 août 1572"],["Lieux","De Malmizer au bayou"],["Héritage","Fondation de Saint-David"]],
+    timeline:[["Nuit du 25 au 26 août","Le départ de Malmizer","Les familles se rassemblent à la synagogue."],["Nuit du 27 au 28 août","Le passage du Pont-Brûlé","La colonne franchit un affluent du Lucullus."],["29 août","La halte de Val-Clair","Sarah Meloni découvre une source d’eau douce."],["30 août","L’arrivée dans le bayou","Des pêcheurs guident les réfugiés dans les marais."]]
+  },
+  "4259b1f3b04a802087e5cd74e23de977":{
+    intro:"La coalition perd sa flotte et son port à Kerlwenn. Les survivants se replient vers le Mont Lucullus, où ils rejoignent les forces de Baboush IV.",
+    timeline:[["Avant la bataille","Kerlwenn défend l’estuaire",""],["Début septembre 1232","La flotte est vaincue et la ville tombe",""],["Après la défaite","Les survivants gagnent le Mont Lucullus",""]]
+  },
+  "4259b1f3b04a8002a13dcec33571f2db":{
+    intro:"Onze jours après l’insurrection du 17 juillet, l’Armée populaire se lance dans la campagne du Fiume. Après la prise de Bona-Fortuna, les combats se poursuivent jusqu’à la capitulation de Porto-Boustillano.",
+    timeline:[["28 juillet 1871","La prise de Bona-Fortuna",""],["29 juillet 1871","L’avancée bute sur les canaux",""],["30 juillet 1871","Porto-Boustillano capitule",""]]
+  },
+  "4229b1f3b04a8176b3cbc59212a7c246":{
+    intro:"Chaque 13 mars, Chong-Chong fête Jean-Guile, le basketteur des Lucullus Badgers dont le souvenir tient autant à ses exploits sur le parquet qu’à son courage sur les rives du fleuve.",
+    timeline:[["1987–1988","La saison qui fait sa légende",""],["Années 2000","Une arène reçoit son nom",""],["Chaque 13 mars","Chong-Chong fête la Jean-Guile",""]]
+  },
+  "43a9b1f3b04a816a97def9a1d809e926":{
+    intro:"Capitaine de la garde de Bourg-Lucullus, Géraud combat aux côtés de Clément de Malmizer au Mont Lucullus en 1232. C’est son compagnon d’armes, pas son vassal.",
+    facts:[["Époque","XIIIᵉ siècle"],["Lieu","Bourg-Lucullus"],["Repère","Bataille du Mont Lucullus · 1232"]],
+    timeline:[["À Bourg-Lucullus","Une famille de gardiens",""],["Aux côtés de Clément","Un compagnon, pas un vassal",""],["1232","La bataille du Mont Lucullus",""]]
+  },
+  "4219b1f3b04a810aac78c5d860f51147":{
+    intro:"Né en 1983, Jack Cody II est le dernier shérif de la lignée de Buffalo Jack. Il exerce à Astéroïde City depuis 2017, où les shérifs sont élus, pas désignés par leur famille.",
+    timeline:[["1983","Naissance de Jack Cody II",""],["2017","Début de son mandat de shérif",""],["2027","Toujours en poste à Astéroïde City",""]]
+  }
+};
+function readingPlain(block) {
+  return String(block?.text || "").trim().replace(/\s+/g," ");
+}
+function readingIntro(page) {
+  const values = (page.blocks || []).filter(b=>b.type==="paragraph").slice(0,8).map(readingPlain)
+    .filter(s=>s.length >= 34 && !/^(?:source|illustration|date|lieu|voir aussi|édition|dernière mise à jour|cette occurrence|statut|photo|archives)\b/i.test(s));
+  const lead = values[0] || "";
+  if (lead.length <= 275) return lead;
+  const sentence = lead.match(/^.{65,270}?[.!?](?=\s+[A-ZÀÉÈÔÇ]|$)/)?.[0];
+  return sentence || lead.slice(0,268).replace(/\s+\S*$/,"") + "…";
+}
+function readingFacts(page) {
+  const result = dossierFacts(page);
+  const allow = new Map([
+    ["date","Date"],["date officielle","Date"],["dates de vie","Dates de vie"],["date de naissance","Naissance"],["mandat de sherif","Mandat"],
+    ["lieu","Lieu"],["lieux","Lieux"],["issue","Issue"],["periode","Période"],["epoque","Époque"],["fonction","Fonction"],["fondation","Fondation"]
+  ]);
+  const add = (k,v) => {
+    const label = allow.get(normalize(k.trim()));
+    const value = v.trim().replace(/\.$/,"");
+    if (label && value && value.length <= 105 && !result.some(f=>f[0]===label)) result.push([label,value]);
+  };
+  for (const b of (page.blocks || []).slice(0,12)) {
+    if (b.type !== "paragraph" && b.type !== "callout") continue;
+    for (const part of readingPlain(b).split(/\s+·\s+/)) {
+      const match = part.match(/^([^:]{2,28}):\s*(.+)$/);
+      if (match) add(match[1],match[2]);
+    }
+  }
+  if (!result.some(([k])=>/^Date|^Période|^Époque/.test(k))) {
+    const date = String(page.title||"").match(/\(([^()]{0,40}\b\d{3,4})\)\s*$/)?.[1];
+    if (date && /^(?:\d|[a-zéû]+\s+\d)/i.test(date)) result.push(["Date",date]);
+  }
+  return result.slice(0,3);
+}
+const LDR_READING_SKIP = /^(sources?|references|episodes et lieux lies|a lire aussi|a decouvrir aussi|explorer les fiches|reperes biographiques|liens familiaux|galeries?|annexes|notes|particularite|statut|archives|memoire|heritage)/;
+function readingTimeline(page) {
+  const entries = [];
+  let previous = "";
+  for (const b of page.blocks || []) {
+    if (!/^heading_[23]$/.test(b.type || "")) continue;
+    const label = readingPlain(b).replace(/^[IVXLCDM]+\.\s*/,"");
+    if (!label || LDR_READING_SKIP.test(normalize(label))) continue;
+    const match = label.match(/\(([^()]{0,43}(?:\b\d{3,4}\b|\b(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b)[^()]{0,12})\)\s*$/i)
+      || label.match(/^(?:Jour\s+\d+\s+[—–-]\s+)?((?:\d{1,2}\s+[a-zéû]+\s+)?\d{3,4})\s*[:—–]/i);
+    if (!match || match[1]===previous) continue;
+    const cleaned = label.replace(match[0],"").trim().replace(/^[\s:—–]+|[\s:—–]+$/g,"");
+    if (!cleaned) continue;
+    previous=match[1];
+    entries.push([match[1],cleaned,""]);
+  }
+  return entries.length >= 2 ? entries.slice(0,6) : [];
+}
+const LDR_READING_NAMES = new Map();
+function readingNames(page) {
+  if (LDR_READING_NAMES.has(page)) return LDR_READING_NAMES.get(page);
+  const key = v=>normalize(v).replace(/[^a-z0-9]+/g," ").trim();
+  const source = " "+key((page.blocks||[])
+    .filter(b=>["paragraph","heading_2","heading_3","bulleted_list_item","numbered_list_item","quote"].includes(b.type) &&
+      !/^(?:source|a lire aussi|illustration|photo|archives)\b/i.test(normalize(readingPlain(b))))
+    .map(readingPlain).join(" "))+" ";
+  const list = [], seen=new Set([cleanId(page.id)]);
+  for (const person of characterDirectory) {
+    const target=person.page;
+    const id=cleanId(target?.id);
+    const label=person.name || target?.title || "";
+    const name=key(label);
+    if (!id || seen.has(id) || !name.includes(" ") || name.length<8 || !source.includes(" "+name+" ")) continue;
+    seen.add(id);
+    list.push([id,label,"",source.indexOf(" "+name+" ")]);
+  }
+  list.sort((a,b)=>a[3]-b[3]);
+  const result=list.slice(0,6);
+  LDR_READING_NAMES.set(page,result);
+  return result;
+}
+function readingSummary(page, options={}) {
+  const custom=LDR_READING_PILOTS[cleanId(page.id)] || {};
+  const intro=options.intro || custom.intro || readingIntro(page);
+  const facts=options.facts || custom.facts || readingFacts(page);
+  const timeline=custom.timeline || readingTimeline(page);
+  const figures=readingNames(page);
+  if (!options.hero && !intro && !facts.length && !timeline.length && !figures.length) return null;
+  const wrap=el("section","ldr-dossier ldr-reading-brief");
+  if (options.hero) {
+    const hero=el("section","ldr-dossier-hero");
+    const text=el("div","ldr-dossier-copy");
+    text.append(el("span","ldr-dossier-kicker",options.kicker),el("h1","",page.title || "Fiche"));
+    if(intro) text.appendChild(el("p","ldr-dossier-dek",intro));
+    hero.appendChild(text);
+    const cover=dossierIllustration(page);
+    if(cover){
+      const fig=el("figure","ldr-dossier-art");
+      const img=el("img");
+      img.src=cover.src;img.alt=cover.caption || "";
+      img.addEventListener("error",()=>{fig.remove();hero.classList.add("is-text-only");},{once:true});
+      fig.appendChild(img);
+      if(cover.caption) fig.appendChild(el("figcaption","",cover.caption));
+      hero.appendChild(fig);
+    }else hero.classList.add("is-text-only");
+    wrap.appendChild(hero);
+  }else if (intro) {
+    const brief=el("div","ldr-reading-lead");
+    brief.append(el("span","ldr-dossier-kicker","En bref"),el("p","ldr-dossier-dek",intro));
+    wrap.appendChild(brief);
+  }
+  appendReadingFacts(wrap,facts);
+  appendReadingTimeline(wrap,timeline);
+  appendReadingPeople(wrap,figures,"Personnages cités");
+  return wrap;
+}
+function appendReadingFacts(wrap, info) {
+  if (!info.length) return;
+  const facts=el("dl","ldr-dossier-facts");
+  for (const [k,v] of info) {
+    const row=el("div");
+    row.append(el("dt","",k),el("dd","",v));
+    facts.appendChild(row);
+  }
+  wrap.appendChild(facts);
+}
+function appendReadingTimeline(wrap, entries, title="Le fil des événements") {
+  if (!entries.length) return null;
+  const section=el("section","ldr-dossier-section");
+  section.append(el("h2","",title));
+  const list=el("ol","ldr-dossier-steps");
+  for (const [date,label,description] of entries) {
+    const li=el("li","ldr-dossier-step");
+    li.append(el("small","",date),el("strong","",label));
+    if (description) li.appendChild(el("p","",description));
+    list.appendChild(li);
+  }
+  section.appendChild(list);
+  wrap.appendChild(section);
+  return section;
+}
+function appendReadingPeople(wrap, records, title) {
+  if (!records.length) return null;
+  const section=el("section","ldr-dossier-section");
+  const cards=el("div","ldr-dossier-actors");
+  section.append(el("h2","",title),cards);
+  for (const [id,label,role] of records) {
+    const person=getPage(id);
+    if (!person) continue;
+    const link=el("a","ldr-dossier-person");
+    link.href=ficheLink(person);
+    const portrait=dossierIllustration(person);
+    if(portrait) {
+      const img=el("img");
+      img.alt="";img.src=portrait.src;img.loading="lazy";
+      img.addEventListener("error",()=>img.remove(),{once:true});
+      link.appendChild(img);
+    }
+    const detail=el("span","ldr-dossier-person-label");
+    detail.appendChild(el("strong","",label));
+    if(role) detail.appendChild(el("small","",role));
+    link.appendChild(detail);
+    cards.appendChild(link);
+  }
+  if (!cards.childElementCount) return null;
+  wrap.appendChild(section);
+  return section;
+}
+
 function renderHistoricalDossier(page, article) {
   const id = cleanId(page.id);
   const title = String(page.title || "").trim();
@@ -5928,7 +6202,7 @@ function renderHistoricalDossier(page, article) {
   const source = (page.blocks || []).find(b => b.type === "paragraph" &&
     typeof b.text === "string" && b.text.trim().length >= 45);
   const plain = (source?.text || "").trim().replace(/\s+/g," ");
-  const excerpt = plain.length > 255 ? plain.slice(0,253).replace(/\s+\S*$/,"") + "…" : plain;
+  const excerpt = LDR_READING_PILOTS[id]?.intro || readingIntro(page) || plain.slice(0,255);
   const wrap = el("div","ldr-dossier");
   const hero = el("section","ldr-dossier-hero");
   const summary = el("div","ldr-dossier-copy");
@@ -5947,61 +6221,18 @@ function renderHistoricalDossier(page, article) {
   } else hero.classList.add("is-text-only");
   wrap.appendChild(hero);
 
-  const info = pilot.facts || dossierFacts(page);
-  if (info.length) {
-    const facts = el("dl","ldr-dossier-facts");
-    for (const [k,v] of info) {
-      const row = el("div");
-      row.append(el("dt","",k),el("dd","",v));
-      facts.appendChild(row);
-    }
-    wrap.appendChild(facts);
-  }
-
+  appendReadingFacts(wrap,pilot.facts || LDR_READING_PILOTS[id]?.facts || readingFacts(page));
   const nav = el("nav","ldr-dossier-nav");
   nav.setAttribute("aria-label","Dans ce dossier");
   wrap.appendChild(nav);
-  const sourceHeading = el("h2","ldr-dossier-chapter","Le récit complet");
-  article.classList.add("ldr-dossier-body");
-  if (pilot.timeline) {
-    const timeline = el("section","ldr-dossier-section");
-    timeline.append(el("span","ldr-dossier-kicker","01 · Le fil des événements"),el("h2","",pilot.timelineTitle));
-    const steps = el("ol","ldr-dossier-steps");
-    for (const [date,label,description] of pilot.timeline) {
-      const card = el("li","ldr-dossier-step");
-      card.append(el("small","",date),el("strong","",label),el("p","",description));
-      steps.appendChild(card);
-    }
-    timeline.appendChild(steps);
-    nav.appendChild(dossierJump(timeline,"En quatre temps"));
-    wrap.appendChild(timeline);
-  }
-  if (pilot.figures) {
-    const figures = el("section","ldr-dossier-section");
-    const cards = el("div","ldr-dossier-actors");
-    figures.append(el("span","ldr-dossier-kicker","02 · Les personnages"),el("h2","","Quatre figures de la bataille"),cards);
-    for (const [target,label,role] of pilot.figures) {
-      const person = getPage(target);
-      if (!person) continue;
-      const link = el("a","ldr-dossier-person");
-      link.href = ficheLink(person);
-      const portrait = dossierIllustration(person);
-      if (portrait) {
-        const img = el("img");
-        img.src = portrait.src; img.alt = ""; img.loading = "lazy";
-        img.addEventListener("error",()=>img.remove(),{once:true});
-        link.appendChild(img);
-      }
-      const detail = el("span","ldr-dossier-person-label");
-      detail.append(el("strong","",label),el("small","",role));
-      link.appendChild(detail);
-      cards.appendChild(link);
-    }
-    if (cards.childElementCount) {
-      nav.appendChild(dossierJump(figures,"Les figures"));
-      wrap.appendChild(figures);
-    }
-  }
+  const sourceHeading = el("h2","ldr-dossier-chapter ldr-reading-title","Le récit");
+  article.classList.add("ldr-dossier-body","ldr-editorial-prose");
+  const timeline = appendReadingTimeline(wrap,pilot.timeline || LDR_READING_PILOTS[id]?.timeline || readingTimeline(page),pilot.timelineTitle);
+  if (timeline) nav.appendChild(dossierJump(timeline,pilot.timeline ? "En quatre temps" : "Le fil des événements"));
+  const figures = appendReadingPeople(wrap,pilot.figures || readingNames(page),
+    pilot.figures ? "Quatre figures de la bataille" : "Personnages cités");
+  if (figures) nav.appendChild(dossierJump(figures,"Les personnages"));
+
   if (pilot.uncertainty) {
     const note = el("aside","ldr-dossier-uncertain");
     note.append(el("span","ldr-dossier-kicker","03 · Versions du récit"),
@@ -6061,7 +6292,7 @@ function renderDetail(page) {
   const title = page.title || "Fiche";
 
   const historic = isHistoricalDossier(page, section, number);
-  if (!historic) {
+  if (!historic && number) {
     const banner = el("div", "editorial-banner");
     banner.appendChild(back);
     banner.appendChild(el("h1", "", title));
@@ -6069,6 +6300,7 @@ function renderDetail(page) {
     box.appendChild(banner);
   } else {
     if (section === "histoire") back.textContent = "← Retour à l’histoire";
+    if (section === "personnages") back.textContent = "← Retour au glossaire";
     box.appendChild(back);
   }
 
@@ -6103,7 +6335,14 @@ function renderDetail(page) {
     article.classList.add("atlas-article");
     layout = el("div","atlas-reading-layout");
     layout.appendChild(article);
-  } else layout = createAtlasReadingLayout(page, article, section, true);
+  } else {
+    if (!number) {
+      const brief=readingSummary(page,{hero:true,kicker:section==="personnages" ? "Portrait" : "Encyclopédie de la Principauté"});
+      box.appendChild(brief);
+      article.classList.add("ldr-editorial-prose");
+    }
+    layout = createAtlasReadingLayout(page, article, section, true);
+  }
   if (id !== cleanId("coup-etat-enfants-chauves")) addRelatedKnowledge(article, id);
   if (page.characterSpoiler) {
     const spoiler = el("details", "notion-note");
@@ -6115,6 +6354,7 @@ function renderDetail(page) {
     article.append(spoiler);
   }
   box.appendChild(layout);
+  decorateDirectoryCards(box);
 }
 
 /* ========================================
@@ -6574,6 +6814,7 @@ async function startEncyclopedia() {
       if (!["institutions", "economie", "urbanisme"].includes(section)) renderSection(id, section);
     }
 
+    decorateDirectoryCards(document);
     setupSearch();
     navigate();
 
@@ -7228,20 +7469,28 @@ function renderAgendaEventDetail(id){
   const back=el('a','back','← Retour au calendrier');back.href='#agenda-calendrier';target.appendChild(back);
   target.appendChild(el('h2','',entry.title));
   const date=agendaDisplayDate(entry.date);
-  target.appendChild(el('p','',`📅 ${date.getDate()} ${AGENDA_MONTHS[date.getMonth()]} ${date.getFullYear()} · 📍 ${entry.place}`));
+  const source=getPage(entry.title==="La Jean-Guile" ? "4229b1f3b04a8176b3cbc59212a7c246" : entry.id);
+  const summary=readingSummary(source || {blocks:[]},{
+    intro:LDR_FESTIVAL_DESCRIPTIONS[entry.title] || (source && readingIntro(source)),
+    facts:[["Édition",`${date.getDate()} ${AGENDA_MONTHS[date.getMonth()]} ${date.getFullYear()}`],["Lieu",entry.place]]
+  });
+  if(summary) target.appendChild(summary);
+  const story=el("div","ldr-agenda-story ldr-editorial-prose");
+  target.appendChild(story);
   const description=LDR_FESTIVAL_DESCRIPTIONS[entry.title];
   const dossier=agendaDossier(entry);
   if(entry.title==='Le Marché des Sept Cloches'){
     const notice=["À Bourg-Lucullus, sept cloches ouvrent le marché du 18 décembre. À chaque sonnerie, une rue ou une place s’illumine. Les étals ouvrent à la septième.","Le premier marché, en 1848, commémore le grand hiver de 1847. Selon la légende, sept foyers auraient alors ouvert leur porte à des voyageurs égarés.","Le Cadeau du Voyageur prolonge ce geste : chacun peut déposer un présent anonyme."];
-    for(const paragraph of notice)target.appendChild(el('p','',paragraph));
+    for(const paragraph of notice)story.appendChild(el('p','',paragraph));
   }else if(dossier.length){
-    renderBlocks(dossier,target);
+    renderBlocks(dossier,story);
   }else{
-    target.appendChild(el('p','',description||'Cette fête est répertoriée dans le calendrier officiel. Sa notice historique détaillée sera complétée à partir des archives de la Principauté.'));
+    story.appendChild(el('p','',description||'Cette fête est répertoriée dans le calendrier officiel. Sa notice historique détaillée sera complétée à partir des archives de la Principauté.'));
   }
   const territory=agendaTerritoryPage(entry);
   if(territory){const a=el('a','agenda-notion-link','Explorer le territoire →');a.href=ficheLink(territory);target.appendChild(a);}
   addRelatedKnowledge(target, entry.id);
+  decorateDirectoryCards(target);
   window.requestAnimationFrame(()=>target.scrollIntoView({behavior:'smooth',block:'start'}));
 }
 
