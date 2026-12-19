@@ -661,11 +661,11 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/simeon-poltronom/04-maquette-linea.webp",
+          "src": "/images/personnages/simeon-poltronom/04-maquette-linea-decors.webp",
           "caption": "Siméon devant la maquette des quatre districts de La Linea.",
           "alt": "Siméon devant la maquette des quatre districts de La Linea.",
-          "width": 1439,
-          "height": 810
+          "width": 1440,
+          "height": 960
         },
         {
           "type": "paragraph",
@@ -673,11 +673,11 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/simeon-poltronom/05-linea-go.webp",
+          "src": "/images/personnages/simeon-poltronom/05-linea-go-decors.webp",
           "caption": "Siméon inspecte un quai du Linea Go avec une ingénieure.",
           "alt": "Siméon inspecte un quai du Linea Go avec une ingénieure.",
-          "width": 1439,
-          "height": 810
+          "width": 1440,
+          "height": 960
         }
       ]
     },
@@ -4972,9 +4972,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/alexandre-peauchamps/03-un-livre-a-luniversite.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/alexandre-peauchamps/03-un-livre-a-luniversite-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Alexandre lit sur un banc de l’université Paul-Peauchamps.",
           "caption": "Alexandre lit sur un banc de l’université Paul-Peauchamps."
         },
@@ -6418,9 +6418,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/emilie-des-enfants-rouges/01-emilie-a-la-lisiere.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/emilie-des-enfants-rouges/01-emilie-a-la-lisiere-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Émilie à la lisière de la forêt des Enfants Rouges.",
           "caption": "Émilie à la lisière de la forêt des Enfants Rouges."
         },
@@ -6454,9 +6454,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/emilie-des-enfants-rouges/03-au-quai-des-caillettes.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/emilie-des-enfants-rouges/03-au-quai-des-caillettes-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Émilie échange avec des pêcheurs au port des Caillettes.",
           "caption": "Émilie échange avec des pêcheurs au port des Caillettes."
         },
@@ -6994,9 +6994,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/henri-dubourgnes/01-henri-devant-les-boutiques.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/henri-dubourgnes/01-henri-devant-les-boutiques-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Henri flâne devant les boutiques des Bourgnes.",
           "caption": "Henri flâne devant les boutiques des Bourgnes."
         },
@@ -7030,9 +7030,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/henri-dubourgnes/03-henri-cueille-son-raisin.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/henri-dubourgnes/03-henri-cueille-son-raisin-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Henri cueille une grappe de raisin.",
           "caption": "Henri cueille une grappe de raisin."
         },
@@ -7378,9 +7378,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/jeanne-vigneronne/01-jeanne-dans-les-coteaux.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/jeanne-vigneronne/01-jeanne-dans-les-coteaux-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Jeanne dans les coteaux.",
           "caption": "Jeanne dans les coteaux."
         },
@@ -7396,9 +7396,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/jeanne-vigneronne/02-au-bord-des-vignes.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/jeanne-vigneronne/02-au-bord-des-vignes-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Jeanne discute avec une vigneronne.",
           "caption": "Jeanne discute avec une vigneronne."
         },
@@ -7422,9 +7422,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/jeanne-vigneronne/03-dans-les-rues-des-bourgnes.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/jeanne-vigneronne/03-dans-les-rues-des-bourgnes-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Jeanne dans les rues des Bourgnes.",
           "caption": "Jeanne dans les rues des Bourgnes."
         },
@@ -7926,9 +7926,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/leonie-plantin/01-leonie-universite.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/leonie-plantin/01-leonie-universite-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Léonie sur les marches de l’Université Paul Peauchamps.",
           "caption": "Léonie sur les marches de l’Université Paul Peauchamps."
         },
@@ -8882,9 +8882,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/nova-solakaia/01-nova-a-solakaia.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/nova-solakaia/01-nova-a-solakaia-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Nova près des panneaux de Solakaïa.",
           "caption": "Nova près des panneaux de Solakaïa."
         },
@@ -8924,9 +8924,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/nova-solakaia/02-une-rue-de-baboushkaia.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/nova-solakaia/02-une-rue-de-baboushkaia-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Une discussion dans une rue de Baboushkaïa.",
           "caption": "Une discussion dans une rue de Baboushkaïa."
         },
@@ -8958,9 +8958,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/nova-solakaia/03-a-midnight-city.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/nova-solakaia/03-a-midnight-city-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Nova sous les néons de Midnight City.",
           "caption": "Nova sous les néons de Midnight City."
         },
@@ -9498,9 +9498,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/sophie-keynal/01-observatoire.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/sophie-keynal/01-observatoire-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Sophie à l’observatoire de Malmizer, à la nuit tombée.",
           "caption": "Sophie à l’observatoire de Malmizer, à la nuit tombée."
         },
@@ -9516,9 +9516,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/sophie-keynal/02-chateau.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/sophie-keynal/02-chateau-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Sophie en discussion avec un artisan au château du Duc.",
           "caption": "Sophie en discussion avec un artisan au château du Duc."
         },
@@ -9534,9 +9534,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/sophie-keynal/03-casablanca.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/sophie-keynal/03-casablanca-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Sophie sur un quai de la gare Casablanca.",
           "caption": "Sophie sur un quai de la gare Casablanca."
         },
@@ -9690,9 +9690,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/tony-la-sardine/01-grand-port.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/tony-la-sardine/01-grand-port-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Tony au retour des pêcheurs au Grand Port des Caillettes.",
           "caption": "Tony au retour des pêcheurs au Grand Port des Caillettes."
         },
@@ -9726,9 +9726,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/tony-la-sardine/03-foret.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/tony-la-sardine/03-foret-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Tony en lisière de la forêt des Enfants Rouges, au-dessus du port.",
           "caption": "Tony en lisière de la forêt des Enfants Rouges, au-dessus du port."
         },
@@ -9878,9 +9878,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/vladimir-frigov/01-baboushkaia.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/vladimir-frigov/01-baboushkaia-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Vladimir à Baboushkaïa.",
           "caption": "Vladimir à Baboushkaïa."
         },
@@ -9896,9 +9896,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/vladimir-frigov/02-neo-city.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/vladimir-frigov/02-neo-city-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Vladimir en discussion à Neo City.",
           "caption": "Vladimir en discussion à Neo City."
         },
@@ -9914,9 +9914,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/vladimir-frigov/03-midnight-city.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/vladimir-frigov/03-midnight-city-decor-20261219.webp",
+          "width": 1440,
+          "height": 960,
           "alt": "Vladimir à Midnight City à la fin d’un service.",
           "caption": "Vladimir à Midnight City à la fin d’un service."
         },
