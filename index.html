@@ -1715,7 +1715,7 @@ header { overflow: visible; }
 <style id="ldr-history-dossiers">
 .ldr-dossier{--d-ink:#f4f8ff;--d-muted:#becfe2;--d-ice:#b5ddff;--d-gold:#eeca87;--d-line:#3b5271;margin:0 auto 28px;color:var(--d-ink);min-width:0}
 .ldr-dossier *, .ldr-dossier *::before,.ldr-dossier *::after{box-sizing:border-box}
-.ldr-dossier-hero{display:grid;grid-template-columns:1.04fr 1fr;min-height:300px;overflow:hidden;border:1px solid #6d8cb36f;border-radius:22px;background:#1a2e47}
+.ldr-dossier-hero{display:grid;grid-template-columns:1.04fr 1fr;min-height:300px;padding:0;overflow:hidden;border:1px solid #6d8cb36f;border-radius:22px;background:#1a2e47}
 .ldr-dossier-hero.is-text-only{grid-template-columns:1fr;min-height:0;background:linear-gradient(125deg,#203b5a,#182b45 68%)}
 .ldr-dossier-copy{padding:clamp(23px,3vw,34px);align-self:center;min-width:0}
 .ldr-dossier h1,.ldr-dossier h2{color:var(--d-ink);font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em;line-height:1.08;overflow-wrap:anywhere}
@@ -1731,10 +1731,10 @@ header { overflow: visible; }
 .ldr-dossier-facts div{padding:10px 13px;background:#14263d}
 .ldr-dossier-facts dt{color:var(--d-ice);font-weight:750;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 .ldr-dossier-facts dd{margin:2px 0 0;font-size:14px;font-weight:700;color:var(--d-ink)}
-.ldr-dossier-nav{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 22px}
+.ldr-dossier-nav{display:flex;justify-content:flex-start;gap:6px;flex-wrap:wrap;margin:15px 0 22px}
 .ldr-dossier-jump{display:block;border:1px solid #4d7193;border-radius:25px;background:#12243a;color:var(--d-ice);font:inherit;font-size:12px;padding:5px 10px;cursor:pointer;text-align:left}
 .ldr-dossier :is(a,button):focus-visible{outline:2px solid var(--d-gold);outline-offset:3px}
-.ldr-dossier-section,.ldr-dossier-uncertain{margin:0 0 22px}
+.ldr-dossier-section{padding:0;margin:0 0 22px}.ldr-dossier-uncertain{margin:0 0 22px}
 .ldr-dossier-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;list-style:none;padding:13px 0 0;margin:0;position:relative}
 .ldr-dossier-steps::before{content:"";position:absolute;inset:4px 5px auto;height:1px;background:#b89a626f}
 .ldr-dossier-step{position:relative;min-width:0;background:#162941;border:1px solid var(--d-line);border-radius:12px;padding:10px 12px}
@@ -6067,7 +6067,10 @@ function renderDetail(page) {
     banner.appendChild(el("h1", "", title));
     addCover(page, banner);
     box.appendChild(banner);
-  } else box.appendChild(back);
+  } else {
+    if (section === "histoire") back.textContent = "← Retour à l’histoire";
+    box.appendChild(back);
+  }
 
   const article = el(
     "article",
