@@ -2501,6 +2501,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
+<script src="/data/circonscriptions-galeries.js"></script>
 <script src="/data/personnages.js?version=candidats-lot-13"></script>
 <script>
 
@@ -3700,6 +3701,7 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
+          /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-5])\/\d{2}-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:victoire-de-thermes|vladimir-frigov|vulcania-fuego|yann-le-boustillec)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:robert-bourgluc|sophie-keynal|sylvie-sachotine|tony-la-sardine)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:oceane-givrelle|pasquale-boustillano|philippe-de-saint-frank|richard-casinot)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -5650,6 +5652,11 @@ function districtPageParts(blocks) {
 
 function renderDistrict(page, article, number, city) {
   const parts = districtPageParts(page.blocks);
+  const supplement = typeof LDR_DISTRICT_GALLERIES !== "undefined" ? LDR_DISTRICT_GALLERIES[cleanId(page.id)] : null;
+  if (Array.isArray(supplement) && supplement.length) {
+    const seen = new Set(parts.photos.filter(block => block.type === "image").map(block => block.src));
+    parts.photos.push(...supplement.filter(block => !seen.has(block.src)));
+  }
   const title = page.title.replace(/^\d{2} — /, "");
   const overview = el("div", "district-overview");
   const intro = el("div");
