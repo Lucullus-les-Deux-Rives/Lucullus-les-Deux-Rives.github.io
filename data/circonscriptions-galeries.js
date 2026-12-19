@@ -201,5 +201,172 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "Le Chenil, le stade des Chiens Rouges"
     }
+  ],
+  "41b9b1f3b04a8133872cff07db42294c": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/01-le-petit-quartier-des-bourgnes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le petit quartier des Bourgnes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/02-la-rue-principale-des-bourgnes-sans-pretention.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La rue principale des Bourgnes, « sans prétention »"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/03-le-memorial-de-la-guerre-civile.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le Mémorial de la Guerre civile"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/04-a-linterieur-du-memorial-lhistoire-de-la-guerre-civile.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur du mémorial : l’histoire de la guerre civile et le QG des révolutionnaires"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/05-le-petit-domaine-viticole-des-bourgnes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le petit domaine viticole des Bourgnes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/16/06-la-petite-eglise-des-bourgnes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La petite église des Bourgnes"
+    }
+  ],
+  "41b9b1f3b04a8174a0c7d8783c769f7e": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/01-le-quartier-de-malmizer.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier de Malmizer"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/02-le-quartier-keynal.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier Keynal"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/03-le-siege-de-la-metropole-du-grand-lucullus.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le siège de la Métropole du Grand Lucullus"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/04-le-chateau-du-duc-clement-de-malmizer.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le château du duc Clément de Malmizer"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/05-lobservatoire-de-malmizer.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’Observatoire de Malmizer"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/06-les-halles-gourmandes-clement-de-malmizer.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les Halles gourmandes Clément de Malmizer"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/07-la-gare-casablanca.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La gare Casablanca"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/08-linterieur-de-la-gare-casablanca.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’intérieur de la gare Casablanca"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/17/09-le-stade-du-racing-malmizer.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le stade du Racing Malmizer"
+    }
+  ],
+  "41b9b1f3b04a818fa3c2f5c76b40b514": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/01-le-quartier-des-caillettes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier des Caillettes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/02-le-port-des-caillettes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le port des Caillettes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/03-les-deux-marches-des-caillettes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les deux marchés des Caillettes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/04-le-bowling-des-caillettes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le bowling des Caillettes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/05-le-centre-de-paddle-des-caillettes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre de paddle des Caillettes"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/06-le-complexe-scolaire-des-caillettes-lycee-college-et-e.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le complexe scolaire des Caillettes : lycée, collège et école primaire"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/07-le-centre-sportif-des-caillettes-handball-et-volley-ba.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre sportif des Caillettes : handball et volley-ball"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/18/08-la-grande-foret-des-enfants-rouges-et-sa-tour-de-surve.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La grande forêt des Enfants Rouges et sa tour de surveillance"
+    }
   ]
 };
