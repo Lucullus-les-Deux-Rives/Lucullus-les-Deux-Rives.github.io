@@ -5987,6 +5987,21 @@ const LDR_READING_PAGE_INTROS = {
   elections:"Retrouve les candidatures, leurs programmes et les affiches des élections parlementaires des 7 et 14 février 2027."
 };
 const LDR_READING_PILOTS = {
+  "4259b1f3b04a81d2920dce5920259027":{
+    intro:"Le projet de gare Casablanca divise le Triumvirat. Le désaccord ferroviaire tourne à la guerre civile au printemps 2015, sous Baboush VII. La paix du 12 juin rétablit la Commune.",
+    facts:[["Dates","14 avril–12 juin 2015"],["Déclencheur","Le projet de gare Casablanca"],["Issue","Rétablissement de la Commune"]],
+    timeline:[["Début 2015","La gare Casablanca divise le Triumvirat",""],["14 avril 2015","Fondation du Parti révolutionnaire",""],["19 avril 2015","Bataille des Grenouilles",""],["12 juin 2015","La paix rétablit la Commune",""]]
+  },
+  "coupetatenfantschauves":{
+    intro:"Les Enfants Chauves écartent Klems Bougnat et imposent leur régime. Après sa chute, Klems reprend ses fonctions de maire le 15 décembre 2025.",
+    facts:[["Période","Histoire contemporaine"],["Retour de Klems","15 décembre 2025"]],
+    timeline:[["Avant le régime","L’affaire du Ruban Noir et la campagne contre le maire",""],["Basculement","Destitution de Klems et installation du régime",""],["Chute du régime","Libération des détenus du Tartare",""],["15 décembre 2025","Klems reprend ses fonctions de maire",""]]
+  },
+  "4259b1f3b04a80928b97c81305ed033a":{
+    intro:"Au sud de la Principauté, El Camino passe d’un bourg rural éloigné à un centre qui accueille l’Armée de Terre, l’Armée de l’Air et l’agence spatiale ASTREL.",
+    facts:[["Lieu","Sud de la Principauté"],["Rattachement","1871"],["Grands aménagements","Années 1950"]],
+    timeline:[["Préhistoire","Premières traces de présence humaine",""],["1871","Rattachement à la Principauté populaire",""],["Années 1950","Les grands aménagements transforment le bourg",""]]
+  },
   "4229b1f3b04a80e5b123f1c4699080dd":{
     intro:"En août 1572, des familles juives quittent Lucullus pour fuir les persécutions. Guidées par David Boustille, elles gagnent les terres du bayou, où naît Saint-David.",
     facts:[["Dates","25–30 août 1572"],["Lieux","De Malmizer au bayou"],["Héritage","Fondation de Saint-David"]],
@@ -6019,7 +6034,7 @@ function readingPlain(block) {
 }
 function readingIntro(page) {
   const values = (page.blocks || []).filter(b=>b.type==="paragraph").slice(0,8).map(readingPlain)
-    .filter(s=>s.length >= 55 && !/^(?:source|illustration|date|lieu|voir aussi|édition|dernière mise à jour|cette occurrence|statut|photo|archives)\b/i.test(s));
+    .filter(s=>s.length >= 34 && !/^(?:source|illustration|date|lieu|voir aussi|édition|dernière mise à jour|cette occurrence|statut|photo|archives)\b/i.test(s));
   const lead = values[0] || "";
   if (lead.length <= 275) return lead;
   const sentence = lead.match(/^.{65,270}?[.!?](?=\s+[A-ZÀÉÈÔÇ]|$)/)?.[0];
