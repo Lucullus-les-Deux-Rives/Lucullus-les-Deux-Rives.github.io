@@ -591,5 +591,249 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "Les réserves d’or de la Gloria, principale source de richesse de la ville"
     }
+  ],
+  "41b9b1f3b04a81b5a101ee56488f0b3b": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/01-le-quartier-dair-behobbit.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier d’Air BeHobbit"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/02-la-place-dair-behobbit-ou-les-habitants-se-reunissent.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La place d’Air BeHobbit, où les habitants se réunissent pour prendre leurs décisions"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/03-la-maison-de-bilbon-behobbit.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La maison de Bilbon BeHobbit"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/04-une-maison-dair-behobbit-comme-toutes-celles-du-quarti.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Une maison d’Air BeHobbit, comme toutes celles du quartier : creusée dans la montagne"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/05-lentree-de-la-station-de-metro-air-behobbit.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’entrée de la station de métro Air BeHobbit"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/06-lagence-air-behobbit-qui-propose-les-maisons-des-habit.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’agence Air BeHobbit, qui propose les maisons des habitants à la location pour des nuits insolites"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/07-le-chateau-de-la-famille-bout-du-mont.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le château de la famille Bout du Mont"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/08-le-village-de-bout-du-mont.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le village de Bout du Mont"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/22/09-une-autre-vue-de-bout-du-mont-village-rattache-a-lucul.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Une autre vue de Bout du Mont, village rattaché à Lucullus par la 22e circonscription"
+    }
+  ],
+  "41b9b1f3b04a81e1b73ad8bee4a11f9b": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/01-le-quartier-de-la-plaine.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier de La Plaine"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/02-le-lmoma-lucullus-museum-of-modern-art.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le LMOMA (Lucullus Museum of Modern Art)"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/03-le-lucid-tiers-lieu-qui-accueille-des-expositions-des.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le LUCID, tiers-lieu qui accueille des expositions, des DJ sets et des fresques sur le climat"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/04-le-centre-commercial-vent-3-bout.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre commercial Vent 3 Bout"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/05-le-siege-de-lucullus-horizon-vert.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le siège de Lucullus Horizon Vert"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/06-la-niche-centre-dentrainement-des-chiens-rouges.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La Niche, centre d’entraînement des Chiens Rouges"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/07-le-centre-dentrainement-du-lucin-fc.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre d’entraînement du Lucin FC"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/08-le-plexpo-centre-dexposition.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le Plexpo, centre d’exposition"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/09-a-linterieur-du-plexpo.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur du Plexpo"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/10-lhopital-ronan-maeho.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’hôpital Ronan Maeho"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/11-lecole-arbre.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’école Arbre"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/12-le-casino-casimir-fortuna.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le casino Casimir Fortuna"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/13-a-linterieur-du-casino-casimir-fortuna.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur du casino Casimir Fortuna"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/14-la-residence-des-chateaux-de-sables.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La résidence des Châteaux de Sables"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/15-laeroport-lucullus-capitale-terminal-1.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’aéroport Lucullus Capitale : terminal 1"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/16-la-piste-du-terminal-1.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La piste du terminal 1"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/17-laeroport-lucullus-capitale-terminal-2.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’aéroport Lucullus Capitale : terminal 2"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/23/18-la-piste-du-terminal-2.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La piste du terminal 2"
+    }
+  ],
+  "41b9b1f3b04a8102884cfd296c0a958b": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/01-le-quartier-dazulejos.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier d’Azulejos"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/02-les-halles-gourmandes-manuel.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les Halles gourmandes Manuel"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/03-la-porte-du-marche-souterrain-cote-azulejos-vers-vulca.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La porte du marché souterrain côté Azulejos, vers Vulcane"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/04-la-lavanderia-du-quartier-dazulejos.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La lavanderia du quartier d’Azulejos"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/05-la-porte-du-marche-souterrain-cote-vulcane-vers-azulej.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La porte du marché souterrain côté Vulcane, vers Azulejos"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/06-la-centrale-geothermique-vulcane-3.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La centrale géothermique Vulcane 3"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/24/07-a-linterieur-de-la-centrale-geothermique-vulcane-3.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur de la centrale géothermique Vulcane 3"
+    }
   ]
 };
