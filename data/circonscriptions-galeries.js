@@ -368,5 +368,228 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "La grande forêt des Enfants Rouges et sa tour de surveillance"
     }
+  ],
+  "41b9b1f3b04a8197a149d9d3fadf2a18": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/01-les-trois-orients-chong-chong-ryogan-et-tibebe.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les Trois Orients : Chong-Chong, Ryogan et Tibébé"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/02-le-quartier-de-chong-chong.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier de Chong-Chong"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/03-larena-jean-guile.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’Arena Jean-Guile"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/04-a-linterieur-de-larena-jean-guile.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur de l’Arena Jean-Guile"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/05-le-zoozoo.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le ZOOZOO"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/06-ryogan-le-quartier-japonais-sur-son-ile.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Ryogan, le quartier japonais sur son île"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/07-le-palais-de-franck-le-dalai-lucelois.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le palais de Franck, le Dalaï Lucelois"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/08-le-quartier-de-tibebe.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier de Tibébé"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/19/09-le-pont-de-la-plenitude.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le pont de la Plénitude"
+    }
+  ],
+  "41b9b1f3b04a81eeba6ff3c81094d676": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/01-la-circonscription-des-hautes-collines.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La circonscription des Hautes Collines"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/02-le-quartier-des-pannetons.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier des Pannetons"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/03-lecole-des-petits-pieds.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’école des Petits Pieds"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/04-le-quartier-poterie-et-son-eglise-orthodoxe.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier Poterie et son église orthodoxe"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/05-la-cite-de-la-mere-michelle.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La cité de la Mère Michelle"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/06-larena-ippo.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’Arena Ippo"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/07-a-linterieur-de-larena-ippo.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur de l’Arena Ippo"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/08-la-tour-des-enfants-chauves-dou-ils-controlaient-tout.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La tour des Enfants Chauves, d’où ils contrôlaient tout"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/09-le-grand-lex-le-cinema-ou-moe-assiste-aux-premieres.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le Grand Lex, le cinéma où Moe assiste aux premières"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/10-la-residence-belle-vue.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La résidence Belle-Vue"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/11-une-fresque-de-street-art-sur-les-enfants-chauves.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Une fresque de street art sur les Enfants Chauves"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/12-le-marche-du-quartier-genoux.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le marché du quartier Genoux"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/13-le-centre-hospitalier-jacques-genoux.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre hospitalier Jacques Genoux"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/20/14-cochonnou-le-heros-de-la-butte-jambon.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Cochonnou, le héros de la Butte Jambon"
+    }
+  ],
+  "41b9b1f3b04a8134a02bf653aa7b608d": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/01-la-vallee-de-la-chantillonne.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La vallée de la Chantillonne"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/02-le-quartier-de-lafee.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier de LaFée"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/03-les-petites-maisons-roses-de-lafee.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les petites maisons roses de LaFée"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/04-le-quartier-grec-de-jakopoulos.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier grec de Jakopoulos"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/05-les-halles-gourmandes-azurion.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les Halles gourmandes Azurion"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/06-lentree-des-mines-de-la-gloria.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’entrée des mines de la Gloria"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/07-a-linterieur-des-mines-de-la-gloria-ou-vivent-les-trav.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "À l’intérieur des mines de la Gloria, où vivent les travailleurs"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/21/08-les-reserves-dor-de-la-gloria-principale-source-de-ric.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les réserves d’or de la Gloria, principale source de richesse de la ville"
+    }
   ]
 };
