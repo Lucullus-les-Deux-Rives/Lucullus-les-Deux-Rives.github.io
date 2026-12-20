@@ -4840,9 +4840,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/akiko-ryogan/01-akiko-a-ryogan.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/akiko-ryogan/01-akiko-a-ryogan-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Akiko Ryogan dans son quartier.",
           "caption": "Akiko Ryogan dans son quartier."
         },
@@ -4858,9 +4858,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/akiko-ryogan/02-le-cortege-du-12-juin.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/akiko-ryogan/02-le-cortege-du-12-juin-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Akiko applaudit au passage du cortège du 12 juin.",
           "caption": "Akiko applaudit au passage du cortège du 12 juin."
         },
@@ -4876,9 +4876,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/akiko-ryogan/03-les-quais-du-comptoir.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/akiko-ryogan/03-les-quais-du-comptoir-decors-19-24.webp",
+          "width": 593,
+          "height": 388,
           "alt": "Akiko sur les quais de l’ancien comptoir.",
           "caption": "Akiko sur les quais de l’ancien comptoir."
         },
@@ -5254,9 +5254,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/bernard-jambonneau/01-bernard-a-la-butte.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/bernard-jambonneau/01-bernard-a-la-butte-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Bernard Jambonneau à Butte Jambon.",
           "caption": "Bernard Jambonneau à Butte Jambon."
         },
@@ -5354,9 +5354,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/bilbon-behobbit/01-bilbon-a-air-behobbit.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/bilbon-behobbit/01-bilbon-a-air-behobbit-decors-19-24.webp",
+          "width": 593,
+          "height": 388,
           "alt": "Bilbon devant une maison d’Air BeHobbit.",
           "caption": "Bilbon devant une maison d’Air BeHobbit."
         },
@@ -5372,9 +5372,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/bilbon-behobbit/02-le-potager-devant-chez-lui.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/bilbon-behobbit/02-le-potager-devant-chez-lui-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Bilbon dans le potager devant chez lui.",
           "caption": "Bilbon dans le potager devant chez lui."
         },
@@ -5842,9 +5842,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/chloe-pannetonne/01-chloe-aux-pannetons.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/chloe-pannetonne/01-chloe-aux-pannetons-decors-19-24.webp",
+          "width": 593,
+          "height": 388,
           "alt": "Chloé Pannetonne aux Pannetons.",
           "caption": "Chloé Pannetonne aux Pannetons."
         },
@@ -5860,9 +5860,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/chloe-pannetonne/02-a-lecole-des-petits-pieds.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/chloe-pannetonne/02-a-lecole-des-petits-pieds-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Chloé dans sa classe à l’École des Petits Pieds.",
           "caption": "Chloé dans sa classe à l’École des Petits Pieds."
         },
@@ -6318,9 +6318,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/elrond-du-bout-du-mont/01-elrond-au-bout-du-mont.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/elrond-du-bout-du-mont/01-elrond-au-bout-du-mont-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Elrond devant les bâtiments anciens du Bout du Mont.",
           "caption": "Elrond devant les bâtiments anciens du Bout du Mont."
         },
@@ -6794,9 +6794,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/gerard-gloria/01-gerard-dans-la-vallee.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/gerard-gloria/01-gerard-dans-la-vallee-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Gérard dans la vallée de la Chantillonne.",
           "caption": "Gérard dans la vallée de la Chantillonne."
         },
@@ -6812,9 +6812,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/gerard-gloria/02-a-la-sortie-de-la-mine.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/gerard-gloria/02-a-la-sortie-de-la-mine-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Gérard discute avec les mineurs à la sortie des mines d’or de la Gloria.",
           "caption": "Gérard discute avec les mineurs à la sortie des mines d’or de la Gloria."
         },
@@ -6894,9 +6894,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/helene-jakopoulos/01-helene-a-jakopoulos.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/helene-jakopoulos/01-helene-a-jakopoulos-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Hélène au-dessus de Jakopoulos.",
           "caption": "Hélène au-dessus de Jakopoulos."
         },
@@ -8046,9 +8046,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/li-chong-ming/01-li-a-chong-chong.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/li-chong-ming/01-li-a-chong-chong-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Li dans les rues commerçantes de Chong-Chong.",
           "caption": "Li dans les rues commerçantes de Chong-Chong."
         },
@@ -8064,9 +8064,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/li-chong-ming/02-rencontre-a-ryogan.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/li-chong-ming/02-rencontre-a-ryogan-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Une discussion autour d’un thé à Ryogan.",
           "caption": "Une discussion autour d’un thé à Ryogan."
         },
@@ -8098,9 +8098,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/li-chong-ming/03-li-au-zoozoo.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/li-chong-ming/03-li-au-zoozoo-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Li devant les pandas du Zoozoo.",
           "caption": "Li devant les pandas du Zoozoo."
         },
@@ -8174,9 +8174,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/lucie-des-arts/01-lucie-au-lmoma.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/lucie-des-arts/01-lucie-au-lmoma-decors-19-24.webp",
+          "width": 593,
+          "height": 388,
           "alt": "Lucie devant le LMOMA.",
           "caption": "Lucie devant le LMOMA."
         },
@@ -8298,9 +8298,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/manuel-azulejos/01-manuel-a-azulejos.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/manuel-azulejos/01-manuel-a-azulejos-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Manuel dans les rues d’Azulejos.",
           "caption": "Manuel dans les rues d’Azulejos."
         },
@@ -8324,9 +8324,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/manuel-azulejos/02-au-marche-souterrain.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/manuel-azulejos/02-au-marche-souterrain-decors-19-24.webp",
+          "width": 592,
+          "height": 388,
           "alt": "Manuel échange avec une commerçante au marché souterrain.",
           "caption": "Manuel échange avec une commerçante au marché souterrain."
         },
@@ -8358,9 +8358,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/manuel-azulejos/03-a-la-festa-dos-azulejos.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/manuel-azulejos/03-a-la-festa-dos-azulejos-decors-19-24.webp",
+          "width": 539,
+          "height": 388,
           "alt": "Les guirlandes s’allument à la Festa dos Azulejos.",
           "caption": "Les guirlandes s’allument à la Festa dos Azulejos."
         },
@@ -9322,9 +9322,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/richard-casinot/01-aeroport.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/richard-casinot/01-aeroport-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Richard dans le hall de Lucullus Capitale.",
           "caption": "Richard dans le hall de Lucullus Capitale."
         },
@@ -9340,9 +9340,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/richard-casinot/02-football.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/richard-casinot/02-football-decors-19-24.webp",
+          "width": 539,
+          "height": 388,
           "alt": "Richard observe un entraînement au bord du terrain.",
           "caption": "Richard observe un entraînement au bord du terrain."
         },
@@ -9970,9 +9970,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/vulcania-fuego/01-vulcane.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/vulcania-fuego/01-vulcane-decors-19-24.webp",
+          "width": 538,
+          "height": 388,
           "alt": "Vulcania près de la centrale de Vulcane.",
           "caption": "Vulcania près de la centrale de Vulcane."
         },
@@ -10006,9 +10006,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/vulcania-fuego/03-marche.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/vulcania-fuego/03-marche-decors-19-24.webp",
+          "width": 539,
+          "height": 388,
           "alt": "Vulcania et Manuel au marché.",
           "caption": "Vulcania et Manuel au marché."
         },
