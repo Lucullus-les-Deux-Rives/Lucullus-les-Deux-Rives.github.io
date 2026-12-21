@@ -6829,6 +6829,47 @@ function applySavignatesArt() {
   }
 }
 
+// Mini Gidéon and the encyclopaedia use the same public, rendered sources.
+const guideSourceOnly = window.parent !== window && new URLSearchParams(location.search).get("guide-sources") === "1";
+let guidePublicCorpus;
+function exposeGuideSources() {
+  const aliases = new Map((characterDirectory || []).filter(r => r.page)
+    .map(r => [cleanId(r.page.id), [r.name, ...(r.aliases || [])]]));
+  const types = new Set(["paragraph","bulleted_list_item","numbered_list_item","quote","callout","toggle"]);
+  const walk = (blocks, lines, state, depth = 0) => {
+    if(depth>20)return;
+    for(const b of blocks||[]){
+      const text = typeof b.text==="string" && b.text.trim() ? b.text.trim() : (b.rich_text||[]).map(r=>r.text||"").join("").trim();
+      if(/^heading_[123]$/.test(b.type)){
+        const level=Number(b.type.at(-1))-1;
+        state.headings.length=level+1;
+        state.headings[level]=text;
+        state.skip = /^(sources(?: et chroniques)?|à lire aussi|bibliographie|chantiers éditoriaux à développer)$/i.test(text);
+        continue;
+      }
+      if(state.skip)continue;
+      const section=state.headings.filter(Boolean).join(" · ");
+      if(types.has(b.type)&&text)lines.push([section,text]);
+      if(b.type==="table"){
+        const rows=(b.children||[]).filter(r=>r.type==="table_row").map(r=>(r.cells||[]).map(c=>c.map(x=>x.text||"").join("").trim()));
+        for(const row of rows.slice(b.has_column_header?1:0)){
+          const txt=row.map((c,i)=>c!==""?(b.has_column_header&&rows[0][i]?rows[0][i]+": ":"")+c:"").filter(Boolean).join(" · ");
+          if(txt)lines.push([section,txt]);
+        }
+      } else if(types.has(b.type)||b.type==="column"||b.type==="column_list") {
+        if(b.children?.length)walk(b.children,lines,{headings:[...state.headings],skip:false},depth+1);
+      }
+    }
+  };
+  window.ldrGuideSources = () => guidePublicCorpus ??= [...pages.values()].map(page=>{
+    const lines=[];
+    walk(page.blocks, lines, {headings:[],skip:false});
+    return [ficheLink(page),page.title,aliases.get(cleanId(page.id))||[],lines];
+  });
+  if(guideSourceOnly)window.parent.postMessage("ldr:guide-sources-ready",location.origin);
+  else window.dispatchEvent(new Event("ldr:guide-sources-ready"));
+}
+
 async function startEncyclopedia() {
   try {
     const response = await fetch(
@@ -6879,6 +6920,8 @@ async function startEncyclopedia() {
     indexDistrictProgrammes();
     indexCharacterDirectory();
     indexRelatedKnowledge();
+    exposeGuideSources();
+    if(guideSourceOnly)return;
     refreshHomeStation();
 
     await loadCatalogue();
@@ -8030,6 +8073,6 @@ startEncyclopedia();
 })();
 </script>
 
-<script defer src="/assets/mini-gideon/guide.js?v=3"></script>
+<script defer src="/assets/mini-gideon/guide.js?v=4"></script>
 </body>
 </html>

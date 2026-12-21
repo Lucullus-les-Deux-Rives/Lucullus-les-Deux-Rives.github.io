@@ -690,10 +690,233 @@ async function answerFact(q,onRoute){
   // A year qualifier should not silently be ignored for dated occasions.
   const specifiedYear=key.match(/\b(?:19|20)\d{2}\b/)?.[0];
   const restricted=field==="taille"&& /\b(?:\d+ ans|enfant|adolescent)\b/.test(key) || ["stations","liste_stations"].includes(field)&& /\bentre\b/.test(key);
-  const ans=!restricted&&facts[field];
+  const measurementsWithObject=field==="taille"&&/\b(?:bonnet|chapeau|chaussure|bottes?|vestes?|manteau|maison|replique|portrait|photo|statue|main|pieds?)\b/.test(key);
+  const ageAtMoment=field==="age"&&/\b(?:quand|lors|au moment|a son mariage|s est marie)\b/.test(key);
+  const ans=!restricted&&!measurementsWithObject&&!ageAtMoment&&facts[field];
   const incompatible=specifiedYear&&ans&&["age","parti","numero","vainqueur","date"].includes(field)&&
     /\b(?:19|20)\d{2}\b/.test(ans)&&!ans.includes(specifiedYear);
-  return {say:ans&&!incompatible ? ans : "Je n’ai pas trouvé de réponse sûre à ce détail dans mes fiches.",links:[{href,title,desc:ans&&!incompatible?"Fiche source":"Consulter la fiche"}]};
+  return {verified:Boolean(ans&&!incompatible),restricted:Boolean(restricted||incompatible),say:ans&&!incompatible ? ans : "Je n’ai pas trouvé de réponse sûre à ce détail dans mes fiches.",links:[{href,title,desc:ans&&!incompatible?"Fiche source":"Consulter la fiche"}]};
+}
+
+let publicRequest;
+function publicSources(){
+  if(window.ldrGuideSources)return Promise.resolve(window.ldrGuideSources());
+  if(publicRequest)return publicRequest;
+  publicRequest=new Promise(resolve=>{
+    let frame, timer;
+    function done(value){
+      clearTimeout(timer);
+      removeEventListener("ldr:guide-sources-ready",local);
+      removeEventListener("message",remote);
+      frame?.remove();
+      resolve(value);
+    }
+    function local(){done(window.ldrGuideSources?.()||null);}
+    function remote(e){
+      if(e.origin!==location.origin||e.source!==frame?.contentWindow||e.data!=="ldr:guide-sources-ready")return;
+      try{done(frame.contentWindow.ldrGuideSources?.()||null);}catch{done(null);}
+    }
+    timer=setTimeout(()=>done(null),11000);
+    if(spa)addEventListener("ldr:guide-sources-ready",local,{once:true});
+    else{
+      addEventListener("message",remote);
+      frame=document.createElement("iframe");
+      frame.hidden=true;frame.tabIndex=-1;frame.title="Sources publiques de Mini Gidéon";
+      frame.src="/?guide-sources=1";
+      document.body.append(frame);
+    }
+  }).then(value=>{if(!value)publicRequest=null;return value;});
+  return publicRequest;
+}
+
+const genericWords=new Set([...factFiller,...("quelle quel quoi qui qu est ce pourquoi comment quand ou dont que ont sont sont sera seraient dit dis donne raconter trouve indiquer savoir directement nom s appelle appelais appellent connu connais connue info propos peux peut etait avait a t parle parler apprendre press precis info infos informations exactement vraiment detail sujet personnage lieu ville fiche public publiques dans site cites presente plein environ peu tres avait ete etre quoi sur dire service donne donne moi autre annees annee date plus fois premier premiere premieres premiers").split(" ")]);
+const synonymGroups=[
+ ["bateau","embarcation","navire","barque","canot","chaloupe"],
+ ["adjoint","adjoints","assesseur"],["surnom","sobriquet","alias"],
+ ["naissance","natal","natale","naquit","nee","ne"],["deces","mort","morte","decede","mourut","meurt"],
+ ["travail","profession","metier","boulot","fonction","job"],
+ ["ecole","etudes","etudie","etudier","diplome"],
+ ["suffixe","sigle","acronyme","abreviation"],["creer","cree","cree","creation","fonde","fondation","fondateur","fondatrice"],
+ ["invente","invention","inventeur","imagine","inventrice"],
+ ["tournee","horaires","horaire"],["sherif","sheriff"],
+ ["enfants","enfant","fille","fils"],["epouse","mari","mariee","mariage","femme","epoux","marie"],
+ ["prison","detention","detenu","captivite"],["metro","metropolitain"],
+ ["pont","passerelle"],["ouvert","ouverture","inaugure","inauguration"],["restitue","restitution","rend","rendu","redonne"],
+ ["tour","tower"],["cout","prix","coute","tarif"],["populaire","habitants","population"],["hauteur","taille","mesure"],
+ ["poids","pese","pesait"],["couleur","teinte"],["palais","chateau"]
+];
+const lemma=new Map(synonymGroups.flatMap(group=>group.map(w=>[w,group[0]])));
+const wordRoot=w=>lemma.get(w)||(w.length>4?w.replace(/(?:s|x)$/,""):w);
+const wordsOf=text=>norm(text).split(" ").filter(Boolean);
+const glossWords=text=>wordsOf(text).filter(w=>w.length>=2&&!genericWords.has(w)).map(wordRoot);
+const dateRe=/\b(?:10|11|12|13|14|15|16|17|18|19|20)\d{2}\b/;
+const specificity={
+ taille:/\b(?:\d{1,3}\s*(?:centimetres?|cm)\b|[12]\s+(?:m|metres?)\b|[12]\s*m\s*\d\d\b|(?:son |un |d[eu] )metre [a-z]+|deux metres)\b/,
+ poids:/\b\d+(?: \d+)?\s*(?:kg|kilogrammes?|tonnes?)\b/,
+ age:/\b(?:\d{1,3}|dix|vingt|trente|quarante|cinquante|soixante|septante|octante|nonante)(?: \w+)? ans?\b/,
+ naissance:/\b(?:est ne|est nee|naquit|naissance)\b/,
+ lieu_naissance:/\b(?:ne[e]? (?:a|aux|au|dans|sur|en [a-z])|ville natale|lieu de naissance)\b/,
+ mort:/\b(?:meurt|mort[e]?|deces|decede[e]?|mourut|disparait|ne survit pas)\b/,
+ prix:/\b\d+(?: \d+)?\s*(?:euros?|ducats?|lucullins?)\b/,
+ population:/\b\d+(?: \d{3})*\s*(?:habitants|personnes)\b/,
+ distance:/\b\d+(?: \d+)?\s*(?:km|kilometres?|metres?)\b/,
+ secteur:/\b(?:quartier|village|rue|place|commune|ile|circonscription|district|au nord|au sud)\b/
+};
+const moreIntents=[
+ ["prix",/\b(?:prix|tarif|cout|coute)\b/],["population",/\b(?:population|combien d habitants)\b/],
+ ["distance",/\b(?:distance|longueur|a combien de kilometres)\b/],["secteur",/\b(?:ou se trouve|ou est situe|situe ou|dans quel quartier)\b/]
+];
+const hintTerms={
+ taille:["taille"],poids:["poids"],age:["ans"],naissance:["naissance"],lieu_naissance:["naissance"],
+ mort:["deces"],fondateur:["creer"],fondation:["creer"],metier:["travail"],etudes:["ecole"],surnom:["surnom"],
+ ouverture:["ouvert"],origine:["originaire"],enfance:["grandi","enfance"],prix:["cout"],population:["populaire"],
+ distance:["distance","kilometre"],secteur:["quartier","village","ile"],mandat:["mandat"],desserte:["metro"],
+ repos:["repos"],restitution:["restitue"],horaire:["tournee"],trophee:["trophee"],date:[],
+};
+const directQuery=key=>/^(?:et |combien |quel |quelle |quels |quelles |qui |que |quand |comment |pourquoi |ou |est ce |d ou |parle moi de |dis moi |tu sais )/.test(key);
+const searchNavigation=key=>/^(?:lien|page|fiche|ouvrir|montre(?: moi)? (?:la fiche|la page)|ou (?:lire|trouver)|ou voir (?:la fiche|la page))\b/.test(key);
+const sentenceSplitter=typeof Intl.Segmenter==="function"?new Intl.Segmenter("fr",{granularity:"sentence"}):null;
+const sentences=text=>{
+  const clean=text.replace(/\s+/g," ").trim();
+  return sentenceSplitter?[...sentenceSplitter.segment(clean)].map(x=>x.segment.trim()):clean.split(/(?<=[.!?])\s+/);
+};
+const rareSubjectStops=new Set("lucullus rives histoire culture atlas metro ligne gare programme election parti circonscription district principaute ville monde quartiers fleuve centre bataille".split(" "));
+let corpusRef, enrichedCorpus;
+function prepareCorpus(rows, hand){
+  if(corpusRef===rows)return enrichedCorpus;
+  corpusRef=rows;
+  const drafts=rows.map(([href,title,aliases,blocks])=>{
+    const display=title.replace(/^\s*\d{1,2}\s+[–—.-]\s*/,"");
+    const bare=display.replace(/\s*\([^)]{2,24}\)\s*$/,"");
+    const simple=bare.replace(/^(?:la |le |les |l[’'])/i,"");
+    const nick=[...display.matchAll(/[«“]([^»”]+)[»”]/g)].map(x=>x[1]);
+    const mainAliases=[title,display,bare,simple,...aliases,...nick,...(hand?.[href]?.[1]||[])];
+    if(/^Réseau .+ [—–]/.test(title))mainAliases.push(title.split(/ [—–] /)[0]);
+    const venues=new Set();
+    if(/^\d{1,2}\s+[–—.-]/.test(title))for(const [section,line] of blocks){
+      const label=line.match(/^Ville [—–] (.+)$/i)?.[1];
+      if(label&&label!=="Lucullus-les-Deux-Rives")venues.add(norm(label));
+      if(/\b(?:quartiers|localites) et lieux recenses\b/.test(norm(section))&&line.length>=5&&line.length<=75&&!/[.:!?]/.test(line))venues.add(norm(line));
+    }
+    const primary=new Set(mainAliases.map(norm).filter(x=>x.length>=2));
+    return {href,title,blocks,primary,venues,names:new Set([...primary,...venues]),kind:href.startsWith("#fiche/personnage-")||aliases.length?"personne":"fiche"};
+  });
+  const firsts=new Map();
+  for(const d of drafts)if(d.kind==="personne"){
+    const first=norm(d.title).split(" ")[0];
+    if(first.length>=3&&!rareSubjectStops.has(first))firsts.set(first,firsts.has(first)?null:d);
+  }
+  for(const [first,d] of firsts)if(d){d.names.add(first);d.primary.add(first);}
+  return enrichedCorpus=drafts;
+}
+function makePassages(doc){
+  if(doc.passages)return doc.passages;
+  return doc.passages=doc.blocks.flatMap(([section,block],bi)=>{
+    if(!block||/^https?:|^www\./i.test(block))return [];
+    const ss=sentences(block), head=new Set(glossWords(section));
+    const qualifier=ss[0]&&/\b(?:legende|tradition|selon|aurait|rumeur|dit on|on raconte|incertain|temoignages|contest|non confirme|projet)\b/.test(norm(ss[0]));
+    return ss.flatMap((s,si)=>{
+      if(s.length>530||s.length<13)return [];
+      if(/^(?:en savoir plus|consulter|source|retour|fichier|lien|voir aussi|a renseigner)\b/.test(norm(s)))return [];
+      const before=si>0&&qualifier?ss[0]:"";
+      const full=before&&before.length+s.length<520?before+" "+s:s;
+      return [{s,full,next:ss[si+1]||"",head,terms:new Set(glossWords(s)),raw:norm(s),bi,si}];
+    });
+  });
+}
+function showSource(doc,say){
+  return {say,links:[{href:doc.href,title:doc.title,desc:say.startsWith("Je n’ai")?"Consulter la fiche":"Fiche source"}]};
+}
+function usable(p,field,key,explicit, anchors){
+  if(!p)return false;
+  const rule=specificity[field];
+  if(rule&&!rule.test(p.raw))return false;
+  if(field==="taille"&&/\b(?:\d+ ans|enfant|adolescent)\b/.test(key)&&!/\b(?:enfant|adolescent)\b/.test(p.raw))return false;
+  if(["date","mandat","naissance","mort","ouverture"].includes(field)&&
+      /\b(?:quand|date|annee|depuis|ne|deces)\b/.test(key)&&!dateRe.test(p.raw)&&!/\b(?:inconnu|inconnue|non etablie|pas connue)\b/.test(p.raw))return false;
+  if(field==="naissance"&&explicit&&/\b(?:fils|fille|enfants|pere|mere)\b/.test(p.raw.split(/\b(?:est ne|est nee|naquit|naissance)\b/)[0])&&!anchors.some(t=>wordsOf(p.raw.split(/\b(?:est ne|est nee|naquit|naissance)\b/)[0]).includes(t)))return false;
+  return true;
+}
+async function answerCorpus(q,onRoute,hand){
+  const key=norm(q);
+  if(searchNavigation(key))return null;
+  const isQuestion=q.includes("?")||directQuery(key);
+  const knownIntent=[...moreIntents,...factIntents].find(([,re])=>re.test(key));
+  const field=knownIntent?.[0];
+  const seekingNames=/^(?:qui sont|quels sont|quelles sont|comment s appelle|comment s appellent|quel est le nom)\b/.test(key);
+  const rows=await publicSources();
+  if(!rows)return isQuestion||field?{say:"Je n’arrive pas à ouvrir mes fiches publiques pour vérifier. Réessaie dans un instant."}:null;
+  const corpus=prepareCorpus(rows,hand), query=" "+key+" ";
+  const matches=corpus.flatMap(d=>[...d.names].filter(n=>query.includes(" "+n+" ")).map(n=>({doc:d,n})))
+    .sort((a,b)=>b.n.length-a.n.length);
+  const matchedName=matches[0]?.n;
+  let docs=matchedName?[...new Map(matches.filter(m=>m.n===matchedName).map(m=>[m.doc.href,m.doc])).values()]:[];
+  let residual=matchedName?query.replace(" "+matchedName+" "," ").trim():key;
+  const knownShip=/\b(?:bateau|embarcation|navire|barque)\b/.test(residual);
+  const focus=glossWords(residual);
+  const residualWithoutIntent=glossWords(knownIntent?residual.replace(knownIntent[1]," "):residual);
+  const route=location.hash.match(/^#fiche\/[\w-]+/)?.[0];
+  const followup=routeKey===onRoute&&(lastFactSubject||route)&&!docs.length&&
+    (/^(?:et |son |sa |ses |il |elle )/.test(key)||(!residualWithoutIntent.length&&Boolean(field)));
+  if(followup)docs=corpus.filter(d=>d.href===(lastFactSubject||route));
+  // A root title alone, or a request to introduce the entity, gets its own lead.
+  const overview=!field&&Boolean(matchedName)&&(!focus.length||/^(?:qui est|qu est ce que|parle moi (?:de|du|des)|presente moi)\b/.test(key)&&focus.every(w=>["presente","definition"].includes(w)));
+  if(!isQuestion&&!field&&!overview&&!focus.length)return null;
+  if(!isQuestion&&!field&&!matchedName)return null;
+  const local=docs.length>0;
+  if(!local&&focus.length<2)return isQuestion?{say:"Je n’ai pas trouvé ce détail. Quel personnage, lieu ou événement as-tu en tête ?"}:null;
+  const explicit=!!matchedName;
+  if(overview&&docs.length===1){
+    const doc=docs[0], lead=makePassages(doc).filter(p=>p.s.length>34&&!/^(?:circonscription \d+|edition |statut )/i.test(p.s));
+    const hit=doc.primary.has(matchedName)?lead[0]:lead.find(p=>(" "+p.raw+" ").includes(" "+matchedName+" "));
+    if(hit){if(routeKey===onRoute)lastFactSubject=doc.href;return showSource(doc,hit.full);}
+  }
+  const scores=[];
+  const primary=new Set(residualWithoutIntent.length?residualWithoutIntent:focus);
+  const hints=hintTerms[field]||[];
+  const requiredYear=(key.match(dateRe)||[])[0];
+  const locationName=n=>n.length>=3&&!rareSubjectStops.has(n);
+  for(const doc of local?docs:corpus){
+    const ranked=[];
+    const nameTokens=(matchedName||norm(doc.title)).split(" ").filter(locationName);
+    for(const p of makePassages(doc)){
+      if(!usable(p,field,key,explicit,nameTokens))continue;
+      if(requiredYear&&!wordsOf(p.raw).includes(requiredYear))continue;
+      const hits=[...primary].filter(t=>p.terms.has(t));
+      const headHits=[...primary].filter(t=>p.head.has(t)&&!p.terms.has(t));
+      const hint=hints.some(t=>p.terms.has(wordRoot(t))||p.head.has(wordRoot(t)));
+      const isGenericField=Boolean(field)&&!residualWithoutIntent.length;
+      const numeric=Boolean(specificity[field])||field==="date"&&dateRe.test(p.raw);
+      if(!local&&(hits.length<2||hits.length<Math.ceil(primary.size*.67)))continue;
+      if(local&&!isGenericField&&(hits.length<1||hits.length+headHits.length<Math.ceil(primary.size*.67)))continue;
+      if(local&&isGenericField&&!hint&&!numeric&&!hits.length&&!headHits.length)continue;
+      let score=hits.length*5+headHits.length*2+(hint?2:0)+(numeric?2:0)+(p.bi<3?0.6:0);
+      if(nameTokens.some(n=>wordsOf(p.raw).includes(n)))score+=1.3;
+      if(matchedName&&(" "+p.raw+" ").includes(" "+matchedName+" "))score+=1.5;
+      if(field==="lieu_naissance"&&/\b(?:est ne|est nee|naquit)\b/.test(p.raw))score+=5;
+      if(/^(?:en bref|rep[eè]res)/i.test(doc.blocks[p.bi]?.[0]||""))score+=.4;
+      if(knownShip&&/\b(?:il a garde|est baptise|sa petite embarcation|s appelait|son .* s appelle|nomme)\b/.test(p.raw))score+=2;
+      if(seekingNames&&/\([A-ZÀ-Ü][^)]{4,70}\)/.test(p.s))score+=2.5;
+      if(seekingNames&&/^(?:les premier(?:s|es) sont|il s agit de|ce sont|ils s appellent|elles s appellent|on y trouve)\b/.test(norm(p.next)))score+=3;
+      if(p.s.length<22)score-=1.5;
+      ranked.push({p,score,doc});
+    }
+    ranked.sort((a,b)=>b.score-a.score);
+    if(ranked.length)scores.push(ranked[0]);
+  }
+  scores.sort((a,b)=>b.score-a.score);
+  const best=scores[0];
+  if(!best||!local&&scores[1]&&best.score-scores[1].score<2&&best.p.s!==scores[1].p.s){
+    if(docs.length===1){
+      if(routeKey===onRoute)lastFactSubject=docs[0].href;
+      return showSource(docs[0],"Je n’ai pas trouvé de réponse sûre à ce détail dans mes fiches.");
+    }
+    const shortlist=docs.length?docs:scores.slice(0,3).map(x=>x.doc);
+    return {say:shortlist.length>1?"Plusieurs fiches en parlent. Laquelle as-tu en tête ?":"Je n’ai pas trouvé de réponse sûre à ce détail dans mes fiches.",links:shortlist.slice(0,3).map(doc=>({href:doc.href,title:doc.title,desc:"Consulter la fiche"}))};
+  }
+  if(routeKey===onRoute)lastFactSubject=best.doc.href;
+  const continuation=seekingNames&&best.p.next.length&&best.p.full.length+best.p.next.length<380&&/^(?:les premier(?:s|es) sont|il s agit de|ce sont|ils s appellent|elles s appellent|on y trouve)\b/.test(norm(best.p.next));
+  return showSource(best.doc,best.p.full+(continuation?" "+best.p.next:""));
 }
 
 function find(raw){
@@ -714,7 +937,7 @@ function addResult(parent,{title,desc,href}){
   const small=document.createElement("small");
   small.textContent=desc;a.append(small);parent.append(a);
 }
-async function ask(raw){
+async function ask(raw,navigationShortcut=false){
   const q=raw.trim().slice(0,140);
   if(!q)return;
   const thread=$("thread"), user=document.createElement("p"), response=document.createElement("div");
@@ -736,7 +959,9 @@ async function ask(raw){
     }
   }else{
     const previousRoute=routeKey;
-    const fact=await answerFact(q,previousRoute);
+    const quick=navigationShortcut?null:await answerFact(q,previousRoute);
+    const fact=navigationShortcut||quick?.verified||quick?.restricted?quick:
+      await answerCorpus(q,previousRoute,await loadFacts())||quick;
     if(fact){
       response.textContent=fact.say;
       (fact.links||[]).forEach(result=>addResult(response,result));
@@ -768,7 +993,7 @@ $("next-story").addEventListener("click",()=>{
   renderTale();
 });
 $("ask").addEventListener("submit",e=>{e.preventDefault();ask($("question").value);$("question").value=""});
-root.querySelectorAll("[data-ask]").forEach(b=>b.addEventListener("click",()=>ask(b.dataset.ask)));
+root.querySelectorAll("[data-ask]").forEach(b=>b.addEventListener("click",()=>ask(b.dataset.ask,true)));
 root.addEventListener("click",e=>{if(e.target.closest("a")&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)close(false)});
 window.addEventListener("hashchange",()=>{lastFactSubject=null;updatePage()});
 window.addEventListener("resize",syncViewport);
