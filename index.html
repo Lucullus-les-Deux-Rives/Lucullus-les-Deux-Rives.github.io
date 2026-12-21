@@ -655,9 +655,9 @@ section {
     box-shadow .2s ease;
 }
 
-.notion-content a.encyclopedia-card:hover,
-.notion-content a.notion-link-card:hover,
-#search-results a.encyclopedia-card:hover {
+.notion-content a.encyclopedia-card:not(.directory-art-card,.territory-image-card):hover,
+.notion-content a.notion-link-card:not(.directory-art-card,.territory-image-card):hover,
+#search-results a.encyclopedia-card:not(.directory-art-card,.territory-image-card):hover {
   background: white;
   color: #142D4C !important;
   text-decoration: none !important;
@@ -666,9 +666,9 @@ section {
   box-shadow: 0 8px 24px rgba(0, 0, 0, .15);
 }
 
-.notion-content a.encyclopedia-card:visited,
-.notion-content a.notion-link-card:visited,
-#search-results a.encyclopedia-card:visited {
+.notion-content a.encyclopedia-card:not(.directory-art-card,.territory-image-card):visited,
+.notion-content a.notion-link-card:not(.directory-art-card,.territory-image-card):visited,
+#search-results a.encyclopedia-card:not(.directory-art-card,.territory-image-card):visited {
   color: #142D4C !important;
   text-decoration: none !important;
 }
@@ -1871,7 +1871,9 @@ a.directory-art-card:is(.encyclopedia-card,.notion-link-card,.traditions-item,.l
 #geographie .territory-shade{
   background:linear-gradient(0deg,rgba(12,37,70,.96),rgba(12,37,70,.80) 70%,rgba(12,37,70,.48));
 }
-a.directory-art-card :is(strong,small,span:not(.directory-art,.directory-shade)){color:#edf5ff!important}
+/* Illustrated links keep their contrast even after the destination has been visited. */
+a:is(.directory-art-card,.territory-image-card):is(:any-link,:hover,:focus-visible,:active),
+a:is(.directory-art-card,.territory-image-card) :is(strong,small,span:not(.directory-art,.directory-shade,.territory-art,.territory-shade)){color:#fff!important}
 a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visible{outline:2px solid #e8ba72;outline-offset:3px}
 @media(min-width:701px){.ldr-dossier-actors{grid-template-columns:repeat(4,minmax(0,1fr))}}
 #agenda .ldr-reading-lead .ldr-dossier-dek{color:#e0eaf8}
