@@ -1,7 +1,7 @@
 (() => {
 "use strict";
 if(window.top!==window.self || new URLSearchParams(location.search).has('integre') || document.getElementById('mini-gideon')) return;
-const markup="<div class=\"invitation\" id=\"mg-invite\" hidden><button class=\"invite\" id=\"mg-read-invite\">✦ Une rumeur du coin à te raconter…</button><button class=\"quiet\" id=\"mg-dismiss\" aria-label=\"Ignorer l’invitation\">×</button></div>\n<button class=\"launcher\" id=\"mg-launcher\" aria-expanded=\"false\" aria-controls=\"mg-panel\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"> <span>Parler à Gidéon</span></button>\n<section class=\"panel\" id=\"mg-panel\" aria-labelledby=\"mg-panel-title\" hidden>\n<header class=\"ph\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"><div><h2 id=\"mg-panel-title\">Mini Gidéon</h2><div class=\"sub\">Explorateur verdelin · Guide de LDR.world</div></div><button class=\"quiet\" id=\"mg-close\" aria-label=\"Fermer Mini Gidéon\">×</button></header>\n<div class=\"tabs\" aria-label=\"Mode de Gidéon\"><button id=\"mg-guide-tab\" aria-controls=\"mg-guide\" aria-pressed=\"true\">Trouver une fiche</button><button id=\"mg-story-tab\" aria-controls=\"mg-story\" aria-pressed=\"false\">Mes histoires</button></div>\n<div class=\"pane\" id=\"mg-guide\">\n<div class=\"thread\" id=\"mg-thread\" role=\"log\" aria-label=\"Conversation avec Gidéon\" aria-live=\"polite\"><p class=\"msg\" id=\"mg-greeting\">Salut, moi c’est Gidéon. Je connais quelques chemins dans l’Atlas. Qu’est-ce que tu cherches&nbsp;?</p><a id=\"mg-village-detour\" class=\"result\" hidden>Aller plutôt à Vert-Bois-Rives ↗</a><div id=\"mg-chatter\" class=\"msg\" hidden><small id=\"mg-chatter-label\">Anecdote inventée</small><p id=\"mg-chatter-text\" style=\"margin:.35em 0 0\"></p></div></div>\n<div class=\"examples\" aria-label=\"Exemples de questions\"><button type=\"button\" data-ask=\"Où trouver l’arbre des Cody ?\">Arbre des Cody</button><button type=\"button\" data-ask=\"Raconte-moi l’histoire de Saint-Pierre\">Saint-Pierre</button><button type=\"button\" data-ask=\"Où passe la ligne 11 ?\">Ligne 11</button></div>\n<form class=\"compose\" id=\"mg-ask\"><input id=\"mg-question\" name=\"question\" aria-label=\"Question pour Gidéon\" placeholder=\"Où est-ce que je trouve… ?\" maxlength=\"140\" autocomplete=\"off\" style=\"font-size:16px\" required><button>Envoyer</button></form>\n</div>\n<div class=\"pane tale\" id=\"mg-story\" hidden><div class=\"tag\">Carnet de Gidéon · Anecdote inventée</div><label class=\"story-choice\" for=\"mg-story-choice\">Lieu <select id=\"mg-story-choice\"></select></label><h3 id=\"mg-tale-title\"></h3><p id=\"mg-tale-body\"></p><a class=\"result\" id=\"mg-tale-link\">Explorer cette page ↗</a><button type=\"button\" class=\"result\" id=\"mg-next-story\">Une autre histoire</button><span id=\"mg-story-count\" aria-live=\"polite\"></span></div>\n<div class=\"footer\">Guide de LDR.world · Tes questions restent sur cet appareil.</div>\n</section>\n";
+const markup="<div class=\"invitation\" id=\"mg-invite\" hidden><button class=\"invite\" id=\"mg-read-invite\">✦ Une rumeur du coin à te raconter…</button><button class=\"quiet\" id=\"mg-dismiss\" aria-label=\"Ignorer l’invitation\">×</button></div>\n<button class=\"launcher\" id=\"mg-launcher\" aria-expanded=\"false\" aria-controls=\"mg-panel\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"> <span>Parler à Gidéon</span></button>\n<section class=\"panel\" id=\"mg-panel\" aria-labelledby=\"mg-panel-title\" hidden>\n<header class=\"ph\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"><div><h2 id=\"mg-panel-title\">Mini Gidéon</h2><div class=\"sub\">Explorateur verdelin · Guide de LDR.world</div></div><button class=\"quiet\" id=\"mg-close\" aria-label=\"Fermer Mini Gidéon\">×</button></header>\n<div class=\"tabs\" aria-label=\"Mode de Gidéon\"><button id=\"mg-guide-tab\" aria-controls=\"mg-guide\" aria-pressed=\"true\">Trouver une fiche</button><button id=\"mg-story-tab\" aria-controls=\"mg-story\" aria-pressed=\"false\">Mes histoires</button></div>\n<div class=\"pane\" id=\"mg-guide\">\n<div class=\"thread\" id=\"mg-thread\" role=\"log\" aria-label=\"Conversation avec Gidéon\" aria-live=\"polite\"><p class=\"msg\" id=\"mg-greeting\">Salut, moi c’est Gidéon. J’ai la carte presque à l’endroit. Qu’est-ce que tu cherches&nbsp;?</p><a id=\"mg-village-detour\" class=\"result\" hidden>Aller plutôt à Vert-Bois-Rives ↗</a><div id=\"mg-chatter\" class=\"msg\" hidden><small id=\"mg-chatter-label\">Anecdote inventée</small><p id=\"mg-chatter-text\" style=\"margin:.35em 0 0\"></p></div></div>\n<div class=\"examples\" aria-label=\"Exemples de questions\"><button type=\"button\" data-ask=\"Où trouver l’arbre des Cody ?\">Arbre des Cody</button><button type=\"button\" data-ask=\"Raconte-moi l’histoire de Saint-Pierre\">Saint-Pierre</button><button type=\"button\" data-ask=\"Où passe la ligne 11 ?\">Ligne 11</button></div>\n<form class=\"compose\" id=\"mg-ask\"><input id=\"mg-question\" name=\"question\" aria-label=\"Question pour Gidéon\" placeholder=\"Où est-ce que je trouve… ?\" maxlength=\"140\" autocomplete=\"off\" style=\"font-size:16px\" required><button>Envoyer</button></form>\n</div>\n<div class=\"pane tale\" id=\"mg-story\" hidden><div class=\"tag\">Carnet de Gidéon · Anecdote inventée</div><label class=\"story-choice\" for=\"mg-story-choice\">Choisir une page <select id=\"mg-story-choice\"></select></label><h3 id=\"mg-tale-title\"></h3><p id=\"mg-tale-body\"></p><a class=\"result\" id=\"mg-tale-link\">Explorer cette page ↗</a><button type=\"button\" class=\"result\" id=\"mg-next-story\">Une autre histoire</button><span id=\"mg-story-count\" aria-live=\"polite\"></span></div>\n<div class=\"footer\">Guide de LDR.world · Tes questions restent sur cet appareil.</div>\n</section>\n";
 const atlas="#geographie-territoires";
 const places={
  saint:{story:'La statue qui avait froid aux pieds',body:'Ce matin-là, quelqu’un avait tricoté deux chaussettes immenses pour les Pieds de Saint-Pierre. À midi, on les avait déjà réquisitionnées pour faire des voiles au premier bateau du canal. J’aurais demandé au sculpteur son avis, mais il n’a pas bougé d’un orteil.',href:'#fiche/43d9b1f3b04a81cc9711fed233cdded8'},
@@ -383,20 +383,6 @@ const tales = {
    ]
   ]
  ],
- "gideon": [
-  "Gidéon",
-  "#fiche/personnage-gideon",
-  [
-   [
-    "Le détour qui porte mon nom",
-    "Si tu lis ma fiche, autant te dire tout de suite que je ne me perds pas. Je « prends un détour ». La nuance, c’est que quand je reviens à mon point de départ, j’ai le droit de prétendre que j’avais prévu une boucle."
-   ],
-   [
-    "L’explorateur de la deuxième poche",
-    "J’ai fouillé les deux rives pour retrouver une carte égarée. Elle était dans la deuxième poche de mon sac. Ça n’empêche pas le voyage d’avoir été utile : je sais maintenant où trouver trois cordonniers et je ne savais même pas que j’en cherchais un."
-   ]
-  ]
- ],
  "m9": [
   "Métro M9",
   "#fiche/41b9b1f3b04a81bbaa0cffccf7358e15",
@@ -437,10 +423,66 @@ const contextLinks = {
  "41b9b1f3b04a81458939f74e2370825d":"linea"
 };
 
+const storyChoice=$("story-choice"), byRoute=new Map(), optionGroups=new Map(), byAgendaTitle=new Map();
+const normRoute=value=>value.startsWith("#fiche/") || value.startsWith("#agenda/fete/")
+  ? value.slice(0,value.lastIndexOf("/")+1)+value.slice(value.lastIndexOf("/")+1).replace(/-/g,"").toLowerCase()
+  : value;
+function groupFor(label){
+  if (!optionGroups.has(label)) {
+    const group=document.createElement("optgroup");group.label=label;
+    optionGroups.set(label,group);storyChoice.append(group);
+  }
+  return optionGroups.get(label);
+}
+function register(key,label,href,group,addOption=true){
+  byRoute.set(normRoute(href),key);
+  if(addOption) groupFor(group).append(new Option(label,key));
+}
 for (const [key,[label,href]] of Object.entries(tales)) {
   const match=href.match(/^#fiche\/([a-z0-9]+)$/);
   if(match) contextLinks[match[1]]=key;
-  $("story-choice").add(new Option(label,key));
+  register(key,label,href,"Les premiers récits");
+}
+let fullReady=false, fullRequest;
+function loadMore(){
+  if (fullRequest) return fullRequest;
+  fullRequest=fetch("/assets/mini-gideon/stories.json?v=2",{credentials:"same-origin"})
+    .then(res=>{if(!res.ok)throw new Error("Carnet indisponible");return res.json();})
+    .then(({entries,aliases})=>{
+      const choice=wanted=>Array.from(storyChoice.options).some(o=>o.value===wanted);
+      const grouped=Object.entries(entries).sort((a,b)=>a[1][1].localeCompare(b[1][1],"fr") || a[1][0].localeCompare(b[1][0],"fr",{numeric:true}));
+      for (let i=0;i<grouped.length;i++){
+        const [href,[label,group,story]]=grouped[i];
+        if(!/^#[a-zA-Z0-9/-]+$/.test(href) || normRoute(href)==="#fiche/personnagegideon")continue;
+        let key=byRoute.get(normRoute(href));
+        const festival=group==="Fêtes et agenda" && /^(#agenda\/fete\/|#fiche\/(?:4239|4229))/.test(href);
+        const festivalName=festival?norm(label):null;
+        if(!key && festivalName && byAgendaTitle.has(festivalName)){
+          key=byAgendaTitle.get(festivalName);
+          byRoute.set(normRoute(href),key);
+          continue;
+        }
+        if(key){
+          if(!tales[key][2].some(s=>s[0]===story[0] || s[1]===story[1]))tales[key][2].push(story);
+        }else{
+          key="page-"+i;
+          tales[key]=[label,href,[story]];
+          register(key,label,href,group);
+        }
+        if(festivalName)byAgendaTitle.set(festivalName,key);
+      }
+      for(const [href,target] of Object.entries(aliases)){
+        const key=byRoute.get(normRoute(target));
+        if(key)byRoute.set(normRoute(href),key);
+      }
+      fullReady=true;
+      const saved=storyChoice.value, wasManual=manualStoryChoice;
+      updatePage();
+      if(!panel.hidden && !$("story").hidden && wasManual && choice(saved)){
+        storyChoice.value=saved;place=saved;renderTale();
+      }
+    }).catch(()=>{fullRequest=null;});
+  return fullRequest;
 }
 Object.assign(contextLinks,{
  "41e9b1f3b04a80759085f233eecb4e7d":"kerlwenn",
@@ -453,16 +495,25 @@ Object.assign(contextLinks,{
 const normalGreeting=$("greeting").textContent;
 const geographyRoutes=new Set(["geographie","geographie-territoires","explorer","carte"]);
 const taleCursor=new Map(), chatSeen=new Map();
-let place="accueil", nearby="accueil", routeKey=null, presentedKey=null, timer, shown=false;
+let place="accueil", nearby="accueil", routeKey=null, presentedKey=null, timer, shown=false, manualStoryChoice=false;
 try { shown = sessionStorage.getItem("ldr-guide-rumour") === "shown"; } catch {}
 function hideInvite() { $("invite").hidden = true; }
 function resolvePlace(){
   if(!spa) return location.pathname.startsWith("/trajets")?"transports":location.pathname==="/quiz.html"?"quiz":null;
-  const [route,detail]=location.hash.slice(1).split(/[/?]/);
+  let hash;
+  try { hash=decodeURIComponent(location.hash.slice(1)).split("?")[0]; } catch { return null; }
+  const [route,detail,extra]=hash.split("/");
   if(route==="fiche"){
-    const id=detail?.replace(/-/g,"");
-    return Object.hasOwn(contextLinks,id)?contextLinks[id]:Object.hasOwn(contextLinks,detail)?contextLinks[detail]:null;
+    const id=detail?.replace(/-/g,"").toLowerCase();
+    if(id==="personnagegideon")return null;
+    return byRoute.get(normRoute("#fiche/"+(detail||""))) ||
+      (Object.hasOwn(contextLinks,id)?contextLinks[id]:Object.hasOwn(contextLinks,detail)?contextLinks[detail]:null);
   }
+  if(route==="agenda" && detail==="fete" && extra){
+    return byRoute.get(normRoute("#agenda/fete/"+extra)) || null;
+  }
+  const direct=byRoute.get("#"+hash);
+  if(direct)return direct;
   if(geographyRoutes.has(route)) return "geographie";
   if(route==="encyclopedie") return "personnages";
   if(!route) return "accueil";
@@ -471,14 +522,16 @@ function resolvePlace(){
 function updatePage(){
   clearTimeout(timer);
   hideInvite();
-  const key=location.pathname+location.hash, previousKey=routeKey;
+  const key=location.pathname+location.hash, previousKey=routeKey, previousNearby=nearby;
   routeKey=key;
+  if (previousKey!==key) manualStoryChoice=false;
   nearby=resolvePlace();
-  if (nearby && previousKey!==key) chatSeen.set(nearby, ((chatSeen.get(nearby) ?? -1)+1) % (nearby==="linea"?1:tales[nearby][2].length));
+  if (nearby && (previousKey!==key || previousNearby!==nearby)) chatSeen.set(nearby, ((chatSeen.get(nearby) ?? -1)+1) % (nearby==="linea"?1:tales[nearby][2].length));
   place=nearby || "accueil";
   $("story-choice").value=place;
-  $("greeting").textContent=nearby==="linea"?"Ah, La Linea. Mon cousin est d’ici… Tu veux vraiment visiter ? J’ai des histoires nettement meilleures à Vert-Bois-Rives."
-    :nearby==="verdeline"?"Bienvenue chez moi ! À Vert-Bois-Rives, je connais chaque détour. Tu veux une adresse ou une histoire ?"
+  const ownFiche=spa && /^#fiche\/personnage-?gideon(?:\/|\?|$)/i.test(location.hash);
+  $("greeting").textContent=ownFiche?"Je te laisse lire ma fiche. Dans le carnet, je préfère te parler des Deux Rives.":nearby==="linea"?"Ah. La Linea. Le coin de mon cousin. On est sûrs de ne pas s’être trompés de page ?"
+    :nearby==="verdeline"?"Bienvenue chez moi ! J’ai commencé une carte des raccourcis de Vert-Bois-Rives. Le problème, c’est que j’adore tellement mes détours que je les ai tous gardés."
     :normalGreeting;
   $("chatter").hidden=!nearby;
   if (nearby) {
@@ -524,6 +577,7 @@ function open(mode="guide"){
   if (!isAvailable()) return;
   clearTimeout(timer);hideInvite();syncViewport();
   panel.hidden=false;launcher.hidden=true;
+  if(!fullReady)loadMore();
   root.setAttribute("data-open","");
   launcher.setAttribute("aria-expanded","true");
   setMode(mode);
@@ -574,11 +628,26 @@ function ask(raw){
   const thread=$("thread"), user=document.createElement("p"), response=document.createElement("div");
   user.className="msg you";user.textContent=q;
   response.className="msg";
-  const found=find(q);
-  response.textContent=found.length ? found[0].say || "Voilà des fiches qui pourraient t’aider." :
-    "Je n’ai pas trouvé cette fiche. Essaie le nom d’un lieu, d’une ligne ou d’un personnage.";
-  if(found.length)found.forEach(result=>addResult(response,result));
-  else addResult(response,{title:"Ouvrir l’encyclopédie",desc:"Recherche complète sur LDR.world.",href:"#encyclopedie"});
+  const localRequest=/^(?:raconte(?: moi)? )?(?:une |une autre |l |l histoire de cette page |encore une |une petite )?(?:histoire|anecdote|rumeur)(?: (?:d ici|ici|du coin|sur cette page|de cette page|stp|s il te plait))*$|^(?:raconte(?: moi)? )?(?:cette page|ce lieu|ce personnage|une autre|encore)$/.test(norm(q));
+  if(localRequest){
+    const stories=nearby && tales[nearby][2];
+    if(stories){
+      const k=((chatSeen.get(nearby)??-1)+1)%stories.length;
+      chatSeen.set(nearby,k);
+      const note=document.createElement("small"), text=document.createElement("p");
+      note.textContent="Anecdote inventée"; text.textContent=stories[k][1];text.style.margin=".35em 0 0";
+      response.append(note,text);
+      if(nearby==="linea")addResult(response,{title:"On va plutôt chez moi ?",desc:"Vert-Bois-Rives",href:tales.verdeline[1]});
+    }else{
+      response.textContent="Pas de récit sur cette page. Essaie une circonscription ou une fiche du glossaire : j’ai de quoi te faire prendre un détour.";
+    }
+  }else{
+    const found=find(q);
+    response.textContent=found.length ? found[0].say || "Voilà des fiches qui pourraient t’aider." :
+      "Je n’ai pas trouvé cette fiche. Essaie le nom d’un lieu, d’une ligne ou d’un personnage.";
+    if(found.length)found.forEach(result=>addResult(response,result));
+    else addResult(response,{title:"Ouvrir l’encyclopédie",desc:"Recherche complète sur LDR.world.",href:"#encyclopedie"});
+  }
   thread.append(user,response);
   while(thread.childElementCount>25)thread.children[3]?.remove();
   thread.scrollTop=thread.scrollHeight;
@@ -594,7 +663,7 @@ $("read-invite").addEventListener("click",()=>{
   open("guide");
   $("thread").scrollTop=0;
 });
-$("story-choice").addEventListener("change",e=>{place=e.target.value;renderTale()});
+$("story-choice").addEventListener("change",e=>{manualStoryChoice=true;place=e.target.value;renderTale()});
 $("next-story").addEventListener("click",()=>{
   taleCursor.set(place,((taleCursor.get(place)||0)+1)%tales[place][2].length);
   renderTale();
@@ -613,5 +682,7 @@ document.addEventListener("keydown",e=>{
   else hideInvite();
 });
 syncViewport();updatePage();
+if("requestIdleCallback" in window)window.requestIdleCallback(loadMore,{timeout:1600});
+else setTimeout(loadMore,450);
 
 })();
