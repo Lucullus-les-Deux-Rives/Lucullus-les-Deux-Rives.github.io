@@ -835,5 +835,151 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "À l’intérieur de la centrale géothermique Vulcane 3"
     }
+  ],
+  "41b9b1f3b04a8188bd36de153e50e2f9": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/01-village-de-ruffiac.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le village de Ruffiac-le-Château"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/02-halle-aux-poissons.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La petite halle aux poissons"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/03-mairie.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Ruffiac-le-Château"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/04-chateau.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le château de Ruffiac-le-Château"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/05-source-du-lucullus.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La source du Lucullus, protégée à son point de jaillissement par une statue."
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/06-quais-ruffiac-3000.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les quais de Ruffiac 3000"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/07-station-ruffiac-3000.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La station de ski Ruffiac 3000"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/25/08-chalets-au-bord-des-pistes.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les chalets en bordure des pistes"
+    }
+  ],
+  "41b9b1f3b04a81059309fe0d5cd30a2c": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/01-saint-david.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Saint-David, la perle du bayou"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/02-gare-du-bayou.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La gare du Bayou"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/03-avenue-principale.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’avenue principale de Saint-David"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/04-mairie.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Saint-David"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/05-synagogue.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La synagogue de Saint-David"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/06-horloge-de-saint-david.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’horloge de Saint-David, visible jusque dans la mangrove"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/26/07-boutique-david-ben-shalom.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La boutique d’or de David Ben Shalom"
+    }
+  ],
+  "41b9b1f3b04a8113b028e78ff094b422": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/27/01-asteroide-city.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La ville d’Astéroïde City"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/27/02-petite-gare.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La petite gare d’Astéroïde City"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/27/03-bureau-du-sherif-jack-cody.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le bureau du shérif Jack Cody II"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/27/04-centrale-hydroelectrique.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La centrale hydroélectrique"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/27/05-eglise-et-entree-des-mines.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’église blanche d’Astéroïde City, avec l’entrée des mines en arrière-plan"
+    }
   ]
 };
