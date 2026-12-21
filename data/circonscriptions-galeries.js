@@ -981,5 +981,158 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "L’église blanche d’Astéroïde City, avec l’entrée des mines en arrière-plan"
     }
+  ],
+  "41b9b1f3b04a8105918bdefff75e858c": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/01-bourg-lucullus.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le village fortifié de Bourg-Lucullus, traversé par le métro aérien, signe de sa modernisation"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/02-marche-couvert-et-mairie.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le marché couvert de Bourg-Lucullus, avec la mairie juste derrière"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/03-stade-des-pelicans.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le stade des Pélicans, le club de basket de Bourg-Lucullus, au-delà des murailles du village"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/04-interieur-du-stade.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’intérieur du stade des Pélicans"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/05-maisonnettes-et-sapins.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les maisonnettes de Bourg-Lucullus entourées de sapins"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/28/06-maisons-hors-des-murailles.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les maisons hors des grandes murailles du village, protégées par une enceinte plus basse"
+    }
+  ],
+  "41b9b1f3b04a8146bc77cc0cca4d4507": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/01-ville-portuaire-de-kerlwenn.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La ville portuaire de Kerlwenn"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/02-place-centrale.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La place centrale de Kerlwenn, avec la mairie, la gare, l’église et les commerces"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/03-port.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le port de Kerlwenn"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/04-ruelle.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Une ruelle de Kerlwenn"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/05-stade-loic-loeck.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le stade Loïc Loeck, antre des Aigles de Kerlwenn"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/06-usine-sardine-kerlwannaise.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’usine de La Sardine Kerlwannaise"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/07-gare-multimodale.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La gare multimodale de Kerlwenn"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/29/08-halle-du-marche.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La halle couverte du marché de Kerlwenn"
+    }
+  ],
+  "41b9b1f3b04a81a5ab56f5969f7b2e80": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/01-isle-baboush.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La petite île de L’Isle-Baboush"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/02-mairie-modern-val.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de L’Isle-Baboush, de style Modern-Val"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/03-commercants.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les commerçants de L’Isle-Baboush"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/04-maisons-modern-val.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les maisons Modern-Val, avec Bourg-Lucullus au fond à gauche et Strada Longa à droite"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/05-maison-enfance-de-baboush-ier.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La maison d’enfance de Baboush Ier"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/06-eglise-du-dragon.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’église du Dragon"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/30/07-gare-hyperloop.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La gare de l’HyperLOOP, qui relie L’Isle-Baboush à Lucullus en 20 secondes"
+    }
   ]
 };
