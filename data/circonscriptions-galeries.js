@@ -1134,5 +1134,221 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "La gare de l’HyperLOOP, qui relie L’Isle-Baboush à Lucullus en 20 secondes"
     }
+  ],
+  "41b9b1f3b04a81deb3ccd27c7ac565d5": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/01-sappling-city.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le petit village de Sappling City"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/02-mairie.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Sappling"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/03-commerces.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les commerces du village"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/04-place-centrale.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La place centrale du village, entourée de maisons blanches"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/05-premier-master-poulet.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le premier Master Poulet de Gaston Coquelin"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/31/06-gare.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La petite gare de Sappling City"
+    }
+  ],
+  "41b9b1f3b04a8156a4e9e10547eda74b": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/01-porto-boustillano.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La ville de Porto-Boustillano"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/02-mairie-porto-boustillano.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Porto-Boustillano, ville principale de la Triade corse"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/03-marche-portuaire.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le marché portuaire de Porto-Boustillano"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/04-docks.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les docks de Porto-Boustillano"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/05-quartier-cossu.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le quartier cossu de Porto-Boustillano"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/06-bona-fortuna.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Bona Fortuna, village de refuges au départ ou à l’arrivée du GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/07-mairie-bona-fortuna.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Bona Fortuna"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/08-marche-lundi-mercredi-vendredi.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le marché du lundi, mercredi, vendredi et dimanche"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/09-marche-mardi-jeudi-samedi.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le marché du mardi, jeudi, samedi et dimanche"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/10-grand-refuge.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le plus grand refuge de Bona Fortuna"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/11-amis-gr21.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’association des Amis du GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/12-clinique-des-marcheurs.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La clinique des marcheurs"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/13-poteaux-bleus-gr21.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Les poteaux bleus marquent le départ ou l’arrivée du GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/14-point-de-vue-gr21.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Un point de vue sur le GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/15-tranquillo-de-quoi.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "« TRANQUILLO DE QUOI », le refuge du premier tiers du GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/16-autre-point-de-vue-gr21.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Un autre point de vue sur le GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/17-strada-longa.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Strada Longa, entre refuges, auberges et habitations"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/18-mairie-strada-longa.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Strada Longa"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/19-etang-des-marcheurs.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’étang de Strada Longa, où les marcheurs se baignent avant de partir ou à leur arrivée sur le GR21"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/33/20-eglise-san-roccu.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "L’église San Roccu de Strada Longa"
+    }
+  ],
+  "41b9b1f3b04a81f88dc7cf910cceac14": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/34/01-base-militaire.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La base militaire d’El Camino"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/34/02-base-spatiale-astrel.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La base spatiale de l’ASTREL"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/34/03-neptune-5.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Neptune-5, le dernier modèle de fusée de lancement"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/34/04-hangar-neptune-5.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le hangar de la fusée Neptune-5"
+    }
   ]
 };
