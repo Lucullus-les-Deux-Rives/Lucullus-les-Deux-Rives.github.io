@@ -604,6 +604,98 @@ function renderTale(){
   $("story-count").textContent=stories.length>1?"Histoire "+(i+1)+" sur "+stories.length:"";
   $("story-count").style.fontSize=".8rem";
 }
+let factRequest, lastFactSubject;
+function loadFacts(){
+  if(!factRequest) factRequest=fetch("/assets/mini-gideon/facts.json?v=1",{credentials:"same-origin"})
+    .then(r=>{if(!r.ok)throw Error();return r.json()})
+    .catch(()=>{factRequest=null;return null;});
+  return factRequest;
+}
+const factIntents=[
+ ["lieu_naissance", /\b(?:ou .*\b(?:ne|nee)|lieu de naissance|ville natale|ou est ne[e]?)\b/],
+ ["repos", /\b(?:repos electoral|repos)\b/],
+ ["restitution", /\b(?:restitu\w*|rend(?:u|re|it)? les terres|rendu leurs terres)\b/],
+ ["naufrage", /\bnaufrage\b/],
+ ["evacuation", /\b(?:evacu\w*|refug\w*|exode|a mis les habitants a l abri)\b/],
+ ["destination", /\b(?:pelerinage|pelerins|destination|ou (?:allait|se rendait|voulait aller))\b/],
+ ["restitution", /\b(?:rendu la ville|redonne les terres)\b/],
+ ["taille", /\b(?:taille|combien (?:mesure|fait)|mesure combien|hauteur|grand(?:e)? comment|fait combien|mesure t il|mesure t elle|mesurait)\b/],
+ ["age", /\b(?:age|quel age|combien d annees a|a combien d annees)\b/],
+ ["poids", /\b(?:poids|pese|pesait)\b/],
+ ["naissance", /\b(?:naissance|ne|nee)\b/],
+ ["mort", /\b(?:deces|mort|morte|decede|decedee|est mort|est morte|meurt)\b/],
+ ["mandat", /\b(?:mandat|depuis quand .*sherif|sherif depuis|quand .*sherif|date.*sherif|en quelle annee .*sherif|elu.*sherif|de quand a quand)\b/],
+ ["parti", /\b(?:parti|etiquette|sigle|affiliation|sous quelles couleurs)\b/],
+ ["terminus", /\b(?:terminus|quelles extremites)\b/],
+ ["stations", /\b(?:stations|arrets)\b/],
+ ["couleur", /\bcouleur\b/],
+ ["districts", /\b(?:districts|nombre de districts)\b/],
+ ["desserte", /\b(?:dessert|desservi\w*|quelle ligne|quel metro|metro pour)\b/],
+ ["numero", /\b(?:quelle circo(?:nscription)?|numero|dans quelle circo(?:nscription)?|combien la circonscription)\b/],
+ ["ville", /\b(?:quelle ville|quelle commune)\b/],
+ ["fondateur", /\b(?:fondateur|fondatrice|cofondateur|qui a fonde|qui a ouvert|qui a cree|fonde par|cree par)\b/],
+ ["fondation", /\b(?:fondation|origine de la ville|comment .*fond|quand .*fond|quand .*cre)\b/],
+ ["ouverture", /\b(?:ouverture|quand .*ouvert|depuis quand .*ouvert)\b/],
+ ["enfance", /\b(?:enfance|a grandi|grandit|ou .*grandi)\b/],
+ ["origine", /\b(?:origine|originaire|d ou vient|d ou venait|racines)\b/],
+ ["etudes", /\b(?:etudes|etudie|etudiait|quelle ecole|diplome)\b/],
+ ["commande", /\b(?:confie|commande|demande).*\b(?:identite|refonte|logo)\b/],
+ ["club", /\b(?:club|equipe de rugby)\b/],
+ ["horaire", /\b(?:horaire|horaires|quelle heure|tournee|quand passe)\b/],
+ ["surnom", /\b(?:surnom|sobriquet)\b/],
+ ["trophee", /\b(?:trophee|recompense)\b/],
+ ["vainqueur", /\b(?:gagn\w*|remport\w*|vainqueur)\b/],
+ ["organisateurs", /\b(?:quels quartiers|quels cousins|qui s affronte)\b/],
+ ["metier", /\b(?:metier|profession|travaille|travail|que fait|fait quoi|boulot|role|fonction|poste|job)\b/],
+ ["date", /\b(?:quand|date|annee|quelle annee|en quelle annee)\b/],
+];
+const factFiller=new Set(("a as au aux ce cette c de des du d est etaient etait et elle fait faisait il ils l la le les en un une y n ne je tu moi me peut peux pourrais pourrais vous nous s si stp plait merci te dis sais savait svp son sa ses quel quelle quels quelles quoi combien t ca donc et e de pour on que qu a-t etait combien connais").split(" "));
+function currentFactPage(db){
+  const href=location.hash.match(/^#fiche\/[\w-]+/)?.[0];
+  return href && db[href] ? href : null;
+}
+async function answerFact(q,onRoute){
+  const key=norm(q);
+  const intent=factIntents.find(([,re])=>re.test(key));
+  if(!intent)return null;
+  const contextual=lastFactSubject;
+  const [kind,pattern]=intent, db=await loadFacts();
+  const field=kind==="stations"&&!/\b(?:combien|nombre)\b/.test(key) ? "liste_stations" : kind;
+  if(!db)return {say:"Je n’arrive pas à ouvrir mes fiches pour vérifier ce détail. Réessaie dans un instant."};
+  const query=" "+key+" ";
+  const names=Object.entries(db).flatMap(([href,entry])=>entry[1]
+    .filter(alias=>alias.length>=2&&query.includes(" "+alias+" "))
+    .map(alias=>({href,alias}))).sort((a,b)=>b.alias.length-a.alias.length);
+  const longest=names[0]?.alias;
+  let candidates=longest ? [...new Set(names.filter(n=>n.alias.length===longest.length).map(n=>n.href))] : [];
+  // An explicit choice of field can distinguish a territory from its historical
+  // dossier. A longer name always takes precedence over a related shorter name.
+  const have=candidates.filter(h=>db[h][2][field]);
+  if(have.length===1)candidates=have;
+  if(candidates.length>1){
+    const same=candidates.every(h=>db[h][2][field]&&db[h][2][field]===db[candidates[0]][2][field]);
+    if(same)candidates=candidates.slice(0,1);
+    else return {say:"J’ai plusieurs fiches qui correspondent. Laquelle as-tu en tête ?",links:candidates.slice(0,3).map(href=>({href,title:db[href][0],desc:"Consulter la fiche"}))};
+  }
+  if(!candidates.length){
+    const residual=key.replace(pattern," ").trim().split(/\s+/).filter(w=>w&&!factFiller.has(w));
+    if(!residual.length){
+      const implied=contextual||(routeKey===onRoute&&currentFactPage(db));
+      if(implied)candidates=[implied];
+    }
+  }
+  if(!candidates.length)return {say:"Je n’ai pas trouvé ce détail dans mes fiches. Tu peux préciser le nom du personnage, du lieu ou de la ligne ?"};
+  const href=candidates[0], [title,,facts]=db[href];
+  if(routeKey===onRoute) lastFactSubject=href;
+  // A year qualifier should not silently be ignored for dated occasions.
+  const specifiedYear=key.match(/\b(?:19|20)\d{2}\b/)?.[0];
+  const restricted=field==="taille"&& /\b(?:\d+ ans|enfant|adolescent)\b/.test(key) || ["stations","liste_stations"].includes(field)&& /\bentre\b/.test(key);
+  const ans=!restricted&&facts[field];
+  const incompatible=specifiedYear&&ans&&["age","parti","numero","vainqueur","date"].includes(field)&&
+    /\b(?:19|20)\d{2}\b/.test(ans)&&!ans.includes(specifiedYear);
+  return {say:ans&&!incompatible ? ans : "Je n’ai pas trouvé de réponse sûre à ce détail dans mes fiches.",links:[{href,title,desc:ans&&!incompatible?"Fiche source":"Consulter la fiche"}]};
+}
+
 function find(raw){
   const key=norm(raw), query=" "+key+" ";
   const named=index.map(entry=>({entry,score:Math.max(0,...entry.words.map(w=>query.includes(" "+w+" ")?w.length+1:0))}))
@@ -622,12 +714,13 @@ function addResult(parent,{title,desc,href}){
   const small=document.createElement("small");
   small.textContent=desc;a.append(small);parent.append(a);
 }
-function ask(raw){
+async function ask(raw){
   const q=raw.trim().slice(0,140);
   if(!q)return;
   const thread=$("thread"), user=document.createElement("p"), response=document.createElement("div");
   user.className="msg you";user.textContent=q;
   response.className="msg";
+  thread.append(user,response);
   const localRequest=/^(?:raconte(?: moi)? )?(?:une |une autre |l |l histoire de cette page |encore une |une petite )?(?:histoire|anecdote|rumeur)(?: (?:d ici|ici|du coin|sur cette page|de cette page|stp|s il te plait))*$|^(?:raconte(?: moi)? )?(?:cette page|ce lieu|ce personnage|une autre|encore)$/.test(norm(q));
   if(localRequest){
     const stories=nearby && tales[nearby][2];
@@ -642,13 +735,19 @@ function ask(raw){
       response.textContent="Pas de récit sur cette page. Essaie une circonscription ou une fiche du glossaire : j’ai de quoi te faire prendre un détour.";
     }
   }else{
-    const found=find(q);
-    response.textContent=found.length ? found[0].say || "Voilà des fiches qui pourraient t’aider." :
-      "Je n’ai pas trouvé cette fiche. Essaie le nom d’un lieu, d’une ligne ou d’un personnage.";
-    if(found.length)found.forEach(result=>addResult(response,result));
-    else addResult(response,{title:"Ouvrir l’encyclopédie",desc:"Recherche complète sur LDR.world.",href:"#encyclopedie"});
+    const previousRoute=routeKey;
+    const fact=await answerFact(q,previousRoute);
+    if(fact){
+      response.textContent=fact.say;
+      (fact.links||[]).forEach(result=>addResult(response,result));
+    }else{
+      const found=find(q);
+      response.textContent=found.length ? found[0].say || "Voilà des fiches qui pourraient t’aider." :
+        "Je n’ai pas trouvé cette fiche. Essaie le nom d’un lieu, d’une ligne ou d’un personnage.";
+      if(found.length)found.forEach(result=>addResult(response,result));
+      else addResult(response,{title:"Ouvrir l’encyclopédie",desc:"Recherche complète sur LDR.world.",href:"#encyclopedie"});
+    }
   }
-  thread.append(user,response);
   while(thread.childElementCount>25)thread.children[3]?.remove();
   thread.scrollTop=thread.scrollHeight;
 }
@@ -671,7 +770,7 @@ $("next-story").addEventListener("click",()=>{
 $("ask").addEventListener("submit",e=>{e.preventDefault();ask($("question").value);$("question").value=""});
 root.querySelectorAll("[data-ask]").forEach(b=>b.addEventListener("click",()=>ask(b.dataset.ask)));
 root.addEventListener("click",e=>{if(e.target.closest("a")&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)close(false)});
-window.addEventListener("hashchange",updatePage);
+window.addEventListener("hashchange",()=>{lastFactSubject=null;updatePage()});
 window.addEventListener("resize",syncViewport);
 window.visualViewport?.addEventListener("resize",syncViewport);
 window.visualViewport?.addEventListener("scroll",syncViewport);
