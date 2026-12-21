@@ -2501,7 +2501,8 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 </footer>
 
 <script src="/data/coup-enfants-chauves.js"></script>
-<script src="/data/circonscriptions-galeries.js?version=galeries-31-33-34"></script>
+<script src="/data/circonscriptions-galeries.js?version=saint-pierre-36"></script>
+<script src="/data/saint-pierre-savignates.js?version=36"></script>
 <script src="/data/personnages.js?version=decors-candidats-25-34"></script>
 <script>
 
@@ -2621,12 +2622,13 @@ async function loadCatalogue() {
 
 function createCover(page) {
   const config = getImageConfig(page);
+  const district36 = cleanId(page?.id) === "43d9b1f3b04a81cc9711fed233cdded8" ? districtGalleryArt(page) : null;
 
-  if (!config?.cover) {
+  if (!config?.cover && !district36) {
     return null;
   }
 
-  const url = safeImagePath(config.cover);
+  const url = district36 || safeImagePath(config.cover);
 
   if (!url) {
     return null;
@@ -3701,7 +3703,8 @@ function renderBlocks(blocks, parent, depth = 0) {
       if (
         typeof block.src === "string" &&
         (block.src.startsWith("/assets/notion/") ||
-          /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-5])\/\d{2}-[a-z0-9-]+\.webp$/.test(block.src) ||
+          /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-6])\/\d{2}-[a-z0-9-]+\.webp$/.test(block.src) ||
+          /^\/images\/savignates\/(?:0[1-3]-)?[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:victoire-de-thermes|vladimir-frigov|vulcania-fuego|yann-le-boustillec)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:robert-bourgluc|sophie-keynal|sylvie-sachotine|tony-la-sardine)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/(?:oceane-givrelle|pasquale-boustillano|philippe-de-saint-frank|richard-casinot)\/0[1-4]-[a-z0-9-]+\.webp$/.test(block.src) ||
@@ -4320,14 +4323,14 @@ function renderGroupedBlocks(page, target, skipHeading = "") {
   beautifyNotionLinks(target);
 }
 
-const TERRITORY_DIRECTORY_ART = [{"n":"01","image":"/assets/notion/9ca9a0ed1b67358c89e2.jpg"},{"n":"02","image":"/assets/notion/116a97c4a4672004490d.jpg"},{"n":"03","image":"/assets/notion/3962d2ea6147a9cd4103.jpg"},{"n":"04","image":"/assets/notion/2af0237f123780c23eea.jpg"},{"n":"05","image":"/assets/notion/b1b44cef529c8e63cdd7.png"},{"n":"06","image":"/assets/notion/df7c0d60f4491d5f5e9e.jpg"},{"n":"07","image":"/assets/notion/5c88a8adbcd48f57aed3.jpg"},{"n":"08","image":"/assets/notion/6fe2a3cf63dddb253fe8.jpg"},{"n":"09","image":"/assets/notion/89df2165ae62eca1f1c5.png"},{"n":"10","image":"/assets/notion/a112a761c95f89492496.png"},{"n":"11","image":"/assets/notion/67e09b23aa571613a922.png"},{"n":"12","image":"/assets/notion/e88fd2d4a63ee81aae4d.png"},{"n":"13","map":"capital","center":[1643,1504]},{"n":"14","map":"capital","center":[1182,1751]},{"n":"15","map":"capital","center":[2213,947]},{"n":"16","map":"capital","center":[2062,1457]},{"n":"17","map":"capital","center":[2120,499]},{"n":"18","map":"capital","center":[2314,226]},{"n":"19","map":"capital","center":[1697,398]},{"n":"20","map":"capital","center":[1008,632]},{"n":"21","map":"capital","center":[1226,439]},{"n":"22","map":"capital","center":[1596,194]},{"n":"23","map":"capital","center":[601,1175]},{"n":"24","map":"capital","center":[2525,851]},{"n":"25","map":"metro","center":[2542,2258]},{"n":"26","map":"metro","center":[90,1255]},{"n":"27","map":"metro","center":[1660,44]},{"n":"28","map":"metro","center":[2506,2092]},{"n":"29","map":"metro","center":[2543,1163]},{"n":"30","map":"metro","center":[1987,1155]},{"n":"31","map":"metro","center":[2683,2000]},{"n":"32","map":"metro","center":[995,100]},{"n":"33","map":"metro","center":[1483,1182]},{"n":"34","map":"metro","center":[2554,3330]},{"n":"35","map":"metro","center":[833,2352]}];
+const TERRITORY_DIRECTORY_ART = [{"n":"36","image":"/images/circonscriptions/36/01-ville.webp"},{"n":"01","image":"/assets/notion/9ca9a0ed1b67358c89e2.jpg"},{"n":"02","image":"/assets/notion/116a97c4a4672004490d.jpg"},{"n":"03","image":"/assets/notion/3962d2ea6147a9cd4103.jpg"},{"n":"04","image":"/assets/notion/2af0237f123780c23eea.jpg"},{"n":"05","image":"/assets/notion/b1b44cef529c8e63cdd7.png"},{"n":"06","image":"/assets/notion/df7c0d60f4491d5f5e9e.jpg"},{"n":"07","image":"/assets/notion/5c88a8adbcd48f57aed3.jpg"},{"n":"08","image":"/assets/notion/6fe2a3cf63dddb253fe8.jpg"},{"n":"09","image":"/assets/notion/89df2165ae62eca1f1c5.png"},{"n":"10","image":"/assets/notion/a112a761c95f89492496.png"},{"n":"11","image":"/assets/notion/67e09b23aa571613a922.png"},{"n":"12","image":"/assets/notion/e88fd2d4a63ee81aae4d.png"},{"n":"13","map":"capital","center":[1643,1504]},{"n":"14","map":"capital","center":[1182,1751]},{"n":"15","map":"capital","center":[2213,947]},{"n":"16","map":"capital","center":[2062,1457]},{"n":"17","map":"capital","center":[2120,499]},{"n":"18","map":"capital","center":[2314,226]},{"n":"19","map":"capital","center":[1697,398]},{"n":"20","map":"capital","center":[1008,632]},{"n":"21","map":"capital","center":[1226,439]},{"n":"22","map":"capital","center":[1596,194]},{"n":"23","map":"capital","center":[601,1175]},{"n":"24","map":"capital","center":[2525,851]},{"n":"25","map":"metro","center":[2542,2258]},{"n":"26","map":"metro","center":[90,1255]},{"n":"27","map":"metro","center":[1660,44]},{"n":"28","map":"metro","center":[2506,2092]},{"n":"29","map":"metro","center":[2543,1163]},{"n":"30","map":"metro","center":[1987,1155]},{"n":"31","map":"metro","center":[2683,2000]},{"n":"32","map":"metro","center":[995,100]},{"n":"33","map":"metro","center":[1483,1182]},{"n":"34","map":"metro","center":[2554,3330]},{"n":"35","map":"metro","center":[833,2352]}];
 // Les galeries fournies pour les circonscriptions alimentent aussi leurs miniatures.
 function districtGalleryArt(page) {
   if (!page || typeof LDR_DISTRICT_GALLERIES === "undefined") return null;
   const gallery = LDR_DISTRICT_GALLERIES[cleanId(page.id)];
   const cover = Array.isArray(gallery) ? gallery[0]?.src : null;
   return typeof cover === "string" &&
-    /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-5])\/\d{2}-[a-z0-9-]+\.webp$/.test(cover) ? cover : null;
+    /^\/images\/circonscriptions\/(?:0[1-9]|[12]\d|3[0-6])\/\d{2}-[a-z0-9-]+\.webp$/.test(cover) ? cover : null;
 }
 function decorateTerritoryDirectory(directory) {
   for (const card of directory.querySelectorAll(".encyclopedia-card")) {
@@ -4368,7 +4371,7 @@ function addTerritoryFilter(article, directory) {
     const number = card.dataset.territoryNumber || card.textContent.match(/^(\d{2})\s*—/)?.[1];
     if (!number) return [];
     const n = Number(number);
-    return [{card, text: normalize(card.textContent), area: n < 25 ? "capitale" : n < 35 ? "metropole" : "vert-bois"}];
+    return [{card, text: normalize(card.textContent), area: n < 25 ? "capitale" : n === 35 ? "vert-bois" : "metropole"}];
   });
   const filter = directoryFilter("territoire", "Rechercher un territoire", "Zone", [
     ["capitale", "Capitale"], ["metropole", "Métropole extérieure"], ["vert-bois", "Vert-Bois-Rives"]
@@ -5377,7 +5380,7 @@ function loadCharacterPortraits() {
 
 function characterDirectoryPortrait(person) {
   const record = characterPortraits?.byId?.[cleanId(person.page?.id)] ?? characterPortraits?.byName?.[characterKey(person.name)];
-  const thumbnail = record?.[1];
+  const thumbnail = record?.[1] ?? LDR_SAVIGNATES_THUMBNAILS[cleanId(person.page?.id)];
   if (typeof thumbnail !== "string" || !/^[a-z0-9+/]+={0,2}$/i.test(thumbnail)) return null;
   const image = el("img","ldr-character-portrait");
   image.alt = "";
@@ -5724,6 +5727,8 @@ const LDR_VAL_DU_NORD = [
 ];
 const relatedNotionBlockIds = new Set(LDR_VAL_DU_NORD.map(([, id]) => id));
 const relatedSpecificGroups = [
+  ["43d9b1f3b04a81cc9711fed233cdded8", "43d9b1f3b04a81a2bc37cd0aa951c8ab", "43d9b1f3b04a8175b25fdce1bf74feab", "43d9b1f3b04a8163b430f49315ba3ad1"],
+  ["43d9b1f3b04a81a2bc37cd0aa951c8ab", "4259b1f3b04a80ce8386df49d0d48ded", "41b9b1f3b04a81d78be4c295e6bda588"],
   // Pont Théran Climbet, dont les deux rives sont décrites dans les fiches 03 et 09.
   ["41b9b1f3b04a8166b15df9e635068387", LDR_SANTA_MARIA],
   ["41b9b1f3b04a8166b15df9e635068387", "4249b1f3b04a809c9704c3657bd22d04", "41b9b1f3b04a8174a0c7d8783c769f7e"],
@@ -5913,6 +5918,7 @@ function addRelatedKnowledge(target, id) {
 
 // L’habillage des dossiers n’altère pas les textes, images et renvois de la source.
 const LDR_DOSSIER_PILOTS = {
+  "43d9b1f3b04a81a2bc37cd0aa951c8ab": {"kicker": "Chronique · Métropole extérieure", "intro": "Des pèlerins font naufrage en route pour Jérusalem. Leur bourg grandit autour du canal, puis ses habitants trouvent refuge à Lucullus avant de retrouver leurs terres sous la protection de Baboush IV.", "facts": [["Naufrage", "Vers 1211"], ["Bataille", "12 juillet 1231"], ["Charte royale", "12 juillet 1232"], ["Repos électoral", "2027"]], "timelineTitle": "Le naufrage, l’exode et le retour", "timeline": [["Vers 1211", "San Pietro et les pèlerins font naufrage", "Les rescapés fondent un bourg sur la rive."], ["1231", "Oscar évacue les habitants", "Les familles sont accueillies à Lucullus."], ["12 juillet 1232", "La charte royale", "Baboush IV restitue les terres et accorde sa protection."], ["2027", "La 36ᵉ en repos", "Aucun scrutin parlementaire local."]], "people": [["43d9b1f3b04a8175b25fdce1bf74feab", "San Pietro, dit Pierre", "Premier dirigeant du bourg"], ["43d9b1f3b04a8163b430f49315ba3ad1", "Oscar Benedictinos", "Organise le départ des Savignates"], ["4219b1f3b04a81f29290d4f332defc6a", "Baboush IV", "Restitue les terres"]]},
   "4249b1f3b04a809c9704c3657bd22d04": {
     kicker:"Dossier historique · XIIIᵉ siècle",
     title:"Bataille du Mont Lucullus",
@@ -6246,7 +6252,7 @@ function renderHistoricalDossier(page, article) {
   article.classList.add("ldr-dossier-body","ldr-editorial-prose");
   const timeline = appendReadingTimeline(wrap,pilot.timeline || LDR_READING_PILOTS[id]?.timeline || readingTimeline(page),pilot.timelineTitle);
   if (timeline) nav.appendChild(dossierJump(timeline,pilot.timeline ? "En quatre temps" : "Le fil des événements"));
-  const figures = appendReadingPeople(wrap,pilot.figures || readingNames(page),
+  const figures = appendReadingPeople(wrap,pilot.people || pilot.figures || readingNames(page),
     pilot.figures ? "Quatre figures de la bataille" : "Personnages cités");
   if (figures) nav.appendChild(dossierJump(figures,"Les personnages"));
 
@@ -6304,7 +6310,8 @@ function renderDetail(page) {
   const id = cleanId(page.id);
   const territory = CAPITAL_ZONES.some(zone => cleanId(zone[2]) === id);
   const places = METROPOLIS_ZONES.slice(1).filter(zone => cleanId(zone[2]) === id);
-  const number = territory || places.length ? page.title?.match(/^(0[1-9]|[12]\d|3[0-4]) — /)?.[1] : null;
+  const number = id === "43d9b1f3b04a81cc9711fed233cdded8" ? "36" :
+    territory || places.length ? page.title?.match(/^(0[1-9]|[12]\d|3[0-4]) — /)?.[1] : null;
   const city = places.length === 1 ? places[0][0] : null;
   const title = page.title || "Fiche";
 
@@ -6777,6 +6784,22 @@ function applyRiwallChronology(root) {
   walk(root);
 }
 
+// Only local artwork is added; Notion remains the source of the four texts.
+const LDR_SAVIGNATES_THUMBNAILS = {"43d9b1f3b04a8175b25fdce1bf74feab": "UklGRmYEAABXRUJQVlA4IFoEAABQEgCdASowADAAPkkgjUOioiGXHfzMKASEoAnTKEgsyBLV1fIlkIjbOeYDoZbzN6AHSlf3+0BNyv2n8GvMfxR+lIwZwH0p/VeYHeD7rU3ZNXiH0imPL0D89H1f7BfSlVXYTeZqVsx//2F4N0U1nF+LGZVie9sprnmJBEqfOl3LlxGnb/LgLwMtg24oqpqc+BMV9mY5iEIBHojaAAD+/63xffGvb6T68pWnT7i5OfveQwaYWvlqPiHkjuziYwCi4FpsZ+VZo9/sNL73HEnubTnPS5ZsD2NtieNf1vwPRub3v+CPfIN3C7lSP52BD4Trei26KQQJ8gk/6uebKdJiP/miXKzqh/uzd0Lqqa6SXYfdGrKd/2He9VjzioZMhB2h3DxypMHzx0UGMuPUtpjjqCBLPkTZC5IO3ECA51ofYzM22fQBG5RsMOaoPxpQrcrzDirlVBCzl9ihaLCVPFv+60eJREZ5cvQV25nfce+P/8zkDwJoiPxGjgmtbzGEzuJRnWDmRYU5yPsHwt57FtDaasPBst3b/zfugLeZk23lRVh4HdGmFdJ9Wqj4jNcAFYM3YO+z6DHmqH8I9uoWcc0hMP5dTbmj5kAT12uAAsqQnfLOGs4YmISDRA27kKfENIMgs2cNulN15b70vA4Zh9Z8YcysoDV7Mzh9JfcuF5Cgp7sOY4VDzD/rSNrnBEEgHggCGDbVr93Mc4BN+rwq2VmBm4IIkMmhfbklt6KcmLyPN+hRXRXnxmCL4nN398Ri8FyQ1j/H2FUzk6dP7fJhPpBmjlRCexzdmFa4fnGG9mMyyYPzMvhjQ7a4m+77tDjmSstqnF25iqvkiLR3Lm2GD2c9B6QXKx55MCu7UnvOGbVRs0ptr6dk3W1Cu+WoeVXM6k6hAacGKXJQGaLMdB9eYTaCkPTWeb3uDDRvKtlhQqS6qE+mfISkDgcPKbRHmNih45tcxKjAiC7I69F44c4oKwEfbaoiU5P/jr5ku+EN+x/VuAExfJv19/ewAbwL/bbmXzR08FQqCFe+TVRU303G9+ZnuLDDHothN/D7loeLtTFbv1MEF4fRcaopXV8Hz2to7Pac2/8nO2l3cx33AJLhsXbYnJyl+V3cTNRC9NyPvLRSwt3JHE0Top9HKnlZK639uyQLkuCiudkWkTbutFxseaUsPZ/pK9tIVGVu2jlwsFUZYnaL2zEklBKkJUv9aHk5X2d+0gMKbyAsam84k+GF5A1UjyHSRmyA7owzSRv7/nJyVAImpRsa5hm9y6i+Vm5z2OdIT6f/2PG46MIT9i8RTvOd/ivuSKm9nDj13WWL/EVg048ZybyfXnalSYpvYgT7wWboCAgMfn0uy/ptcAaHCyhEZWfUHVZwJscUsIp32/KlRDdOl6qn/mCvkX3PbNqeUiuoJ6lKYSR4gK9HnCUF89BDaa7mizUjiQmxUnD80jBTSF1yaaqdg8k7VD0cR0zRWxmaf5qJQ4GlLE/EAAAA", "43d9b1f3b04a8163b430f49315ba3ad1": "UklGRt4EAABXRUJQVlA4INIEAABQFQCdASowADAAPkkgjEQioiEXHfzMKASEswBOmUI7R+Q8wSrv4rWESy9U84DbH87B6K/9Nvlm8l/3i0QGgmdb3zfCRC+wu5d8AfdDkv3b2r3oBexP0f/f+DJqLyYmSB5j57/QMzqfS//l9wj9eetp6Iwd/naThL1BGWW2H62F1ShyKzLyCAnQKWrrzysV6aBYu2vADsm2Tg215zPCIPxYvg5vY4s/TPfs3sK7tCCGL6neAAD+/M9vxDUFTWncmmRPQtF8CWV4BJFTsfUF7BF5KWKKCHC+0bILgCyTDjKmk7ILmKIlVYqM8vUoqVrpW+tad/GCbnps6fcnBJsReV45E9UKOCPZNeBLcv7Ts4WWN2JzLlCL51aGGIKv+G+cK64yzvNZy4gD8fDNXV7fzU6MycFAqF9cTRcZtarn4Y9S38cs/N/AyMvebgCj98qKBKstWDtDy4AsWiAYuPtk2zy+zKlZkX455OhNOYoayykyxqeWekZmZuW3w1MjvPvjKQXXCt+DYfkzgJT7yXQeUXaHzjwpqhJaWJjMpJLuEFOOyJs2oBO7uROrNR0bUalmwIfOj7xk/j1dr3oPZ6INMXJpOtEs+cy/mlrVsOBep92WNRpc3EveZQJYstQFfet+cL/YCdRH/CQCjsBnp1Tf/Bs6bUiB0H7lU7DKe8LLf+vw9ze9DRM77L97pn421EeobK56XUhKO8xJ8+rkIASzhZtTh9/kyILNXvYg989CI/fHnIyVrnG1QfOV3u/pA/Dk8UB4ZpEZv/RQ/NDbqMx+cv5WLte6d20TbhjLWIC9AuEnJ0jCdLXFSLMgwmHSQPXLzbE6QEMb/cREqKBor1LjP25b/+PdsbDae86mIEawS6vU8x+MdHjLX0NTR4HHLKmMKI6dfjDvXcYcLTnXWIeXbgO5WVdP157KZf4D7aaxrdzKJhX0Nx/zKXDMBdfz6G4AwrOPnEVPUoOsXpK7HS95J95YNBT9Olgc37UXJzvXFCcOaEOXQ7jBYRAqPrqIDjoXud86D87Cz9QMD3xJKORJM3tJbehFbSsCN9OZXpR+GcwLS+o9XZVKVKcGTDrZpXhj50SEY6VOT5x7GzNJNRKmvAkVTSbv62goFn+B7W6PJLo13kupxSlX/3NqojrjvJK3EvwikEOVOotuNz8ZNwSZIaOpcYMMa4Yh+43OWyaCo/AoQ6kuww+lPRC7ZP1tTFJgXdukW5ykL0lnqUnp2t5K3uzKZ0NgvV1rM6sVy2KBWTMEpWjzt8ay0dkS0z/8RMUE5XZ692TPc4SkU49pQSziF5/4nsZaySaOaMjJIEXzsbE4rMg3yBS/BdJpmCtFW3tMkJLzuR6olqg7g32ELU5vCwL8elryWyp2fXmwJaJQyEwBJM/JcdH77567wkYw+HD+JKPoRL1cToXNXnXP6FeevdPLnk9Yg43+sDu3+BqqeWMX8ca+S1Ddl/3BI/os+D2dbVHJnM1NzodPZFKhfDwCHmec8YeBnLrQdbHGyjdCKRyeU7NYyftVp40lINLZn9vyWSIzffYFUBj1L/jCYWSzqkRqkNdeuNEgTgfWP5WL3Pwtjfg918Qz3fggPHqz/6ndMCe/GR6FttcwPAwcCZ8DT06rjnVRe67ZfYEeW3Z6kSL1AAAA"};
+const LDR_SAVIGNATES_ART = {"43d9b1f3b04a81a2bc37cd0aa951c8ab": [{"heading": "Le pèlerinage qui s’arrêta au bord du canal", "block": {"type": "image", "src": "/images/savignates/01-le-naufrage-des-pelerins.webp", "width": 1440, "height": 810, "alt": "San Pietro et les pèlerins atteignent la rive après le naufrage.", "caption": "San Pietro et les pèlerins atteignent la rive après le naufrage."}}, {"heading": "Oscar Benedictinos et ceux qui ne sont pas repartis", "block": {"type": "image", "src": "/images/savignates/02-oscar-et-le-depart-des-familles.webp", "width": 1440, "height": 810, "alt": "Oscar reste à Saint-Pierre pendant le départ des dernières familles.", "caption": "Oscar reste à Saint-Pierre pendant le départ des dernières familles."}}, {"heading": "Un an jour pour jour", "block": {"type": "image", "src": "/images/savignates/03-la-charte-et-le-retour.webp", "width": 1440, "height": 810, "alt": "Le retour des Savignates et la remise de la charte royale en 1232.", "caption": "Le retour des Savignates et la remise de la charte royale en 1232."}}], "43d9b1f3b04a8175b25fdce1bf74feab": [{"heading": "", "block": {"type": "image", "src": "/images/savignates/san-pietro.webp", "width": 1254, "height": 1254, "alt": "San Pietro, dit Pierre, premier dirigeant de Saint-Pierre-des-Savignates.", "caption": "San Pietro, dit Pierre, premier dirigeant de Saint-Pierre-des-Savignates."}}], "43d9b1f3b04a8163b430f49315ba3ad1": [{"heading": "", "block": {"type": "image", "src": "/images/savignates/oscar-benedictinos.webp", "width": 1254, "height": 1254, "alt": "Oscar Benedictinos, dirigeant de Saint-Pierre-des-Savignates en 1231.", "caption": "Oscar Benedictinos, dirigeant de Saint-Pierre-des-Savignates en 1231."}}]};
+function applySavignatesArt() {
+  for (const [id, entries] of Object.entries(LDR_SAVIGNATES_ART)) {
+    const page = getPage(id);
+    if (!Array.isArray(page?.blocks)) continue;
+    for (const {heading, block} of entries) {
+      if (page.blocks.some(other => other.src === block.src)) continue;
+      const at = heading ? page.blocks.findIndex(other => other.text?.trim() === heading) : -1;
+      if (at < 0 && heading) page.blocks.push(block);
+      else page.blocks.splice(at + 1, 0, block);
+    }
+  }
+}
+
 async function startEncyclopedia() {
   try {
     const response = await fetch(
@@ -6803,6 +6826,21 @@ async function startEncyclopedia() {
 
     applyRiwallChronology(data.root);
     buildIndex(data.root);
+    const savignates = typeof LDR_SAVIGNATES_PUBLIC === "undefined" ? [] : LDR_SAVIGNATES_PUBLIC;
+    for (const {parent, page} of savignates) {
+      const section = getPage(parent);
+      if (section && !getPage(page.id)) {
+        section.subpages = [...(section.subpages || []), page];
+        buildIndex(page, section);
+      }
+    }
+    const atlasIntro = getPage(SECTION_IDS.geographie)?.blocks?.find(block =>
+      block.text?.startsWith("Cette rubrique rassemble 34 circonscriptions électorales"));
+    if (atlasIntro && getPage("43d9b1f3b04a81cc9711fed233cdded8")) {
+      atlasIntro.text = "L’Atlas présente les 34 circonscriptions qui votent en 2027, Vert-Bois-Rives (35), territoire autonome, et Saint-Pierre-des-Savignates (36), en repos électoral. Les fiches regroupent lieux, photographies et repères historiques.";
+      atlasIntro.rich_text = [{text: atlasIntro.text, type: "text"}];
+    }
+    applySavignatesArt();
     const history = getPage(SECTION_IDS.histoire);
     if (history && typeof LDR_COUP_FICHE !== "undefined") {
       history.subpages = [...(history.subpages || []), LDR_COUP_FICHE];
