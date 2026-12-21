@@ -1,13 +1,414 @@
 (() => {
 "use strict";
 if(window.top!==window.self || new URLSearchParams(location.search).has('integre') || document.getElementById('mini-gideon')) return;
-const markup="<div class=\"invitation\" id=\"mg-invite\" hidden><button class=\"invite\" id=\"mg-read-invite\">✦ Une rumeur du coin à te raconter…</button><button class=\"quiet\" id=\"mg-dismiss\" aria-label=\"Ignorer l’invitation\">×</button></div>\n<button class=\"launcher\" id=\"mg-launcher\" aria-expanded=\"false\" aria-controls=\"mg-panel\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"> <span>Parler à Gidéon</span></button>\n<section class=\"panel\" id=\"mg-panel\" aria-labelledby=\"mg-panel-title\" hidden>\n<header class=\"ph\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"><div><h2 id=\"mg-panel-title\">Mini Gidéon</h2><div class=\"sub\">Explorateur verdelin · Guide de LDR.world</div></div><button class=\"quiet\" id=\"mg-close\" aria-label=\"Fermer Mini Gidéon\">×</button></header>\n<div class=\"tabs\" aria-label=\"Mode de Gidéon\"><button id=\"mg-guide-tab\" aria-controls=\"mg-guide\" aria-pressed=\"true\">Trouver une fiche</button><button id=\"mg-story-tab\" aria-controls=\"mg-story\" aria-pressed=\"false\">Mes histoires</button></div>\n<div class=\"pane\" id=\"mg-guide\">\n<div class=\"thread\" id=\"mg-thread\" role=\"log\" aria-label=\"Conversation avec Gidéon\" aria-live=\"polite\"><p class=\"msg\">Salut, moi c’est Gidéon. Je connais quelques chemins dans l’Atlas. Qu’est-ce que tu cherches&nbsp;?</p></div>\n<div class=\"examples\" aria-label=\"Exemples de questions\"><button type=\"button\" data-ask=\"Où trouver l’arbre des Cody ?\">Arbre des Cody</button><button type=\"button\" data-ask=\"Raconte-moi l’histoire de Saint-Pierre\">Saint-Pierre</button><button type=\"button\" data-ask=\"Où passe la ligne 11 ?\">Ligne 11</button></div>\n<form class=\"compose\" id=\"mg-ask\"><input id=\"mg-question\" name=\"question\" aria-label=\"Question pour Gidéon\" placeholder=\"Où est-ce que je trouve… ?\" maxlength=\"140\" autocomplete=\"off\" style=\"font-size:16px\" required><button>Envoyer</button></form>\n</div>\n<div class=\"pane tale\" id=\"mg-story\" hidden><div class=\"tag\">Carnet de Gidéon · Anecdote inventée</div><label class=\"story-choice\" for=\"mg-story-choice\">Lieu <select id=\"mg-story-choice\"><option value=\"saint\">Saint-Pierre-des-Savignates</option><option value=\"asteroide\">Astéroïde City</option><option value=\"linea\">La Linea</option></select></label><h3 id=\"mg-tale-title\"></h3><p id=\"mg-tale-body\"></p><a class=\"result\" id=\"mg-tale-link\">Ouvrir la fiche du lieu ↗</a></div>\n<div class=\"footer\">Guide de LDR.world · Tes questions restent sur cet appareil.</div>\n</section>\n";
+const markup="<div class=\"invitation\" id=\"mg-invite\" hidden><button class=\"invite\" id=\"mg-read-invite\">✦ Une rumeur du coin à te raconter…</button><button class=\"quiet\" id=\"mg-dismiss\" aria-label=\"Ignorer l’invitation\">×</button></div>\n<button class=\"launcher\" id=\"mg-launcher\" aria-expanded=\"false\" aria-controls=\"mg-panel\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"> <span>Parler à Gidéon</span></button>\n<section class=\"panel\" id=\"mg-panel\" aria-labelledby=\"mg-panel-title\" hidden>\n<header class=\"ph\"><img class=\"face\" alt=\"\" src=\"/assets/mini-gideon/portrait.webp\"><div><h2 id=\"mg-panel-title\">Mini Gidéon</h2><div class=\"sub\">Explorateur verdelin · Guide de LDR.world</div></div><button class=\"quiet\" id=\"mg-close\" aria-label=\"Fermer Mini Gidéon\">×</button></header>\n<div class=\"tabs\" aria-label=\"Mode de Gidéon\"><button id=\"mg-guide-tab\" aria-controls=\"mg-guide\" aria-pressed=\"true\">Trouver une fiche</button><button id=\"mg-story-tab\" aria-controls=\"mg-story\" aria-pressed=\"false\">Mes histoires</button></div>\n<div class=\"pane\" id=\"mg-guide\">\n<div class=\"thread\" id=\"mg-thread\" role=\"log\" aria-label=\"Conversation avec Gidéon\" aria-live=\"polite\"><p class=\"msg\" id=\"mg-greeting\">Salut, moi c’est Gidéon. Je connais quelques chemins dans l’Atlas. Qu’est-ce que tu cherches&nbsp;?</p><a id=\"mg-village-detour\" class=\"result\" hidden>Aller plutôt à Vert-Bois-Rives ↗</a><div id=\"mg-chatter\" class=\"msg\" hidden><small id=\"mg-chatter-label\">Anecdote inventée</small><p id=\"mg-chatter-text\" style=\"margin:.35em 0 0\"></p></div></div>\n<div class=\"examples\" aria-label=\"Exemples de questions\"><button type=\"button\" data-ask=\"Où trouver l’arbre des Cody ?\">Arbre des Cody</button><button type=\"button\" data-ask=\"Raconte-moi l’histoire de Saint-Pierre\">Saint-Pierre</button><button type=\"button\" data-ask=\"Où passe la ligne 11 ?\">Ligne 11</button></div>\n<form class=\"compose\" id=\"mg-ask\"><input id=\"mg-question\" name=\"question\" aria-label=\"Question pour Gidéon\" placeholder=\"Où est-ce que je trouve… ?\" maxlength=\"140\" autocomplete=\"off\" style=\"font-size:16px\" required><button>Envoyer</button></form>\n</div>\n<div class=\"pane tale\" id=\"mg-story\" hidden><div class=\"tag\">Carnet de Gidéon · Anecdote inventée</div><label class=\"story-choice\" for=\"mg-story-choice\">Lieu <select id=\"mg-story-choice\"></select></label><h3 id=\"mg-tale-title\"></h3><p id=\"mg-tale-body\"></p><a class=\"result\" id=\"mg-tale-link\">Explorer cette page ↗</a><button type=\"button\" class=\"result\" id=\"mg-next-story\">Une autre histoire</button><span id=\"mg-story-count\" aria-live=\"polite\"></span></div>\n<div class=\"footer\">Guide de LDR.world · Tes questions restent sur cet appareil.</div>\n</section>\n";
 const atlas="#geographie-territoires";
 const places={
  saint:{story:'La statue qui avait froid aux pieds',body:'Ce matin-là, quelqu’un avait tricoté deux chaussettes immenses pour les Pieds de Saint-Pierre. À midi, on les avait déjà réquisitionnées pour faire des voiles au premier bateau du canal. J’aurais demandé au sculpteur son avis, mais il n’a pas bougé d’un orteil.',href:'#fiche/43d9b1f3b04a81cc9711fed233cdded8'},
  asteroide:{story:'Le galet qui voulait être shérif',body:'On a trouvé un galet sur la chaise du shérif, avec une minuscule étoile au-dessus. Personne n’a vu qui l’avait élu. Il serait resté en poste toute la semaine si un courant d’air ne l’avait pas fait rouler hors du bureau.',href:'#fiche/41b9b1f3b04a8113b028e78ff094b422'},
  linea:{story:'La rame qui attendait le goûter',body:'Un jour, sur la ligne 11, une rame serait restée à quai le temps que les employés finissent leur goûter. Depuis, j’emporte toujours deux biscuits : un pour moi, et un au cas où elle déciderait de s’arrêter de nouveau.',href:'#fiche/41b9b1f3b04a81458939f74e2370825d'}
 };
+const tales = {
+ "accueil": [
+  "Les Deux Rives",
+  "#accueil",
+  [
+   [
+    "Le banc qui voulait voir les deux rives",
+    "J’ai trouvé sur les quais un banc orienté pile vers le fleuve. Un matin, des riverains l’ont tourné vers leur rive. Le soir, ceux d’en face sont venus le retourner. Au bout d’une semaine, le banc avait des dossiers des deux côtés et plus personne ne savait comment s’asseoir."
+   ],
+   [
+    "La clé de la ville",
+    "On m’a demandé de rapporter la clé de la ville à la mairie. Elle tenait à peine dans mon sac. À l’arrivée, le gardien a sorti une toute petite clé pour ouvrir la vitrine de la grande. Depuis, je ne sais plus laquelle ouvre vraiment la ville."
+   ]
+  ]
+ ],
+ "geographie": [
+  "Atlas des territoires",
+  "#geographie-territoires",
+  [
+   [
+    "L’île qui bougeait sur la carte",
+    "En recopiant le plan près du fleuve, j’ai posé mon sandwich sur une île pour que le papier ne s’envole pas. Quand j’ai repris mon crayon, l’île avait disparu. Il m’a fallu un déjeuner entier pour comprendre qu’elle n’avait pas bougé : c’était une miette."
+   ],
+   [
+    "La boussole susceptible",
+    "Une dame m’a prêté une boussole qui ne donnait le nord que si on lui disait bonjour. Je lui ai dit au revoir par politesse. Elle m’a ramené exactement devant la dame."
+   ]
+  ]
+ ],
+ "histoire": [
+  "Histoire et culture",
+  "#histoire",
+  [
+   [
+    "Les deux dates du même mardi",
+    "J’ai retrouvé deux chroniques qui racontaient le même mardi à un an d’écart. J’allais écrire un traité sur le mystère quand l’archiviste m’a fait remarquer que j’avais pris la date de retour du livre pour celle du récit."
+   ],
+   [
+    "La bataille du bas de page",
+    "Un copiste avait oublié le nom d’un village. Il a laissé un blanc, et son apprenti y a dessiné une chèvre. Trois lecteurs ont ensuite cru que le village s’appelait La Chèvre. J’ai regardé la marge : même son nom était écrit plus lisiblement que le reste."
+   ]
+  ]
+ ],
+ "transports": [
+  "Métros et transports",
+  "#transports",
+  [
+   [
+    "Le ticket qui connaissait le chemin",
+    "Un voyageur m’a assuré que son billet le ramenait toujours à sa station. Je l’ai suivi : il descendait dès qu’il reconnaissait sa boulangerie. En fait, le seul à connaître le chemin, c’était son nez."
+   ],
+   [
+    "La correspondance pliée en quatre",
+    "Quelqu’un avait plié son plan de métro pour rapprocher deux stations. Il m’a demandé pourquoi la correspondance prenait toujours aussi longtemps. Je lui ai proposé d’essayer avec les yeux fermés. Il a surtout perdu son plan."
+   ]
+  ]
+ ],
+ "personnages": [
+  "Le glossaire",
+  "#personnages",
+  [
+   [
+    "Le portrait mal rangé",
+    "Au glossaire, j’ai trouvé mon portrait rangé à la lettre C. J’ai demandé si c’était à cause de mon chapeau. La dame m’a répondu que non : c’était le portrait du chapeau, et que moi, j’étais en bas à droite."
+   ],
+   [
+    "L’habitant entre deux lettres",
+    "J’ai vu un monsieur passer sa journée entre les rayons M et N. J’ai cru qu’il cherchait son nom. Pas du tout : c’était le seul endroit du glossaire où le soleil chauffait assez pour faire sa sieste."
+   ]
+  ]
+ ],
+ "agenda": [
+  "Les fêtes de Lucullus",
+  "#agenda",
+  [
+   [
+    "Le réveil du jour férié",
+    "J’ai mis mon réveil à l’heure de la fête. Il a sonné un jour trop tôt. Le voisin, ravi, a proposé qu’on en fasse une tradition : la veille du jour férié où on vérifie que tout le monde sait encore se lever."
+   ],
+   [
+    "Le marchand du lendemain",
+    "Au Marché des Sept Cloches, j’ai demandé à un marchand quand reviendrait sa brioche. « Demain », m’a-t-il dit. Le lendemain, son écriteau portait toujours le même mot. J’ai fini par acheter du pain : lui, au moins, était écrit au présent."
+   ]
+  ]
+ ],
+ "elections": [
+  "Les élections",
+  "#elections",
+  [
+   [
+    "Le pupitre qui se présentait",
+    "Un organisateur avait collé par erreur un portrait de pupitre sur une affiche. Le pupitre n’a tenu aucun discours, n’a pas interrompu les autres et a gardé le silence sur ses promesses. Je l’ai trouvé très convaincant, jusqu’à ce qu’on me rappelle qu’il n’était pas candidat."
+   ]
+  ]
+ ],
+ "quiz": [
+  "Le quiz",
+  "#quiz",
+  [
+   [
+    "La quatrième réponse",
+    "J’ai longtemps coché la réponse D les yeux fermés. Ça marchait assez bien jusqu’à la question où il n’y avait que trois réponses. Depuis, je garde un œil ouvert : pas plus, sinon on m’accuse de lire les questions."
+   ],
+   [
+    "Le champion des cloches",
+    "Un joueur a affirmé pouvoir répondre à tout sur le Marché des Sept Cloches. Il en a compté huit, sa propre sonnette comprise. Je lui ai laissé le point pour l’inventivité, mais le jeu n’en a rien voulu savoir."
+   ]
+  ]
+ ],
+ "saint": [
+  "Saint-Pierre-des-Savignates",
+  "#fiche/43d9b1f3b04a81cc9711fed233cdded8",
+  [
+   [
+    "L’ombre de la tour",
+    "Un matin, j’ai pris l’ombre de la tour SIPEX pour un raccourci jusqu’à la mairie. Le temps de remonter chercher mon carnet, elle avait changé de trottoir. Depuis, j’utilise les ombres pour pique-niquer, pas pour m’orienter."
+   ],
+   [
+    "Le détour de la lisière",
+    "À la lisière de la forêt, j’ai suivi des empreintes en pensant qu’un habitant de Saint-Pierre me précédait. Au bout du chemin, j’ai retrouvé mes propres bottes, posées chez le cordonnier. J’avais pris des traces de semelles toutes neuves pour une piste secrète."
+   ]
+  ]
+ ],
+ "asteroide": [
+  "Astéroïde City",
+  "#fiche/41b9b1f3b04a8113b028e78ff094b422",
+  [
+   [
+    "Le grincement recherché",
+    "La porte du bureau du shérif grinçait si fort qu’un habitant a proposé de mettre son portrait sur un avis de recherche. Le lendemain, la porte était huilée. Depuis, je soupçonne quelqu’un d’avoir touché la prime en apportant une burette."
+   ],
+   [
+    "La cloche du dernier train",
+    "À la petite gare, j’ai demandé au préposé ce qu’annonçait la cloche. « Le dernier train », m’a-t-il dit. Il l’a sonnée trois fois de plus pendant notre conversation. Ce n’était pas le dernier train de la journée : c’était le dernier dont il se souvenait."
+   ]
+  ]
+ ],
+ "linea": [
+  "La Linea",
+  "#fiche/41b9b1f3b04a81458939f74e2370825d",
+  [
+   [
+    "On est vraiment obligés de rester ?",
+    "Ah. La Linea. C’est le coin de mon cousin. Il t’a sûrement déjà dit que sa ligne aérienne avait la meilleure vue de Lucullus. Moi aussi, j’ai une vue imprenable : de chez moi, je ne vois pas du tout La Linea. Tu veux que je te montre ?"
+   ],
+   [
+    "Quatre districts, pas un de trop",
+    "Mon cousin dit qu’il y a quatre bonnes raisons de venir à La Linea. Je me suis fait avoir : c’est exactement le nombre de districts qu’il m’a fait visiter. À chaque fois que je croyais qu’on avait fini, il ajoutait : « Attends, t’as pas vu le suivant. »"
+   ],
+   [
+    "La sieste entre les murs",
+    "À La Linea, un promeneur disait pouvoir faire la sieste d’un bout à l’autre de la ville sans bouger. Son secret ? Il changeait seulement le sens de sa chaise quand passait la ligne 11 et disait que c’était le paysage qui voyageait."
+   ]
+  ]
+ ],
+ "kerlwenn": [
+  "Kerlwenn",
+  "#fiche/41b9b1f3b04a8146bc77cc0cca4d4507",
+  [
+   [
+    "La sardine qui prenait le train",
+    "J’ai trouvé une boîte de La Sardine Kerlwannaise sur un banc de la gare. J’ai demandé au guichet si elle attendait le train ou le bateau. « Les deux », m’a-t-on répondu. C’est la seule passagère du coin à voyager déjà en conserve."
+   ],
+   [
+    "Le panier du port",
+    "Un pêcheur m’a prêté un panier pour rapporter une bricole du marché couvert. À peine arrivé, trois marchands avaient déposé quelque chose dedans en pensant qu’il leur appartenait. Je lui ai rapporté le panier, du merlan et deux versions opposées du prix du merlan."
+   ]
+  ]
+ ],
+ "caillettes": [
+  "Les Caillettes",
+  "#fiche/41b9b1f3b04a818fa3c2f5c76b40b514",
+  [
+   [
+    "Le port vu du bon côté",
+    "Aux Caillettes, j’ai voulu dessiner le port vu de la mer. J’ai posé mon carnet bien à plat dans une barque. Quand j’ai levé le nez, c’est le carnet qui dérivait. On m’a rapporté un dessin fait par l’eau : le port y ressemblait surtout à une grosse flaque."
+   ],
+   [
+    "Le débat des deux marchés",
+    "Aux deux marchés, on m’a juré vendre le panier le plus léger du quartier. J’ai testé les deux. Sur le chemin du retour, ils pesaient exactement pareil : j’avais mangé tout ce qu’il y avait dedans."
+   ]
+  ]
+ ],
+ "malmizer": [
+  "Malmizer",
+  "#fiche/41b9b1f3b04a8174a0c7d8783c769f7e",
+  [
+   [
+    "L’étoile de Casablanca",
+    "Depuis l’Observatoire, j’ai pointé une lumière qui clignotait à heures fixes. J’allais baptiser ma première étoile quand on m’a pris la lunette des mains : je regardais du côté de la gare Casablanca, et la lumière suivait les trains."
+   ],
+   [
+    "La course aux halles",
+    "À Malmizer, j’ai suivi trois personnes qui couraient toutes dans la même direction. J’ai cru à un entraînement du Racing. En fait, le premier avait signalé la dernière tarte aux Halles gourmandes ; les deux autres couraient pour la même raison que moi."
+   ]
+  ]
+ ],
+ "air": [
+  "Air BeHobbit",
+  "#fiche/41b9b1f3b04a81b5a101ee56488f0b3b",
+  [
+   [
+    "La sonnette de la montagne",
+    "J’ai cherché la sonnette d’une maison creusée dans la montagne. J’ai frappé sur la roche. Trois voisins ont ouvert à trois hauteurs différentes et m’ont demandé, chacun, qui j’étais venu voir. Au moins, dans le quartier, personne ne rate une visite."
+   ],
+   [
+    "La vue de la chambre",
+    "À l’agence Air BeHobbit, j’ai demandé une chambre avec vue sur la montagne. On m’a donné une chambre dans la montagne. Ce n’était pas faux : il me suffisait d’ouvrir les yeux."
+   ]
+  ]
+ ],
+ "bourgluc": [
+  "Bourg-Lucullus",
+  "#fiche/41b9b1f3b04a8105918bdefff75e858c",
+  [
+   [
+    "Le métro et la muraille",
+    "Je cherchais la porte la plus rapide pour entrer dans Bourg-Lucullus. Un habitant m’a montré le métro aérien. Quand j’ai demandé où étaient les gonds, il m’a dit de regarder sous la rame. Il a attendu que je me penche pour rire."
+   ],
+   [
+    "Le renfort des Pélicans",
+    "En sortant des murailles, j’ai demandé si les Pélicans avaient recruté un grand joueur. On m’a montré le panier du stade : ils avaient simplement abaissé le filet pour une journée d’initiation. Pour la première fois, j’ai vu le ballon tomber de très près."
+   ]
+  ]
+ ],
+ "boto": [
+  "Boto",
+  "#fiche/41b9b1f3b04a81e08a25c544c69fb7b5",
+  [
+   [
+    "La lanterne en retard",
+    "J’ai arrêté une lanterne à Boto pour lui demander mon chemin. Un artisan est venu la reprendre : elle séchait simplement au vent. Il m’a indiqué la rue, mais j’ai gardé l’impression que la lanterne avait essayé de me répondre avant lui."
+   ]
+  ]
+ ],
+ "azulejos": [
+  "Azulejos et Vulcane",
+  "#fiche/41b9b1f3b04a8102884cfd296c0a958b",
+  [
+   [
+    "La porte d’à côté",
+    "Je suis entré au marché souterrain côté Azulejos avec une liste pour me repérer. Je suis ressorti côté Vulcane avec des oranges, une tasse et la liste de quelqu’un d’autre. À en croire les courses, il voulait juste traverser aussi."
+   ]
+  ]
+ ],
+ "ruffiac": [
+  "Ruffiac-le-Château",
+  "#fiche/41b9b1f3b04a8188bd36de153e50e2f9",
+  [
+   [
+    "La source et la statue",
+    "J’ai demandé à la statue qui protège la source du Lucullus de me montrer le point exact. Elle n’a rien dit. C’est la première fois qu’on me donne une leçon de discrétion sans que j’aie besoin de prendre de notes."
+   ],
+   [
+    "La descente du chalet",
+    "À Ruffiac 3000, j’ai demandé quelle piste ramenait au chalet. « La bleue », m’a-t-on dit. J’ai passé vingt minutes à suivre le bonnet bleu d’un skieur qui rentrait chez lui. J’ai au moins appris où il habitait."
+   ]
+  ]
+ ],
+ "verdeline": [
+  "Vert-Bois-Rives",
+  "#fiche/41b9b1f3b04a81e79199d9ec56ea912f",
+  [
+   [
+    "Le détour du chapeau",
+    "À Vert-Bois-Rives, j’ai laissé mon chapeau sur une souche le temps de dessiner la lisière. Un voisin a commencé à saluer la souche, persuadé que c’était moi. Il a discuté avec elle plus longtemps qu’avec moi, et prétend encore qu’elle écoute mieux."
+   ],
+   [
+    "Le détour pour rentrer chez moi",
+    "Enfant, je dessinais le chemin du retour avec tous les virages, même ceux qui ne servaient à rien. Aujourd’hui, je pourrais rentrer deux fois plus vite. Mais je raterais le coin où j’aime m’arrêter pour écouter le village avant qu’on m’entende arriver."
+   ],
+   [
+    "Le sac trop léger",
+    "Pour ma première grande expédition, un ancien de Vert-Bois-Rives m’a demandé pourquoi mon sac était si léger. J’avais pris trois cartes et aucun goûter. Il a glissé une tartine dedans et m’a dit que les cartes servaient à se perdre, mais qu’il fallait bien du pain pour avoir envie de rentrer."
+   ],
+   [
+    "La carte des voix",
+    "J’ai voulu faire une carte de Vert-Bois-Rives rien qu’avec les voix. J’ai mis un gros point là où les anciens racontaient leurs histoires. Le soir, ils avaient tous changé de place pour suivre le soleil. J’ai enfin compris pourquoi ma carte manquait d’ombres."
+   ],
+   [
+    "La plume dans les branches",
+    "Un jour, je suis rentré sans la plume de mon chapeau. On m’en a rendu quatre : celle d’un oiseau, celle d’un plumeau et deux que les voisins avaient découpées dans du papier. J’ai gardé la dernière. Elle résiste très mal à la pluie, mais c’est celle qui me plaît le plus."
+   ],
+   [
+    "Le village au bout du doigt",
+    "Quand j’étais petit, je demandais aux anciens de poser le doigt sur Vert-Bois-Rives avant de me dérouler une carte. Les premières fois, je pensais qu’ils m’aidaient à me repérer. Plus tard, j’ai compris qu’eux aussi commençaient toujours leurs voyages par la maison."
+   ]
+  ]
+ ],
+ "orients": [
+  "Les Trois Orients",
+  "#fiche/41b9b1f3b04a8197a149d9d3fadf2a18",
+  [
+   [
+    "Les trois rendez-vous",
+    "J’ai donné rendez-vous « aux Trois Orients » à trois amis. L’un m’a attendu à Chong-Chong, le deuxième sur l’île de Ryogan, le dernier au pont de la Plénitude. Le soir, c’est moi qui leur ai dit qu’ils auraient pu être plus précis."
+   ],
+   [
+    "Le premier spectateur",
+    "À la Jean-Guile Arena, j’ai entendu applaudir avant même que le stade ouvre. J’ai fait le tour : le gardien tapait ses tapis. J’y suis retourné à l’ouverture pour l’applaudir à mon tour."
+   ]
+  ]
+ ],
+ "hautes": [
+  "Les Hautes Collines",
+  "#fiche/41b9b1f3b04a81eeba6ff3c81094d676",
+  [
+   [
+    "Cochonnou et le bouquet",
+    "J’ai vu un passant laisser un bouquet à Cochonnou. Le lendemain, quelqu’un lui avait ajouté du persil. Je voulais comprendre le symbole. On m’a dit que le fleuriste était simplement passé par le marché du quartier Genoux."
+   ],
+   [
+    "Le siège au Grand LEX",
+    "Au Grand LEX, j’ai pris trois fois la même place pour voir si le film changeait selon le fauteuil. Rien n’a changé, sauf la personne derrière moi, qui m’a demandé à la troisième séance de retirer mon chapeau."
+   ]
+  ]
+ ],
+ "plaine": [
+  "La Grande Plaine",
+  "#fiche/41b9b1f3b04a81e1b73ad8bee4a11f9b",
+  [
+   [
+    "Le banc du LMOMA",
+    "Au LMOMA, je me suis assis devant une œuvre pendant dix bonnes minutes. Un visiteur m’a demandé s’il pouvait photographier l’installation. Je me suis levé bien vite. « Non, restez », m’a-t-il dit, « le banc était moins intéressant sans vous. »"
+   ],
+   [
+    "Le visiteur du Plexpo",
+    "Un matin, j’ai poussé la porte du Plexpo avec mon sac de cartes. On m’a pris pour un exposant et on m’a prêté une table. À midi, j’avais expliqué trois fois comment mon sac se fermait. Je n’avais toujours pas trouvé l’exposition."
+   ]
+  ]
+ ],
+ "jack": [
+  "Jack Cody II",
+  "#fiche/4219b1f3b04a810aac78c5d860f51147",
+  [
+   [
+    "La chaise du shérif",
+    "Un jour, Jack Cody II m’a laissé feuilleter les archives de sa famille. J’ai cru reconnaître une vieille photo du bureau. Il m’a montré le dossier de sa chaise : c’était bien le même, sauf que les cinq shérifs d’avant n’avaient pas oublié leur écharpe dessus."
+   ],
+   [
+    "L’étoile en papier",
+    "J’ai demandé à Jack Cody II si je pouvais essayer son étoile. Il m’en a découpé une dans un coin de papier. Je l’ai portée deux heures avant de découvrir ce qui était écrit au dos : « Penser à lui rendre son chapeau. »"
+   ]
+  ]
+ ],
+ "oscar": [
+  "Oscar Bénedictinos",
+  "#fiche/43d9b1f3b04a8163b430f49315ba3ad1",
+  [
+   [
+    "Le nom sur la malle",
+    "Dans un coin des Bénédictins, un brocanteur m’a montré une vieille malle qu’il disait avoir appartenu à Oscar. J’ai aperçu « O. B. » sur le couvercle. J’ai ouvert : la même main avait écrit « Outils de bricolage » à l’intérieur. J’ai laissé la malle, mais emprunté le marteau."
+   ]
+  ]
+ ],
+ "pietro": [
+  "San Pietro",
+  "#fiche/43d9b1f3b04a8175b25fdce1bf74feab",
+  [
+   [
+    "Le cachet de Pierre",
+    "Un marchand du canal m’a vendu un prétendu cachet de San Pietro : un P gravé sur un bout de bois. J’ai voulu faire une empreinte et le P est sorti à l’envers. Le marchand m’a assuré que c’était la preuve de son âge. J’ai surtout compris pourquoi personne n’en avait acheté un deuxième."
+   ]
+  ]
+ ],
+ "clement": [
+  "Clément de Malmizer",
+  "#fiche/4219b1f3b04a81f085bcdf0cd9b2a744",
+  [
+   [
+    "Le tabouret du duc",
+    "Au château de Malmizer, on me montrait une chaise immense en me jurant que Clément s’y asseyait. Un enfant a soulevé le coussin pour voir s’il était encore chaud. On y a trouvé l’étiquette de l’atelier qui l’avait livrée le mardi précédent."
+   ]
+  ]
+ ],
+ "gideon": [
+  "Gidéon",
+  "#fiche/personnage-gideon",
+  [
+   [
+    "Le détour qui porte mon nom",
+    "Si tu lis ma fiche, autant te dire tout de suite que je ne me perds pas. Je « prends un détour ». La nuance, c’est que quand je reviens à mon point de départ, j’ai le droit de prétendre que j’avais prévu une boucle."
+   ],
+   [
+    "L’explorateur de la deuxième poche",
+    "J’ai fouillé les deux rives pour retrouver une carte égarée. Elle était dans la deuxième poche de mon sac. Ça n’empêche pas le voyage d’avoir été utile : je sais maintenant où trouver trois cordonniers et je ne savais même pas que j’en cherchais un."
+   ]
+  ]
+ ],
+ "m9": [
+  "Métro M9",
+  "#fiche/41b9b1f3b04a81bbaa0cffccf7358e15",
+  [
+   [
+    "Le reflet de Midnight City",
+    "Sur la M9, au niveau de Midnight City, j’ai pris mon reflet dans la vitre pour un passager de la rame d’en face. Je lui ai fait signe. Il m’a répondu. Si tu prends la M9 de nuit, méfie-toi : tout le monde est un peu trop poli dans ces vitres."
+   ]
+  ]
+ ]
+};
+for (const key of ["saint","asteroide","linea"]) tales[key][2].push([places[key].story,places[key].body]);
 const index=[
  {words:['m9','ligne 9','metro 9'],title:'Métro · Ligne 9 (M9)',desc:'Les neuf stations et leurs correspondances.',href:'#fiche/41b9b1f3b04a81bbaa0cffccf7358e15',say:'Pour la M9, voilà la fiche de la ligne.'},
  {words:['cody','jack cody','buffalo jack','genealogie'],title:'Jack Cody II et l’arbre des Cody',desc:'L’arbre est sur la fiche du dernier shérif, avec les six générations depuis Buffalo Jack.',href:'#fiche/4219b1f3b04a810aac78c5d860f51147',say:'Pour remonter la famille Cody, commence par le dernier shérif. Son arbre renvoie à ses ancêtres.'},
@@ -35,23 +436,66 @@ const contextLinks = {
  "41b9b1f3b04a8113b028e78ff094b422":"asteroide","4219b1f3b04a810aac78c5d860f51147":"asteroide","personnage-jack-cody-ii":"asteroide",
  "41b9b1f3b04a81458939f74e2370825d":"linea"
 };
-let place = "saint", timer, shown = false;
+
+for (const [key,[label,href]] of Object.entries(tales)) {
+  const match=href.match(/^#fiche\/([a-z0-9]+)$/);
+  if(match) contextLinks[match[1]]=key;
+  $("story-choice").add(new Option(label,key));
+}
+Object.assign(contextLinks,{
+ "41e9b1f3b04a80759085f233eecb4e7d":"kerlwenn",
+ "4219b1f3b04a809986abf498ee778c14":"ruffiac",
+ "41f9b1f3b04a812a8d1cfd49b062b05a":"orients",
+ "41f9b1f3b04a81c5bf24ccd804874217":"verdeline",
+ "4259b1f3b04a8128a26feb4b65e95869":"bourgluc",
+ "personnage-jack-cody-ii":"jack"
+});
+const normalGreeting=$("greeting").textContent;
+const geographyRoutes=new Set(["geographie","geographie-territoires","explorer","carte"]);
+const taleCursor=new Map(), chatSeen=new Map();
+let place="accueil", nearby="accueil", routeKey=null, presentedKey=null, timer, shown=false;
 try { shown = sessionStorage.getItem("ldr-guide-rumour") === "shown"; } catch {}
 function hideInvite() { $("invite").hidden = true; }
+function resolvePlace(){
+  if(!spa) return location.pathname.startsWith("/trajets")?"transports":location.pathname==="/quiz.html"?"quiz":null;
+  const [route,detail]=location.hash.slice(1).split(/[/?]/);
+  if(route==="fiche"){
+    const id=detail?.replace(/-/g,"");
+    return Object.hasOwn(contextLinks,id)?contextLinks[id]:Object.hasOwn(contextLinks,detail)?contextLinks[detail]:null;
+  }
+  if(geographyRoutes.has(route)) return "geographie";
+  if(route==="encyclopedie") return "personnages";
+  if(!route) return "accueil";
+  return Object.hasOwn(tales,route)?route:null;
+}
 function updatePage(){
   clearTimeout(timer);
   hideInvite();
-  const id = location.hash.replace(/^#fiche\//,"").split(/[/?]/)[0];
-  const nearby = contextLinks[id];
-  if (!nearby) return;
-  place = nearby;
-  $("story-choice").value = place;
+  const key=location.pathname+location.hash, previousKey=routeKey;
+  routeKey=key;
+  nearby=resolvePlace();
+  if (nearby && previousKey!==key) chatSeen.set(nearby, ((chatSeen.get(nearby) ?? -1)+1) % (nearby==="linea"?1:tales[nearby][2].length));
+  place=nearby || "accueil";
+  $("story-choice").value=place;
+  $("greeting").textContent=nearby==="linea"?"Ah, La Linea. Mon cousin est d’ici… Tu veux vraiment visiter ? J’ai des histoires nettement meilleures à Vert-Bois-Rives."
+    :nearby==="verdeline"?"Bienvenue chez moi ! À Vert-Bois-Rives, je connais chaque détour. Tu veux une adresse ou une histoire ?"
+    :normalGreeting;
+  $("chatter").hidden=!nearby;
+  if (nearby) {
+    const [,body]=tales[nearby][2][chatSeen.get(nearby)??0];
+    $("chatter-text").textContent=body;
+  }
+  $("village-detour").hidden=nearby!=="linea";
+  $("village-detour").href=toUrl(tales.verdeline[1]);
   if (!$("story").hidden) renderTale();
-  if (shown || Math.random() > .38) return;
+  if (!nearby || shown || Math.random() > (nearby==="verdeline"?.62:.38)) return;
   timer = setTimeout(() => {
     if (shown || !panel.hidden || document.hidden || !isAvailable()) return;
     shown = true;
     try { sessionStorage.setItem("ldr-guide-rumour","shown"); } catch {}
+    $("read-invite").textContent=nearby==="linea"?"✦ Et si on allait plutôt chez moi… ?"
+      :nearby==="verdeline"?"✦ Attends, j’en ai une bonne sur mon village !"
+      :"✦ Une rumeur du coin à te raconter…";
     $("invite").hidden = false;
   },5400);
 }
@@ -71,6 +515,10 @@ function setMode(mode){
   $("guide-tab").setAttribute("aria-pressed",String(!story));
   $("story-tab").setAttribute("aria-pressed",String(story));
   if(story)renderTale();
+  else if(presentedKey!==routeKey || $("thread").childElementCount<=3) {
+    $("thread").scrollTop=0;
+    presentedKey=routeKey;
+  }
 }
 function open(mode="guide"){
   if (!isAvailable()) return;
@@ -89,10 +537,18 @@ function close(restoreFocus=true){
   if(restoreFocus)launcher.focus({preventScroll:true});
 }
 function renderTale(){
-  const story=places[place];
-  $("tale-title").textContent=story.story;
-  $("tale-body").textContent=story.body;
-  $("tale-link").setAttribute("href",toUrl(story.href));
+  const [label,href,stories]=tales[place];
+  const i=taleCursor.get(place) || 0;
+  const [title,body]=stories[i];
+  $("tale-title").textContent=title;
+  $("tale-body").textContent=body;
+  const redirect=place==="linea" && i===0;
+  const link=$("tale-link");
+  link.textContent=redirect?"Aller à Vert-Bois-Rives ↗":"Explorer : "+label+" ↗";
+  link.href=toUrl(redirect?tales.verdeline[1]:href);
+  $("next-story").hidden=stories.length<2;
+  $("story-count").textContent=stories.length>1?"Histoire "+(i+1)+" sur "+stories.length:"";
+  $("story-count").style.fontSize=".8rem";
 }
 function find(raw){
   const key=norm(raw), query=" "+key+" ";
@@ -124,7 +580,7 @@ function ask(raw){
   if(found.length)found.forEach(result=>addResult(response,result));
   else addResult(response,{title:"Ouvrir l’encyclopédie",desc:"Recherche complète sur LDR.world.",href:"#encyclopedie"});
   thread.append(user,response);
-  while(thread.childElementCount>25)thread.children[1]?.remove();
+  while(thread.childElementCount>25)thread.children[3]?.remove();
   thread.scrollTop=thread.scrollHeight;
 }
 $("panel-title").tabIndex=-1;
@@ -133,8 +589,16 @@ $("close").addEventListener("click",()=>close());
 $("guide-tab").addEventListener("click",()=>setMode("guide"));
 $("story-tab").addEventListener("click",()=>setMode("story"));
 $("dismiss").addEventListener("click",hideInvite);
-$("read-invite").addEventListener("click",()=>open("story"));
+$("read-invite").addEventListener("click",()=>{
+  if(nearby){place=nearby;$("story-choice").value=place;}
+  open("guide");
+  $("thread").scrollTop=0;
+});
 $("story-choice").addEventListener("change",e=>{place=e.target.value;renderTale()});
+$("next-story").addEventListener("click",()=>{
+  taleCursor.set(place,((taleCursor.get(place)||0)+1)%tales[place][2].length);
+  renderTale();
+});
 $("ask").addEventListener("submit",e=>{e.preventDefault();ask($("question").value);$("question").value=""});
 root.querySelectorAll("[data-ask]").forEach(b=>b.addEventListener("click",()=>ask(b.dataset.ask)));
 root.addEventListener("click",e=>{if(e.target.closest("a")&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)close(false)});
