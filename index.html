@@ -1885,6 +1885,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 #agenda .agenda-event-card.directory-art-card .agenda-event-date{color:#fff;background:#142b49;border-color:#58718b}
 
 </style>
+<link rel="stylesheet" href="/assets/mini-gideon/style.css?v=1">
 </head>
 
 <body class="portail-actif">
@@ -6601,6 +6602,14 @@ function setupSearch() {
     return ranked.sort(compare).slice(0,8);
   }
 
+  window.ldrGuideSearch = value => getMatches(value)
+    .filter(({score, approximate}) => score <= 4 || approximate)
+    .slice(0, 3)
+    .map(({page, approximate}) => ({
+      title: page.title, href: ficheLink(page),
+      desc: approximate ? "Résultat proche · Consulter la fiche" : "Consulter la fiche dans l’encyclopédie"
+    }));
+
   function renderMatches(target, matches, global) {
     target.replaceChildren();
     if (!matches.length) {
@@ -8021,5 +8030,6 @@ startEncyclopedia();
 })();
 </script>
 
+<script defer src="/assets/mini-gideon/guide.js?v=1"></script>
 </body>
 </html>
