@@ -1350,5 +1350,49 @@ const LDR_DISTRICT_GALLERIES = {
       "height": 833,
       "caption": "Le hangar de la fusée Neptune-5"
     }
+  ],
+  "43d9b1f3b04a81cc9711fed233cdded8": [
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/01-ville.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La ville de Saint-Pierre-des-Savignates"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/02-mairie.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La mairie de Saint-Pierre-des-Savignates"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/03-sipex-tower.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La SIPEX Tower (Saint Pierre Canal Export Corporation)"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/04-centre-ville.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "Le centre-ville vu depuis la mairie"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/05-pieds-de-saint-pierre.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La statue des Pieds de Saint-Pierre"
+    },
+    {
+      "type": "image",
+      "src": "/images/circonscriptions/36/06-foret.webp",
+      "width": 1440,
+      "height": 833,
+      "caption": "La forêt de Saint-Pierre, entre la ville et les Mines de la Gloria"
+    }
   ]
 };
