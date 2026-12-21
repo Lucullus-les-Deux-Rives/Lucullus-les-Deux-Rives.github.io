@@ -5066,11 +5066,11 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/alphonse-de-ruffiac/02-au-pied-des-remparts.webp",
-          "width": 1350,
-          "height": 760,
-          "alt": "Alphonse au pied des remparts de Ruffiac-le-Château.",
-          "caption": "Alphonse au pied des remparts de Ruffiac-le-Château."
+          "src": "/images/personnages/alphonse-de-ruffiac/02-au-pied-des-remparts-decors-25-34.webp",
+          "width": 1440,
+          "height": 833,
+          "alt": "Alphonse au pied du château de Ruffiac-le-Château.",
+          "caption": "Alphonse au pied du château de Ruffiac-le-Château."
         },
         {
           "type": "paragraph",
@@ -5084,9 +5084,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/alphonse-de-ruffiac/03-ruffiac-3000-vu-des-pistes.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/alphonse-de-ruffiac/03-ruffiac-3000-vu-des-pistes-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Alphonse regarde les pistes de Ruffiac 3000.",
           "caption": "Alphonse regarde les pistes de Ruffiac 3000."
         },
@@ -5144,9 +5144,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/arthur-sappling/01-portrait-a-sappling.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/arthur-sappling/01-portrait-a-sappling-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Arthur Sappling devant les maisons blanches.",
           "caption": "Arthur Sappling devant les maisons blanches."
         },
@@ -5218,9 +5218,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/arthur-sappling/04-les-boites-master-sappling.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/arthur-sappling/04-les-boites-master-sappling-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Arthur distribue des boîtes de Master Sappling pendant sa campagne.",
           "caption": "Arthur distribue des boîtes de Master Sappling pendant sa campagne."
         },
@@ -5458,9 +5458,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/billy-mcasteroide/01-billy-aux-confins.webp",
-          "width": 1350,
-          "height": 760,
+          "src": "/images/personnages/billy-mcasteroide/01-billy-aux-confins-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Billy McAstéroïde à Astéroïde City.",
           "caption": "Billy McAstéroïde à Astéroïde City."
         },
@@ -6042,9 +6042,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/david-ben-shalom/01-david-a-saint-david.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/david-ben-shalom/01-david-a-saint-david-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "David sous les balcons de Saint-David.",
           "caption": "David sous les balcons de Saint-David."
         },
@@ -6078,11 +6078,11 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/david-ben-shalom/03-david-au-comptoir.webp",
-          "width": 1200,
-          "height": 800,
-          "alt": "David pèse de l’or à son comptoir.",
-          "caption": "David pèse de l’or à son comptoir."
+          "src": "/images/personnages/david-ben-shalom/03-david-au-comptoir-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
+          "alt": "David devant sa boutique d’or à Saint-David.",
+          "caption": "David devant sa boutique d’or à Saint-David."
         },
         {
           "type": "paragraph",
@@ -6134,11 +6134,11 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/edgar-baboushide/01-edgar-sur-lisle.webp",
-          "width": 1200,
-          "height": 800,
-          "alt": "Edgar sur le port de L’Isle-Baboush.",
-          "caption": "Edgar sur le port de L’Isle-Baboush."
+          "src": "/images/personnages/edgar-baboushide/01-edgar-sur-lisle-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
+          "alt": "Edgar dans les rues de L’Isle-Baboush.",
+          "caption": "Edgar dans les rues de L’Isle-Baboush."
         },
         {
           "type": "paragraph",
@@ -6694,9 +6694,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/general-esteban-camino/01-esteban-a-el-camino.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/general-esteban-camino/01-esteban-a-el-camino-decors-25-34.webp",
+          "width": 1440,
+          "height": 833,
           "alt": "Esteban à El Camino.",
           "caption": "Esteban à El Camino."
         },
@@ -9142,9 +9142,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/pasquale-boustillano/01-quais.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/pasquale-boustillano/01-quais-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Pasquale discute sur les quais de Porto-Boustillano.",
           "caption": "Pasquale discute sur les quais de Porto-Boustillano."
         },
@@ -9410,9 +9410,9 @@ window.LDR_CHARACTER_DATA = {
       "biography": [
         {
           "type": "image",
-          "src": "/images/personnages/robert-bourgluc/01-marche.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/robert-bourgluc/01-marche-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Robert discute avec un marchand sous les halles du Bourg-Lucullus.",
           "caption": "Robert discute avec un marchand sous les halles du Bourg-Lucullus."
         },
@@ -10094,9 +10094,9 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "image",
-          "src": "/images/personnages/yann-le-boustillec/03-marche.webp",
-          "width": 1200,
-          "height": 800,
+          "src": "/images/personnages/yann-le-boustillec/03-marche-decors-25-34.webp",
+          "width": 1440,
+          "height": 810,
           "alt": "Yann au marché hors saison.",
           "caption": "Yann au marché hors saison."
         },
