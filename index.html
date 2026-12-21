@@ -4377,12 +4377,20 @@ function decorateTerritoryDirectory(directory) {
 
 function addTerritoryFilter(article, directory) {
   decorateTerritoryDirectory(directory);
-  const territories = [...directory.querySelectorAll(".encyclopedia-card")].flatMap(card => {
+  const territories = [];
+  const otherLinks = el("div", "encyclopedia-grid");
+  for (const card of [...directory.children]) {
     const number = card.dataset.territoryNumber || card.textContent.match(/^(\d{2})\s*—/)?.[1];
-    if (!number) return [];
+    if (!number) {
+      otherLinks.appendChild(card);
+      continue;
+    }
     const n = Number(number);
-    return [{card, text: normalize(card.textContent), area: n < 25 ? "capitale" : n === 35 ? "vert-bois" : "metropole"}];
-  });
+    territories.push({card, n, text: normalize(card.textContent), area: n < 25 ? "capitale" : n === 35 ? "vert-bois" : "metropole"});
+  }
+  territories.sort((a, b) => a.n - b.n);
+  directory.append(...territories.map(({card}) => card));
+  if (otherLinks.childElementCount) directory.before(otherLinks);
   const filter = directoryFilter("territoire", "Rechercher un territoire", "Zone", [
     ["capitale", "Capitale"], ["metropole", "Métropole extérieure"], ["vert-bois", "Vert-Bois-Rives"]
   ], "Toutes les zones", (query, area) => {
