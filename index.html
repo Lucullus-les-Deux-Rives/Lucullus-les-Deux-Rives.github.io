@@ -1894,7 +1894,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 @media(max-width:760px){.header-inner{padding-inline:12px;gap:8px}.ldr-brand-new img{width:33px;height:33px}.ldr-brand-new b{font-size:21px}.mobile-nav-ready #ldr-primary-nav{flex-wrap:wrap}.mobile-nav-ready .nav-submenu.ldr-mega-menu{grid-template-columns:1fr;max-width:none;width:100%;gap:2px}.ldr-nav .nav-featured{font-size:1rem}.ux-section-tabs{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:6px}.ux-section-tabs a{min-height:44px;font-size:.87rem;padding:8px 5px}.ux-event-card{grid-template-columns:1fr;gap:6px;padding:11px}.ux-event-date{width:max-content;max-width:100%}.ux-epoch-choices{flex-direction:column;align-items:stretch}.ux-epoch{padding-inline:10px}.ux-alphabet{gap:3px}.ux-alphabet button{min-width:32px;min-height:36px;padding:6px}.ldr-character-directory .ldr-character-list{grid-template-columns:1fr}.ldr-character-directory .ldr-character-list li{padding:12px;min-height:90px}.ldr-character-directory .ldr-character-portrait{width:61px;height:61px}.ux-quiz-heading{padding:17px}.atlas-map-mode-buttons button{flex:1;padding:9px 7px;font-size:.87rem}#transports .container{padding-inline:8px}}
 </style>
 <link rel="stylesheet" href="/assets/mini-gideon/style.css?v=1">
-<link rel="stylesheet" href="/assets/premium-ux.css?v=1"><script src="/assets/premium-ux.js?v=1"></script></head>
+<link rel="stylesheet" href="/assets/premium-ux.css?v=2"><script src="/assets/premium-ux.js?v=2"></script></head>
 
 <body class="portail-actif">
 
@@ -4443,6 +4443,93 @@ function addElectionFilter(article) {
   firstTable.before(filter);
 }
 
+// Trier sur le début connu d'une période, sans remplacer le libellé de la source.
+function historyPeriodKey(label) {
+  const s = normalize(label).replace(/\u2011/g,"-");
+  if (s.startsWith("neolithique")) return -100000;
+  // Ces deux repères de l’Antiquité ont un ordre éditorial attesté par la frise.
+  if (s.startsWith("fin du ve siecle av.")) return -410;
+  if (s.startsWith("antiquite romaine")) return -100;
+  const numerals={i:1,ii:2,iii:3,iv:4,v:5,vi:6,vii:7,viii:8,ix:9,x:10,xi:11,xii:12,xiii:13,xiv:14,xv:15,xvi:16,xvii:17,xviii:18,xix:19,xx:20,xxi:21};
+  const firstYear=s.match(/\b(\d{3,4})\b/);
+  const century=s.match(/\b([ivx]+)e\b(?=[\s\S]*\bsiecles?\b)/);
+  if (!firstYear && century && numerals[century[1]]) {
+    let n=(numerals[century[1]]-1)*100+1;
+    if(s.startsWith("fin ")) n+=75;
+    else if(s.startsWith("milieu "))n+=50;
+    return s.includes("av. j.")?-n:n;
+  }
+  if (!firstYear) return Number.POSITIVE_INFINITY;
+  let year=Number(firstYear[1]);
+  // Les siècles, intervalles et années seuls conservent leur précision affichée.
+  const months=["janvier","fevrier","mars","avril","mai","juin","juillet","aout","septembre","octobre","novembre","decembre"];
+  let month=months.findIndex(x=>s.indexOf(x)!==-1);
+  if(month!==-1){
+    const day=s.match(/^\s*(\d{1,2})(?:\s|[–—-])/);
+    year+=(month+(day?Number(day[1])-1:0)/31)/12;
+  }
+  if(s.startsWith("avant "))year-=0.001;
+  return year;
+}
+function buildHistoryEvent(date, contentNodes, sourceNodes) {
+  const card=el("article","ux-event-card"), dateBox=el("div","ux-event-date"), copy=el("div","ux-event-copy");
+  if(typeof date==="string")dateBox.textContent=date;else dateBox.append(...date);
+  copy.append(...contentNodes);
+  if(sourceNodes?.length){const source=el("div","ux-event-source");source.append(el("strong","","Sources · "),...sourceNodes);copy.append(source);}
+  card.append(dateBox,copy);
+  return card;
+}
+function orderHistoryEvents(group,list) {
+  // Les compléments datés des sources faisaient auparavant écran avant la table.
+  // Les intégrer sans retirer leur texte ni leurs liens.
+  for(const p of [...group.children].filter(n=>n.tagName==="P")){
+    const match=p.textContent.match(/^(.+?)\s+—\s+/);
+    if(!match||!Number.isFinite(historyPeriodKey(match[1])))continue;
+    const event=buildHistoryEvent(match[1],[p]);
+    list.append(event);
+  }
+  const dated=[...list.children];
+  dated.sort((a,b)=>{const aKey=historyPeriodKey(a.querySelector(".ux-event-date")?.textContent||""), bKey=historyPeriodKey(b.querySelector(".ux-event-date")?.textContent||"");return aKey===bKey?0:aKey-bKey;});
+  list.append(...dated);
+}
+function buildHistoricalFigureGroups(biographies, section) {
+  const seen=new Set();
+  for(const p of [...section.children].filter(n=>n.tagName==="P")){
+    const links=[...p.querySelectorAll("a[href^='#fiche/']")];
+    const remaining=p.textContent.replace(/\s*·\s*/g,"").trim();
+    if(!links.length||remaining!==links.map(a=>a.textContent).join("").trim())continue;
+    const grid=el("div","history-figure-grid");
+    const previous=p.previousElementSibling;
+    if(previous?.textContent==="Dynastie baboushide"){
+      const order=["Ier","II","III","IV","V","VI","VII","VIII"];
+      links.sort((a,b)=>order.indexOf(a.textContent.split(" ").at(-1))-order.indexOf(b.textContent.split(" ").at(-1)));
+    }
+    for(const a of links){
+      const href=a.getAttribute("href");
+      if(seen.has(href))continue;
+      seen.add(href);
+      const page=getPage(href.slice(7));
+      const image=dossierIllustration(page||{});
+      a.className="history-figure-card";
+      const text=a.textContent;
+      a.replaceChildren();
+      if(image?.src){const img=el("img","history-figure-thumb");img.src=image.src;img.alt="";img.loading="lazy";img.decoding="async";a.append(img);}
+      else{const badge=el("span","history-figure-thumb history-figure-initial",text.trim().charAt(0));badge.setAttribute("aria-hidden","true");a.append(badge);}
+      a.append(el("span","history-figure-name",text));
+      grid.append(a);
+    }
+    if(grid.children.length){p.replaceWith(grid);}
+  }
+  // Notion peut contenir un second lien indépendant vers une figure déjà citée.
+  // Ne pas en faire une carte vedette isolée : la garder dans son groupe.
+  for(const grid of [...section.querySelectorAll(":scope > .notion-link-grid")]){
+    for(const a of [...grid.querySelectorAll("a[href^='#fiche/']")]){
+      if(seen.has(a.getAttribute("href")))a.remove();
+    }
+    if(!grid.children.length)grid.remove();
+  }
+}
+
 function addHistoryContents(article) {
   const chronology = getPage("4229b1f3b04a81f79aa8d47c9b0fa1de");
   const biographies = getPage("4219b1f3b04a8186843dd8e12032e2a8");
@@ -4450,24 +4537,36 @@ function addHistoryContents(article) {
   if (stories) stories.id = "histoire-recits";
   if (chronology) {
     const section = sectionContent(article, "histoire-chronologie", "Chronologie et événements");
-    const coup = getPage("coup-etat-enfants-chauves");
-    if (coup) {
-      const shortcut = el("a", "notion-link-card", coup.title);
-      shortcut.href = ficheLink(coup);
-      section.appendChild(shortcut);
-    }
     renderGroupedBlocks(chronology, section, "__no_heading_to_skip__");
   }
   if (biographies) {
     const section = sectionContent(article, "histoire-personnages", "Personnages historiques");
     renderGroupedBlocks(biographies, section, "Toutes les fiches biographiques");
+    buildHistoricalFigureGroups(biographies, section);
   }
   const chron=document.getElementById("histoire-chronologie")||article.querySelector("#histoire-chronologie"),bios=article.querySelector("#histoire-personnages");
   if(chron){
     const epochHeadings=[...chron.children].filter(n=>/^H[23]$/.test(n.tagName)&&/^[IVX]+\.\s/.test(n.textContent));
     const groups=[];
     for(const heading of epochHeadings){const group=el("details","ux-epoch");const label=el("summary","",heading.textContent);group.append(label);heading.before(group);let n=heading.nextElementSibling;heading.remove();while(n&&!epochHeadings.includes(n)&&!(/^H[23]$/.test(n.tagName)&&!(/^[IVX]+\.\s/.test(n.textContent)))){const next=n.nextElementSibling;group.append(n);n=next;}groups.push(group);}
-    for(const [i,group]of groups.entries()){group.open=i===0;const table=group.querySelector("table");if(!table)continue;const rows=[...table.querySelectorAll("tr")].filter(row=>row.cells.length>=2);const list=el("div","ux-timeline");for(const row of rows.slice(1)){const card=el("article","ux-event-card");const date=el("div","ux-event-date");date.append(...row.cells[0].childNodes);const content=el("div","ux-event-copy");content.append(...row.cells[1].childNodes);if(row.cells[2]){const source=el("div","ux-event-source");source.append(el("strong","","Sources · "),...row.cells[2].childNodes);content.append(source);}card.append(date,content);list.append(card);}const wrap=table.parentElement?.classList.contains("notion-table-wrap")?table.parentElement:table;wrap.replaceWith(list);}
+    for(const [i,group]of groups.entries()){
+      group.open=i===0;
+      const table=group.querySelector("table");
+      if(!table)continue;
+      const rows=[...table.querySelectorAll("tr")].filter(row=>row.cells.length>=2), list=el("div","ux-timeline");
+      for(const row of rows.slice(1))list.append(buildHistoryEvent([...row.cells[0].childNodes],[...row.cells[1].childNodes],row.cells[2]?[...row.cells[2].childNodes]:null));
+      const wrap=table.parentElement?.classList.contains("notion-table-wrap")?table.parentElement:table;
+      wrap.replaceWith(list);
+      // Le coup lui-même n'a pas de date précise ; seul son dénouement est daté.
+      if(group.querySelector("summary")?.textContent.startsWith("VIII.")){
+        const coup=getPage("coup-etat-enfants-chauves");
+        if(coup){
+          const a=el("a","history-event-link",coup.title);a.href=ficheLink(coup);
+          list.append(buildHistoryEvent("15 décembre 2025 (retour à la mairie)",[a,el("p","","Le coup d’État ouvre une crise dont la date de début n’est pas précisée. Klems Bougnat reprend ses fonctions le 15 décembre 2025.")],null));
+        }
+      }
+      orderHistoryEvents(group,list);
+    }
     if(groups.length){const choices=el("div","ux-epoch-choices");const label=el("label","","Choisir une époque");const select=el("select");select.id="ux-history-epoch";label.htmlFor=select.id;select.append(new Option("Toutes les époques","all"),...groups.map((g,i)=>new Option(g.querySelector("summary").textContent,String(i))));select.value="all";const search=el("input");search.type="search";search.placeholder="Rechercher une date, un lieu, un événement…";search.setAttribute("aria-label","Rechercher dans la frise historique");const status=el("p","ux-epoch-status");status.setAttribute("role","status");function filterChron(){const query=normalize(search.value.trim());let count=0;groups.forEach((g,i)=>{const eligible=select.value==="all"||select.value===String(i);const cards=[...g.querySelectorAll(".ux-event-card")];let matches=0;cards.forEach(card=>{card.hidden=!!query&&!normalize(card.textContent).includes(query);if(!card.hidden)matches++});g.hidden=!eligible||!!query&&matches===0;if(!g.hidden){count+=matches;if(query||select.value===String(i))g.open=true;}});status.textContent=query?count+" repère"+(count===1?"":"s")+" trouvé"+(count===1?"":"s"):"";}select.addEventListener("change",filterChron);search.addEventListener("input",filterChron);choices.append(label,select,search,status);groups[0].before(choices);}
   }
   const storiesPanel=el("section","ux-history-panel");storiesPanel.id="ux-history-stories";[...article.children].filter(n=>n!==chron&&n!==bios).forEach(n=>storiesPanel.append(n));

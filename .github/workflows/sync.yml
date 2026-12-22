@@ -9,6 +9,8 @@ on:
       - main
     paths:
       - "index.html"
+      - "assets/premium-ux.css"
+      - "assets/premium-ux.js"
       - "manifest.webmanifest"
       - "quiz.html"
       - "trajets/**"
