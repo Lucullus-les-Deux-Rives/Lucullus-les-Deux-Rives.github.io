@@ -671,13 +671,13 @@ if(typeof document!=="undefined")initPlanner();
  let observer=null;
  function choose(show){
    main.classList.toggle("metro-current",show);panel.hidden=!show;modern.setAttribute("aria-pressed",String(show));legacy.setAttribute("aria-pressed",String(!show));
-   if(show&&!frame.getAttribute("src"))frame.src="/trajets/metro.html?v=2";
+   if(show&&!frame.getAttribute("src"))frame.src="/trajets/metro.html?v=3";
    if(show&&frame.contentDocument?.querySelector("main"))resize();
  }
  function resize(){const content=frame.contentDocument?.querySelector("main");if(content&&!panel.hidden)frame.style.height=Math.ceil(content.getBoundingClientRect().height+5)+"px";}
  frame.addEventListener("load",()=>{const content=frame.contentDocument?.querySelector("main");if(!content)return;observer?.disconnect();observer=new ResizeObserver(resize);observer.observe(content);resize();});
  modern.onclick=()=>choose(true);legacy.onclick=()=>choose(false);
- switcher.hidden=false;choose(true);
+ const legacyView=new URLSearchParams(location.search).get("legacy")==="1";switcher.hidden=legacyView;choose(!legacyView);
  if(window.parent!==window&&view==="calcul")window.parent.addEventListener("ldr-sncl-pick",()=>choose(false));
 })();
 </script>
