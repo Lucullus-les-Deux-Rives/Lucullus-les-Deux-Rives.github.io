@@ -20,7 +20,7 @@ function epochs(){
  section.append(head,cards);return section
 }
 function portraits(){const s=create("section","premium-people");s.setAttribute("aria-label","Personnages à découvrir");const records=[
-["Balthazar Mezziotti","Voyageur · Libraire","Voyageur et libraire à Bella Riva.",A+"0fc1e8ca66a089e30e13.png","#fiche/personnage-balthazar-mezziotti"],
+["Balthazar Mezziotti","Voyageur · Libraire","Voyageur et libraire à Bella Riva.",I+"personnages/balthazar/portrait-individuel.webp","#fiche/personnage-balthazar-mezziotti"],
 ["Klems Bougnat","Vie publique","Maire de Lucullus et figure de la résistance.",A+"e199167578cf0ef02426.png","#fiche/4229b1f3b04a80f38d53f3540093334b"],
 ["Patéo Miette","Les Bas-Faubourgs","Ancien organisateur des Croapoteurs, candidat des Bas-Faubourgs.",I+"personnages/pateo/03-les-bas-faubourgs.webp","#fiche/personnage-pateo-miette"]];
 for(const [name,kicker,desc,src,href]of records){const a=create("a");a.href=href;const copy=create("div","premium-portrait-text");copy.append(create("span","premium-caption",kicker),create("h2","",name),create("p","",desc));a.append(photo(src,name),copy);s.appendChild(a)}return s}
