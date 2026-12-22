@@ -4642,6 +4642,17 @@ function addSocietyContents(article) {
       renderGroupedBlocks(page, section);
     }
   }
+  // Jean-Guile est un repère de la vie sportive, pas une figure éditoriale de toute la Société.
+  // Garder le lien biographique à côté de la tradition déjà référencée.
+  const daily=article.querySelector("#societe-vie-quotidienne");
+  const badgers=[...(daily?.querySelectorAll("li") || [])].find(item =>
+    normalize(item.textContent).includes("lucullus badgers") && normalize(item.textContent).includes("jean-guile"));
+  const jean=getPage("personnage-jean-guile");
+  if(badgers && jean && ![...badgers.querySelectorAll("a")].some(link=>link.getAttribute("href")===ficheLink(jean))){
+    const link=el("a","","Fiche de Jean-Guile");
+    link.href=ficheLink(jean);
+    badgers.append(document.createTextNode(" "),link,document.createTextNode("."));
+  }
   addPageContents(article, sections);
 }
 
@@ -5708,7 +5719,7 @@ function renderSection(id, sectionId) {
   if (sectionId === "histoire") addHistoryContents(article);
 
   article.classList.add("ldr-editorial-prose");
-  const brief=readingSummary(page,{intro:LDR_READING_PAGE_INTROS[sectionId], showPeople:sectionId !== "histoire"});
+  const brief=readingSummary(page,{intro:LDR_READING_PAGE_INTROS[sectionId], showPeople:!["histoire","societe"].includes(sectionId)});
   if(brief) container.appendChild(brief);
   decorateDirectoryCards(article);
   if(sectionId==="geographie"||sectionId==="histoire"){article.classList.add("ux-hub-article");container.appendChild(article);}else container.appendChild(createAtlasReadingLayout(page, article, sectionId));
