@@ -73,6 +73,7 @@ jobs:
           cp quiz.html _site/quiz.html
           mkdir -p _site/trajets
           cp trajets/index.html _site/trajets/index.html
+          cp trajets/metro.html _site/trajets/metro.html
 
           echo "Copie des images"
           if [ -d "images" ]; then
@@ -102,6 +103,7 @@ jobs:
           python -m json.tool _site/manifest.webmanifest > /dev/null
           test -f _site/quiz.html
           test -f _site/trajets/index.html
+          test -f _site/trajets/metro.html
           test -f _site/data/notion.json
           test -f _site/data/agenda.json
           test -f _site/images/catalogue.json
