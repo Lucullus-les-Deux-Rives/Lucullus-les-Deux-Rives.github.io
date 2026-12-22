@@ -3238,7 +3238,7 @@ function addAtlasMapModes(section, generalNodes=[]) {
   function openNetwork() {
     frame.title = network.value === "trm" ? "Métro TRM · Plan interactif de l’atlas" : "Trains SNCL · Plan interactif de l’atlas";
     frame.style.removeProperty("height");
-    frame.src = "/trajets/?integre=" + network.value + "&atlas=1";
+    frame.src = "/trajets/?integre=" + network.value + "&atlas=1&v=2";
   }
   network.addEventListener("change", openNetwork);
   function setMode(mode) {
@@ -4258,6 +4258,7 @@ const SECTION_ANCHORS = {
   "elections-partis": "elections",
   "elections-affiches": "elections",
   "transports-trajets": "transports",
+  "transports-circulation": "transports",
   "transports-trm": "transports",
   "transports-sncl": "transports",
   "transports-autres": "transports"
@@ -6395,7 +6396,7 @@ function navigate() {
   }
   document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===active));
   document.querySelectorAll('#ldr-primary-nav > a, #ldr-primary-nav > details').forEach(item=>{const target=item.tagName==='A'?item.getAttribute('href')?.slice(1):null;const isActive=target===active||item.dataset.route?.split(' ').includes(active);item.classList.toggle('ldr-nav-active',!!isActive);if(item.tagName==='A'){if(isActive)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current');}});
-  if(active==='transports'){const frame=document.getElementById('ldr-transport-hub');if(frame){frame.dataset.target=hash;if(!frame.hasAttribute('src'))frame.src='/trajets/metro.html?v=3&hub=1';else frame.contentWindow?.ldrOpenTransportPanel?.(hash);}window.scrollTo(0,0);return;}
+  if(active==='transports'){const frame=document.getElementById('ldr-transport-hub');if(frame){frame.dataset.target=hash;if(!frame.hasAttribute('src'))frame.src='/trajets/metro.html?v=4&hub=1';else frame.contentWindow?.ldrOpenTransportPanel?.(hash);}window.scrollTo(0,0);return;}
   if(active==='geographie')document.getElementById('geographie')?.ldrSelectPanel?.(hash);
   if(active==='histoire')document.getElementById('histoire')?.ldrSelectPanel?.(hash);
 
