@@ -4115,7 +4115,11 @@ function decorateDirectoryCards(root) {
       histoire:dossierIllustration(getPage("4249b1f3b04a809c9704c3657bd22d04") || {})?.src,
       agenda:dossierIllustration(getPage("4229b1f3b04a8176b3cbc59212a7c246") || {})?.src
     };
-    const art = districtGalleryArt(page) || dossierIllustration(page || {})?.src || sectionFallback[section] || "/images/banniere-accueil.jpg";
+    const agendaEntry=href.startsWith("#agenda/fete/")?LDR_AGENDA.find(entry=>cleanId(entry.id)===cleanId(detail?.[1])):null;
+    const agendaPlace=agendaEntry?agendaTerritoryPage(agendaEntry):null;
+    const art = districtGalleryArt(page) || dossierIllustration(page || {})?.src ||
+      districtGalleryArt(agendaPlace)||dossierIllustration(agendaPlace||{})?.src||
+      sectionFallback[section] || "/images/banniere-accueil.jpg";
     card.classList.add("directory-art-card");
     const layer=el("span","directory-art");
     layer.setAttribute("aria-hidden","true");
@@ -5374,15 +5378,21 @@ function loadCharacterPortraits() {
 function characterDirectoryPortrait(person) {
   const record = characterPortraits?.byId?.[cleanId(person.page?.id)] ?? characterPortraits?.byName?.[characterKey(person.name)];
   const thumbnail = record?.[1] ?? LDR_SAVIGNATES_THUMBNAILS[cleanId(person.page?.id)];
-  if (typeof thumbnail !== "string" || !/^[a-z0-9+/]+={0,2}$/i.test(thumbnail)) return null;
+  const portraitSrc=typeof thumbnail==="string"&&/^[a-z0-9+/]+={0,2}$/i.test(thumbnail)
+    ?"data:image/webp;base64,"+thumbnail:dossierIllustration(person.page||{})?.src;
+  if(!portraitSrc)return null;
   const image = el("img","ldr-character-portrait");
   image.alt = "";
   image.width = 48;
   image.height = 48;
   image.loading = "lazy";
   image.decoding = "async";
-  image.addEventListener("error",()=>image.remove(),{once:true});
-  image.src = "data:image/webp;base64," + thumbnail;
+  image.addEventListener("error",()=>{
+    const fallback=dossierIllustration(person.page||{})?.src;
+    if(fallback&&image.getAttribute("src")!==fallback) image.src=fallback;
+    else {image.src="/images/ldr-app-192.png";image.alt="Portrait indisponible";}
+  },{once:true});
+  image.src = portraitSrc;
   return image;
 }
 
@@ -5469,7 +5479,7 @@ function renderCharacterDirectory(article) {
     for (const card of body.querySelectorAll(".ldr-character-list li")) {
       const row = characterDirectory.find(person => person.name === card.querySelector(".ldr-character-name")?.textContent);
       const portrait = row && characterDirectoryPortrait(row);
-      if (portrait) card.prepend(portrait);
+      if (portrait){const old=card.querySelector(".ldr-character-portrait");if(old)old.replaceWith(portrait);else card.prepend(portrait);}
     }
   });
   if ("IntersectionObserver" in window) {
@@ -7669,6 +7679,8 @@ function initAgenda() {
       const place=document.createElement("small");place.textContent=e.place;
       a.append(time,title,place);monthly.appendChild(a);
     });
+    // Les mois et les jours sont recréés à chaque clic : réappliquer les miniatures.
+    if(pages.size)decorateDirectoryCards(monthly);
   }
   function moveMonth(delta) {
     const d = new Date(agendaState.year,agendaState.month+delta,1);
@@ -7691,10 +7703,10 @@ const LDR_HOME_MAP = {
     cards:[
       [0,'Le Cœur de Lucullus','Le Château du Lucullus, la mairie et la gare Lucetelle se retrouvent dans le cœur de la capitale.','9ca9a0ed1b67358c89e2.jpg','La mairie et le Château du Lucullus'],
       [8,'L’Isle-Baboush','Le berceau insulaire de la dynastie baboushide, entre chroniques familiales et traditions de pêche.','8d4837a76fe4a92cd5a2.png','Illustration de la reconstruction du port insulaire'],
-      [9,'Kerlwenn','Un duché maritime dont les chantiers navals et les pêcheurs ont marqué l’histoire de la baie.'],
+      [9,'Kerlwenn','Un duché maritime dont les chantiers navals et les pêcheurs ont marqué l’histoire de la baie.','/images/circonscriptions/29/01-ville-portuaire-de-kerlwenn.webp','La ville portuaire de Kerlwenn'],
       [11,'Bourg-Lucullus','Une cité fortifiée et le rendez-vous des Sept Cloches, qui commémore le grand hiver de 1847.','1a184d3c7e1088eafd6c.png','Illustration du marché d’hiver sur la place du Vieux Bourg'],
       [13,'Vert-Bois-Rives','Les Verdelins vivent à l’écart dans un territoire forestier autonome, hors du scrutin parlementaire.','2abee7ce6c98e7269051.png','Illustration de la chronique de Vert-Bois-Rives'],
-      [4,'Porto-Boustillano','La « Venise du Lucullus », à découvrir dans les chroniques de la Triade corse.']
+      [4,'Porto-Boustillano','La « Venise du Lucullus », à découvrir dans les chroniques de la Triade corse.','/images/circonscriptions/33/01-porto-boustillano.webp','La ville principale de Porto-Boustillano']
     ]
   },
   inner: {
@@ -7706,7 +7718,7 @@ const LDR_HOME_MAP = {
       [4,'Bab Al Baboush','Le palais du Sultan et les ruelles du souk racontent l’histoire du quartier.','4f7e4c70f747f3f52a7e.png','Les ruelles du souk de Bab Al Baboush'],
       [8,'Les Rives de Santa Maria','À découvrir : Amardinho, les Halles cubaines et le funiculaire de la Gare Val-du-Nord.','89df2165ae62eca1f1c5.png','Le quartier brésilien d’Amardinho'],
       [11,'La Côte de la Mer Jaune','Le port, la Glacière et la gare Glace du Sud se partagent ce bout de littoral.','e88fd2d4a63ee81aae4d.png','Le port de Mer Jaune'],
-      [13,'La Linea','Quatre districts structurent ce quartier : les habitations, les plaisirs, le travail et l’énergie.']
+      [13,'La Linea','Quatre districts structurent ce quartier : les habitations, les plaisirs, le travail et l’énergie.','/images/circonscriptions/14/01-la-linea-entre-ses-deux-murs-mer-jaune-dun-cote-le-fut.webp','La Linea entre ses deux murs']
     ]
   }
 };
@@ -7797,11 +7809,18 @@ function initHomeExpedition(){
     [...pins.children].forEach((pin,n)=>pin.setAttribute('aria-pressed',String(n===index)));
     const [zoneIndex,name,description,image,alt]=card, zone=map.zones[zoneIndex];
     const target=ui('home-place-preview');target.replaceChildren();
-    if(image){
-      const photo=el('img','home-place-photo');photo.loading='lazy';photo.decoding='async';photo.alt=alt;
-      photo.src='/assets/notion/'+image;photo.addEventListener('error',()=>photo.remove(),{once:true});
-      target.appendChild(photo);
-    }
+    // Conserve la miniature choisie et utilise les vues publiques du territoire en secours.
+    const territory=getPage(zone[2]);
+    const fallback=districtGalleryArt(territory)||dossierIllustration(territory||{})?.src||map.image;
+    const source=image?(image.startsWith('/')?image:'/assets/notion/'+image):fallback;
+    const photo=el('img','home-place-photo');photo.loading='lazy';photo.decoding='async';
+    photo.alt=alt||'Vue du territoire : '+name;
+    photo.addEventListener('error',()=>{
+      if(photo.dataset.fallback){photo.alt='Carte de '+name;return;}
+      photo.dataset.fallback='true';photo.src=source===fallback?map.image:fallback;
+      photo.alt='Vue du territoire : '+name;
+    });
+    photo.src=source;target.appendChild(photo);
     const copy=el('div','home-place-copy');
     copy.append(el('h4','',name),el('p','',description),homeLink('Ouvrir la fiche du territoire','#fiche/'+cleanId(zone[2])));
     target.appendChild(copy);
