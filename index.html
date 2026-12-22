@@ -1894,7 +1894,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 @media(max-width:760px){.header-inner{padding-inline:12px;gap:8px}.ldr-brand-new img{width:33px;height:33px}.ldr-brand-new b{font-size:21px}.mobile-nav-ready #ldr-primary-nav{flex-wrap:wrap}.mobile-nav-ready .nav-submenu.ldr-mega-menu{grid-template-columns:1fr;max-width:none;width:100%;gap:2px}.ldr-nav .nav-featured{font-size:1rem}.ux-section-tabs{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:6px}.ux-section-tabs a{min-height:44px;font-size:.87rem;padding:8px 5px}.ux-event-card{grid-template-columns:1fr;gap:6px;padding:11px}.ux-event-date{width:max-content;max-width:100%}.ux-epoch-choices{flex-direction:column;align-items:stretch}.ux-epoch{padding-inline:10px}.ux-alphabet{gap:3px}.ux-alphabet button{min-width:32px;min-height:36px;padding:6px}.ldr-character-directory .ldr-character-list{grid-template-columns:1fr}.ldr-character-directory .ldr-character-list li{padding:12px;min-height:90px}.ldr-character-directory .ldr-character-portrait{width:61px;height:61px}.ux-quiz-heading{padding:17px}.atlas-map-mode-buttons button{flex:1;padding:9px 7px;font-size:.87rem}#transports .container{padding-inline:8px}}
 </style>
 <link rel="stylesheet" href="/assets/mini-gideon/style.css?v=1">
-<link rel="stylesheet" href="/assets/premium-ux.css?v=2"><script src="/assets/premium-ux.js?v=2"></script></head>
+<link rel="stylesheet" href="/assets/premium-ux.css?v=3"><script src="/assets/premium-ux.js?v=3"></script></head>
 
 <body class="portail-actif">
 
@@ -3087,17 +3087,28 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
 
   const pointMap = zones === METROPOLIS_ZONES;
   const overlays = [];
+  const searchLabel=el("label","","Rechercher sur cette carte");searchLabel.htmlFor=selectId+"-search";
+  const search=el("input","atlas-repere-search");search.id=searchLabel.htmlFor;search.type="search";search.placeholder="Rechercher un lieu…";
+  const count=el("span","atlas-repere-count");count.setAttribute("aria-live","polite");
+  const list=el("div","atlas-repere-list");list.setAttribute("aria-label","Repères de la carte");
+  controls.append(searchLabel,search,count,list);
+  const listButtons=[];
+  const shapeLayer=document.createElementNS("http://www.w3.org/2000/svg","svg");shapeLayer.setAttribute("class","atlas-zone-outlines");shapeLayer.setAttribute("viewBox","0 0 "+width+" "+height);shapeLayer.setAttribute("aria-hidden","true");if(!pointMap)map.append(shapeLayer);
   function choose(index) {
     select.value = index === null ? "" : String(index);
     overlays.forEach(([button, marker], i) => {
       button.setAttribute("aria-pressed", String(i === index));
       marker?.classList.toggle("is-selected", i === index);
     });
+    listButtons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
+    shapeLayer.querySelectorAll("polygon").forEach((shape,i)=>shape.classList.toggle("selected",i===index));
     panel.replaceChildren();
-    if (index === null) return;
+    if (index === null) {panel.append(el("p","atlas-empty-detail","Sélectionne un repère sur la carte ou dans la liste."));return;}
     const [name, territory, id, linkLabel, , , imagePage, historyFirst] = zones[index];
     const detail = el("div");
-    detail.append(el("h3", "", name), el("p", "", territory));
+    const districtNumber=getPage(id)?.title?.match(/^\s*(\d{1,2})\s*[—–-]/)?.[1];
+    if(districtNumber)detail.append(el("span","atlas-detail-kicker","Territoire "+districtNumber.padStart(2,"0")));
+    detail.append(el("h3", "", name.replace(/^\d+\s*[—–-]\s*/,"")), el("p", "", territory));
     if (getPage(id)) {
       const link = el("a", "", "Voir " + linkLabel);
       link.href = "#fiche/" + id;
@@ -3138,12 +3149,15 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
     const illustration = getPage(imagePage || id)?.blocks?.find(block =>
       block.type === "image" && /^\/assets\/notion\/[a-z0-9]+\.(png|jpe?g|webp)$/i.test(block.src || "")
     );
-    if (illustration) {
+    const preferred={"41b9b1f3b04a8146bc77cc0cca4d4507":"/images/circonscriptions/29/01-ville-portuaire-de-kerlwenn.webp","41b9b1f3b04a81458939f74e2370825d":"/images/circonscriptions/14/01-la-linea-entre-ses-deux-murs-mer-jaune-dun-cote-le-fut.webp","41b9b1f3b04a8156a4e9e10547eda74b":"/images/circonscriptions/33/01-porto-boustillano.webp"};
+    const art=preferred[cleanId(id)]||districtGalleryArt(getPage(id)||{})||illustration?.src;
+    if (art) {
       const thumbnail = el("img");
-      thumbnail.src = illustration.src;
-      thumbnail.alt = illustration.caption || "";
+      thumbnail.src = art;
+      thumbnail.alt = "Vue du territoire : "+name;
       thumbnail.loading = "lazy";
-      panel.appendChild(thumbnail);
+      thumbnail.addEventListener("error",()=>{if(illustration?.src&&thumbnail.getAttribute("src")!==illustration.src)thumbnail.src=illustration.src;else thumbnail.remove();});
+      panel.prepend(thumbnail);
     }
   }
 
@@ -3151,6 +3165,9 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
     const option = el("option", "", name);
     option.value = String(index);
     select.appendChild(option);
+    const listed=el("button","atlas-repere-item");listed.type="button";listed.setAttribute("aria-pressed","false");
+    listed.append(el("span","atlas-repere-index",String(index+1)),el("span","atlas-repere-name",name.replace(/^\d+\s*[—–-]\s*/,"")),el("span","atlas-repere-arrow","›"));
+    listed.addEventListener("click",()=>choose(index));listButtons.push(listed);list.append(listed);
     const button = el("button", pointMap ? "metropolis-dot" : "metropolis-zone");
     button.type = "button";
     button.title = name;
@@ -3158,17 +3175,19 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
     button.setAttribute("aria-pressed", "false");
     button.addEventListener("click", () => {
       choose(index);
-      panel.scrollIntoView({block: "nearest"});
+      if(window.matchMedia("(max-width:760px)").matches)panel.scrollIntoView({block: "nearest"});
     });
     map.appendChild(button);
 
     if (pointMap) {
       button.style.left = x * 100 / width + "%";
       button.style.top = y * 100 / height + "%";
+      button.append(el("span","",String(index+1)));
       overlays.push([button]);
       continue;
     }
 
+    const outline=document.createElementNS("http://www.w3.org/2000/svg","polygon");outline.setAttribute("points",points);shapeLayer.append(outline);
     button.style.clipPath = "polygon(" + points.split(" ").map(pair => {
       const [px, py] = pair.split(",").map(Number);
       return (px * 100 / width).toFixed(3) + "% " + (py * 100 / height).toFixed(3) + "%";
@@ -3180,7 +3199,28 @@ function addTerritoryMap(image, {zones, selectId, selectLabel, width, height}) {
     overlays.push([button, marker]);
     map.appendChild(marker);
   }
+  function filterRepères(){const q=normalize(search.value).trim();let visible=0;zones.forEach(([name,region],i)=>{const shown=normalize(name+" "+region).includes(q);listButtons[i].hidden=!shown;if(shown)visible++;});count.textContent=visible+(visible===1?" repère":" repères");}
+  search.addEventListener("input",filterRepères);filterRepères();
   select.addEventListener("change", () => choose(select.value === "" ? null : Number(select.value)));
+  choose(pointMap?9:0);
+}
+
+function arrangeAtlasMap(panel,mode){
+ const controls=panel.querySelector(":scope > .metropolis-controls"),figure=panel.querySelector(":scope > figure");if(!controls||!figure)return;
+ const body=el("div","atlas-map-body"),canvas=el("div","atlas-map-canvas"),viewport=el("div","atlas-map-viewport"),tools=el("div","atlas-inline-tools"),compass=el("span","atlas-compass","N ↑");
+ compass.setAttribute("aria-hidden","true");tools.setAttribute("aria-label","Zoom de la carte");
+ const map=figure.querySelector(".metropolis-map");if(!map)return;
+ const img=map.querySelector("img");const [iw,ih]=mode==="general"?[2880,3549]:[2820,1860];
+ let zoom=1;const readout=el("span","atlas-zoom-readout","Vue d’ensemble · 100 %");
+ function adjust(center=false){if(!viewport.clientWidth||!viewport.clientHeight)return;const base=Math.min((viewport.clientWidth-38)/iw,(viewport.clientHeight-34)/ih);map.style.width=Math.max(1,Math.floor(iw*base*zoom))+"px";viewport.style.justifyContent=iw*base*zoom>viewport.clientWidth?"flex-start":"center";viewport.style.alignItems=ih*base*zoom>viewport.clientHeight?"flex-start":"center";readout.textContent=(zoom===1?"Vue d’ensemble":"Zoom")+" · "+Math.round(zoom*100)+" %";plus.disabled=zoom>=3;minus.disabled=zoom<=1;if(center){viewport.scrollLeft=(viewport.scrollWidth-viewport.clientWidth)/2;viewport.scrollTop=(viewport.scrollHeight-viewport.clientHeight)/2;}}
+ function control(label,text,fn){const b=el("button","",text);b.type="button";b.setAttribute("aria-label",label);b.title=label;b.addEventListener("click",fn);tools.append(b);return b}
+ const plus=control("Zoom avant","+",()=>{zoom=Math.min(3,zoom+.5);adjust(true)}),minus=control("Zoom arrière","−",()=>{zoom=Math.max(1,zoom-.5);adjust(true)});
+ control("Recentrer la carte","⤢",()=>{zoom=1;adjust(true)});control("Agrandir la carte","↗",()=>window.ldrOpenMap(img.currentSrc||img.src));
+ figure.classList.add("atlas-map-figure");viewport.append(map);canvas.append(compass,viewport,tools);
+ const footer=el("div","atlas-map-caption");footer.append(el("span","",mode==="general"?"Principauté · Carte officielle":"Capitale · 24 circonscriptions"),readout,el("span","","© LDR.world"));canvas.append(footer);
+ const originalZoom=panel.querySelector(":scope > .map-zoom-action");if(originalZoom)originalZoom.remove();
+ body.append(canvas,controls);panel.prepend(body);if(!figure.textContent.trim())figure.remove();else figure.classList.add("atlas-original-caption");
+ new ResizeObserver(()=>adjust()).observe(viewport);panel.ldrAdjustMap=()=>requestAnimationFrame(()=>adjust());
 }
 
 function addAtlasMapModes(section, generalNodes=[]) {
@@ -3226,8 +3266,10 @@ function addAtlasMapModes(section, generalNodes=[]) {
     pageWindow.addEventListener("pagehide", () => observer.disconnect(), { once: true });
     resize();
   });
-  const networkControls = el("div", "metropolis-controls");
-  networkControls.append(networkLabel, network);
+  const networkControls = el("div", "atlas-transport-network-controls");
+  const chooser=el("div","atlas-network-buttons");chooser.setAttribute("role","group");chooser.setAttribute("aria-label","Choisir un réseau");
+  const networkButtons=[["trm","Métro TRM"],["carte","Trains SNCL"]].map(([value,label])=>{const b=el("button","",label);b.type="button";b.setAttribute("aria-pressed",String(value===network.value));b.addEventListener("click",()=>{if(network.value!==value){network.value=value;network.dispatchEvent(new Event("change"));}});chooser.append(b);return [value,b]});
+  networkControls.append(networkLabel,chooser,network);network.classList.add("atlas-network-select");networkLabel.classList.add("atlas-network-select-label");
   const links = el("div", "atlas-map-transport-links");
   const official = el("a", "", "Ouvrir les plans et lignes");
   official.href = "#transports";
@@ -3240,14 +3282,21 @@ function addAtlasMapModes(section, generalNodes=[]) {
     frame.style.removeProperty("height");
     frame.src = "/trajets/?integre=" + network.value + "&atlas=1&v=2";
   }
-  network.addEventListener("change", openNetwork);
+  network.addEventListener("change", ()=>{networkButtons.forEach(([value,b])=>b.setAttribute("aria-pressed",String(value===network.value)));openNetwork();});
+  const topbar=el("div","atlas-topbar"),hint=el("span","atlas-topbar-hint","Sélectionne un repère sur la carte ou dans la liste.");topbar.append(modes,hint);
+  arrangeAtlasMap(generalPanel,"general");arrangeAtlasMap(territoryPanel,"capital");
+  transportPanel.classList.add("atlas-live-network");
   function setMode(mode) {
     generalPanel.hidden=mode!=="general";territoryPanel.hidden=mode!=="capital";transportPanel.hidden=mode!=="transport";
     generalButton.setAttribute("aria-pressed",String(mode==="general"));territoryButton.setAttribute("aria-pressed",String(mode==="capital"));transportButton.setAttribute("aria-pressed",String(mode==="transport"));
+    hint.textContent=mode==="transport"?"Choisis un réseau, une ligne et une station.":"Sélectionne un repère sur la carte ou dans la liste.";
     if(mode==="transport"&&!frame.hasAttribute("src"))openNetwork();
+    if(mode==="general")generalPanel.ldrAdjustMap?.();
+    if(mode==="capital")territoryPanel.ldrAdjustMap?.();
   }
   generalButton.addEventListener("click",()=>setMode("general"));territoryButton.addEventListener("click",()=>setMode("capital"));transportButton.addEventListener("click",()=>setMode("transport"));
-  section.append(modes,generalPanel,territoryPanel,transportPanel);section.ldrChooseMap=setMode;setMode("general");
+  section.classList.add("atlas-workspace");section.querySelector(":scope > h2")?.classList.add("atlas-sr-title");
+  const shell=el("div","atlas-shell");shell.append(topbar,generalPanel,territoryPanel,transportPanel);section.append(shell);section.ldrChooseMap=setMode;setMode("general");
 }
 
 function addZoomableGeoMap(article){
@@ -4244,7 +4293,7 @@ function addGeographyGuides(article) {
   }
   for(const guide of sections){const details=el("details","ux-secondary-guide");details.id="guide-"+guide.id;details.append(el("summary","",guide.querySelector("h2")?.textContent||"Repères"),guide);article.append(details);}
   if(directory)addTerritoryFilter(article,directory);
-  const geo=document.getElementById("geographie");const atlas=article.querySelector("#geographie-circonscriptions");const atlasPanel=el("section","ux-geography-panel"),districtPanel=el("section","ux-geography-panel");atlasPanel.id="ux-atlas-panel";districtPanel.id="ux-district-panel";if(atlas)atlasPanel.append(atlas);if(directory){districtPanel.append(el("h2","","Circonscriptions de la Principauté"));const filter=article.querySelector("#geographie-territoires");if(filter)districtPanel.append(filter);districtPanel.append(directory);}const more=el("details","ux-secondary-guide");more.append(el("summary","","Présentation et autres repères de la Principauté"),...article.children);atlasPanel.append(more);article.append(atlasPanel,districtPanel);geo.ldrSelectPanel=hash=>{const districts=hash==="geographie-territoires";atlasPanel.hidden=districts;districtPanel.hidden=!districts;article.querySelectorAll(".ux-section-tabs a").forEach(a=>a.setAttribute("aria-current",String(districts?a.hash==="#geographie-territoires":a.hash==="#geographie")));if(hash==="geographie-circonscriptions")atlas?.ldrChooseMap?.("capital");if(hash==="geographie")atlas?.ldrChooseMap?.("general");const target=document.getElementById(hash);if(target?.parentElement?.matches("details.ux-secondary-guide")){more.open=true;target.parentElement.open=true;}};geo.ldrSelectPanel("geographie");
+  const geo=document.getElementById("geographie");const atlas=article.querySelector("#geographie-circonscriptions");const atlasPanel=el("section","ux-geography-panel"),districtPanel=el("section","ux-geography-panel");atlasPanel.id="ux-atlas-panel";districtPanel.id="ux-district-panel";if(atlas)atlasPanel.append(atlas);if(directory){districtPanel.append(el("h2","","Circonscriptions de la Principauté"));const filter=article.querySelector("#geographie-territoires");if(filter)districtPanel.append(filter);districtPanel.append(directory);}const more=el("details","ux-secondary-guide");more.append(el("summary","","Présentation et autres repères de la Principauté"),...article.children);atlasPanel.append(more);article.append(atlasPanel,districtPanel);geo.ldrSelectPanel=hash=>{const districts=hash==="geographie-territoires";atlasPanel.hidden=false;districtPanel.hidden=false;article.querySelectorAll(".ux-section-tabs a").forEach(a=>a.setAttribute("aria-current",String(districts?a.hash==="#geographie-territoires":a.hash==="#geographie")));if(hash==="geographie-circonscriptions")atlas?.ldrChooseMap?.("capital");if(hash==="geographie")atlas?.ldrChooseMap?.("general");const target=document.getElementById(hash);if(target?.parentElement?.matches("details.ux-secondary-guide")){more.open=true;target.parentElement.open=true;}};geo.ldrSelectPanel("geographie");
   const geoNav=el("nav","ux-section-tabs");geoNav.setAttribute("aria-label","Explorer les territoires");
   for(const [text,href] of [["Atlas interactif","#geographie"],["36 circonscriptions","#geographie-territoires"]]){const a=el("a","",text);a.href=href;geoNav.append(a);}article.prepend(geoNav);geo.ldrSelectPanel("geographie");
 }
@@ -6507,6 +6556,7 @@ function navigate() {
     if(detail)detail.hidden=true;
   }
   document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===active));
+  document.documentElement.classList.toggle("ldr-home-route",active==="accueil");
   document.querySelectorAll('#ldr-primary-nav > a, #ldr-primary-nav > details').forEach(item=>{const target=item.tagName==='A'?item.getAttribute('href')?.slice(1):null;const isActive=target===active||item.dataset.route?.split(' ').includes(active);item.classList.toggle('ldr-nav-active',!!isActive);if(item.tagName==='A'){if(isActive)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current');}});
   if(active==='transports'){const frame=document.getElementById('ldr-transport-hub');if(frame){frame.dataset.target=hash;if(!frame.hasAttribute('src'))frame.src='/trajets/metro.html?v=5&hub=1';else frame.contentWindow?.ldrOpenTransportPanel?.(hash);}window.scrollTo(0,0);return;}
   if(active==='geographie')document.getElementById('geographie')?.ldrSelectPanel?.(hash);
