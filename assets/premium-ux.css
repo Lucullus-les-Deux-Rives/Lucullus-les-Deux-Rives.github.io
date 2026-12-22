@@ -215,3 +215,40 @@ html[data-ldr-ux="main"] .ldr-reading-brief .ldr-dossier-section>h2{font-family:
 @media(max-width:760px){html[data-ldr-ux="main"] #geographie .territory-image-card{min-height:205px;padding:143px 13px 15px!important}html[data-ldr-ux="main"] #geographie .territory-image-card .territory-art,html[data-ldr-ux="main"] #geographie .territory-image-card .territory-shade{height:130px}html[data-ldr-ux="main"] .premium-epochs{margin:42px 0 28px}html[data-ldr-ux="main"] .premium-epochs-head{align-items:flex-start;flex-direction:column;gap:10px}html[data-ldr-ux="main"] .premium-epochs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}html[data-ldr-ux="main"] .premium-epoch-card img{height:125px}html[data-ldr-ux="main"] .premium-epoch-card>div{padding:13px}html[data-ldr-ux="main"] .premium-epoch-card h3{font-size:18px}html[data-ldr-ux="main"] .premium-epoch-card p{font-size:13px}}
 @media(max-width:760px){html[data-ldr-ux="main"] #hero-accueil.premium-intro h1{font-size:clamp(39px,10.6vw,65px);letter-spacing:-.06em;line-height:.98;font-weight:760;text-wrap:balance}}
 @media(max-width:350px){html[data-ldr-ux="main"] #hero-accueil.premium-intro h1{font-size:35px}}
+
+/* Correctifs d'affichage : conserver les images sans sacrifier la lecture. */
+html[data-ldr-ux="main"] #accueil .premium-panorama{display:block;min-height:0;background:#172b46}
+html[data-ldr-ux="main"] #accueil .premium-panorama>img{display:block;position:relative;inset:auto;z-index:auto;width:100%;height:auto;object-fit:contain;aspect-ratio:5698/1330}
+html[data-ldr-ux="main"] #accueil .premium-panorama::after{display:none}
+html[data-ldr-ux="main"] #accueil .premium-panorama-copy{padding:clamp(22px,3vw,34px);max-width:100%}
+html[data-ldr-ux="main"] #accueil #recherche>p{color:#c7d9ec}
+html[data-ldr-ux="main"] #accueil #search-input{color:#142d4c;background:#f5f9ff;border:1px solid #9db9d6}
+html[data-ldr-ux="main"] #accueil #search-input::placeholder{color:#526b80;opacity:1}
+html[data-ldr-ux="main"] #histoire .history-figure-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:12px;margin:12px 0 30px}
+html[data-ldr-ux="main"] #histoire .history-figure-card{display:flex;min-width:0;align-items:center;gap:14px;padding:12px;border:1px solid #405e83;border-radius:17px;background:#172b46;color:#f1f8ff!important;text-decoration:none!important;line-height:1.35;font-weight:720;overflow-wrap:anywhere;box-shadow:none}
+html[data-ldr-ux="main"] #histoire .history-figure-card:hover,html[data-ldr-ux="main"] #histoire .history-figure-card:focus-visible{background:#203c65;border-color:#a8d7fb}
+html[data-ldr-ux="main"] #histoire .history-figure-thumb{display:grid;place-items:center;flex:0 0 76px;width:76px;height:76px;object-fit:cover;object-position:center;border-radius:11px;background:#294664;color:#d9ebff;font-size:26px;margin:0}
+html[data-ldr-ux="main"] #histoire .history-figure-name{min-width:0}
+html[data-ldr-ux="main"] #histoire .ux-event-copy p{margin:0;color:#142d4c}
+html[data-ldr-ux="main"] #histoire .ux-event-copy .history-event-link{display:inline-block;margin-bottom:7px;color:#23486b;text-decoration:underline;font-weight:750}
+html[data-ldr-ux="main"] #agenda a.directory-art-card:is(.agenda-event-card,.traditions-item) .directory-shade{background:linear-gradient(90deg,rgba(7,21,44,.95),rgba(7,21,44,.87))}
+html[data-ldr-ux="main"] #agenda a.directory-art-card:is(.agenda-event-card,.traditions-item),html[data-ldr-ux="main"] #agenda a.directory-art-card:is(.agenda-event-card,.traditions-item) :is(strong,small,time){color:#fff!important}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card{display:grid;grid-template-columns:82px minmax(100px,.55fr) minmax(0,1.4fr) minmax(0,.8fr);align-items:center;gap:14px;padding:12px;min-height:80px;background:#122942;color:#f5f9ff!important;text-shadow:none;border:1px solid #587b9e}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card:hover,html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card:focus-visible{background:#1d3b5d;border-color:#a8d7fb}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card .directory-art{position:relative;inset:auto;width:100%;height:62px;background-size:cover;background-position:center;border-radius:10px;z-index:0;opacity:1}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card .directory-shade{display:none}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card time{color:#b4e2ff!important;font-size:14px;font-weight:800;white-space:normal}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card>span:not(.directory-art,.directory-shade){color:#fff!important;font-size:16px;line-height:1.35;min-width:0}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card small{color:#d1e4f6!important;font-size:13px;font-weight:550;line-height:1.4;min-width:0;margin:0;overflow-wrap:anywhere}
+@media(max-width:680px){
+html[data-ldr-ux="main"] #histoire .history-figure-card{padding:10px;gap:10px}
+html[data-ldr-ux="main"] #histoire .history-figure-thumb{width:63px;height:63px;flex-basis:63px}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card{grid-template-columns:64px minmax(0,1fr);gap:4px 12px;align-items:start;padding:10px}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card .directory-art{grid-row:1/4;align-self:center;height:64px}
+html[data-ldr-ux="main"] #agenda .agenda-month-events>a.directory-art-card :is(time,small,span:not(.directory-art,.directory-shade)){grid-column:2}
+}
+
+html[data-ldr-ux="main"] #personnages .premium-people{grid-template-columns:repeat(3,minmax(0,1fr))}
+html[data-ldr-ux="main"] #personnages .premium-people>a::after{background:linear-gradient(0deg,#06162af7 0%,#06162ab8 36%,transparent 77%)}
+@media(max-width:760px){html[data-ldr-ux="main"] #personnages .premium-people{grid-template-columns:1fr}
+html[data-ldr-ux="main"] #personnages .premium-people>a,html[data-ldr-ux="main"] #personnages .premium-people>a:first-child{grid-column:auto;min-height:270px}}
