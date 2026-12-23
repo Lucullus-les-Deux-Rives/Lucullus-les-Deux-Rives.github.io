@@ -583,13 +583,31 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Bab Al Baboush : souk"
+      "Chicha du Sultan",
+      "Bab Al Baboush Souk",
+      "Marché de la mosquée",
+      "Palais du Facteur Mouton",
+      "Mosquée Bab Al-Baboush"
     ],
     "serviceGroups": [
       {
+        "title": "Restauration et bars",
+        "items": [
+          "Chicha du Sultan"
+        ]
+      },
+      {
         "title": "Boutiques et artisanat",
         "items": [
-          "Bab Al Baboush : souk"
+          "Bab Al Baboush Souk",
+          "Marché de la mosquée"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Palais du Facteur Mouton",
+          "Mosquée Bab Al-Baboush"
         ]
       }
     ],
