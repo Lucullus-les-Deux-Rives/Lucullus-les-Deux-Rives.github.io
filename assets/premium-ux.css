@@ -484,3 +484,27 @@ html[data-ldr-ux="main"] #geographie .atlas-map-body .metropolis-panel img{heigh
 html[data-ldr-ux="main"] #geographie .atlas-map-body .metropolis-panel>div{padding:12px}
 html[data-ldr-ux="main"] #geographie .atlas-repere-list{max-height:168px}
 @media(max-width:760px){html[data-ldr-ux="main"] #geographie .premium-atlas-intro{padding-top:22px;padding-bottom:6px}html[data-ldr-ux="main"] #geographie .atlas-map-body .metropolis-panel img{height:145px}html[data-ldr-ux="main"] #geographie .atlas-repere-list{max-height:200px}}
+
+/* LucuGuessr — accès au jeu, sans modifier le quiz ni les autres portails. */
+html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+html[data-ldr-ux="main"] #accueil .home-guessr-feature>img{object-position:center}
+html[data-ldr-ux="main"] #accueil .home-guessr-feature::after{background:linear-gradient(0deg,#07172cf5 0%,#11294ab8 50%,#11294a33 100%)}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-shell{max-width:1180px;padding-block:22px 40px}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;border:1px solid #ffffff25;background:#16314f;min-height:360px;display:grid;align-items:center}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-map{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.88);z-index:-2}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#081b32fa 0%,#0b2138e8 40%,#102b4b70 100%)}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-copy{padding:clamp(22px,6vw,60px);max-width:760px;color:#fff}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-copy h1{font-family:var(--premium-font,Georgia,serif);font-size:clamp(42px,8vw,82px);letter-spacing:-.05em;line-height:.98;color:#fff;margin:12px 0 18px;overflow-wrap:anywhere}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-copy h1 span{display:block;color:#bce2fb;font-size:.57em;line-height:1.04;margin-top:8px;letter-spacing:-.035em}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-copy p{color:#e6eff9;font-size:clamp(15px,2.1vw,18px);max-width:580px;text-align:left;line-height:1.58;margin:0 0 22px}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions a{min-height:44px}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-copy .lucuguessr-small{font-size:12px;color:#c2d5e8;margin:12px 0 0}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode{border:1px solid #ffffff25;border-radius:20px;padding:24px;background:#1a3452;color:#fff;min-width:0}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-expert{background:#203e61}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode h2{color:#fff;font-size:clamp(25px,3vw,34px);line-height:1.15;margin:9px 0}
+html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode p{color:#e4edf7;text-align:left;line-height:1.55;margin:0}
+@media(max-width:900px){html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-ldr-ux="main"] #accueil .home-agenda-feature{grid-column:1/-1}}
+@media(max-width:600px){html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero{border-radius:20px;min-height:390px}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero::after{background:linear-gradient(90deg,#081b32f5,#0b2138c9)}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-modes{grid-template-columns:1fr;gap:10px}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode{padding:19px}}
+@media(max-width:430px){html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:1fr}html[data-ldr-ux="main"] #accueil .home-agenda-feature{grid-column:auto}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions{align-items:stretch;flex-direction:column}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions a{justify-content:center;text-align:center}}
