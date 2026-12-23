@@ -642,20 +642,85 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
+      "Halles gourmandes « Avenue de la Principauté Populaire »",
+      "Halles Michael Dubois",
+      "McDo « Avenue de la Principauté Populaire »",
+      "Restaurant vegan « La Recolta Citadina »",
+      "Cantine du Parlement",
+      "5 food trucks de la Balade des Chinois (différents vendeurs de glaces et autres mets)",
+      "5 restaurants de la Balade des Chinois (italien, 2 de spécialités lucelloises, asiatique, poissons)",
+      "Apple Store",
+      "5 boutiques de vêtements de luxe",
+      "Centre d’hébergement d’urgence « Lucu-Centre »",
+      "Capitolum (lieu d’hébergement et de réception des responsables politiques des autres pays)",
       "Thermes",
-      "Balade des Chinois : restaurants"
+      "Palais Princier",
+      "Jardins du Prince",
+      "Labyrinthe du Palais Princier",
+      "Palais du 17 Juillet, Assemblée communale (Parlement)",
+      "Ministère de la Santé",
+      "Ministère de l’Intérieur",
+      "Ministère de la Justice",
+      "Clinique Mathieu Pietzl",
+      "Studio « Bonne Rue » (agence d’urbanisme)",
+      "Cabinet médical « Dr Watson »"
     ],
     "serviceGroups": [
       {
+        "title": "Alimentation",
+        "items": [
+          "Halles gourmandes « Avenue de la Principauté Populaire »",
+          "Halles Michael Dubois"
+        ]
+      },
+      {
         "title": "Restauration et bars",
         "items": [
-          "Balade des Chinois : restaurants"
+          "McDo « Avenue de la Principauté Populaire »",
+          "Restaurant vegan « La Recolta Citadina »",
+          "Cantine du Parlement",
+          "5 food trucks de la Balade des Chinois (différents vendeurs de glaces et autres mets)",
+          "5 restaurants de la Balade des Chinois (italien, 2 de spécialités lucelloises, asiatique, poissons)"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Apple Store",
+          "5 boutiques de vêtements de luxe"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "items": [
+          "Centre d’hébergement d’urgence « Lucu-Centre »",
+          "Capitolum (lieu d’hébergement et de réception des responsables politiques des autres pays)"
         ]
       },
       {
         "title": "Culture, sport et loisirs",
         "items": [
-          "Thermes"
+          "Thermes",
+          "Palais Princier",
+          "Jardins du Prince",
+          "Labyrinthe du Palais Princier"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Palais du 17 Juillet, Assemblée communale (Parlement)",
+          "Ministère de la Santé",
+          "Ministère de l’Intérieur",
+          "Ministère de la Justice"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Clinique Mathieu Pietzl",
+          "Studio « Bonne Rue » (agence d’urbanisme)",
+          "Cabinet médical « Dr Watson »"
         ]
       }
     ],
