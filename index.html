@@ -6586,7 +6586,7 @@ function renderOdonNotebook(page,box) {
     "vert-bois-rives":"/assets/notion/2abee7ce6c98e7269051.png"
   };
   for(const card of article.querySelectorAll("a.notion-link-card")){
-    const art=odonCardArt[normalize(card.textContent.trim())];
+    const art=card.getAttribute("href")==="#fiche/41b9b1f3b04a81e79199d9ec56ea912f" ? odonCardArt["vert-bois-rives"] : odonCardArt[normalize(card.textContent.trim())];
     const layer=card.querySelector(".directory-art");
     if(art && layer)layer.style.backgroundImage="url("+JSON.stringify(art)+")";
   }
