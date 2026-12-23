@@ -201,13 +201,79 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Opéra de Lucullus-les-Deux-Rives"
+      "Marché de la Vieille Ville (lundi, mercredi, vendredi et dimanche)",
+      "Bar « La Grande Chope »",
+      "Bar « Le Gros Émile »",
+      "Bar « La Pieterie »",
+      "Bar « Rue des Vieux Pavés »",
+      "Bar « L’Escale du Marché »",
+      "Restaurant « Khlav Kalash »",
+      "Bar « SUSPENDUE »",
+      "Mercerie « Piquette »",
+      "3 boutiques touristiques (magnets, livres, etc.)",
+      "10 commerces de l’Aqueduc (commerces traditionnels : librairie, poterie, etc.)",
+      "Opéra de Lucullus-les-Deux-Rives",
+      "Château du Duc Pateo II",
+      "Église du Lucule",
+      "Musée d’Art Moderne « Pateo II »",
+      "Salle polyvalente de Béré",
+      "École Carlo Ancellotti",
+      "Ancienne Mairie de la Vieille Ville (célébration des mariages, etc.)",
+      "Pharmacie"
     ],
     "serviceGroups": [
       {
+        "title": "Alimentation",
+        "items": [
+          "Marché de la Vieille Ville (lundi, mercredi, vendredi et dimanche)"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Bar « La Grande Chope »",
+          "Bar « Le Gros Émile »",
+          "Bar « La Pieterie »",
+          "Bar « Rue des Vieux Pavés »",
+          "Bar « L’Escale du Marché »",
+          "Restaurant « Khlav Kalash »",
+          "Bar « SUSPENDUE »"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Mercerie « Piquette »",
+          "3 boutiques touristiques (magnets, livres, etc.)",
+          "10 commerces de l’Aqueduc (commerces traditionnels : librairie, poterie, etc.)"
+        ]
+      },
+      {
         "title": "Culture, sport et loisirs",
         "items": [
-          "Opéra de Lucullus-les-Deux-Rives"
+          "Opéra de Lucullus-les-Deux-Rives",
+          "Château du Duc Pateo II",
+          "Église du Lucule",
+          "Musée d’Art Moderne « Pateo II »",
+          "Salle polyvalente de Béré"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "École Carlo Ancellotti"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Ancienne Mairie de la Vieille Ville (célébration des mariages, etc.)"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Pharmacie"
         ]
       }
     ],
@@ -242,6 +308,12 @@ window.LDR_LOCAL_DIRECTORY = [
         "name": "Béré",
         "lines": [
           "M3"
+        ]
+      },
+      {
+        "name": "Château du Duc Pateo II",
+        "lines": [
+          "M1"
         ]
       }
     ]
@@ -467,6 +539,13 @@ window.LDR_LOCAL_DIRECTORY = [
         "name": "Basilique Saint-Frank",
         "lines": [
           "M5",
+          "M6"
+        ]
+      },
+      {
+        "name": "Avenue de la Principauté Populaire",
+        "lines": [
+          "M2",
           "M6"
         ]
       }
@@ -1147,6 +1226,12 @@ window.LDR_LOCAL_DIRECTORY = [
           "M2",
           "M8"
         ]
+      },
+      {
+        "name": "Plantinerie",
+        "lines": [
+          "M3"
+        ]
       }
     ]
   },
@@ -1254,12 +1339,6 @@ window.LDR_LOCAL_DIRECTORY = [
         "name": "Keynal",
         "lines": [
           "M4"
-        ]
-      },
-      {
-        "name": "Château du Duc Pateo II",
-        "lines": [
-          "M1"
         ]
       }
     ]
@@ -1382,6 +1461,12 @@ window.LDR_LOCAL_DIRECTORY = [
         "lines": [
           "M4",
           "M8"
+        ]
+      },
+      {
+        "name": "Jean-Guille Arena - Gare Casablanca",
+        "lines": [
+          "M4"
         ]
       }
     ]
