@@ -382,6 +382,11 @@ window.LDR_LOCAL_DIRECTORY = [
         "label": "Candidature aux élections de 2027."
       },
       {
+        "id": "personnage-francis-mario",
+        "name": "Francis Mario",
+        "label": "Technicien de la Tour Radio de LDR."
+      },
+      {
         "id": "personnage-leonie-plantin",
         "name": "Léonie Plantin",
         "label": "Candidature aux élections de 2027."
@@ -393,7 +398,8 @@ window.LDR_LOCAL_DIRECTORY = [
       "École d’Art",
       "Centre commercial des 3 Temps",
       "Cinéma LC2",
-      "Commissariat général"
+      "Commissariat général",
+      "Tour Radio de LDR"
     ]
   },
   {
@@ -566,6 +572,16 @@ window.LDR_LOCAL_DIRECTORY = [
         "id": "personnage-lucie-des-arts",
         "name": "Lucie des Arts",
         "label": "Candidature aux élections de 2027."
+      },
+      {
+        "id": "personnage-moe",
+        "name": "Moe",
+        "label": "Critique de cinéma, habitant de La Plaine."
+      },
+      {
+        "id": "personnage-pam",
+        "name": "Pam",
+        "label": "Habitante de La Plaine."
       },
       {
         "id": "personnage-raffin-perqueto",
