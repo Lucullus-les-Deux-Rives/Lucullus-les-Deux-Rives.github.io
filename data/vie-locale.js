@@ -335,8 +335,8 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Halles Bouzin",
-      "Hôtel Dominique Strauss Khan",
-      "Pachapapa — discothèque"
+      "Église de la Saint-Glinglin",
+      "Cimetière de la Saint-Glinglin"
     ],
     "serviceGroups": [
       {
@@ -346,15 +346,15 @@ window.LDR_LOCAL_DIRECTORY = [
         ]
       },
       {
-        "title": "Hébergement",
+        "title": "Culture, sport et loisirs",
         "items": [
-          "Hôtel Dominique Strauss Khan"
+          "Église de la Saint-Glinglin"
         ]
       },
       {
-        "title": "Culture, sport et loisirs",
+        "title": "Services publics",
         "items": [
-          "Pachapapa — discothèque"
+          "Cimetière de la Saint-Glinglin"
         ]
       }
     ],
