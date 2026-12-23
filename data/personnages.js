@@ -6536,10 +6536,10 @@ window.LDR_CHARACTER_DATA = {
         },
         {
           "type": "paragraph",
-          "text": "Elle voit le centre d’accueil des migrants comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
+          "text": "Elle voit l’Espace d’accueil solidaire et d’orientation des Bénédictins comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
           "rich_text": [
             {
-              "text": "Elle voit le centre d’accueil des migrants comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
+              "text": "Elle voit l’Espace d’accueil solidaire et d’orientation des Bénédictins comme un lieu qui doit faire partie de la vie du quartier. Elle voudrait y développer les cours de langue, l’accompagnement dans les démarches et les rencontres avec les voisins. Elle tient aussi à ce que les associations et les habitants aient leur mot à dire dans les décisions du quartier.",
               "bold": false
             }
           ]

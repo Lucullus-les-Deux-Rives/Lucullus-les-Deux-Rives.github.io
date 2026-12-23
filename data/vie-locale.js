@@ -785,7 +785,7 @@ window.LDR_LOCAL_DIRECTORY = [
       "Boulodrome Fernand-Boulegan",
       "Boîte de nuit « La Discoteca »",
       "Galerie d’art contemporain « Les Bénédictins »",
-      "Centre d’accueil des migrants",
+      "Espace d’accueil solidaire et d’orientation des Bénédictins",
       "Assurance « Assu 3000 »",
       "Syndicat des Travailleurs du Lucullus",
       "Cabinet médical « Dr Popov »"
@@ -835,7 +835,7 @@ window.LDR_LOCAL_DIRECTORY = [
       {
         "title": "Services publics",
         "items": [
-          "Centre d’accueil des migrants"
+          "Espace d’accueil solidaire et d’orientation des Bénédictins"
         ]
       },
       {
