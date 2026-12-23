@@ -10123,6 +10123,89 @@ window.LDR_CHARACTER_DATA = {
           ]
         }
       ]
+    },
+    {
+      "name": "Pauline Huberti",
+      "slug": "pauline-huberti",
+      "tags": [
+        "ville"
+      ],
+      "summary": "Fleuriste à Mer Jaune · 28 ans.",
+      "pageId": "43f9b1f3b04a81838559c6cad8ba6e5f",
+      "aliases": [],
+      "links": [
+        {
+          "label": "12 — La Côte de la Mer Jaune",
+          "href": "#fiche/41b9b1f3b04a8185becbd2893c42b8a1"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Fleuriste à Mer Jaune — âge : 28 ans"
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pauline-huberti/00-portrait.webp",
+          "width": 1000,
+          "height": 1000,
+          "caption": "Portrait de Pauline Huberti",
+          "alt": "Portrait de Pauline Huberti dans sa boutique de fleurs."
+        },
+        {
+          "type": "heading_2",
+          "text": "Une enfance à Mer Jaune"
+        },
+        {
+          "type": "paragraph",
+          "text": "Originaire de la Côte de la Mer Jaune, Pauline Huberti a grandi dans un quartier bercé par le bruit des bateaux et les couleurs du littoral. Petite, elle aimait passer du temps dans les jardins, entourée de fleurs. Elle a conservé de cette enfance un goût pour les choses simples et une grande attention aux détails."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pauline-huberti/01-enfance.webp",
+          "width": 1400,
+          "height": 788,
+          "caption": "L’enfance de Pauline à Mer Jaune",
+          "alt": "Pauline, enfant, dans un jardin fleuri à Mer Jaune."
+        },
+        {
+          "type": "heading_2",
+          "text": "À fleur de mer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Devenue fleuriste, elle a ouvert À fleur de mer, une petite boutique de Mer Jaune. Discrète de nature, Pauline n’aime guère attirer l’attention. Elle préfère laisser parler ses compositions, qu’elle imagine selon les saisons, les occasions et les envies de ses clients."
+        },
+        {
+          "type": "heading_2",
+          "text": "Le bouquet de la semaine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Parmi ses habitués figure un libraire qui vient chaque semaine chercher un bouquet pour égayer sa boutique. Pauline connaît désormais ses goûts par cœur, si bien qu’elle prépare souvent sa composition avant même qu’il ne franchisse la porte. Il arrive même que les fleurs de sa librairie soient encore fraîches lorsqu’il revient chercher un nouveau bouquet. Mais il trouve toujours une bonne raison de repasser à Mer Jaune."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/pauline-huberti/02-le-bouquet-de-la-semaine.webp",
+          "width": 1400,
+          "height": 788,
+          "caption": "Le bouquet de la semaine",
+          "alt": "Pauline remet un bouquet à un client vu strictement de dos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elle n’a jamais cherché à devenir une personnalité de la Principauté. Pourtant, à sa manière, elle contribue à rendre le quotidien de Mer Jaune un peu plus beau."
+        },
+        {
+          "type": "heading_2",
+          "text": "Territoire"
+        },
+        {
+          "type": "bookmark",
+          "text": "12 — La Côte de la Mer Jaune",
+          "url": "#fiche/41b9b1f3b04a8185becbd2893c42b8a1"
+        }
+      ]
     }
   ]
 };

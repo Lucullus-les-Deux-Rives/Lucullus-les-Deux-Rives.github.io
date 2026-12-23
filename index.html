@@ -2474,7 +2474,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 <script src="/data/coup-enfants-chauves.js"></script>
 <script src="/data/circonscriptions-galeries.js?version=saint-pierre-36"></script>
 <script src="/data/saint-pierre-savignates.js?version=36"></script>
-<script src="/data/personnages.js?version=decors-candidats-25-34"></script>
+<script src="/data/personnages.js?version=pauline-huberti"></script>
 <script>
 
 /* ========================================
@@ -5172,6 +5172,31 @@ function indexCharacterDirectory() {
     const aliases = Array.isArray(item.aliases) ? item.aliases.filter(x => typeof x === "string" && x.trim()) : [];
     const existing = find(item.name,item.pageId) || aliases.map(alias => find(alias)).find(Boolean);
     let canonical = getPage(item.pageId) || existing?.page;
+    // Fiche Pauline Huberti : Notion reste la source ; priorité aux trois médias publics optimisés.
+    // Le même identifiant reste disponible si l’export Notion est temporairement incomplet.
+    if (cleanId(item.pageId) === "43f9b1f3b04a81838559c6cad8ba6e5f" && Array.isArray(item.biography)) {
+      if (!canonical) {
+        canonical = {id:item.pageId,title:item.name,blocks:item.biography};
+        buildIndex(canonical,parent);
+      } else {
+        const media = new Map(item.biography.filter(block=>block.type==="image").map(block=>[block.caption,block]));
+        canonical.blocks = (canonical.blocks || []).map(block=>{
+          const art=block.type==="image"&&media.get(block.caption);
+          return art ? {...block,src:art.src,width:art.width,height:art.height,caption:art.caption,alt:art.alt} : block;
+        });
+      }
+      const district=getPage("41b9b1f3b04a8185becbd2893c42b8a1");
+      if (district?.blocks && !district.blocks.some(block=>block.text?.includes("Pauline Huberti"))) {
+        const where=district.blocks.findIndex(block=>block.type==="heading_3"&&block.text?.trim()==="Figures locales");
+        if(where>=0){
+          const label="Pauline Huberti", suffix=" — Fleuriste à Mer Jaune, fondatrice d’À fleur de mer.";
+          const entry={type:"bulleted_list_item",text:label+suffix,rich_text:[{text:label,href:ficheLink(canonical)},{text:suffix}]};
+          const next=district.blocks[where+1];
+          if(next?.type==="paragraph"&&next.text?.trim()==="À renseigner.")district.blocks.splice(where+1,1,entry);
+          else district.blocks.splice(where+1,0,entry);
+        }
+      }
+    }
     const summary = typeof item.summary === "string" ? item.summary.trim() : "";
     const paragraphs = (Array.isArray(item.paragraphs) ? item.paragraphs : []).filter(p => typeof p === "string" && p.trim());
     const links = (Array.isArray(item.links) ? item.links : []).filter(link => typeof link?.label === "string" && isCharacterLink(link.href));
