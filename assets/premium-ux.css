@@ -507,3 +507,33 @@ html[data-ldr-ux="main"] #accueil .home-fast-copy{overflow-wrap:anywhere}
 @media (min-width:501px) and (max-width:900px){#accueil .home-directory-grid li:nth-child(5){grid-column:1/-1}}
 @media (max-width:1080px){html[data-ldr-ux="main"] #accueil .home-fast-nav{grid-template-columns:repeat(6,minmax(0,1fr))}html[data-ldr-ux="main"] #accueil .home-fast-nav>a{grid-column:span 2}html[data-ldr-ux="main"] #accueil .home-fast-nav>a:is([href="#quiz"],[href="#lucuguessr"]){grid-column:span 3}}
 @media (max-width:760px){html[data-ldr-ux="main"] #accueil .home-fast-link{padding-inline:5px;gap:6px}#accueil .mobile-quick-nav>a:nth-child(3){grid-column:1/-1}}
+
+/* Carnet d’Odon Millefeuilles : thème local à sa seule fiche. */
+#fiche-contenu.odon-notebook{--odon-bg:#21170f;--odon-panel:#352217;--odon-cream:#fff0d4;--odon-amber:#f6cb86;--odon-moss:#35452c;--odon-border:#a47a4c;max-width:1180px;color:var(--odon-cream)}
+#fiche-contenu.odon-notebook .encyclopedia-back{color:var(--odon-amber);background:#352217;border:1px solid var(--odon-border);border-radius:12px;padding:10px 14px;display:inline-flex;margin:5px 0 16px}
+#fiche-contenu.odon-notebook .odon-hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(20px,4vw,48px);background:radial-gradient(ellipse at 82% 0%,#4b5534 0%,transparent 55%),linear-gradient(120deg,#21170f,#412a1b);border:1px solid var(--odon-border);border-radius:28px;padding:clamp(20px,4vw,50px);overflow:hidden}
+#fiche-contenu.odon-notebook .odon-copy{min-width:0}
+#fiche-contenu.odon-notebook .odon-kicker{display:block;color:var(--odon-amber);font-size:.77rem;letter-spacing:.13em;font-weight:800}
+#fiche-contenu.odon-notebook .odon-hero h1{font-family:Georgia,serif;color:#fff0d4;font-size:clamp(2.2rem,6vw,4.6rem);letter-spacing:-.045em;line-height:1.02;text-align:left;margin:12px 0}
+#fiche-contenu.odon-notebook .odon-epithet{font-family:Georgia,serif;font-size:clamp(1.25rem,3vw,2rem);font-style:italic;color:var(--odon-amber);text-align:left;margin:0 0 22px}
+#fiche-contenu.odon-notebook .odon-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+#fiche-contenu.odon-notebook .odon-facts>div{background:#21170fb8;padding:12px;border:1px solid #80613d;border-radius:12px;min-width:0}
+#fiche-contenu.odon-notebook .odon-facts dt{color:#f6cb86;font-size:.75rem;font-weight:800;letter-spacing:.035em;margin:0 0 6px}
+#fiche-contenu.odon-notebook .odon-facts dd{color:#fff0d4;font-size:.95rem;margin:0;line-height:1.45;overflow-wrap:anywhere}
+#fiche-contenu.odon-notebook .odon-portrait{margin:0;min-width:0}
+#fiche-contenu.odon-notebook .odon-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;border:1px solid #d5ab73;border-radius:20px;box-shadow:0 12px 35px #0f09065c}
+#fiche-contenu.odon-notebook .odon-pages{max-width:940px;margin:28px auto 45px;padding:clamp(16px,5vw,52px);background:linear-gradient(145deg,#322218,#291c14);border:1px solid #8e6e48;border-radius:24px;color:var(--odon-cream)}
+#fiche-contenu.odon-notebook .odon-pages :is(p,li){color:var(--odon-cream);line-height:1.7;text-align:left;font-size:clamp(.95rem,1.8vw,1.08rem)}
+#fiche-contenu.odon-notebook .odon-pages h2{color:#f6cb86;font-family:Georgia,serif;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.2;border-bottom:1px solid #a47a4c;margin:34px 0 15px;padding-bottom:10px}
+#fiche-contenu.odon-notebook .odon-pages h3{color:#eac18a;font-family:Georgia,serif;font-size:clamp(1.15rem,3vw,1.4rem);line-height:1.35;margin:25px 0 8px}
+#fiche-contenu.odon-notebook .odon-pages a{color:#f6cb86!important;text-decoration:underline;text-underline-offset:3px}
+#fiche-contenu.odon-notebook .odon-pages .notion-figure{margin:24px 0;background:#20160f;border:1px solid #966d43;border-radius:16px;overflow:hidden;padding:0}
+#fiche-contenu.odon-notebook .odon-pages .notion-figure img{display:block;width:100%;height:auto;border-radius:0}
+#fiche-contenu.odon-notebook .odon-pages figcaption{color:#f1d7b4;background:#21170f;padding:12px 15px;text-align:left}
+#fiche-contenu.odon-notebook .odon-pages :is(.notion-note,.notion-bookmark,.notion-link-card){background:#34422b;color:#fff0d4;border-color:#789063}
+#fiche-contenu.odon-notebook .odon-prophecies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:20px 0 30px}
+#fiche-contenu.odon-notebook .odon-prophecy{background:linear-gradient(150deg,#435138,#293421);border:1px solid #88976c;border-radius:16px;padding:clamp(16px,3vw,23px);min-width:0}
+#fiche-contenu.odon-notebook .odon-prophecy h3{margin:0 0 8px;color:#ffe0a6}
+#fiche-contenu.odon-notebook .odon-prophecy p{margin:0;font-family:Georgia,serif;font-style:italic;color:#fff0d4}
+@media(max-width:720px){#fiche-contenu.odon-notebook .odon-hero{grid-template-columns:1fr;gap:20px}#fiche-contenu.odon-notebook .odon-portrait{max-width:420px;margin:auto}#fiche-contenu.odon-notebook .odon-prophecies{grid-template-columns:1fr}}
+@media(max-width:380px){#fiche-contenu.odon-notebook .odon-facts{grid-template-columns:1fr}}
