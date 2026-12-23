@@ -41,7 +41,7 @@ function applyHome(){
  const actions=create("div","premium-actions");actions.append(link("Explorer les Deux Rives ↗","#geographie"),link("Découvrir la Principauté ↓","#explorer-ldr",true));copy.append(actions);
  const im=photo(A+"9ca9a0ed1b67358c89e2.jpg","Vue de la mairie et du Château du Lucullus depuis le centre-ville");im.className="home-welcome-photo";im.loading="eager";im.fetchPriority="high";
  hero.replaceChildren(im,copy,create("span","home-welcome-caption","01 · Le Cœur de Lucullus"));
- const quick=hero.parentElement.querySelector(".mobile-quick-nav");if(quick){quick.className="home-fast-nav";quick.replaceChildren(homeShortcut("⌖","Atlas","Explorer les territoires","#geographie"),homeShortcut("↗","En Route !","Préparer ton trajet","#transports-trajets"),homeShortcut("▦","Agenda","Les prochains événements","#agenda-calendrier"),homeShortcut("✦","LucuQuizz","À toi de jouer","#quiz"));hero.before(quick)}
+ const quick=hero.parentElement.querySelector(".mobile-quick-nav");if(quick){quick.className="home-fast-nav";quick.replaceChildren(homeShortcut("⌖","Atlas","Explorer les territoires","#geographie"),homeShortcut("↗","En Route !","Préparer ton trajet","#transports-trajets"),homeShortcut("▦","Agenda","Les prochains événements","#agenda-calendrier"),homeShortcut("✦","LucuQuizz","À toi de jouer","#quiz"),homeShortcut("⌖","LucuGuessr","Retrouve le lieu","#lucuguessr"));hero.before(quick)}
  const expedition=document.getElementById("explorer-ldr");if(expedition){
   expedition.querySelector("h2").textContent="Aujourd’hui à LDR.";
   expedition.querySelector(".home-expedition-intro").textContent="Un nouveau lieu, un prochain rendez-vous, une station à découvrir. Reviens chaque jour pour vivre les Deux Rives.";
