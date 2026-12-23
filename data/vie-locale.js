@@ -1007,22 +1007,41 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Halles cubaines",
-      "Gare Val-du-Nord et funiculaire vers Santa Maria",
+      "Restaurant Subway",
+      "Boutique de musique « Vivinyl »",
+      "Boulangerie « Val du Nord »",
+      "Épicerie « Coquelicão Shop »",
+      "Immobilier Coquelicão",
+      "Bar « P’tit Bar »",
+      "Librairie « Ech Gevara »",
+      "Boutique de céramique",
+      "Café",
       "Amardinho : Saudade — bar et restauration",
-      "Les Amarres : atelier de réparation de vélos"
+      "Café de la Cathédrale",
+      "Les Amarres : atelier de réparation de vélos",
+      "Cathédrale Santa Maria Del Lucullus",
+      "Gare Val du Nord et funiculaire vers Santa Maria"
     ],
     "serviceGroups": [
       {
-        "title": "Alimentation",
+        "title": "Halles cubaines — commerces à l’intérieur",
         "items": [
-          "Halles cubaines"
+          "Restaurant Subway",
+          "Boutique de musique « Vivinyl »",
+          "Boulangerie « Val du Nord »",
+          "Épicerie « Coquelicão Shop »",
+          "Immobilier Coquelicão",
+          "Bar « P’tit Bar »",
+          "Librairie « Ech Gevara »",
+          "Boutique de céramique",
+          "Café"
         ]
       },
       {
         "title": "Restauration et bars",
         "items": [
-          "Amardinho : Saudade — bar et restauration"
+          "Amardinho : Saudade — bar et restauration",
+          "Café de la Cathédrale"
         ]
       },
       {
@@ -1032,9 +1051,15 @@ window.LDR_LOCAL_DIRECTORY = [
         ]
       },
       {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Cathédrale Santa Maria Del Lucullus"
+        ]
+      },
+      {
         "title": "Mobilité et transports",
         "items": [
-          "Gare Val-du-Nord et funiculaire vers Santa Maria"
+          "Gare Val du Nord et funiculaire vers Santa Maria"
         ]
       }
     ],
