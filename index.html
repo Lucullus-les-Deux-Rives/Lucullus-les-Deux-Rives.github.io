@@ -3761,6 +3761,7 @@ function renderBlocks(blocks, parent, depth = 0) {
           block.src === "/images/personnages/baboush-ii/00-portrait-harmonise.webp" ||
           /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/pauline-huberti\/(?:01-enfance|02-le-bouquet-de-la-semaine)\.webp$/.test(block.src) ||
           /^\/images\/personnages\/pateo\/(?:0[1-3]-[a-z-]+|affiche-2027)\.webp$/.test(block.src) ||
           /^\/images\/personnages\/labavure\/0[1-8]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/martinov\/(?:orel|lorenzo)-0[1-4]-[a-z-]+\.webp$/.test(block.src) ||
@@ -6486,7 +6487,14 @@ function renderDetail(page) {
 
   article.classList.add("reading-surface");
   if (number) renderDistrict(page, article, number, city || title.split(" — ").slice(1).join(" — "));
-  else renderBlocks(page.blocks, article);
+  else {
+    // Le portrait de Pauline est déjà affiché dans l’en-tête de sa fiche.
+    const blocks=id==="43f9b1f3b04a81838559c6cad8ba6e5f"
+      ? (page.blocks||[]).filter(block=> !(block.type==="image" &&
+          (block.src==="/images/personnages/pauline-huberti/00-portrait.webp" || block.caption==="Portrait de Pauline Huberti")))
+      : page.blocks;
+    renderBlocks(blocks, article);
+  }
   beautifyNotionLinks(article);
   addGallery(page, article);
   addCuratedDirectory(page,article);
