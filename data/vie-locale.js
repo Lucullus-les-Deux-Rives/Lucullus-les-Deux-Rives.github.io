@@ -1,4 +1,4 @@
-/* Répertoire local : fiches et lieux confirmés par les sources publiques LDR. */
+/* Répertoire local : fiches, services et stations confirmés par LDR.world et Bat. */
 window.LDR_LOCAL_DIRECTORY = [
   {
     "n": 1,
@@ -22,10 +22,167 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Mairie",
+      "Police municipale",
       "Tribunal",
       "Gare Lucetelle",
       "Boutique de tissus de Madame Picquette",
-      "Cinéma du centre-ville"
+      "Cinéma du centre-ville",
+      "Prison du Tartare",
+      "Cinéma du Vieux Lucullus",
+      "Stade du Lucin FC",
+      "Bibliothèque Hubert Bonisseur de la Bath",
+      "Palais de la Bourse",
+      "Restaurant « Le Ptit Bambout »",
+      "Restaurant « Les Tonneliers »",
+      "Bistrot du Lucullus",
+      "Crédit Lucellois « Agence Centre-Ville »",
+      "Boucherie du Château",
+      "Poissonnerie du Château",
+      "Boulangerie du Château",
+      "Restaurant à volonté japonais « Hokiko »",
+      "Maraîcher du Château",
+      "Supermarché du Château",
+      "Coiffeur-barbier « Hitl’Hair »",
+      "École des Petits Chevaliers",
+      "Supermarché 7/11",
+      "Collège des Pistouilles",
+      "Caserne de pompiers de Lucetelle",
+      "Hôtel Dominique Strauss-Kahn",
+      "Pachapapa — boîte de nuit",
+      "McDo « Nouvel Amsterdam »",
+      "Bar « The Last Canal »",
+      "Mercerie « Le Bon Tissu »",
+      "Boutique d’art « Arte For Ever »",
+      "Librairie « Chez Joe »",
+      "Crêperie bretonne « Les Crepes de Dana »",
+      "Hôtel-restaurant « Le Ptit Emile »",
+      "Château du Lucullus"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Boucherie du Château",
+          "Poissonnerie du Château",
+          "Boulangerie du Château",
+          "Maraîcher du Château",
+          "Supermarché du Château",
+          "Supermarché 7/11"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Restaurant « Le Ptit Bambout »",
+          "Restaurant « Les Tonneliers »",
+          "Bistrot du Lucullus",
+          "Restaurant à volonté japonais « Hokiko »",
+          "McDo « Nouvel Amsterdam »",
+          "Bar « The Last Canal »",
+          "Crêperie bretonne « Les Crepes de Dana »"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Boutique de tissus de Madame Picquette",
+          "Coiffeur-barbier « Hitl’Hair »",
+          "Mercerie « Le Bon Tissu »",
+          "Boutique d’art « Arte For Ever »",
+          "Librairie « Chez Joe »"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "items": [
+          "Hôtel Dominique Strauss-Kahn",
+          "Hôtel-restaurant « Le Ptit Emile »"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Cinéma du centre-ville",
+          "Cinéma du Vieux Lucullus",
+          "Stade du Lucin FC",
+          "Bibliothèque Hubert Bonisseur de la Bath",
+          "Pachapapa — boîte de nuit",
+          "Château du Lucullus"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "École des Petits Chevaliers",
+          "Collège des Pistouilles"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Mairie",
+          "Police municipale",
+          "Tribunal",
+          "Prison du Tartare",
+          "Caserne de pompiers de Lucetelle"
+        ]
+      },
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Palais de la Bourse",
+          "Crédit Lucellois « Agence Centre-Ville »"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare Lucetelle"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Château du Lucullus",
+        "lines": [
+          "M4",
+          "M10"
+        ]
+      },
+      {
+        "name": "Hôtel de Ville",
+        "lines": [
+          "M2",
+          "M4"
+        ]
+      },
+      {
+        "name": "Gare Lucetelle",
+        "lines": [
+          "M2",
+          "M5"
+        ]
+      },
+      {
+        "name": "Stade Émile Boutrouille",
+        "lines": [
+          "M3",
+          "M10"
+        ]
+      },
+      {
+        "name": "Les Pistouilles",
+        "lines": [
+          "M5"
+        ]
+      },
+      {
+        "name": "Les Turluthes",
+        "lines": [
+          "M5",
+          "M7"
+        ]
+      }
     ]
   },
   {
@@ -45,6 +202,48 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Opéra de Lucullus-les-Deux-Rives"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Opéra de Lucullus-les-Deux-Rives"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Opéra",
+        "lines": [
+          "M1",
+          "M3"
+        ]
+      },
+      {
+        "name": "Baboush IV",
+        "lines": [
+          "M1",
+          "M2"
+        ]
+      },
+      {
+        "name": "Vieille Ville",
+        "lines": [
+          "M1"
+        ]
+      },
+      {
+        "name": "Acqueduc",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Béré",
+        "lines": [
+          "M3"
+        ]
+      }
     ]
   },
   {
@@ -66,7 +265,28 @@ window.LDR_LOCAL_DIRECTORY = [
       "Halles Bouzin",
       "Hôtel Dominique Strauss Khan",
       "Pachapapa — discothèque"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Halles Bouzin"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "items": [
+          "Hôtel Dominique Strauss Khan"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Pachapapa — discothèque"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 4,
@@ -98,6 +318,62 @@ window.LDR_LOCAL_DIRECTORY = [
       "Grand Théâtre Marcel d’Orvignac",
       "Gymnase des Chenèvreux",
       "Aéroport Lucullus Riviera"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Hébergement",
+        "items": [
+          "Faubourg Mazzottin : Le Grand Clément — auberge"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Grand Théâtre Marcel d’Orvignac",
+          "Gymnase des Chenèvreux"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Aéroport Lucullus Riviera"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Les Gougouttes",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Aéroport Lucullus Riviera",
+        "lines": [
+          "M2",
+          "M4",
+          "M7"
+        ]
+      },
+      {
+        "name": "Faubourg Mazzottin",
+        "lines": [
+          "M4"
+        ]
+      },
+      {
+        "name": "Les Chenèvreux",
+        "lines": [
+          "M4",
+          "M5"
+        ]
+      },
+      {
+        "name": "Marcel d’Orvignac",
+        "lines": [
+          "M4"
+        ]
+      }
     ]
   },
   {
@@ -117,6 +393,23 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Bab Al Baboush : souk"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Bab Al Baboush : souk"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Bab Al-Babouche",
+        "lines": [
+          "M1",
+          "M5"
+        ]
+      }
     ]
   },
   {
@@ -142,6 +435,41 @@ window.LDR_LOCAL_DIRECTORY = [
     "services": [
       "Thermes",
       "Balade des Chinois : restaurants"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Balade des Chinois : restaurants"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Thermes"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "17 Juillet",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Palais Princier",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Basilique Saint-Frank",
+        "lines": [
+          "M5",
+          "M6"
+        ]
+      }
     ]
   },
   {
@@ -164,6 +492,37 @@ window.LDR_LOCAL_DIRECTORY = [
       "Piscine Carlo Ancelotti",
       "Galerie d’art contemporain des Bénédictins",
       "Boulodrome Fernand-Boulegan"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Piscine Carlo Ancelotti",
+          "Galerie d’art contemporain des Bénédictins",
+          "Boulodrome Fernand-Boulegan"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Centre d’accueil des migrants"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Les Bénédictins",
+        "lines": [
+          "M3",
+          "M6"
+        ]
+      },
+      {
+        "name": "Carlo Ancelotti",
+        "lines": [
+          "M3"
+        ]
+      }
     ]
   },
   {
@@ -205,6 +564,44 @@ window.LDR_LOCAL_DIRECTORY = [
       "Bella Riva : La Punta Blu — restaurant",
       "Bella Riva : bar de Reez",
       "Bella Riva : torréfacteur"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Marcel Pagnol : Halle aux poissons",
+          "Marcel Pagnol : boulangerie aux halles",
+          "Bella Riva : torréfacteur"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Little Italy : Casa di Amore — restaurant",
+          "Bella Riva : La Punta Blu — restaurant",
+          "Bella Riva : bar de Reez"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Bella Riva : librairie et club de lecture de Balthazar Mezziotti"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Marcel Pagnol : Boulodrome Marius-Boulegan"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Marcel Pagnol - Little Italy",
+        "lines": [
+          "M6"
+        ]
+      }
     ]
   },
   {
@@ -242,6 +639,59 @@ window.LDR_LOCAL_DIRECTORY = [
       "Gare Val-du-Nord et funiculaire vers Santa Maria",
       "Amardinho : Saudade — bar et restauration",
       "Les Amarres : atelier de réparation de vélos"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Halles cubaines"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Amardinho : Saudade — bar et restauration"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Les Amarres : atelier de réparation de vélos"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare Val-du-Nord et funiculaire vers Santa Maria"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Amardinho",
+        "lines": [
+          "M1"
+        ]
+      },
+      {
+        "name": "Gare Val-du-Nord",
+        "lines": [
+          "M1",
+          "M10"
+        ]
+      },
+      {
+        "name": "Les Amarres - Coquelicão",
+        "lines": [
+          "M1"
+        ]
+      },
+      {
+        "name": "Santa Maria del Lucullus",
+        "lines": [
+          "M6"
+        ]
+      }
     ]
   },
   {
@@ -266,6 +716,30 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Stakhanov : port industriel et ateliers"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "Stakhanov : port industriel et ateliers"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Stakhanov",
+        "lines": [
+          "M3",
+          "M7"
+        ]
+      },
+      {
+        "name": "Pateograd",
+        "lines": [
+          "M7",
+          "M10"
+        ]
+      }
     ]
   },
   {
@@ -288,6 +762,45 @@ window.LDR_LOCAL_DIRECTORY = [
       "Hippodrome",
       "Lucullus Arena — handball",
       "Arena Joëlle Boustille — tir à l’arc"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Zézénith — salle de spectacles",
+          "Hippodrome",
+          "Lucullus Arena — handball",
+          "Arena Joëlle Boustille — tir à l’arc"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Les Sachotines",
+        "lines": [
+          "M2",
+          "M9"
+        ]
+      },
+      {
+        "name": "Zezenith",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Joël Boustille",
+        "lines": [
+          "M2",
+          "M5"
+        ]
+      },
+      {
+        "name": "Hippodrome",
+        "lines": [
+          "M9"
+        ]
+      }
     ]
   },
   {
@@ -328,6 +841,80 @@ window.LDR_LOCAL_DIRECTORY = [
       "Zone industrielle : Lucuchaise",
       "Zone industrielle : IKEA",
       "Hangar Grand Froid — restauration et culture"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Hangar Grand Froid — restauration et culture"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Mer Jaune : À fleur de mer — fleuriste",
+          "Zone industrielle : IKEA"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Cinéma Lathé",
+          "Bibliothèque Montroue",
+          "Lucul’Ice Arena — patinoire"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "Lycée Clarrise Fourdeux"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Glace du Sud : commissariat"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare Glace du Sud"
+        ]
+      },
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "Zone industrielle : Lucufarm",
+          "Zone industrielle : Lucuchaise"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Hôpital Militaire Glace du Sud"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Mer Jaune",
+        "lines": [
+          "M2"
+        ]
+      },
+      {
+        "name": "Glacière",
+        "lines": [
+          "M6"
+        ]
+      },
+      {
+        "name": "Gare Glace du Sud",
+        "lines": [
+          "M6"
+        ]
+      }
     ]
   },
   {
@@ -353,6 +940,49 @@ window.LDR_LOCAL_DIRECTORY = [
     "services": [
       "Zoloty Bereg : Banque Centrale de Lucullus (BCL)",
       "Solakaïa : siège du syndicat des travailleurs du Lucullus"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Zoloty Bereg : Banque Centrale de Lucullus (BCL)"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Solakaïa : siège du syndicat des travailleurs du Lucullus"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Solakaïa",
+        "lines": [
+          "M1",
+          "M9"
+        ]
+      },
+      {
+        "name": "Baboushkaia",
+        "lines": [
+          "M6",
+          "M9"
+        ]
+      },
+      {
+        "name": "Neo City",
+        "lines": [
+          "M9"
+        ]
+      },
+      {
+        "name": "Midnight City",
+        "lines": [
+          "M7",
+          "M9"
+        ]
+      }
     ]
   },
   {
@@ -370,6 +1000,61 @@ window.LDR_LOCAL_DIRECTORY = [
       "District 2 : piscine et salle de sport",
       "District 3 : École supérieure d’ingénieurs de La Linea",
       "District 3 : usine alimentaire"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "District 2 : piscine et salle de sport"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "District 3 : École supérieure d’ingénieurs de La Linea"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Linea Go — transport automatisé"
+        ]
+      },
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "District 3 : usine alimentaire"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "LINÉA - Est",
+        "lines": [
+          "M1",
+          "M11"
+        ]
+      },
+      {
+        "name": "LINÉA - Front de Mer",
+        "lines": [
+          "M2",
+          "M11"
+        ]
+      },
+      {
+        "name": "LINÉA - Plaisirs",
+        "lines": [
+          "M6",
+          "M11"
+        ]
+      },
+      {
+        "name": "LINÉA - Milieu de Terrain",
+        "lines": [
+          "M11"
+        ]
+      }
     ]
   },
   {
@@ -400,6 +1085,69 @@ window.LDR_LOCAL_DIRECTORY = [
       "Cinéma LC2",
       "Commissariat général",
       "Tour Radio de LDR"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Centre commercial des 3 Temps"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Cinéma LC2"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "Université Paul Peauchamps",
+          "École des Mines Théran Climbet",
+          "École d’Art"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Commissariat général"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Tour Radio de LDR"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "L’Attaque",
+        "lines": [
+          "M5",
+          "M8"
+        ]
+      },
+      {
+        "name": "Constitution",
+        "lines": [
+          "M5"
+        ]
+      },
+      {
+        "name": "Université Paul Peauchamps",
+        "lines": [
+          "M3",
+          "M8"
+        ]
+      },
+      {
+        "name": "Le Chenil",
+        "lines": [
+          "M2",
+          "M8"
+        ]
+      }
     ]
   },
   {
@@ -424,6 +1172,22 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Domaine viticole des Bourgnes"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "Domaine viticole des Bourgnes"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Les Bourgnes",
+        "lines": [
+          "M9"
+        ]
+      }
     ]
   },
   {
@@ -451,6 +1215,53 @@ window.LDR_LOCAL_DIRECTORY = [
       "Observatoire de Malmizer",
       "Gare Casablanca",
       "Vous Aussi Appentis – Photographie & Lumière"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Halles gourmandes Clément de Malmizer"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Vous Aussi Appentis – Photographie & Lumière"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Observatoire de Malmizer"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare Casablanca"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Malmizer",
+        "lines": [
+          "M7",
+          "M8"
+        ]
+      },
+      {
+        "name": "Keynal",
+        "lines": [
+          "M4"
+        ]
+      },
+      {
+        "name": "Château du Duc Pateo II",
+        "lines": [
+          "M1"
+        ]
+      }
     ]
   },
   {
@@ -479,6 +1290,42 @@ window.LDR_LOCAL_DIRECTORY = [
       "Centre de paddle",
       "Complexe scolaire",
       "Centre sportif"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Deux marchés"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Bowling",
+          "Centre de paddle",
+          "Centre sportif"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "Complexe scolaire"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Les Caillettes",
+        "lines": [
+          "M7"
+        ]
+      },
+      {
+        "name": "Enfants Rouges",
+        "lines": [
+          "M7"
+        ]
+      }
     ]
   },
   {
@@ -500,6 +1347,43 @@ window.LDR_LOCAL_DIRECTORY = [
       "Chong-Chong : WcDo — restauration rapide",
       "ZOOZOO — zoo",
       "Arena Jean-Guile"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Chong-Chong : WcDo — restauration rapide"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "ZOOZOO — zoo",
+          "Arena Jean-Guile"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Tibébé",
+        "lines": [
+          "M1",
+          "M8"
+        ]
+      },
+      {
+        "name": "Ryogan",
+        "lines": [
+          "M8"
+        ]
+      },
+      {
+        "name": "Chong-Chong",
+        "lines": [
+          "M4",
+          "M8"
+        ]
+      }
     ]
   },
   {
@@ -524,6 +1408,60 @@ window.LDR_LOCAL_DIRECTORY = [
       "Genoux : marché",
       "Centre hospitalier Jacques Genoux",
       "Caserne de pompiers"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Genoux : marché"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Arena Ippo",
+          "Grand Lex — cinéma"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "École des Petits Pieds"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Caserne de pompiers"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Centre hospitalier Jacques Genoux"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Enfants Chauves",
+        "lines": [
+          "M5",
+          "M10"
+        ]
+      },
+      {
+        "name": "Les Pannetons",
+        "lines": [
+          "M5"
+        ]
+      },
+      {
+        "name": "Butte Jambon",
+        "lines": [
+          "M10"
+        ]
+      }
     ]
   },
   {
@@ -543,6 +1481,22 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Halles gourmandes Azurion"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Halles gourmandes Azurion"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Lafée - Jakopoulos",
+        "lines": [
+          "M6"
+        ]
+      }
     ]
   },
   {
@@ -562,6 +1516,22 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Air BeHobbit : agence de location Air BeHobbit"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Hébergement",
+        "items": [
+          "Air BeHobbit : agence de location Air BeHobbit"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Air BeHobbit",
+        "lines": [
+          "M1"
+        ]
+      }
     ]
   },
   {
@@ -605,6 +1575,64 @@ window.LDR_LOCAL_DIRECTORY = [
       "Casino Casimir Fortuna",
       "Atelier de bois de Raffin Perqueto",
       "Aéroport Lucullus Capitale (T1 et T2)"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Centre commercial Vent 3 Bout",
+          "Atelier de bois de Raffin Perqueto"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "La Plaine : LMOMA — musée",
+          "LUCID — tiers-lieu culturel",
+          "Plexpo — centre d’exposition",
+          "Casino Casimir Fortuna"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "École Arbre"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Aéroport Lucullus Capitale (T1 et T2)"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Siège de Lucullus Horizon Vert",
+          "Hôpital Ronan Maeho"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Aéroport Lucullus Capitale -Terminal 1",
+        "lines": [
+          "M3"
+        ]
+      },
+      {
+        "name": "La Plaine",
+        "lines": [
+          "M3",
+          "M5"
+        ]
+      },
+      {
+        "name": "Aéroport Lucullus Capitale - Terminal 2",
+        "lines": [
+          "M9"
+        ]
+      }
     ]
   },
   {
@@ -626,7 +1654,23 @@ window.LDR_LOCAL_DIRECTORY = [
       "Azulejos : Halles gourmandes Manuel",
       "Azulejos : lavanderia",
       "Marché souterrain entre Azulejos et Vulcane"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Azulejos : Halles gourmandes Manuel",
+          "Marché souterrain entre Azulejos et Vulcane"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Azulejos : lavanderia"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 25,
@@ -642,7 +1686,28 @@ window.LDR_LOCAL_DIRECTORY = [
       "Petite halle aux poissons",
       "Ruffiac 3000 — station de ski et chalets",
       "Navette C2"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Petite halle aux poissons"
+        ]
+      },
+      {
+        "title": "Culture, sport et loisirs",
+        "items": [
+          "Ruffiac 3000 — station de ski et chalets"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Navette C2"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 26,
@@ -657,7 +1722,22 @@ window.LDR_LOCAL_DIRECTORY = [
     "services": [
       "Boutique d’or de David Ben Shalom",
       "Gare du Bayou"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Boutique d’or de David Ben Shalom"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare du Bayou"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 27,
@@ -678,7 +1758,28 @@ window.LDR_LOCAL_DIRECTORY = [
       "Bureau du shérif Jack Cody II",
       "Banque d’Astéroïde City",
       "Gare d’Astéroïde City"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Services publics",
+        "items": [
+          "Bureau du shérif Jack Cody II"
+        ]
+      },
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Banque d’Astéroïde City"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare d’Astéroïde City"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 28,
@@ -692,6 +1793,23 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Marché couvert de Bourg-Lucullus"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Marché couvert de Bourg-Lucullus"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Bourg-Lucullus",
+        "lines": [
+          "M8",
+          "M9"
+        ]
+      }
     ]
   },
   {
@@ -708,6 +1826,34 @@ window.LDR_LOCAL_DIRECTORY = [
       "Usine La Sardine Kerlwannaise",
       "Halle couverte du marché de Kerlwenn",
       "Gare multimodale"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Halle couverte du marché de Kerlwenn"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare multimodale"
+        ]
+      },
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "Usine La Sardine Kerlwannaise"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Kerlwenn",
+        "lines": [
+          "M7"
+        ]
+      }
     ]
   },
   {
@@ -723,7 +1869,22 @@ window.LDR_LOCAL_DIRECTORY = [
     "services": [
       "Commerces de proximité",
       "HyperLOOP"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Commerces de proximité"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "HyperLOOP"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 31,
@@ -738,7 +1899,22 @@ window.LDR_LOCAL_DIRECTORY = [
     "services": [
       "Master Sappling — Restaurant Zéro",
       "Gare de Sappling City"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Master Sappling — Restaurant Zéro"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare de Sappling City"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 32,
@@ -752,7 +1928,16 @@ window.LDR_LOCAL_DIRECTORY = [
     ],
     "services": [
       "Ateliers d’artisans de Boto"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Ateliers d’artisans de Boto"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 33,
@@ -771,7 +1956,31 @@ window.LDR_LOCAL_DIRECTORY = [
       "Bona Fortuna : Clinique des marcheurs",
       "Bona Fortuna : refuges",
       "Strada Longa : refuges et auberges"
-    ]
+    ],
+    "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Porto-Boustillano : marché portuaire",
+          "Bona Fortuna : deux marchés"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "items": [
+          "Bona Fortuna : refuges",
+          "Strada Longa : refuges et auberges"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Bona Fortuna : Association des Amis du GR21",
+          "Bona Fortuna : Clinique des marcheurs"
+        ]
+      }
+    ],
+    "metroStations": []
   },
   {
     "n": 34,
@@ -798,7 +2007,9 @@ window.LDR_LOCAL_DIRECTORY = [
         "label": "Cartographe et ingénieur, lié à El Camino."
       }
     ],
-    "services": []
+    "services": [],
+    "serviceGroups": [],
+    "metroStations": []
   },
   {
     "n": 35,
@@ -825,7 +2036,9 @@ window.LDR_LOCAL_DIRECTORY = [
         "label": "Habitante du village."
       }
     ],
-    "services": []
+    "services": [],
+    "serviceGroups": [],
+    "metroStations": []
   },
   {
     "n": 36,
@@ -835,6 +2048,34 @@ window.LDR_LOCAL_DIRECTORY = [
       "SIPEX — Saint Pierre Canal Export Corporation",
       "Mairie",
       "Gare Saint-Pierre"
+    ],
+    "serviceGroups": [
+      {
+        "title": "Services publics",
+        "items": [
+          "Mairie"
+        ]
+      },
+      {
+        "title": "Mobilité et transports",
+        "items": [
+          "Gare Saint-Pierre"
+        ]
+      },
+      {
+        "title": "Entreprises et industrie",
+        "items": [
+          "SIPEX — Saint Pierre Canal Export Corporation"
+        ]
+      }
+    ],
+    "metroStations": [
+      {
+        "name": "Saint-Pierre des Savignates",
+        "lines": [
+          "M5"
+        ]
+      }
     ]
   }
 ];

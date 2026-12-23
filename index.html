@@ -2475,7 +2475,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 <script src="/data/circonscriptions-galeries.js?version=saint-pierre-36"></script>
 <script src="/data/saint-pierre-savignates.js?version=36"></script>
 <script src="/data/personnages.js?version=pauline-huberti"></script>
-<script src="/data/vie-locale.js?version=2"></script>
+<script src="/data/vie-locale.js?version=3"></script>
 <script>
 
 /* ========================================
@@ -5944,7 +5944,7 @@ function applyLocalDirectory() {
       }
       let stop = blocks.findIndex((b,i) => i>start && i<end && /^heading_[23]$/.test(b.type));
       if (stop < 0) stop = end;
-      const placeholders = /^(À renseigner\.|Aucun commerce ou service local recensé à ce jour\.|Aucune figure actuelle nominativement documentée à ce jour\.)$/i;
+      const placeholders = /^(À renseigner\.|Aucun commerce ou service local recensé à ce jour\.|Aucune figure actuelle nominativement documentée à ce jour\.|Aucune station de métro confirmée à ce jour\.)$/i;
       for(let i=stop-1;i>start;i--) if(placeholders.test(blockText(blocks[i]))) { blocks.splice(i,1); stop--; }
       const found = blocks.slice(start+1,stop).map(blockText);
       const additions = entries.filter(e => !found.some(t => t===e.key || t.startsWith(e.key+" — "))).map(e => e.block);
@@ -5953,6 +5953,31 @@ function applyLocalDirectory() {
     }
     addSection("Commerces et services",district.services.map(text=>({key:text,block:bullet(text)})),
       "Aucun commerce ou service local recensé à ce jour.");
+    if (district.serviceGroups?.length) {
+      const start = blocks.findIndex((b,i)=>i>local && b.type==="heading_3" && blockText(b)==="Commerces et services");
+      let stop = blocks.findIndex((b,i)=>i>start && /^heading_[23]$/.test(b.type));
+      if (stop < 0) stop = blocks.length;
+      const previous = blocks.slice(start+1,stop);
+      const titles = new Set(district.serviceGroups.map(g=>g.title));
+      titles.add("Autres lieux et services");
+      const used = new Set(), grouped = [];
+      const category = title=>({type:"paragraph",text:title,rich_text:[{text:title,bold:true}]});
+      for (const group of district.serviceGroups) {
+        if (!group.items.length) continue;
+        grouped.push(category(group.title));
+        for (const item of group.items) {
+          if (used.has(item)) continue;
+          used.add(item);
+          grouped.push(previous.find(b=>blockText(b)===item) || bullet(item));
+        }
+      }
+      const extra=previous.filter(b=>!used.has(blockText(b)) && !titles.has(blockText(b)) && !/^(?:À renseigner\.|Aucun commerce ou service local recensé à ce jour\.)$/.test(blockText(b)));
+      if(extra.length) grouped.push(category("Autres lieux et services"),...extra);
+      blocks.splice(start+1,stop-start-1,...grouped);
+    }
+    const subway=(district.metroStations||[]).map(station=>station.name+" — "+station.lines.join(", "));
+    addSection("Stations de métro et lignes desservies",subway.map(text=>({key:text,block:bullet(text)})),
+      "Aucune station de métro confirmée à ce jour.");
     const figures=[];
     for(const f of district.figures) {
       const row = characterDirectory.find(r => cleanId(r.page?.id)===cleanId(f.id) || characterKey(r.name)===characterKey(f.name));
