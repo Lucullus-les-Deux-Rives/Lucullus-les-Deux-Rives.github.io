@@ -104,7 +104,7 @@ const tales = {
   ]
  ],
  "quiz": [
-  "Le quiz",
+  "LucuQuizz",
   "#quiz",
   [
    [
