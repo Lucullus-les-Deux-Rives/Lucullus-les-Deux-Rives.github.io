@@ -899,42 +899,71 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Marcel Pagnol : Halle aux poissons",
+      "Halles et marché aux poissons Marcel Pagnol",
+      "Marcel Pagnol : boulangerie « Aux Halles »",
+      "Bella Riva : torréfacteur « Espresso »",
+      "Bar « Cigales vibrantes »",
+      "Bar « La Ruelle »",
+      "Bar « Mistrale Gagnant »",
+      "Restaurant « L’Olivier »",
+      "Bar « Pagnol »",
+      "Bar « Marcel »",
+      "Bella Riva : bar « Chez Reez »",
+      "Little Italy : restaurant « Casa di Amore »",
+      "Bella Riva : restaurant « La Punta Blu »",
+      "Bar « Corleone »",
+      "Bar « Io Sono »",
+      "Bar « Gli Amicci »",
+      "Salon de coiffure « Coupé Décalé »",
+      "Bella Riva : Club de lecture de Balthazar",
       "Marcel Pagnol : Boulodrome Marius-Boulegan",
-      "Marcel Pagnol : boulangerie aux halles",
-      "Bella Riva : librairie et club de lecture de Balthazar Mezziotti",
-      "Little Italy : Casa di Amore — restaurant",
-      "Bella Riva : La Punta Blu — restaurant",
-      "Bella Riva : bar de Reez",
-      "Bella Riva : torréfacteur"
+      "Court de tennis « Noël Flantier »",
+      "Pharmacie du Mistrale"
     ],
     "serviceGroups": [
       {
         "title": "Alimentation",
         "items": [
-          "Marcel Pagnol : Halle aux poissons",
-          "Marcel Pagnol : boulangerie aux halles",
-          "Bella Riva : torréfacteur"
+          "Halles et marché aux poissons Marcel Pagnol",
+          "Marcel Pagnol : boulangerie « Aux Halles »",
+          "Bella Riva : torréfacteur « Espresso »"
         ]
       },
       {
         "title": "Restauration et bars",
         "items": [
-          "Little Italy : Casa di Amore — restaurant",
-          "Bella Riva : La Punta Blu — restaurant",
-          "Bella Riva : bar de Reez"
+          "Bar « Cigales vibrantes »",
+          "Bar « La Ruelle »",
+          "Bar « Mistrale Gagnant »",
+          "Restaurant « L’Olivier »",
+          "Bar « Pagnol »",
+          "Bar « Marcel »",
+          "Bella Riva : bar « Chez Reez »",
+          "Little Italy : restaurant « Casa di Amore »",
+          "Bella Riva : restaurant « La Punta Blu »",
+          "Bar « Corleone »",
+          "Bar « Io Sono »",
+          "Bar « Gli Amicci »"
         ]
       },
       {
         "title": "Boutiques et artisanat",
         "items": [
-          "Bella Riva : librairie et club de lecture de Balthazar Mezziotti"
+          "Salon de coiffure « Coupé Décalé »",
+          "Bella Riva : Club de lecture de Balthazar"
         ]
       },
       {
         "title": "Culture, sport et loisirs",
         "items": [
-          "Marcel Pagnol : Boulodrome Marius-Boulegan"
+          "Marcel Pagnol : Boulodrome Marius-Boulegan",
+          "Court de tennis « Noël Flantier »"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Pharmacie du Mistrale"
         ]
       }
     ],
