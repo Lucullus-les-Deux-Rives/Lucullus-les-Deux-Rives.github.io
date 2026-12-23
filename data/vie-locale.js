@@ -1181,19 +1181,58 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
+      "Kebab « La Broche »",
+      "Bar « Ruelle Joëlle »",
+      "Bar « Handbar »",
+      "Restaurant « L’Abysse »",
+      "Magasin de vêtements « La Lucidelle »",
+      "Tabac",
+      "Barber",
+      "Librairie « Des Peuples Opréssés »",
+      "Librairie « Des Peuples Non Opréssés »",
       "Zézénith — salle de spectacles",
       "Hippodrome",
       "Lucullus Arena — handball",
-      "Arena Joëlle Boustille — tir à l’arc"
+      "Arena Joëlle Boustille — tir à l’arc",
+      "Boulodrome « Joëlle Boustille »",
+      "Expérience « Exploration de l’Abysse » (exploration d’une caverne par un câble, escalade de l’abysse)",
+      "Collège Joëlle Boustille"
     ],
     "serviceGroups": [
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Kebab « La Broche »",
+          "Bar « Ruelle Joëlle »",
+          "Bar « Handbar »",
+          "Restaurant « L’Abysse »"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Magasin de vêtements « La Lucidelle »",
+          "Tabac",
+          "Barber",
+          "Librairie « Des Peuples Opréssés »",
+          "Librairie « Des Peuples Non Opréssés »"
+        ]
+      },
       {
         "title": "Culture, sport et loisirs",
         "items": [
           "Zézénith — salle de spectacles",
           "Hippodrome",
           "Lucullus Arena — handball",
-          "Arena Joëlle Boustille — tir à l’arc"
+          "Arena Joëlle Boustille — tir à l’arc",
+          "Boulodrome « Joëlle Boustille »",
+          "Expérience « Exploration de l’Abysse » (exploration d’une caverne par un câble, escalade de l’abysse)"
+        ]
+      },
+      {
+        "title": "Éducation",
+        "items": [
+          "Collège Joëlle Boustille"
         ]
       }
     ],
