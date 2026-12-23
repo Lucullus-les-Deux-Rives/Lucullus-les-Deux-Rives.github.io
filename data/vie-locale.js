@@ -1112,13 +1112,33 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Stakhanov : port industriel et ateliers"
+      "Bar Valérie Pougnaffe",
+      "Bar des Travailleurs",
+      "Bar des Charbonneurs",
+      "Stakhanov : port industriel et ateliers (bois, charbon, etc.)",
+      "Usine Lucu’Chair",
+      "Le siège du PCL - Parti communiste lucellois"
     ],
     "serviceGroups": [
       {
+        "title": "Restauration et bars",
+        "items": [
+          "Bar Valérie Pougnaffe",
+          "Bar des Travailleurs",
+          "Bar des Charbonneurs"
+        ]
+      },
+      {
         "title": "Entreprises et industrie",
         "items": [
-          "Stakhanov : port industriel et ateliers"
+          "Stakhanov : port industriel et ateliers (bois, charbon, etc.)",
+          "Usine Lucu’Chair"
+        ]
+      },
+      {
+        "title": "Institutions et vie politique",
+        "items": [
+          "Le siège du PCL - Parti communiste lucellois"
         ]
       }
     ],
