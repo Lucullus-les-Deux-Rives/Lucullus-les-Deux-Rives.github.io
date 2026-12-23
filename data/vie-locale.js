@@ -1291,39 +1291,83 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
+      "Marché portuaire de Mer Jaune (jeudi et samedi)",
+      "Boutique du Port de Poisson Frais",
+      "2 supermarchés 7/11",
+      "Boulangerie « Boul’Ange Riz »",
+      "Bar « Des Marins »",
+      "Crêperie « Le Bilig »",
+      "Fast-food « Chic Cuisse »",
+      "Kebab « LE K »",
+      "McDo « Mer Jaune »",
+      "Restaurant « À La Bonne Bétrave »",
+      "Restaurant « Space Burger »",
+      "Restaurant italien « Pizza Presto »",
+      "Master Sappling « Glace du Sud »",
+      "McDo « Glace du Sud »",
+      "Kebab « Giros Hub »",
+      "Zone industrielle : IKEA",
       "Mer Jaune : À fleur de mer — fleuriste",
-      "Glace du Sud : commissariat",
-      "Gare Glace du Sud",
-      "Lycée Clarrise Fourdeux",
+      "Tiers-lieu « Hangar Grand Froid »",
       "Cinéma Lathé",
-      "Hôpital Militaire Glace du Sud",
       "Bibliothèque Montroue",
       "Lucul’Ice Arena — patinoire",
-      "Zone industrielle : Lucufarm",
-      "Zone industrielle : Lucuchaise",
-      "Zone industrielle : IKEA",
-      "Hangar Grand Froid — restauration et culture"
+      "Parc des Sachotines",
+      "Boulodrome des Sachotines",
+      "Lycée Clarrise Fourdeux",
+      "Caserne de pompiers « Glace du Sud »",
+      "Commissariat « Glace du Sud »",
+      "Agence « Action Lucullus Logement »",
+      "Crédit lucellois « Agence Mer Jaune »",
+      "Gare Glace du Sud",
+      "Port de Mer Jaune",
+      "Zone industrielle : Usine Lucufarm",
+      "Zone industrielle : Usine Lucu’Chaise",
+      "Usine Luc’Oussin",
+      "Hôpital Militaire Glace du Sud"
     ],
     "serviceGroups": [
       {
+        "title": "Alimentation",
+        "items": [
+          "Marché portuaire de Mer Jaune (jeudi et samedi)",
+          "Boutique du Port de Poisson Frais",
+          "2 supermarchés 7/11",
+          "Boulangerie « Boul’Ange Riz »"
+        ]
+      },
+      {
         "title": "Restauration et bars",
         "items": [
-          "Hangar Grand Froid — restauration et culture"
+          "Bar « Des Marins »",
+          "Crêperie « Le Bilig »",
+          "Fast-food « Chic Cuisse »",
+          "Kebab « LE K »",
+          "McDo « Mer Jaune »",
+          "Restaurant « À La Bonne Bétrave »",
+          "Restaurant « Space Burger »",
+          "Restaurant italien « Pizza Presto »",
+          "Master Sappling « Glace du Sud »",
+          "McDo « Glace du Sud »",
+          "Kebab « Giros Hub »"
         ]
       },
       {
         "title": "Boutiques et artisanat",
         "items": [
-          "Mer Jaune : À fleur de mer — fleuriste",
-          "Zone industrielle : IKEA"
+          "Zone industrielle : IKEA",
+          "Mer Jaune : À fleur de mer — fleuriste"
         ]
       },
       {
         "title": "Culture, sport et loisirs",
         "items": [
+          "Tiers-lieu « Hangar Grand Froid »",
           "Cinéma Lathé",
           "Bibliothèque Montroue",
-          "Lucul’Ice Arena — patinoire"
+          "Lucul’Ice Arena — patinoire",
+          "Parc des Sachotines",
+          "Boulodrome des Sachotines"
         ]
       },
       {
@@ -1335,20 +1379,30 @@ window.LDR_LOCAL_DIRECTORY = [
       {
         "title": "Services publics",
         "items": [
-          "Glace du Sud : commissariat"
+          "Caserne de pompiers « Glace du Sud »",
+          "Commissariat « Glace du Sud »",
+          "Agence « Action Lucullus Logement »"
+        ]
+      },
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Crédit lucellois « Agence Mer Jaune »"
         ]
       },
       {
         "title": "Mobilité et transports",
         "items": [
-          "Gare Glace du Sud"
+          "Gare Glace du Sud",
+          "Port de Mer Jaune"
         ]
       },
       {
         "title": "Entreprises et industrie",
         "items": [
-          "Zone industrielle : Lucufarm",
-          "Zone industrielle : Lucuchaise"
+          "Zone industrielle : Usine Lucufarm",
+          "Zone industrielle : Usine Lucu’Chaise",
+          "Usine Luc’Oussin"
         ]
       },
       {
