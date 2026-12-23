@@ -386,29 +386,148 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Faubourg Mazzottin : Le Grand Clément — auberge",
-      "Grand Théâtre Marcel d’Orvignac",
-      "Gymnase des Chenèvreux",
-      "Aéroport Lucullus Riviera"
+      "Supermarché 7/11",
+      "Night Shop",
+      "Restaurant Subway",
+      "Bar « Place Faubourg Mazzottin »",
+      "Bar de la Révolution",
+      "Bar Contre l’Anti Révolution",
+      "Restaurant chinois « Nouilles Chang »",
+      "Restaurant « Chez Baboushka »",
+      "Bar « Les Berges »",
+      "McDo « Les Chenevreux »",
+      "Irish Pub",
+      "Kebab « Faubourg Mazzottin »",
+      "Restaurant géorgien « Chez Giorgi »",
+      "Bar « La Taverne »",
+      "Bar « L’Canonier »",
+      "Bar à vin « Le Ving de Khaketie »",
+      "Café « l’Épis Jaune »",
+      "Restaurant « Gateau Tournesol et Poterie »",
+      "Bar « 1 Vert »",
+      "Bar « 2 Bleu »",
+      "Bar « 3 Marrons »",
+      "Bar « 4 Rouge et Bleu »",
+      "Bar « 5 Vert et Jaune »",
+      "Bar « 6 Vert et Gris »",
+      "CBD shop « Lucurasta »",
+      "2 boutiques de souvenirs",
+      "Tabac « Faubourg Mazzottin »",
+      "Bagagerie « Mazzotine »",
+      "Broguy Barber",
+      "Boutique de vêtements « Maison Mode »",
+      "Librairie « Les Gougouttes »",
+      "Salon de coiffure « Tiff’Teuf »",
+      "Auberge « Le Grand Clément »",
+      "Hôtel « Badgers »",
+      "Boulodrome « Faubourg Mazzottin »",
+      "Gymnase « Les Chenevreux »",
+      "Escape game de la Petite Maison",
+      "Théâtre Marcel d’Orvignac",
+      "Toilettes publiques « Faubourg Mazzottin » — 24 h/24, 7 j/7",
+      "Ministère de l’Économie, des Finances et du Commerce",
+      "Direction des finances publiques",
+      "Bureau de change",
+      "Bureaux Trans’Rives Mobilité",
+      "Aéroport Lucullus Riviera",
+      "Salon de massage thaïlandais",
+      "Bureaux des Partenaires"
     ],
     "serviceGroups": [
       {
+        "title": "Alimentation",
+        "items": [
+          "Supermarché 7/11",
+          "Night Shop"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "Restaurant Subway",
+          "Bar « Place Faubourg Mazzottin »",
+          "Bar de la Révolution",
+          "Bar Contre l’Anti Révolution",
+          "Restaurant chinois « Nouilles Chang »",
+          "Restaurant « Chez Baboushka »",
+          "Bar « Les Berges »",
+          "McDo « Les Chenevreux »",
+          "Irish Pub",
+          "Kebab « Faubourg Mazzottin »",
+          "Restaurant géorgien « Chez Giorgi »",
+          "Bar « La Taverne »",
+          "Bar « L’Canonier »",
+          "Bar à vin « Le Ving de Khaketie »",
+          "Café « l’Épis Jaune »",
+          "Restaurant « Gateau Tournesol et Poterie »"
+        ]
+      },
+      {
+        "title": "Bars de l’avenue des Gougouttes — six bars détenus par le même groupe, qui y possède le monopole",
+        "items": [
+          "Bar « 1 Vert »",
+          "Bar « 2 Bleu »",
+          "Bar « 3 Marrons »",
+          "Bar « 4 Rouge et Bleu »",
+          "Bar « 5 Vert et Jaune »",
+          "Bar « 6 Vert et Gris »"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "CBD shop « Lucurasta »",
+          "2 boutiques de souvenirs",
+          "Tabac « Faubourg Mazzottin »",
+          "Bagagerie « Mazzotine »",
+          "Broguy Barber",
+          "Boutique de vêtements « Maison Mode »",
+          "Librairie « Les Gougouttes »",
+          "Salon de coiffure « Tiff’Teuf »"
+        ]
+      },
+      {
         "title": "Hébergement",
         "items": [
-          "Faubourg Mazzottin : Le Grand Clément — auberge"
+          "Auberge « Le Grand Clément »",
+          "Hôtel « Badgers »"
         ]
       },
       {
         "title": "Culture, sport et loisirs",
         "items": [
-          "Grand Théâtre Marcel d’Orvignac",
-          "Gymnase des Chenèvreux"
+          "Boulodrome « Faubourg Mazzottin »",
+          "Gymnase « Les Chenevreux »",
+          "Escape game de la Petite Maison",
+          "Théâtre Marcel d’Orvignac"
+        ]
+      },
+      {
+        "title": "Services publics",
+        "items": [
+          "Toilettes publiques « Faubourg Mazzottin » — 24 h/24, 7 j/7",
+          "Ministère de l’Économie, des Finances et du Commerce",
+          "Direction des finances publiques"
+        ]
+      },
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Bureau de change"
         ]
       },
       {
         "title": "Mobilité et transports",
         "items": [
+          "Bureaux Trans’Rives Mobilité",
           "Aéroport Lucullus Riviera"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Salon de massage thaïlandais",
+          "Bureaux des Partenaires"
         ]
       }
     ],
