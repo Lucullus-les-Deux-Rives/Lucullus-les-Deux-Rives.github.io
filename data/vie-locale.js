@@ -769,24 +769,86 @@ window.LDR_LOCAL_DIRECTORY = [
       }
     ],
     "services": [
-      "Centre d’accueil des migrants",
+      "Supermarché 7/11",
+      "McDo « les bénédictins »",
+      "Cafétéria « La Terminal »",
+      "Restaurant « Chez Rémi »",
+      "Bubble Tea « Bubble Tchiii »",
+      "Kebab Istanbul",
+      "2 food trucks de plage (glaces)",
+      "Paella Beach Restaurant",
+      "Tabac",
+      "Librairie « La Ptite Librairie »",
+      "Hôtel « Midnight »",
+      "Auberge « Les Castillans »",
       "Piscine Carlo Ancelotti",
-      "Galerie d’art contemporain des Bénédictins",
-      "Boulodrome Fernand-Boulegan"
+      "Boulodrome Fernand-Boulegan",
+      "Boîte de nuit « La Discoteca »",
+      "Galerie d’art contemporain « Les Bénédictins »",
+      "Centre d’accueil des migrants",
+      "Assurance « Assu 3000 »",
+      "Syndicat des Travailleurs du Lucullus",
+      "Cabinet médical « Dr Popov »"
     ],
     "serviceGroups": [
+      {
+        "title": "Alimentation",
+        "items": [
+          "Supermarché 7/11"
+        ]
+      },
+      {
+        "title": "Restauration et bars",
+        "items": [
+          "McDo « les bénédictins »",
+          "Cafétéria « La Terminal »",
+          "Restaurant « Chez Rémi »",
+          "Bubble Tea « Bubble Tchiii »",
+          "Kebab Istanbul",
+          "2 food trucks de plage (glaces)",
+          "Paella Beach Restaurant"
+        ]
+      },
+      {
+        "title": "Boutiques et artisanat",
+        "items": [
+          "Tabac",
+          "Librairie « La Ptite Librairie »"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "items": [
+          "Hôtel « Midnight »",
+          "Auberge « Les Castillans »"
+        ]
+      },
       {
         "title": "Culture, sport et loisirs",
         "items": [
           "Piscine Carlo Ancelotti",
-          "Galerie d’art contemporain des Bénédictins",
-          "Boulodrome Fernand-Boulegan"
+          "Boulodrome Fernand-Boulegan",
+          "Boîte de nuit « La Discoteca »",
+          "Galerie d’art contemporain « Les Bénédictins »"
         ]
       },
       {
         "title": "Services publics",
         "items": [
           "Centre d’accueil des migrants"
+        ]
+      },
+      {
+        "title": "Banques et finance",
+        "items": [
+          "Assurance « Assu 3000 »"
+        ]
+      },
+      {
+        "title": "Services et santé",
+        "items": [
+          "Syndicat des Travailleurs du Lucullus",
+          "Cabinet médical « Dr Popov »"
         ]
       }
     ],
