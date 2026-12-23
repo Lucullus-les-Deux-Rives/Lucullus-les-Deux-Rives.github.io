@@ -10206,6 +10206,365 @@ window.LDR_CHARACTER_DATA = {
           "url": "#fiche/41b9b1f3b04a8185becbd2893c42b8a1"
         }
       ]
+    },
+    {
+      "name": "Odon Millefeuilles",
+      "slug": "odon-millefeuilles",
+      "tags": [
+        "historique",
+        "ville"
+      ],
+      "summary": "Le conteur sans âge · Écrivain, conteur, gardien des récits de Vert-Bois-Rives. Âge inconnu, localisation actuelle inconnue.",
+      "pageId": "43f9b1f3b04a8141b3e5e074ecc4ebd1",
+      "aliases": [
+        "Le conteur sans âge"
+      ],
+      "links": [
+        {
+          "label": "Vert-Bois-Rives",
+          "href": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "label": "Brindelin Feuillebrune",
+          "href": "#fiche/4219b1f3b04a81fab3fde0f74835b930"
+        }
+      ],
+      "biography": [
+        {
+          "type": "paragraph",
+          "text": "Le conteur sans âge"
+        },
+        {
+          "type": "paragraph",
+          "text": "Âge : Inconnu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Origine : Vert-Bois-Rives (peuple Verdelin)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Localisation actuelle : Inconnue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Occupation : écrivain, conteur, gardien des récits"
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/00-portrait.webp",
+          "caption": "Portrait d’Odon Millefeuilles",
+          "alt": "Odon Millefeuilles, un très vieux Verdelin aux lunettes rondes et à la longue barbe blanche.",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "type": "heading_2",
+          "text": "Le conteur sans âge"
+        },
+        {
+          "type": "paragraph",
+          "text": "De la jeunesse d’Odon Millefeuilles, on ne sait presque rien. Les anciens de Vert-Bois-Rives racontent qu’ils l’écoutaient déjà lorsqu’ils étaient enfants. Leurs propres parents assuraient en avoir fait autant. Odon aurait quitté le village pour aller recueillir les souvenirs des gens, au gré de ses rencontres."
+        },
+        {
+          "type": "paragraph",
+          "text": "On le décrit comme un très vieux Verdelin aux lunettes rondes, vêtu de couleurs automnales. Sa barbe blanche est si longue qu’il l’enroule comme une écharpe et en pose l’extrémité sur son épaule."
+        },
+        {
+          "type": "heading_2",
+          "text": "Des traces à travers les siècles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les récits suivants appartiennent à la tradition, aux légendes et aux manuscrits attribués à Odon. Rien ne permet d’établir qu’un seul et même voyageur a vécu tous ces épisodes."
+        },
+        {
+          "type": "heading_3",
+          "text": "1098 · Une rencontre dans la forêt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Une variante de la légende de 1098 raconte qu’avant la rencontre de Brindelin Feuillebrune avec Baboush Ier, un mystérieux Verdelin aurait conseillé à Brindelin : « Va donc chercher tes champignons de l’autre côté de la forêt aujourd’hui. Tu pourrais bien y trouver autre chose. » Certains attribuent ces paroles à Odon, mais rien ne permet de le prouver."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/01-odon-et-brindelin-1098.webp",
+          "caption": "Une rencontre que raconte la légende de 1098",
+          "alt": "Illustration de la version de la légende dans laquelle un mystérieux Verdelin conseille Brindelin Feuillebrune.",
+          "width": 1400,
+          "height": 788
+        },
+        {
+          "type": "bookmark",
+          "text": "Brindelin Feuillebrune",
+          "url": "#fiche/4219b1f3b04a81fab3fde0f74835b930"
+        },
+        {
+          "type": "heading_3",
+          "text": "1232 · Le sentier des familles"
+        },
+        {
+          "type": "paragraph",
+          "text": "On raconte qu’au temps de la bataille du Mont Lucullus, un vieux Verdelin aurait montré un sentier forestier à des familles qui fuyaient les combats. Certains affirment qu’il s’agissait d’Odon."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/02-sentier-1232.webp",
+          "caption": "Le sentier de 1232, d’après la légende",
+          "alt": "Odon montre un sentier forestier à des familles qui fuient les combats.",
+          "width": 1400,
+          "height": 788
+        },
+        {
+          "type": "bookmark",
+          "text": "Bataille du Mont Lucullus (1232)",
+          "url": "#fiche/4249b1f3b04a809c9704c3657bd22d04"
+        },
+        {
+          "type": "heading_3",
+          "text": "1252 · Les souvenirs du royaume"
+        },
+        {
+          "type": "paragraph",
+          "text": "Des écrits attribués à Odon évoquent les premières années de la domination française en 1252. Il aurait recueilli les témoignages de ceux qui avaient assisté à la chute du royaume, afin que leurs souvenirs ne se perdent pas."
+        },
+        {
+          "type": "bookmark",
+          "text": "Histoire générale de Lucullus-les-Deux-Rives",
+          "url": "#fiche/41b9b1f3b04a81e49f7be276684e132e"
+        },
+        {
+          "type": "heading_3",
+          "text": "1831 · Les sept abeilles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Au moment où Baboush V tentait de restaurer le Royaume, une énigme signée Odon aurait évoqué sept abeilles. Selon certains récits, ces mots auraient précédé la disparition du trésor de La Ruche."
+        },
+        {
+          "type": "bookmark",
+          "text": "Baboush V",
+          "url": "#fiche/4219b1f3b04a8126bcd9c3826c81cd5b"
+        },
+        {
+          "type": "bookmark",
+          "text": "La Ruche",
+          "url": "#fiche/41c9b1f3b04a8135b2f5dc0a534ccc78"
+        },
+        {
+          "type": "heading_3",
+          "text": "1847 · Le Grand hiver"
+        },
+        {
+          "type": "paragraph",
+          "text": "Durant le Grand hiver de Bourg-Lucullus, Odon aurait improvisé des contes pour les habitants. Une variante de la légende du Marché des Sept Cloches fait de lui le mystérieux voyageur qui aurait laissé une pièce d’or en remerciement."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/03-piece-or-1847.webp",
+          "caption": "La pièce d’or des Sept Cloches, selon une légende",
+          "alt": "Un mystérieux voyageur verdelin laisse une pièce d’or.",
+          "width": 1400,
+          "height": 788
+        },
+        {
+          "type": "bookmark",
+          "text": "Le Marché des Sept Cloches",
+          "url": "#fiche/4239b1f3b04a81ef95d8d46dac70b363"
+        },
+        {
+          "type": "heading_3",
+          "text": "1864 · Les étoiles des montagnes rouges"
+        },
+        {
+          "type": "paragraph",
+          "text": "À Astéroïde City, un berger aurait découvert un dessin représentant des étoiles tombant sur les montagnes rouges, signé d’Odon, avant la pluie de météorites. L’origine du dessin reste inconnue."
+        },
+        {
+          "type": "bookmark",
+          "text": "Histoire générale d’Astéroïde City",
+          "url": "#fiche/4219b1f3b04a81bdaafbd017b63476e9"
+        },
+        {
+          "type": "heading_3",
+          "text": "1871 · Une page en avance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un manuscrit attribué à Odon, daté de la veille du 17 juillet 1871, annoncerait déjà la naissance de la Principauté populaire indépendante. Nul ne sait si cette date est authentique."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/05-manuscrit-1871.webp",
+          "caption": "Le manuscrit daté de la veille du 17 juillet 1871",
+          "alt": "Odon et un manuscrit évoquant la future proclamation.",
+          "width": 1400,
+          "height": 788
+        },
+        {
+          "type": "bookmark",
+          "text": "Révolution du 17 juillet 1871",
+          "url": "#fiche/4259b1f3b04a803bbfffe652a406003a"
+        },
+        {
+          "type": "heading_3",
+          "text": "1962 · La finale des cousins Boulegan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lors de la célèbre finale des cousins Boulegan, pendant la Guerre du Cochonnet, un voyageur identifié par certains comme Odon aurait commenté : « On ne mesure pas l’amitié au millimètre. »"
+        },
+        {
+          "type": "bookmark",
+          "text": "La Guerre du Cochonnet",
+          "url": "#fiche/4239b1f3b04a817bbafbe2334015df4d"
+        },
+        {
+          "type": "heading_3",
+          "text": "1976 · Le premier Master Sappling"
+        },
+        {
+          "type": "paragraph",
+          "text": "Une anecdote veut qu’un petit voyageur ait compté parmi les premiers clients de Gaston Coquelin, lors de l’ouverture du premier Master Sappling. Certains y reconnaissent Odon."
+        },
+        {
+          "type": "bookmark",
+          "text": "Histoire générale de Sappling City",
+          "url": "#fiche/4259b1f3b04a8149895bcf979cbe5ee1"
+        },
+        {
+          "type": "heading_3",
+          "text": "1987–1988 · Un match de Jean-Guile"
+        },
+        {
+          "type": "paragraph",
+          "text": "Odon aurait assisté à un match de Jean-Guile et prédit qu’un jour une arena porterait son nom. Cette petite histoire se transmet sans preuve de son attribution."
+        },
+        {
+          "type": "bookmark",
+          "text": "La Jean-Guile",
+          "url": "#fiche/4229b1f3b04a8176b3cbc59212a7c246"
+        },
+        {
+          "type": "heading_3",
+          "text": "2015 · Le carnet laissé dans la gare"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pendant la Révolution des Grenouilles, il aurait laissé un carnet vierge dans une gare avec ces mots : « Il faut parfois cesser d’écrire l’histoire pour laisser les autres la vivre. »"
+        },
+        {
+          "type": "bookmark",
+          "text": "La Révolution des Grenouilles",
+          "url": "#fiche/4259b1f3b04a81d2920dce5920259027"
+        },
+        {
+          "type": "heading_2",
+          "text": "Des manuscrits à travers les siècles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les manuscrits attribués à Odon se distinguent par une même signature et une même écriture. Si ces documents sont bien de sa main, la durée de sa vie dépasserait largement celle des Verdelins : ils atteignent habituellement au plus environ 500 ans, et le record connu est de 536 ans. L’authenticité de cette attribution demeure toutefois incertaine."
+        },
+        {
+          "type": "image",
+          "src": "/images/personnages/odon-millefeuilles/07-les-manuscrits.webp",
+          "caption": "Odon et ses manuscrits",
+          "alt": "Odon Millefeuilles penché sur ses manuscrits.",
+          "width": 1400,
+          "height": 788
+        },
+        {
+          "type": "heading_2",
+          "text": "Les prophéties de Millefeuilles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces paroles sont attribuées au conteur. Leurs origines et leurs interprétations restent incertaines."
+        },
+        {
+          "type": "heading_3",
+          "text": "Le port des géants"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Lorsque le fer rejoindra la mer, les navires ne viendront plus seuls sur les Deux Rives. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "Les arbres de pierre blanche"
+        },
+        {
+          "type": "paragraph",
+          "text": "« La deuxième ligne traversera la forêt et les maisons blanches ne seront plus aussi loin. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "Le feu apprivoisé"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Là où les hommes craignaient le feu sous leurs pieds, ils construiront un quartier qui vivra de sa chaleur. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "Le théâtre du ciel"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Un jour, les Lucellois applaudiront sous un toit que personne n’aura construit. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "Les sept abeilles"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Le trésor que la mer a gardé ne sera peut-être pas celui que les hommes cherchaient. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "La ville aux mille lanternes"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Une nuit, un quartier éteindra chacune de ses lumières pour mieux apercevoir ce qu’il avait oublié. »"
+        },
+        {
+          "type": "heading_3",
+          "text": "La trente-septième histoire"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Lorsque les cartographes auront terminé leur dernière carte, ils découvriront que la Principauté compte encore un lieu dont aucun chemin ne porte le nom. »"
+        },
+        {
+          "type": "heading_2",
+          "text": "Les histoires qui n’ont pas de fin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Odon ne se contente pas de recueillir les histoires : il en invente aussi. Certaines auraient étrangement précédé des événements bien réels. Nul ne sait où se trouve sa maison, ni où il vit aujourd’hui. Il lui arrive de réapparaître avec son carnet, puis de disparaître à nouveau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans ses histoires, Odon n’écrit jamais le mot « fin ». Quand on lui demande pourquoi, il répond : « Parce qu’il reste encore tant de choses à inventer. »"
+        },
+        {
+          "type": "heading_2",
+          "text": "À lire aussi"
+        },
+        {
+          "type": "bookmark",
+          "text": "Vert-Bois-Rives",
+          "url": "#fiche/41b9b1f3b04a81e79199d9ec56ea912f"
+        },
+        {
+          "type": "bookmark",
+          "text": "Brindelin Feuillebrune",
+          "url": "#fiche/4219b1f3b04a81fab3fde0f74835b930"
+        }
+      ]
     }
   ]
 };
