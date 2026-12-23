@@ -255,7 +255,7 @@ html[data-ldr-ux="main"] #personnages .premium-people>a,html[data-ldr-ux="main"]
 
 /* Accueil & atlas approuvés : disposition de portail, véritables composants LDR. */
 html[data-ldr-ux="main"].ldr-home-route #ldr-primary-nav > a:is([href="#agenda"],[href="#quiz"],[href="#lucuguessr"]){display:none!important}
-html[data-ldr-ux="main"] #accueil .home-fast-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 15px}
+html[data-ldr-ux="main"] #accueil .home-fast-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0 15px}
 html[data-ldr-ux="main"] #accueil .home-fast-link{display:flex;align-items:center;gap:12px;min-width:0;padding:13px 15px;border:1px solid #ffffff24;border-radius:16px;background:#ffffff06;color:#f5f9ff!important;text-decoration:none!important}
 html[data-ldr-ux="main"] #accueil .home-fast-link:hover{background:#ffffff12}
 html[data-ldr-ux="main"] #accueil .home-fast-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#8ed6ff20;color:#a8e2ff;font-size:22px}
@@ -499,3 +499,11 @@ html[data-ldr-ux="main"] #accueil .home-guessr-feature::after{background:linear-
 /* Jeu embarqué : même largeur que LucuQuizz, défilement natif si nécessaire. */
 #ldr-guessr-frame{max-width:100%;min-height:900px}
 @media (max-width:760px){#ldr-guessr-frame{min-height:1100px}}
+
+/* Liens des deux jeux voisins dans tous les raccourcis de l’accueil. */
+html[data-ldr-ux="main"] #accueil .home-fast-link{gap:8px;padding-inline:11px}
+html[data-ldr-ux="main"] #accueil .home-fast-copy{overflow-wrap:anywhere}
+@media (min-width:901px){#accueil .home-directory-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:501px) and (max-width:900px){#accueil .home-directory-grid li:nth-child(5){grid-column:1/-1}}
+@media (max-width:1080px){html[data-ldr-ux="main"] #accueil .home-fast-nav{grid-template-columns:repeat(6,minmax(0,1fr))}html[data-ldr-ux="main"] #accueil .home-fast-nav>a{grid-column:span 2}html[data-ldr-ux="main"] #accueil .home-fast-nav>a:is([href="#quiz"],[href="#lucuguessr"]){grid-column:span 3}}
+@media (max-width:760px){html[data-ldr-ux="main"] #accueil .home-fast-link{padding-inline:5px;gap:6px}#accueil .mobile-quick-nav>a:nth-child(3){grid-column:1/-1}}
