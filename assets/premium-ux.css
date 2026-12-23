@@ -254,7 +254,7 @@ html[data-ldr-ux="main"] #personnages .premium-people>a::after{background:linear
 html[data-ldr-ux="main"] #personnages .premium-people>a,html[data-ldr-ux="main"] #personnages .premium-people>a:first-child{grid-column:auto;min-height:270px}}
 
 /* Accueil & atlas approuvés : disposition de portail, véritables composants LDR. */
-html[data-ldr-ux="main"].ldr-home-route #ldr-primary-nav > a:is([href="#agenda"],[href="#quiz"]){display:none!important}
+html[data-ldr-ux="main"].ldr-home-route #ldr-primary-nav > a:is([href="#agenda"],[href="#quiz"],[href="#lucuguessr"]){display:none!important}
 html[data-ldr-ux="main"] #accueil .home-fast-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 15px}
 html[data-ldr-ux="main"] #accueil .home-fast-link{display:flex;align-items:center;gap:12px;min-width:0;padding:13px 15px;border:1px solid #ffffff24;border-radius:16px;background:#ffffff06;color:#f5f9ff!important;text-decoration:none!important}
 html[data-ldr-ux="main"] #accueil .home-fast-link:hover{background:#ffffff12}
@@ -486,7 +486,8 @@ html[data-ldr-ux="main"] #geographie .atlas-repere-list{max-height:168px}
 @media(max-width:760px){html[data-ldr-ux="main"] #geographie .premium-atlas-intro{padding-top:22px;padding-bottom:6px}html[data-ldr-ux="main"] #geographie .atlas-map-body .metropolis-panel img{height:145px}html[data-ldr-ux="main"] #geographie .atlas-repere-list{max-height:200px}}
 
 /* LucuGuessr — accès au jeu, sans modifier le quiz ni les autres portails. */
-html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html[data-ldr-ux="main"] #accueil .home-agenda-feature{grid-column:1/-1}
 html[data-ldr-ux="main"] #accueil .home-guessr-feature>img{object-position:center}
 html[data-ldr-ux="main"] #accueil .home-guessr-feature::after{background:linear-gradient(0deg,#07172cf5 0%,#11294ab8 50%,#11294a33 100%)}
 html[data-ldr-ux="main"] #lucuguessr .lucuguessr-shell{max-width:1180px;padding-block:22px 40px}
@@ -508,3 +509,6 @@ html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode p{color:#e4edf7;text-align
 @media(max-width:900px){html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-ldr-ux="main"] #accueil .home-agenda-feature{grid-column:1/-1}}
 @media(max-width:600px){html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero{border-radius:20px;min-height:390px}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-hero::after{background:linear-gradient(90deg,#081b32f5,#0b2138c9)}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-modes{grid-template-columns:1fr;gap:10px}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-mode{padding:19px}}
 @media(max-width:430px){html[data-ldr-ux="main"] #accueil .home-featured-grid{grid-template-columns:1fr}html[data-ldr-ux="main"] #accueil .home-agenda-feature{grid-column:auto}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions{align-items:stretch;flex-direction:column}html[data-ldr-ux="main"] #lucuguessr .lucuguessr-actions a{justify-content:center;text-align:center}}
+
+/* Liens Jeux voisins dans le bandeau ; le menu mobile reste accessible. */
+@media (min-width:761px) and (max-width:1180px){html[data-ldr-ux="main"]:not(.ldr-home-route) #ldr-primary-nav{flex-wrap:wrap;gap:3px;min-width:0}html[data-ldr-ux="main"]:not(.ldr-home-route) #ldr-primary-nav>a.nav-home,html[data-ldr-ux="main"]:not(.ldr-home-route) #ldr-primary-nav>.nav-menu>summary{padding-inline:4px}}
