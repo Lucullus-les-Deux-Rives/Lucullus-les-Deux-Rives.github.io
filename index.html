@@ -1894,7 +1894,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 @media(max-width:760px){.header-inner{padding-inline:12px;gap:8px}.ldr-brand-new img{width:33px;height:33px}.ldr-brand-new b{font-size:21px}.mobile-nav-ready #ldr-primary-nav{flex-wrap:wrap}.mobile-nav-ready .nav-submenu.ldr-mega-menu{grid-template-columns:1fr;max-width:none;width:100%;gap:2px}.ldr-nav .nav-featured{font-size:1rem}.ux-section-tabs{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:6px}.ux-section-tabs a{min-height:44px;font-size:.87rem;padding:8px 5px}.ux-event-card{grid-template-columns:1fr;gap:6px;padding:11px}.ux-event-date{width:max-content;max-width:100%}.ux-epoch-choices{flex-direction:column;align-items:stretch}.ux-epoch{padding-inline:10px}.ux-alphabet{gap:3px}.ux-alphabet button{min-width:32px;min-height:36px;padding:6px}.ldr-character-directory .ldr-character-list{grid-template-columns:1fr}.ldr-character-directory .ldr-character-list li{padding:12px;min-height:90px}.ldr-character-directory .ldr-character-portrait{width:61px;height:61px}.ux-quiz-heading{padding:17px}.atlas-map-mode-buttons button{flex:1;padding:9px 7px;font-size:.87rem}#transports .container{padding-inline:8px}}
 </style>
 <link rel="stylesheet" href="/assets/mini-gideon/style.css?v=1">
-<link rel="stylesheet" href="/assets/premium-ux.css?v=7"><script src="/assets/premium-ux.js?v=7"></script></head>
+<link rel="stylesheet" href="/assets/premium-ux.css?v=8"><script src="/assets/premium-ux.js?v=7"></script></head>
 
 <body class="portail-actif">
 
@@ -2489,7 +2489,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 <script src="/data/coup-enfants-chauves.js"></script>
 <script src="/data/circonscriptions-galeries.js?version=saint-pierre-36"></script>
 <script src="/data/saint-pierre-savignates.js?version=36"></script>
-<script src="/data/personnages.js?version=espace-solidaire"></script>
+<script src="/data/personnages.js?version=odon-millefeuilles"></script>
 <script src="/data/vie-locale.js?version=17"></script>
 <script>
 
@@ -3778,6 +3778,7 @@ function renderBlocks(blocks, parent, depth = 0) {
           /^\/images\/coup\/0[1-7]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/balthazar\/0[1-5]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/pauline-huberti\/(?:01-enfance|02-le-bouquet-de-la-semaine)\.webp$/.test(block.src) ||
+          /^\/images\/personnages\/odon-millefeuilles\/0[1-7]-[a-z0-9-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/pateo\/(?:0[1-3]-[a-z-]+|affiche-2027)\.webp$/.test(block.src) ||
           /^\/images\/personnages\/labavure\/0[1-8]-[a-z-]+\.webp$/.test(block.src) ||
           /^\/images\/personnages\/martinov\/(?:orel|lorenzo)-0[1-4]-[a-z-]+\.webp$/.test(block.src) ||
@@ -5214,6 +5215,23 @@ function indexCharacterDirectory() {
         }
       }
     }
+    // Odon : une fiche unique, même si la synchronisation Notion est momentanément incomplète.
+    if (item.slug === "odon-millefeuilles" && item.pageId && Array.isArray(item.biography)) {
+      if (!canonical) {
+        canonical = {id:item.pageId,title:item.name,blocks:item.biography};
+        buildIndex(canonical,parent);
+      } else {
+        const media = new Map(item.biography.filter(block=>block.type==="image").map(block=>[block.caption,block]));
+        canonical.blocks = (canonical.blocks || []).map(block=>{
+          const art=block.type==="image" && media.get(block.caption);
+          return art ? {...block,src:art.src,width:art.width,height:art.height,caption:art.caption,alt:art.alt} : block;
+        });
+        // Si un export partiel manque un média ou un chapitre, conserver le dossier public validé.
+        if (canonical.blocks.filter(b=>b.type==="image" && b.src?.startsWith("/images/personnages/odon-millefeuilles/")).length !== media.size ||
+            !canonical.blocks.some(b=>b.text==="Les histoires qui n’ont pas de fin")) canonical.blocks=item.biography;
+      }
+      canonical.odonNotebook = true;
+    }
     const summary = typeof item.summary === "string" ? item.summary.trim() : "";
     const paragraphs = (Array.isArray(item.paragraphs) ? item.paragraphs : []).filter(p => typeof p === "string" && p.trim());
     const links = (Array.isArray(item.links) ? item.links : []).filter(link => typeof link?.label === "string" && isCharacterLink(link.href));
@@ -6526,12 +6544,46 @@ function renderHistoricalDossier(page, article) {
   return wrap;
 }
 
+function renderOdonNotebook(page,box) {
+  const back=el("a","encyclopedia-back","← Retour au glossaire");back.href="#personnages";box.append(back);
+  const hero=el("section","odon-hero");
+  const intro=el("div","odon-copy");
+  intro.append(el("span","odon-kicker","CARNET DES DEUX RIVES"),el("h1","","Odon Millefeuilles"),el("p","odon-epithet","Le conteur sans âge"));
+  const facts=el("dl","odon-facts");
+  const details=[["Âge","Inconnu"],["Origine","Vert-Bois-Rives (peuple Verdelin)"],["Localisation actuelle","Inconnue"],["Occupation","Écrivain, conteur, gardien des récits"]];
+  for(const [label,value] of details){const row=el("div");row.append(el("dt","",label),el("dd","",value));facts.append(row);}
+  intro.append(facts);hero.append(intro);
+  const portrait=dossierIllustration(page);
+  if(portrait){const figure=el("figure","odon-portrait"),image=el("img");image.src=portrait.src;image.alt="Portrait d’Odon Millefeuilles";image.width=1000;image.height=1000;image.decoding="async";figure.append(image);hero.append(figure);}
+  box.append(hero);
+  const article=el("article","notion-content odon-pages");
+  const blocks=(page.blocks||[]).filter(b=>!(b.type==="image" && (b.src?.endsWith("/00-portrait.webp") || b.caption==="Portrait d’Odon Millefeuilles")) && !(b.type==="paragraph" && (b.text==="Le conteur sans âge" || details.some(([k])=>b.text?.startsWith(k+" :")))));
+  renderBlocks(blocks,article);
+  const prophecy=[...article.querySelectorAll(":scope > h2")].find(node=>node.textContent==="Les prophéties de Millefeuilles");
+  if(prophecy){
+    const cards=el("div","odon-prophecies");cards.setAttribute("aria-label","Les prophéties de Millefeuilles");
+    let node=prophecy.nextElementSibling;
+    if(node?.tagName==="P")node=node.nextElementSibling;
+    while(node?.tagName==="H3" && node.nextElementSibling?.tagName==="P"){
+      const heading=node,quote=node.nextElementSibling;node=quote.nextElementSibling;
+      const card=el("article","odon-prophecy");card.append(heading,quote);cards.append(card);
+    }
+    const lead=prophecy.nextElementSibling;
+    (lead?.tagName==="P"?lead:prophecy).after(cards);
+  }
+  beautifyNotionLinks(article);
+  addCharacterDetailLinks(article,page);
+  box.append(article);
+}
+
 function renderDetail(page) {
   const box = document.getElementById(
     "fiche-contenu"
   );
 
   box.replaceChildren();
+  box.classList.toggle("odon-notebook",page.odonNotebook===true);
+  if(page.odonNotebook===true){renderOdonNotebook(page,box);return;}
 
   const section = findSection(page.id);
 
