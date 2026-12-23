@@ -1116,7 +1116,7 @@ window.LDR_LOCAL_DIRECTORY = [
       "Bar des Travailleurs",
       "Bar des Charbonneurs",
       "Stakhanov : port industriel et ateliers (bois, charbon, etc.)",
-      "Usine Lucu’Chair",
+      "Stakhanov : Usine Lucu’Chaise",
       "Le siège du PCL - Parti communiste lucellois"
     ],
     "serviceGroups": [
@@ -1132,7 +1132,7 @@ window.LDR_LOCAL_DIRECTORY = [
         "title": "Entreprises et industrie",
         "items": [
           "Stakhanov : port industriel et ateliers (bois, charbon, etc.)",
-          "Usine Lucu’Chair"
+          "Stakhanov : Usine Lucu’Chaise"
         ]
       },
       {
@@ -1322,7 +1322,7 @@ window.LDR_LOCAL_DIRECTORY = [
       "Gare Glace du Sud",
       "Port de Mer Jaune",
       "Zone industrielle : Usine Lucufarm",
-      "Zone industrielle : Usine Lucu’Chaise",
+      "Glace du Sud : Usine Lucu’Chaise",
       "Usine Luc’Oussin",
       "Hôpital Militaire Glace du Sud"
     ],
@@ -1401,7 +1401,7 @@ window.LDR_LOCAL_DIRECTORY = [
         "title": "Entreprises et industrie",
         "items": [
           "Zone industrielle : Usine Lucufarm",
-          "Zone industrielle : Usine Lucu’Chaise",
+          "Glace du Sud : Usine Lucu’Chaise",
           "Usine Luc’Oussin"
         ]
       },
