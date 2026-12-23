@@ -537,3 +537,45 @@ html[data-ldr-ux="main"] #accueil .home-fast-copy{overflow-wrap:anywhere}
 #fiche-contenu.odon-notebook .odon-prophecy p{margin:0;font-family:Georgia,serif;font-style:italic;color:#fff0d4}
 @media(max-width:720px){#fiche-contenu.odon-notebook .odon-hero{grid-template-columns:1fr;gap:20px}#fiche-contenu.odon-notebook .odon-portrait{max-width:420px;margin:auto}#fiche-contenu.odon-notebook .odon-prophecies{grid-template-columns:1fr}}
 @media(max-width:380px){#fiche-contenu.odon-notebook .odon-facts{grid-template-columns:1fr}}
+
+/* L’environnement du carnet suit sa route, puis retrouve les couleurs LDR à la navigation. */
+html[data-ldr-ux="main"].ldr-odon-route{--navy:#21170f;--navy2:#2b1d13;--blue:#38482e;--sky:#fff0d4;--ink:#21170f;--muted:#e4ccaa;--line:#946c42;--premium-navy:#21170f;--premium-surface:#312217;--premium-panel:#3b2b1d;--premium-line:#916c47;--premium-accent:#f6cb86;--premium-sub:#e4ccaa;--premium-light:#fff0d4;--premium-ink:#21170f;background:#21170f}
+html[data-ldr-ux="main"].ldr-odon-route body{color:#fff0d4;background:radial-gradient(ellipse at 82% 0%,#3b412a 0%,transparent 37%),linear-gradient(180deg,#21170f,#291b11 60%,#21170f);background-attachment:fixed}
+html[data-ldr-ux="main"].ldr-odon-route header{background:#2b1e14f5;border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-brand-new b{color:#fff0d4}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-brand-new b span{color:#f6cb86}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-nav>a.nav-home,html[data-ldr-ux="main"].ldr-odon-route .ldr-nav>.nav-menu>summary{color:#fff0d4}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-nav .nav-menu>summary::after,html[data-ldr-ux="main"].ldr-odon-route .nav-submenu small{color:#f6cb86;border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-nav>a.nav-home:hover,html[data-ldr-ux="main"].ldr-odon-route .ldr-nav>.nav-menu>summary:hover,html[data-ldr-ux="main"].ldr-odon-route .ldr-nav .ldr-nav-active:not(.nav-featured){background:#4b5637;color:#fff0d4;box-shadow:inset 0 -2px #f6cb86}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-nav .nav-featured{background:#f6cb86;color:#21170f;border:1px solid #e6bc7c}
+html[data-ldr-ux="main"].ldr-odon-route .ldr-nav .nav-featured:hover{background:#ffe5b6;color:#21170f}
+html[data-ldr-ux="main"].ldr-odon-route .nav-submenu{background:#342419f5;border-color:#a47a4c;box-shadow:0 12px 40px #120b0888}
+html[data-ldr-ux="main"].ldr-odon-route .nav-submenu a{color:#fff0d4}
+html[data-ldr-ux="main"].ldr-odon-route .nav-submenu a:hover,html[data-ldr-ux="main"].ldr-odon-route .nav-submenu a:focus-visible{background:#f6cb86;color:#21170f}
+html[data-ldr-ux="main"].ldr-odon-route :is(.nav-search-button,.mobile-header-actions button,#close-site-search){background:#3a2a1c;color:#fff0d4;border-color:#a47a4c}
+html[data-ldr-ux="main"].ldr-odon-route :is(.nav-search-button,.mobile-header-actions button):is(:hover,[aria-expanded="true"]){background:#f6cb86;color:#21170f}
+html[data-ldr-ux="main"].ldr-odon-route #site-search-panel{background:#291c14f8;border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route #site-search-panel input{background:#fff0d4;color:#21170f;border:1px solid #a47a4c}
+html[data-ldr-ux="main"].ldr-odon-route #site-search-panel input::placeholder{color:#69503a}
+html[data-ldr-ux="main"].ldr-odon-route .site-search-filters button{background:#35261a;color:#fff0d4;border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route .site-search-filters button:is(.active,:hover){background:#f6cb86;color:#21170f}
+html[data-ldr-ux="main"].ldr-odon-route .site-search-result{background:#34422b;border-color:#82916b}
+html[data-ldr-ux="main"].ldr-odon-route .site-search-result:hover{background:#445539}
+html[data-ldr-ux="main"].ldr-odon-route .site-search-result :is(strong,small,span){color:#fff0d4}
+html[data-ldr-ux="main"].ldr-odon-route footer{background:#2b1d13;color:#e4ccaa;border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route :is(button,input,select,a,summary):focus-visible{outline-color:#f6cb86}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon{--panel:#302219}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon :is(.launcher,.panel){background:#35261b;border-color:#a47a4c}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon .ph{background:linear-gradient(130deg,#435138,#302219);border-color:#a47a4c}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon :is(.tabs,.thread){border-color:#946c42}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon :is(.examples button,.result,.compose input,.story-choice select){background:#35261a;border-color:#a47a4c;color:#fff0d4}
+html[data-ldr-ux="main"].ldr-odon-route #mini-gideon .msg:not(.you){background:#3e5032;color:#fff0d4}
+@media(max-width:760px){html[data-ldr-ux="main"].ldr-odon-route.mobile-nav-ready #ldr-primary-nav{background:#291c14;border-color:#946c42}html[data-ldr-ux="main"].ldr-odon-route.mobile-nav-ready #ldr-primary-nav>:is(a,details){border-color:#946c42}}
+/* Les renvois Odon réutilisent les illustrations canoniques, en bandeaux comme le reste de LDR.world. */
+#fiche-contenu.odon-notebook .odon-pages .notion-link-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:12px 0 22px}
+#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card{position:relative;display:flex;align-items:flex-end;justify-content:space-between;isolation:isolate;width:100%;min-height:clamp(135px,20vw,195px);padding:clamp(18px,3vw,26px);border:1px solid #a47a4c;border-radius:20px;overflow:hidden;background:#352217;color:#fff0d4!important;text-shadow:0 2px 6px #160e09;font-weight:780;font-size:clamp(1rem,2.4vw,1.35rem);line-height:1.28;text-decoration:none!important;overflow-wrap:anywhere;gap:12px}
+#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card .directory-art{background-size:cover;background-position:center;filter:none;opacity:1}
+#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card .directory-shade{background:linear-gradient(0deg,#21170ff5 0%,#3522179c 53%,#53604435 100%)}
+#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card::after{color:#ffe0a6;font-size:1.4rem;flex:none}
+#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card:is(:hover,:focus-visible){border-color:#f6cb86;box-shadow:0 9px 24px #10090588}
+@media(max-width:430px){#fiche-contenu.odon-notebook .odon-pages a.notion-link-card.directory-art-card{min-height:128px;border-radius:14px;padding:15px}}

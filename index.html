@@ -1894,7 +1894,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 @media(max-width:760px){.header-inner{padding-inline:12px;gap:8px}.ldr-brand-new img{width:33px;height:33px}.ldr-brand-new b{font-size:21px}.mobile-nav-ready #ldr-primary-nav{flex-wrap:wrap}.mobile-nav-ready .nav-submenu.ldr-mega-menu{grid-template-columns:1fr;max-width:none;width:100%;gap:2px}.ldr-nav .nav-featured{font-size:1rem}.ux-section-tabs{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:6px}.ux-section-tabs a{min-height:44px;font-size:.87rem;padding:8px 5px}.ux-event-card{grid-template-columns:1fr;gap:6px;padding:11px}.ux-event-date{width:max-content;max-width:100%}.ux-epoch-choices{flex-direction:column;align-items:stretch}.ux-epoch{padding-inline:10px}.ux-alphabet{gap:3px}.ux-alphabet button{min-width:32px;min-height:36px;padding:6px}.ldr-character-directory .ldr-character-list{grid-template-columns:1fr}.ldr-character-directory .ldr-character-list li{padding:12px;min-height:90px}.ldr-character-directory .ldr-character-portrait{width:61px;height:61px}.ux-quiz-heading{padding:17px}.atlas-map-mode-buttons button{flex:1;padding:9px 7px;font-size:.87rem}#transports .container{padding-inline:8px}}
 </style>
 <link rel="stylesheet" href="/assets/mini-gideon/style.css?v=1">
-<link rel="stylesheet" href="/assets/premium-ux.css?v=8"><script src="/assets/premium-ux.js?v=7"></script></head>
+<link rel="stylesheet" href="/assets/premium-ux.css?v=9"><script src="/assets/premium-ux.js?v=7"></script></head>
 
 <body class="portail-actif">
 
@@ -6573,6 +6573,23 @@ function renderOdonNotebook(page,box) {
   }
   beautifyNotionLinks(article);
   addCharacterDetailLinks(article,page);
+  // Même composant illustré que les autres fiches du portail, uniquement dans le carnet.
+  for(const link of article.querySelectorAll('a[href^="#fiche/"], a[href^="#agenda/fete/"]')) {
+    if(!link.classList.contains("notion-link-card")) makeLinkCard(link);
+  }
+  decorateDirectoryCards(article);
+  // Médias déjà utilisés dans les dossiers / galeries de ces fêtes et territoires.
+  const odonCardArt={
+    "le marche des sept cloches":"/assets/notion/1a184d3c7e1088eafd6c.png",
+    "la guerre du cochonnet":"/assets/notion/c59a0d85331aa3503846.jpg",
+    "la jean-guile":"/images/personnages/jean-guile/01-sur-le-parquet.webp",
+    "vert-bois-rives":"/assets/notion/2abee7ce6c98e7269051.png"
+  };
+  for(const card of article.querySelectorAll("a.notion-link-card")){
+    const art=odonCardArt[normalize(card.textContent.trim())];
+    const layer=card.querySelector(".directory-art");
+    if(art && layer)layer.style.backgroundImage="url("+JSON.stringify(art)+")";
+  }
   box.append(article);
 }
 
@@ -6712,6 +6729,7 @@ function navigate() {
   const legacySocietySections = { institutions: "societe-institutions", economie: "societe-economie", urbanisme: "societe-projets" };
   if (Object.hasOwn(legacySocietySections, hash)) hash = legacySocietySections[hash];
   let active=document.querySelector(".page.active")?.id || "accueil";
+  let odonRoute=false;
   const anchorSections=['agenda-a-venir','agenda-calendrier','agenda-traditions','palmares-competitions'];
   let photoTarget = '';
   const geographyAnchors = ['geographie-circonscriptions', 'geographie-territoires', ...GEOGRAPHY_GUIDES.map(([anchor]) => anchor)];
@@ -6722,7 +6740,7 @@ function navigate() {
     const [, id, photoMarker, photo] = hash.split('/');
     const page=getPage(id);
     if(page){
-      renderDetail(page);active='fiche';
+      renderDetail(page);active='fiche';odonRoute=page.odonNotebook===true;
       if (photoMarker === 'photo' && relatedNotionBlockIds.has(photo)) photoTarget = 'notion-photo-' + photo;
     }
   } else if(geographyAnchors.includes(hash)) {
@@ -6742,6 +6760,8 @@ function navigate() {
   }
   document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===active));
   document.documentElement.classList.toggle("ldr-home-route",active==="accueil");
+  document.documentElement.classList.toggle("ldr-odon-route",active==="fiche" && odonRoute);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content",active==="fiche" && odonRoute ? "#21170f" : "#101D34");
   document.querySelectorAll('#ldr-primary-nav > a, #ldr-primary-nav > details').forEach(item=>{const target=item.tagName==='A'?item.getAttribute('href')?.slice(1):null;const isActive=target===active||item.dataset.route?.split(' ').includes(active);item.classList.toggle('ldr-nav-active',!!isActive);if(item.tagName==='A'){if(isActive)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current');}});
   if(active==='transports'){const frame=document.getElementById('ldr-transport-hub');if(frame){frame.dataset.target=hash;if(!frame.hasAttribute('src'))frame.src='/trajets/metro.html?v=5&hub=1';else frame.contentWindow?.ldrOpenTransportPanel?.(hash);}window.scrollTo(0,0);return;}
   if(active==='geographie')document.getElementById('geographie')?.ldrSelectPanel?.(hash);
