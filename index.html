@@ -2475,6 +2475,7 @@ a.directory-art-card:focus-visible,#geographie .territory-image-card:focus-visib
 <script src="/data/circonscriptions-galeries.js?version=saint-pierre-36"></script>
 <script src="/data/saint-pierre-savignates.js?version=36"></script>
 <script src="/data/personnages.js?version=pauline-huberti"></script>
+<script src="/data/vie-locale.js?version=1"></script>
 <script>
 
 /* ========================================
@@ -5917,6 +5918,54 @@ function relatedPhotoLink(label, blockId) {
   return {label, href: ficheLink(page) + "/photo/" + blockId, kind: "Dans la galerie des Rives de Santa Maria"};
 }
 
+function applyLocalDirectory() {
+  const blockText = b => (b.text || (b.rich_text || []).map(s => s.text || "").join("")).trim();
+  const heading = (level, text) => ({type:"heading_"+level,text});
+  const paragraph = text => ({type:"paragraph",text});
+  const bullet = text => ({type:"bulleted_list_item",text});
+  for (const district of window.LDR_LOCAL_DIRECTORY || []) {
+    const page = getPage(district.id);
+    if (!Array.isArray(page?.blocks)) continue;
+    const blocks = page.blocks;
+    let local = blocks.findIndex(b => b.type === "heading_2" && /^Vie locale$/i.test(blockText(b)));
+    if (local < 0) {
+      local = blocks.findIndex(b => b.type === "heading_2" && /^Candidatures aux élections/i.test(blockText(b)));
+      if (local < 0) local = blocks.length;
+      blocks.splice(local, 0, heading(2,"Vie locale"));
+    }
+    function addSection(title, entries, empty) {
+      let end = blocks.findIndex((b,i) => i>local && b.type==="heading_2");
+      if (end < 0) end = blocks.length;
+      let start = blocks.findIndex((b,i) => i>local && i<end && b.type==="heading_3" && blockText(b)===title);
+      if (start < 0) {
+        start = end;
+        blocks.splice(start,0,heading(3,title));
+        end++;
+      }
+      let stop = blocks.findIndex((b,i) => i>start && i<end && /^heading_[23]$/.test(b.type));
+      if (stop < 0) stop = end;
+      const placeholders = /^(À renseigner\.|Aucun commerce ou service local recensé à ce jour\.|Aucune figure actuelle nominativement documentée à ce jour\.)$/i;
+      for(let i=stop-1;i>start;i--) if(placeholders.test(blockText(blocks[i]))) { blocks.splice(i,1); stop--; }
+      const found = blocks.slice(start+1,stop).map(blockText);
+      const additions = entries.filter(e => !found.some(t => t===e.key || t.startsWith(e.key+" — "))).map(e => e.block);
+      if (!entries.length && !found.length) additions.push(paragraph(empty));
+      blocks.splice(stop,0,...additions);
+    }
+    addSection("Commerces et services",district.services.map(text=>({key:text,block:bullet(text)})),
+      "Aucun commerce ou service local recensé à ce jour.");
+    const figures=[];
+    for(const f of district.figures) {
+      const row = characterDirectory.find(r => cleanId(r.page?.id)===cleanId(f.id) || characterKey(r.name)===characterKey(f.name));
+      const target = row?.page || getPage(f.id);
+      if (!target) { console.warn("Figure locale sans fiche",f.name); continue; }
+      const href=ficheLink(target), text=f.name+" — "+f.label;
+      figures.push({key:f.name,block:{type:"bulleted_list_item",text,rich_text:[{text:f.name,href},{text:" — "+f.label}]}});
+      if(row && !row.links.some(l=>l.href===ficheLink(page))) row.links.push({label:page.title,href:ficheLink(page)});
+    }
+    addSection("Figures locales",figures,"Aucune figure actuelle nominativement documentée à ce jour.");
+  }
+}
+
 function indexRelatedKnowledge() {
   relatedGraph.clear();
   const broad = new Set([ROOT_ID, ...Object.values(SECTION_IDS)].map(cleanId));
@@ -7065,6 +7114,7 @@ async function startEncyclopedia() {
     applyPateoCampaignUpdate();
     indexDistrictProgrammes();
     indexCharacterDirectory();
+    applyLocalDirectory();
     indexRelatedKnowledge();
     exposeGuideSources();
     if(guideSourceOnly)return;
