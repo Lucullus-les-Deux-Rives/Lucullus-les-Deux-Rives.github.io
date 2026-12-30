@@ -133,6 +133,20 @@ const referenceNetwork=[["TBL C2",null,["Ruffiac-le-Château","Ruffiac 3000"]],[
 const circularLines = new Set(["TBL G"]);
 // Durées en secondes. Le retour par le funiculaire reprend le chrono aller à titre indicatif.
 const segmentTimings = [
+  ["TGL Saint-David","Gare Casablanca","Gare SNCL - Porto-Boustillano",171],
+  ["TGL Saint-David","Gare SNCL - Porto-Boustillano","Saint-David",287],
+  ["TGL Saint-David","Saint-David","Gare SNCL - Porto-Boustillano",287],
+  ["TGL Saint-David","Gare SNCL - Porto-Boustillano","Gare Casablanca",171],
+  ["TGL El Camino","Gare Lucetelle","El Camino",377],
+  ["TGL El Camino","El Camino","Gare Lucetelle",377],
+  ["TGL Astéroïde City","Gare Casablanca","Saint-Pierre des Savignates",196],
+  ["TGL Astéroïde City","Saint-Pierre des Savignates","Gare SNCL - Porto-Boustillano",30],
+  ["TGL Astéroïde City","Gare SNCL - Porto-Boustillano","Astéroïde City",238],
+  ["TGL Astéroïde City","Astéroïde City","Gare SNCL - Porto-Boustillano",238],
+  ["TGL Astéroïde City","Gare SNCL - Porto-Boustillano","Saint-Pierre des Savignates",30],
+  ["TGL Astéroïde City","Saint-Pierre des Savignates","Gare Casablanca",196],
+  ["TGL Yapadnom","Gare Casablanca","Yapadnom",161],
+  ["TGL Yapadnom","Yapadnom","Gare Casablanca",161],
   ["TBL C2","Ruffiac-le-Château","Ruffiac 3000",35],["TBL C2","Ruffiac 3000","Ruffiac-le-Château",35],
   ["UltraLOOP","Aéroport Lucullus Capitale","L’Attaque",35],
   ["UltraLOOP","L’Attaque","Aéroport Lucullus Capitale",35],
@@ -462,7 +476,7 @@ async function initPlanner(){
     const atlasSelect=document.getElementById('atlas-station');
     const atlasResult=document.getElementById('atlas-station-result');
     const atlasPrompt="Choisis une station pour voir les lignes qui la desservent.";
-    const atlasColors={"TBL C2":"#f6dfff","TBL A":"#60c4ff","TBL B":"#ffe076","TBL C":"#fb9bc4","TBL D":"#8fea9e","TBL E":"#f4b280","TBL F":"#b9a7ff","TBL G":"#7ff2ef"};
+    const atlasColors={"TGL Saint-David":"#ffd083","TGL Astéroïde City":"#dfacff","TGL El Camino":"#f8a5a8","TGL Yapadnom":"#9cf2c8","TBL C2":"#f6dfff","TBL A":"#60c4ff","TBL B":"#ffe076","TBL C":"#fb9bc4","TBL D":"#8fea9e","TBL E":"#f4b280","TBL F":"#b9a7ff","TBL G":"#7ff2ef"};
     function selectAtlasStation(key){
       const station=stations.get(key);
       const point=points.get(key);
