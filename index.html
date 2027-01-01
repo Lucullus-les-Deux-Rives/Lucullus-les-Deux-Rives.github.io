@@ -6696,6 +6696,17 @@ function renderDetail(page) {
   }
   box.appendChild(layout);
   decorateDirectoryCards(box);
+
+  // Un petit clin d’œil floral, uniquement sur la fiche concernée.
+  if (id === "43f9b1f3b04a81838559c6cad8ba6e5f") {
+    const easterEgg = el("a", "", "✿");
+    easterEgg.href = "https://petit-monde-de-mimi-sonny.ceruleanhome6.chatgpt.site";
+    easterEgg.target = "_blank";
+    easterEgg.rel = "noopener noreferrer";
+    easterEgg.setAttribute("aria-label", "Une petite fleur");
+    easterEgg.style.cssText = "display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:12px auto 0;color:#d9a5bd;font-size:23px;text-decoration:none;border:0;background:transparent;";
+    box.appendChild(easterEgg);
+  }
 }
 
 /* ========================================
