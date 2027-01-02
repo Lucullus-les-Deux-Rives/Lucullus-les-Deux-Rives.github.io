@@ -6707,6 +6707,17 @@ function renderDetail(page) {
     easterEgg.style.cssText = "display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:12px auto 0;color:#d9a5bd;font-size:23px;text-decoration:none;border:0;background:transparent;";
     box.appendChild(easterEgg);
   }
+
+  // Clin d’œil astral réservé aux deux frères Martinov.
+  if ([cleanId("personnage-orel"), cleanId("personnage-lorenzo")].includes(id)) {
+    const easterEgg = el("a", "", "✦");
+    easterEgg.href = "https://lolo-oli-episode-xxx-30.ceruleanhome6.chatgpt.site";
+    easterEgg.target = "_blank";
+    easterEgg.rel = "noopener noreferrer";
+    easterEgg.setAttribute("aria-label", "Une petite étoile");
+    easterEgg.style.cssText = "display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:12px auto 0;color:#d9bd7a;font-size:23px;text-decoration:none;border:0;background:transparent;";
+    box.appendChild(easterEgg);
+  }
 }
 
 /* ========================================
